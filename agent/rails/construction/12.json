@@ -18,11 +18,11 @@
     ],
     "related": [
       "supergit",
-      "notation",
       "occurrence",
       "reduce-cases",
       "transfer-register",
-      "atlas"
+      "atlas",
+      "assembly"
     ],
     "referenced_by": [
       "daedalus",
@@ -44,13 +44,13 @@
     "aliases": [],
     "relations": {
       "supergit": "see also",
-      "notation": "see also",
       "occurrence": "locates",
       "reduce-cases": "related subject",
       "transfer-register": "related subject",
-      "atlas": "related subject"
+      "atlas": "related subject",
+      "assembly": "related subject"
     },
-    "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+    "revision": "14e40dcd5c001763fb564a01bac34b811f09bfb2f32ecde4e5ea76615ddc3b51"
   },
   "previous": "11.json",
   "next": "13.json",
@@ -68,10 +68,10 @@
   },
   "links": {
     "supergit": "../../topics/supergit.json",
-    "notation": "../../topics/notation.json",
     "occurrence": "../../topics/occurrence.json",
     "reduce-cases": "../../topics/reduce-cases.json",
     "transfer-register": "../../topics/transfer-register.json",
-    "atlas": "../../topics/atlas.json"
+    "atlas": "../../topics/atlas.json",
+    "assembly": "../../topics/assembly.json"
   }
 }

@@ -18,7 +18,8 @@
       "factory",
       "workshop",
       "source-rule",
-      "recovery-continuation"
+      "recovery-continuation",
+      "loom"
     ],
     "referenced_by": [
       "constellation",
@@ -39,9 +40,10 @@
       "factory": "see also",
       "workshop": "see also",
       "source-rule": "see also",
-      "recovery-continuation": "see also"
+      "recovery-continuation": "see also",
+      "loom": "local desktop option"
     },
-    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+    "revision": "be86e9a906f8767ec6379c3141731c8d01b88e720bda9c4bb2f25de9cf4a37e4"
   },
   "sources": {
     "wrapper": {
@@ -66,6 +68,7 @@
     "factory": "factory.json",
     "workshop": "workshop.json",
     "source-rule": "source-rule.json",
-    "recovery-continuation": "recovery-continuation.json"
+    "recovery-continuation": "recovery-continuation.json",
+    "loom": "loom.json"
   }
 }

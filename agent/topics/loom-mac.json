@@ -1,0 +1,77 @@
+{
+  "topic": {
+    "id": "loom-mac",
+    "title": "MacBook installation for Jacquard’s Loom",
+    "aliases": [
+      "macOS",
+      "MacBook",
+      "Mac install",
+      "DMG",
+      "Apple Mac"
+    ],
+    "section": "RHA family",
+    "status": "Current development · Incomplete",
+    "sources": [
+      "loom",
+      "loom-package",
+      "loom-release",
+      "loom-workshop"
+    ],
+    "definition": "Yes. You can install the Loom desktop workshop on a MacBook by building the macOS disk image from source. The W1 preview release reviewed for this entry supplied a Windows executable. Check the release page for newer Mac downloads.",
+    "procedure": "With Node.js 24 and Git available, obtain the public Loom source and enter its chat directory. Install the locked dependencies with npm ci. Launch the workshop with npm start. To create an installer, quit the workshop and run npm run dist on the Mac.",
+    "example": "After launching the desktop app, open a project chat and confirm that Settings offers a local provider. That checks workshop availability. A local inference request and an actual software construction run are separate checks.",
+    "sections": {
+      "Build the desktop app on macOS": "Run the following commands in Terminal from a directory where you want the checkout. Review the source and build scripts before running them.",
+      "Terminal": "git clone https://github.com/andyfunke/loom-harness.git\ncd loom-harness/chat\ngit checkout --detach d0fd052234f40ec1aabc6f9334895bf8247e704a\nnpm ci\nnpm start",
+      "Create the disk image": "After closing the app, run npm run dist from the same chat directory. Open the resulting .dmg in dist and copy Loom into Applications. The source describes unsigned builds. Use your normal software trust policy. These steps document the pinned build configuration. A Mac installation was not independently tested for this entry.",
+      "Before planning an offline session": "Download dependencies, the model runtime and the chosen model first. Model size and memory needs vary. Check the local server independently before connecting Loom.",
+      "Construction support": "The W1 guide describes Windows construction using WSL, Python and bubblewrap. A macOS desktop build alone cannot establish native parity for that runner. Check execution support for the release you use."
+    },
+    "related": [
+      "loom",
+      "loom-local",
+      "workshop"
+    ],
+    "referenced_by": [
+      "loom",
+      "loom-local"
+    ],
+    "rails": [
+      "family"
+    ],
+    "relations": {
+      "loom": "see also",
+      "loom-local": "see also",
+      "workshop": "see also"
+    },
+    "key": "luther:6ee9b09fef2643d7a460",
+    "revision": "12b68127720f0c8c1ed7ee3f84313e83d0bf265d102f5f57db51c1bfaa90ea2c"
+  },
+  "sources": {
+    "loom": {
+      "title": "Loom desktop and local model instructions",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/README.md",
+      "sha256": null
+    },
+    "loom-package": {
+      "title": "Loom desktop build targets",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/package.json",
+      "sha256": null
+    },
+    "loom-release": {
+      "title": "Loom public releases and available downloads",
+      "url": "https://github.com/andyfunke/loom-harness/releases",
+      "sha256": null
+    },
+    "loom-workshop": {
+      "title": "Loom W1 workshop guide",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/docs/WORKSHOP.md",
+      "sha256": null
+    }
+  },
+  "links": {
+    "loom": "loom.json",
+    "loom-local": "loom-local.json",
+    "workshop": "workshop.json"
+  }
+}

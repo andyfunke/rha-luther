@@ -15,13 +15,15 @@
       "janus",
       "horizon",
       "work-pair",
-      "first-use"
+      "first-use",
+      "loom"
     ],
     "referenced_by": [
       "constellation",
       "loom",
       "authority",
-      "first-use"
+      "first-use",
+      "loom-mac"
     ],
     "rails": [
       "family"
@@ -33,9 +35,10 @@
       "janus": "see also",
       "horizon": "see also",
       "work-pair": "usually starts with",
-      "first-use": "related subject"
+      "first-use": "related subject",
+      "loom": "desktop workshop"
     },
-    "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+    "revision": "fa266fa3dde89a2a1c0e88e88733b314150ca8ddc8cf84b095f1d33891c307a3"
   },
   "sources": {
     "genesis": {
@@ -49,6 +52,7 @@
     "janus": "janus.json",
     "horizon": "horizon.json",
     "work-pair": "work-pair.json",
-    "first-use": "first-use.json"
+    "first-use": "first-use.json",
+    "loom": "loom.json"
   }
 }

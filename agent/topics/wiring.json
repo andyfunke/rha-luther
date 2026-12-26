@@ -14,14 +14,16 @@
     "related": [
       "join",
       "controls",
-      "challenge"
+      "challenge",
+      "loom-local"
     ],
     "referenced_by": [
       "join",
       "gate4",
       "battery",
       "recovery-test",
-      "use-bill"
+      "use-bill",
+      "loom-local"
     ],
     "rails": [
       "mechanical",
@@ -32,9 +34,10 @@
     "relations": {
       "join": "see also",
       "controls": "see also",
-      "challenge": "see also"
+      "challenge": "see also",
+      "loom-local": "applied check"
     },
-    "revision": "916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc"
+    "revision": "2ceeb68cdee9817f72fa4bbba57c1459e3594b1bbbaa19e6ebf12b88d182a0e9"
   },
   "sources": {
     "duplex": {
@@ -51,6 +54,7 @@
   "links": {
     "join": "join.json",
     "controls": "controls.json",
-    "challenge": "challenge.json"
+    "challenge": "challenge.json",
+    "loom-local": "loom-local.json"
   }
 }

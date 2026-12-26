@@ -37,7 +37,8 @@
       "telemetry",
       "track",
       "source-rule",
-      "order-conflict"
+      "order-conflict",
+      "loom-local"
     ],
     "rails": [
       "operator"

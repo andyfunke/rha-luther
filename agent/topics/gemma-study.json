@@ -12,11 +12,9 @@
     ],
     "related": [
       "researchgen",
-      "assembly",
-      "notation"
+      "assembly"
     ],
     "referenced_by": [
-      "notation",
       "assembly",
       "researchgen"
     ],
@@ -27,10 +25,9 @@
     "aliases": [],
     "relations": {
       "researchgen": "see also",
-      "assembly": "see also",
-      "notation": "see also"
+      "assembly": "see also"
     },
-    "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e"
+    "revision": "bf8a79a9a3e6b0688baae339474c2c4f7c08f484ce3404d14dce7f9fe39d6668"
   },
   "sources": {
     "luther": {
@@ -41,7 +38,6 @@
   },
   "links": {
     "researchgen": "researchgen.json",
-    "assembly": "assembly.json",
-    "notation": "notation.json"
+    "assembly": "assembly.json"
   }
 }

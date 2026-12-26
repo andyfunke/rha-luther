@@ -3,65 +3,89 @@
   "rail": "family",
   "question": "What belongs to the method, the portfolio and the product?",
   "step": 10,
-  "total": 10,
+  "total": 12,
   "topic": {
-    "id": "factory",
-    "title": "One-shot factory",
-    "section": "RHA family",
-    "status": "Operating mode",
-    "definition": "One approved commission initiates the applicable construction, checks, repair and delivery work. The number of internal jobs is independent of the number of user commands.",
-    "procedure": "Follow settled contracts across epochs. An unresolved decision with different permissible outcomes returns to the owner. A missing tool returns to the host.",
-    "example": "A single instruction can start ten jobs. An unavailable compiler still needs a named disposition and a continuation.",
-    "sources": [
-      "wrapper",
-      "genesis"
+    "id": "loom-local",
+    "title": "Using and verifying local intelligence in Loom",
+    "aliases": [
+      "Gemma",
+      "LM Studio",
+      "local inference",
+      "verify local intelligence",
+      "offline AI",
+      "localhost"
     ],
+    "section": "RHA family",
+    "status": "Current development · Incomplete",
+    "sources": [
+      "loom",
+      "loom-workshop",
+      "luther"
+    ],
+    "definition": "Loom can send requests to a local OpenAI-compatible inference server. Verification has two parts. Confirm which model actually processed a request, then independently check whether the resulting software meets its specification.",
+    "procedure": "In LM Studio, load a model that fits the machine, such as a suitable Gemma variant, and start the local server. In Loom Settings select local, enter the server address and use the exact model identifier advertised by that server. The documented LM Studio example uses http://127.0.0.1:1234/v1 with no key. Use the actual port and authentication settings of your server.",
+    "example": "For a first software check, specify seven cents per physical duplex sheet. Ask for a one-module calculation and run the exported result separately. Zero, one, three and five pages should yield 0, 7, 14 and 21 cents. A correct chat answer does not exercise the exported program.",
+    "sections": {
+      "Check the request": "Use a new project chat and a harmless, unique test phrase. Send it once. Match the time, model ID and request in the local server log to the response in Loom. A model label or a token counter alone does not establish where inference occurred.",
+      "Check the connection independently": "After setup, disconnect external networking while leaving the local server running. Submit a different request and observe a new server event and response. Stop the local server and repeat with another fresh request. Investigate any continuing answer for caching, another backend or a fallback. Restart the server, reselect the intended model and retest.",
+      "Interpret the evidence": "A successful isolated trial supports local inference for those requests. It cannot establish that every tool or future operation stays offline. Check external services and project permissions separately before using sensitive material.",
+      "Check the delivery": "Record the approved rule, model and project revision. Compare the actual output with independent expected values. If the example works only in the conversation, or the build has no compatible runner, report the remaining work. A release claim also requires the intended recipient to use the correct artifact."
+    },
     "related": [
-      "rail",
-      "root",
-      "horus",
-      "delivery",
-      "first-use"
+      "loom",
+      "loom-mac",
+      "receipt",
+      "evidence",
+      "wiring",
+      "recipient",
+      "delivery"
     ],
     "referenced_by": [
-      "constellation",
       "loom",
-      "first-use"
+      "wiring",
+      "loom-mac"
     ],
     "rails": [
-      "family",
-      "operator"
+      "family"
     ],
-    "key": "luther:33f00a99400d73efcf59",
-    "aliases": [],
     "relations": {
-      "rail": "see also",
-      "root": "see also",
-      "horus": "see also",
-      "delivery": "see also",
-      "first-use": "related subject"
+      "loom": "see also",
+      "loom-mac": "see also",
+      "receipt": "see also",
+      "evidence": "see also",
+      "wiring": "see also",
+      "recipient": "see also",
+      "delivery": "see also"
     },
-    "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
+    "key": "luther:7312909f8789f9254d3a",
+    "revision": "cf3022312684c2cb15c772fdb2b28ccb3d8a02c7cd6e0c9e765c2b167c7244f1"
   },
   "previous": "09.json",
-  "next": null,
+  "next": "11.json",
   "sources": {
-    "wrapper": {
-      "title": "constellation / skills/chiron-constellation/SKILL.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
-      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    "loom": {
+      "title": "Loom desktop and local model instructions",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/README.md",
+      "sha256": null
     },
-    "genesis": {
-      "title": "Daedalus Genesis brainstorm · workshop and factory",
+    "loom-workshop": {
+      "title": "Loom W1 workshop guide",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/docs/WORKSHOP.md",
+      "sha256": null
+    },
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
       "url": null,
-      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      "sha256": null
     }
   },
   "links": {
-    "rail": "../../topics/rail.json",
-    "root": "../../topics/root.json",
-    "horus": "../../topics/horus.json",
-    "delivery": "../../topics/delivery.json",
-    "first-use": "../../topics/first-use.json"
+    "loom": "../../topics/loom.json",
+    "loom-mac": "../../topics/loom-mac.json",
+    "receipt": "../../topics/receipt.json",
+    "evidence": "../../topics/evidence.json",
+    "wiring": "../../topics/wiring.json",
+    "recipient": "../../topics/recipient.json",
+    "delivery": "../../topics/delivery.json"
   }
 }

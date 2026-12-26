@@ -93,6 +93,8 @@
         "cra",
         "constellation",
         "loom",
+        "loom-mac",
+        "loom-local",
         "workshop",
         "factory"
       ],
@@ -123,7 +125,7 @@
         "superlativity",
         "coherence",
         "convergence",
-        "notation",
+        "density",
         "assembly",
         "quipu",
         "jig",
@@ -263,7 +265,7 @@
       "title": "Information and representation",
       "question": "Which decisions remain for the recipient?",
       "steps": [
-        "notation",
+        "assembly",
         "density",
         "semantic-compaction",
         "superlative-generation",
