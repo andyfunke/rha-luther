@@ -14,7 +14,8 @@ function search(e){
  res.append(ul)
 }
 get('q').oninput=search
-document.querySelector('form').onsubmit=search
+document.querySelector('[role="search"] button').onclick=search
+get('q').onkeydown=e=>{if(e.key==='Enter')search(e)}
 document.onkeydown=e=>{if(e.key==='/'&&e.target===document.body){e.preventDefault();get('q').focus()}}
 const example=get('calculation')
 if(example){
