@@ -1,0 +1,57 @@
+{
+  "topic": {
+    "id": "supergit",
+    "title": "Supergit",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "Tracks logical identities, concrete revisions and correspondence between the objects and evidence in a job.",
+    "procedure": "Use a stable key for the subject and a digest for its exact revision. Preserve provenance, verify mappings in both directions and invalidate dependent claims when their premises change.",
+    "example": "The same function at a new revision is still the same logical subject. Its old passing receipt cannot qualify the new bytes.",
+    "sources": [
+      "supergit",
+      "lock"
+    ],
+    "related": [
+      "epoch",
+      "receipt",
+      "quipu"
+    ],
+    "referenced_by": [
+      "epoch",
+      "quipu",
+      "occurrence"
+    ],
+    "rails": [],
+    "module": {
+      "id": "supergit",
+      "repo": "andyfunke/supergit",
+      "commit": "fe0e965351efcf8777651894783e77f3f55f4c85",
+      "entry": "references/patrons/supergit/PROCEDURE.md"
+    },
+    "key": "luther:e9f163bbdcd152c986a1",
+    "aliases": [],
+    "relations": {
+      "epoch": "see also",
+      "receipt": "see also",
+      "quipu": "see also"
+    },
+    "revision": "6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
+  },
+  "sources": {
+    "supergit": {
+      "title": "supergit / skills/supergit/SKILL.md",
+      "url": "https://github.com/andyfunke/supergit/blob/fe0e965351efcf8777651894783e77f3f55f4c85/skills/supergit/SKILL.md",
+      "sha256": "c223bd3afc5d020289c970274848f08c3c11f9595eec74fc2d270378fd248875"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "epoch": "epoch.json",
+    "receipt": "receipt.json",
+    "quipu": "quipu.json"
+  }
+}

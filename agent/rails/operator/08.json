@@ -1,0 +1,77 @@
+{
+  "schema": "luther/1",
+  "rail": "operator",
+  "question": "What does the operator supply and receive?",
+  "step": 8,
+  "total": 10,
+  "topic": {
+    "id": "receipt",
+    "title": "Receipt",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "A record of a particular operation or exchange. It can identify who acted, what was used, the revision, time, result and return without proving every downstream effect.",
+    "procedure": "Match request to reply by occurrence. Preserve distinct dispatches even when text repeats. Record return, acceptance and observed use separately. Missing fields stay unknown.",
+    "example": "One worker returned successfully and another never read the output. The handoff record can be valid while the delivery claim remains open.",
+    "sources": [
+      "schedule",
+      "ledger"
+    ],
+    "related": [
+      "recipient",
+      "telemetry",
+      "parallax",
+      "source-rule",
+      "order-conflict"
+    ],
+    "referenced_by": [
+      "convergence",
+      "exo",
+      "parallax",
+      "trace",
+      "narrator",
+      "continuation",
+      "evidence",
+      "recipient",
+      "supergit",
+      "ledger",
+      "telemetry",
+      "track",
+      "source-rule",
+      "order-conflict"
+    ],
+    "rails": [
+      "operator"
+    ],
+    "key": "luther:e70b876226c24a71e85f",
+    "aliases": [],
+    "relations": {
+      "recipient": "see also",
+      "telemetry": "see also",
+      "parallax": "see also",
+      "source-rule": "related subject",
+      "order-conflict": "related subject"
+    },
+    "revision": "0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71"
+  },
+  "previous": "07.json",
+  "next": "09.json",
+  "sources": {
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "ledger": {
+      "title": "chiron-ledgers / utilities/chiron-ledgers/SKILL.md",
+      "url": "https://github.com/andyfunke/horus/blob/46957049853a02d2de0da3470586bb647037a079/utilities/chiron-ledgers/SKILL.md",
+      "sha256": "db0bdcd77087588a235caf4df4c8a6d6107eb8d38e6592db1c96362ec7843802"
+    }
+  },
+  "links": {
+    "recipient": "../../topics/recipient.json",
+    "telemetry": "../../topics/telemetry.json",
+    "parallax": "../../topics/parallax.json",
+    "source-rule": "../../topics/source-rule.json",
+    "order-conflict": "../../topics/order-conflict.json"
+  }
+}

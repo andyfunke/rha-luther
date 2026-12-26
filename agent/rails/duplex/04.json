@@ -1,0 +1,79 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 4,
+  "total": 11,
+  "topic": {
+    "id": "fit",
+    "title": "Fit",
+    "section": "Generation and recovery",
+    "status": "Pinned procedure",
+    "definition": "Archimedes filters named candidates against evidence, then groups the survivors by typed behavior on the supplied inputs. The result counts distinct behaviors, not names.",
+    "procedure": "One group permits a representative. Several groups require a choice or another observation. No groups indicate incompatibility within the supplied population. The engine may also fail operationally. A Boolean and the integer 1 can have different meanings.",
+    "example": "Two implementations of rounding up may agree on every tested input. One group says they agree there. It does not establish equivalence outside the examined domain.",
+    "sources": [
+      "fit",
+      "engine"
+    ],
+    "related": [
+      "archimedes",
+      "reduction",
+      "positive-janus",
+      "codegen",
+      "artifactgen",
+      "researchgen"
+    ],
+    "referenced_by": [
+      "archimedes",
+      "reduction",
+      "positive-janus",
+      "mechanicalgen",
+      "codegen",
+      "oracle",
+      "minimum-suite",
+      "artifactgen",
+      "researchgen"
+    ],
+    "rails": [
+      "mechanical",
+      "artifacts",
+      "inquiry",
+      "duplex"
+    ],
+    "patron": "archimedes",
+    "key": "luther:1f2f54bd7ee0b9fd7c54",
+    "aliases": [],
+    "relations": {
+      "archimedes": "performed by",
+      "reduction": "see also",
+      "positive-janus": "see also",
+      "codegen": "see also",
+      "artifactgen": "related subject",
+      "researchgen": "related subject"
+    },
+    "revision": "af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165"
+  },
+  "previous": "03.json",
+  "next": "05.json",
+  "sources": {
+    "fit": {
+      "title": "archimedes / archimedes.py",
+      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/archimedes.py",
+      "sha256": "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f"
+    },
+    "engine": {
+      "title": "codegen / engine.py",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+      "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+    }
+  },
+  "links": {
+    "archimedes": "../../topics/archimedes.json",
+    "reduction": "../../topics/reduction.json",
+    "positive-janus": "../../topics/positive-janus.json",
+    "codegen": "../../topics/codegen.json",
+    "artifactgen": "../../topics/artifactgen.json",
+    "researchgen": "../../topics/researchgen.json"
+  }
+}

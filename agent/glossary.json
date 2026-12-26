@@ -1,0 +1,296 @@
+[
+  {
+    "name": "RHA",
+    "definition": "Recursive Healing Algorithm. A family of procedures that independently check results and return unmet obligations for correction.",
+    "topic": "rha",
+    "line": 5
+  },
+  {
+    "name": "RRA",
+    "definition": "Recursive Research Algorithm. A research procedure that turns unresolved findings into further questions and checks the resulting evidence.",
+    "topic": "rra",
+    "line": 6
+  },
+  {
+    "name": "RHSA",
+    "definition": "Recursive Healing Source Algorithm. Applies RHA to finding sources, checking evidence and resolving discrepancies.",
+    "topic": "rhsa",
+    "line": 7
+  },
+  {
+    "name": "Constellation",
+    "definition": "The RHA software construction package. A host agent uses its Patrons to specify, build, test and deliver software.",
+    "topic": "constellation",
+    "line": 8
+  },
+  {
+    "name": "Superlativity",
+    "definition": "Directional correctness of a reasonable candidate relative to the current position.",
+    "topic": "superlativity",
+    "line": 12
+  },
+  {
+    "name": "Coherence",
+    "definition": "Determination of whether a candidate and all protected obligations can hold together.",
+    "topic": "coherence",
+    "line": 13
+  },
+  {
+    "name": "Convergence",
+    "definition": "Verification that the required effect reached the intended recipient under the agreed conditions.",
+    "topic": "convergence",
+    "line": 14
+  },
+  {
+    "name": "Triple Hecate (Hecate)",
+    "definition": "Decomposes a subject, enumerates consequential possibilities and reduces them according to necessity and sufficiency.",
+    "topic": "hecate",
+    "line": 20
+  },
+  {
+    "name": "Trismegistus (Megistus)",
+    "definition": "Translates a promise into executable duties and checks whether the resulting evidence establishes the original promise.",
+    "topic": "megistus",
+    "line": 21
+  },
+  {
+    "name": "Jacquard",
+    "definition": "Organizes requirements into executable rows, dependencies and acceptance criteria.",
+    "topic": "jacquard",
+    "line": 22
+  },
+  {
+    "name": "Ada Lovelace (Ada)",
+    "definition": "Binds evidence to the current job, orders dependencies and selects the next permitted operation.",
+    "topic": "ada",
+    "line": 26
+  },
+  {
+    "name": "Horus",
+    "definition": "Supervises execution, coordinates workers, records handoffs and controls delivery.",
+    "topic": "horus",
+    "line": 27
+  },
+  {
+    "name": "Janus",
+    "definition": "Constructs and compares alternative states to isolate consequential differences or produce counterexamples.",
+    "topic": "janus",
+    "line": 31
+  },
+  {
+    "name": "Ariadne",
+    "definition": "Traces a failure through recorded evidence to identify the responsible operation and repair owner.",
+    "topic": "ariadne",
+    "line": 32
+  },
+  {
+    "name": "Daedalus",
+    "definition": "Works backward from an obstructed outcome to construct a missing contract, observation or capability.",
+    "topic": "daedalus",
+    "line": 33
+  },
+  {
+    "name": "Patron",
+    "definition": "A named procedure that combines operations a user would otherwise prompt an AI assistant to perform individually.",
+    "topic": "patron",
+    "line": 39
+  },
+  {
+    "name": "Workshop",
+    "definition": "Development mode in which the user and agent explore alternatives and settle requirements.",
+    "topic": "workshop",
+    "line": 40
+  },
+  {
+    "name": "One-shot factory",
+    "definition": "Development mode in which a single commission initiates construction and verification against an approved specification.",
+    "topic": "factory",
+    "line": 41
+  },
+  {
+    "name": "Rail",
+    "definition": "An ordered set of operations connected by explicit inputs, outputs and acceptance conditions.",
+    "topic": "rail",
+    "line": 45
+  },
+  {
+    "name": "SpecGen",
+    "definition": "Converts an intention into executable Jacquard rows, exposing decisions that remain unsettled.",
+    "topic": "specgen",
+    "line": 46
+  },
+  {
+    "name": "TestGen",
+    "definition": "Converts approved obligations into executable checks for individual features and their composition.",
+    "topic": "testgen",
+    "line": 47
+  },
+  {
+    "name": "CodeGen",
+    "definition": "Generates implementation code from approved requirements for verification against the frozen tests.",
+    "topic": "codegen",
+    "line": 48
+  },
+  {
+    "name": "Obligation",
+    "definition": "An identifiable requirement whose fulfillment can be checked.",
+    "topic": "obligation",
+    "line": 54
+  },
+  {
+    "name": "Jacquard row",
+    "definition": "A numbered specification entry linking an obligation to an operation, its conditions and observable examples.",
+    "topic": "row",
+    "line": 55
+  },
+  {
+    "name": "Contract",
+    "definition": "An agreement defining what a producer supplies, what a recipient requires and which conditions must be preserved.",
+    "topic": "contract",
+    "line": 56
+  },
+  {
+    "name": "Join",
+    "definition": "The connection through which one operation supplies another.",
+    "topic": "join",
+    "line": 57
+  },
+  {
+    "name": "Recipient",
+    "definition": "The component, system or person that must receive or use a result.",
+    "topic": "recipient-entity",
+    "line": 58
+  },
+  {
+    "name": "ROOT",
+    "definition": "The assembled application considered as a single subject of verification.",
+    "topic": "root",
+    "line": 62
+  },
+  {
+    "name": "Epoch",
+    "definition": "A unit of work that can be executed, checked and repaired separately.",
+    "topic": "epoch",
+    "line": 63
+  },
+  {
+    "name": "Convergence horizon",
+    "definition": "An intermediate state whose attainment makes the next required operation possible.",
+    "topic": "horizon",
+    "line": 64
+  },
+  {
+    "name": "Receipt",
+    "definition": "A record of a particular handoff or operation, including its identity and reported outcome.",
+    "topic": "receipt",
+    "line": 65
+  },
+  {
+    "name": "Recipient effect",
+    "definition": "The observable change produced when the intended recipient uses a result.",
+    "topic": "recipient",
+    "line": 66
+  },
+  {
+    "name": "Enumeration",
+    "definition": "Identification of the cases, alternatives or obligations relevant to a subject.",
+    "topic": "enumerate",
+    "line": 70
+  },
+  {
+    "name": "Reduction",
+    "definition": "Elimination of candidates that fail the applicable criteria or contribute no necessary distinction.",
+    "topic": "reduction",
+    "line": 71
+  },
+  {
+    "name": "Lowering",
+    "definition": "Translation of a higher-level requirement into concrete executable duties.",
+    "topic": "lower",
+    "line": 72
+  },
+  {
+    "name": "Mechanical composition",
+    "definition": "Construction from settled rules and existing relationships through deterministic transformations.",
+    "topic": "mechanical-composition",
+    "line": 73
+  },
+  {
+    "name": "Negative construction",
+    "definition": "Derivation of an architectural change from evidence that the current arrangement cannot fulfill an obligation.",
+    "topic": "negative",
+    "line": 74
+  },
+  {
+    "name": "Counterexample",
+    "definition": "A case that satisfies the stated premises while violating the claimed conclusion.",
+    "topic": "counterexample",
+    "line": 75
+  },
+  {
+    "name": "Self-healing",
+    "definition": "A bounded cycle of fault diagnosis, targeted correction and requalification against preserved obligations.",
+    "topic": "healing",
+    "line": 76
+  },
+  {
+    "name": "Rollback",
+    "definition": "Restoration of the prior state after a proposed change fails qualification.",
+    "topic": "rollback",
+    "line": 77
+  },
+  {
+    "name": "Legis",
+    "definition": "The compiler and instruction set that determine execution order, dependencies and permitted transitions.",
+    "topic": "legis",
+    "line": 81
+  },
+  {
+    "name": "Supergit",
+    "definition": "The identity and revision system linking artifacts, operations and evidence.",
+    "topic": "supergit",
+    "line": 82
+  },
+  {
+    "name": "Archimedes",
+    "definition": "The component that inventories test obligations and their corresponding observations.",
+    "topic": "archimedes",
+    "line": 83
+  },
+  {
+    "name": "Parallax",
+    "definition": "A comparison of the required and retained obligations that exposes omissions or mismatches before acceptance.",
+    "topic": "parallax",
+    "line": 84
+  },
+  {
+    "name": "Frozen tests",
+    "definition": "Checks held unchanged during implementation and repair to preserve the acceptance standard.",
+    "topic": "frozen",
+    "line": 88
+  },
+  {
+    "name": "Corruption",
+    "definition": "A deliberate or accidental change that violates a protected obligation.",
+    "topic": "corruption",
+    "line": 89
+  },
+  {
+    "name": "Lawful variation",
+    "definition": "A change that preserves the required behavior and should remain acceptable.",
+    "topic": "lawful-variation",
+    "line": 90
+  },
+  {
+    "name": "Recursive Test Battery",
+    "definition": "A suite that subjects software, its checks and their supporting evidence to controlled variations and faults.",
+    "topic": "battery",
+    "line": 91
+  },
+  {
+    "name": "Telemetry",
+    "definition": "Recorded measurements of execution, including duration, token usage, operation counts, targets and outcomes.",
+    "topic": "telemetry",
+    "line": 92
+  }
+]

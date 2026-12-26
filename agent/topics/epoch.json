@@ -1,0 +1,52 @@
+{
+  "topic": {
+    "id": "epoch",
+    "title": "Epoch",
+    "section": "Contracts and evidence",
+    "status": "Doctrine",
+    "definition": "A separately addressable unit of work with prerequisites, an owner, outputs and checks that permit independent repair.",
+    "procedure": "Schedule ready siblings when their assumptions and writes are compatible. On a change, reopen affected readers and protect unaffected work with current evidence.",
+    "example": "A rate change can leave sheet rounding intact while invalidating every bill consuming the changed rate.",
+    "sources": [
+      "wrapper",
+      "legis"
+    ],
+    "related": [
+      "dispatch",
+      "boundary",
+      "supergit"
+    ],
+    "referenced_by": [
+      "boundary",
+      "dispatch",
+      "legis",
+      "supergit"
+    ],
+    "rails": [],
+    "key": "luther:2d58909ee48f8a251400",
+    "aliases": [],
+    "relations": {
+      "dispatch": "see also",
+      "boundary": "see also",
+      "supergit": "see also"
+    },
+    "revision": "90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a"
+  },
+  "sources": {
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    },
+    "legis": {
+      "title": "legis / skills/legis/SKILL.md",
+      "url": "https://github.com/andyfunke/Legis/blob/521293b8323907ac6a57470984561ccf6411cf9c/skills/legis/SKILL.md",
+      "sha256": "cb4b892339723bed16caab4adac4009117e8d3b2ec00710afad2b97b5d48d31d"
+    }
+  },
+  "links": {
+    "dispatch": "dispatch.json",
+    "boundary": "boundary.json",
+    "supergit": "supergit.json"
+  }
+}

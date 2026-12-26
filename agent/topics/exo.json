@@ -1,0 +1,40 @@
+{
+  "topic": {
+    "id": "exo",
+    "title": "Exoconvergence",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings.",
+    "procedure": "Check the recipient first. Then determine which occurrence produced the effect and which merely encountered it.",
+    "example": "A file exists and works because a previous worker produced it. The consumer can succeed while the newly credited worker contributed nothing.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "false-flag",
+      "receipt"
+    ],
+    "referenced_by": [
+      "false-flag"
+    ],
+    "rails": [],
+    "key": "luther:f9d1d84faa966c770f19",
+    "aliases": [],
+    "relations": {
+      "false-flag": "see also",
+      "receipt": "see also"
+    },
+    "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "false-flag": "false-flag.json",
+    "receipt": "receipt.json"
+  }
+}

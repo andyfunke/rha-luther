@@ -1,0 +1,44 @@
+{
+  "topic": {
+    "id": "recursion",
+    "title": "Recursion",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.",
+    "procedure": "Bind the parent obligation and the new information sought. Reopen only the affected decisions. Stop on attainment, unchanged premise, missing authority or spent allowance.",
+    "example": "A failing test can reveal a bug in the observer. Qualify the observer, then rerun the original case against it.",
+    "sources": [
+      "portfolio"
+    ],
+    "related": [
+      "healing",
+      "battery",
+      "continuation"
+    ],
+    "referenced_by": [
+      "rra",
+      "principles"
+    ],
+    "rails": [],
+    "key": "luther:7bb3daffbece6faf7bbb",
+    "aliases": [],
+    "relations": {
+      "healing": "see also",
+      "battery": "see also",
+      "continuation": "see also"
+    },
+    "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+  },
+  "sources": {
+    "portfolio": {
+      "title": "RHA Proposal Specifications / sections 3–6",
+      "url": null,
+      "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+    }
+  },
+  "links": {
+    "healing": "healing.json",
+    "battery": "battery.json",
+    "continuation": "continuation.json"
+  }
+}

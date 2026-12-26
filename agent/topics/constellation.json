@@ -1,0 +1,67 @@
+{
+  "topic": {
+    "id": "constellation",
+    "title": "Constellation",
+    "section": "RHA family",
+    "status": "Released package",
+    "definition": "The RHA package a compatible agent loads to coordinate software construction. A Patron packages a sequence of actions a user might otherwise prompt one at a time.",
+    "procedure": "Resolve the selected revision, check its pinned modules and bind the available host procedures. The approved specification determines what the agent may build. Loading and building have separate effects.",
+    "example": "The command “constellation install jacquardspec.md” requests a session install and a local build for that file. A missing execution binding still leaves that step open.",
+    "sources": [
+      "wrapper"
+    ],
+    "related": [
+      "patron",
+      "loom",
+      "workshop",
+      "factory",
+      "legis",
+      "horus",
+      "mechanicalgen",
+      "first-use",
+      "port-chiron-install"
+    ],
+    "referenced_by": [
+      "rha",
+      "loom",
+      "first-use",
+      "port-chiron-install"
+    ],
+    "rails": [
+      "family",
+      "operator"
+    ],
+    "key": "luther:1fc2aa73c7b4514379a6",
+    "aliases": [],
+    "relations": {
+      "patron": "see also",
+      "loom": "see also",
+      "workshop": "see also",
+      "factory": "see also",
+      "legis": "see also",
+      "horus": "see also",
+      "mechanicalgen": "includes",
+      "first-use": "operator procedure",
+      "port-chiron-install": "assigned operation"
+    },
+    "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+  },
+  "sources": {
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    }
+  },
+  "links": {
+    "patron": "patron.json",
+    "loom": "loom.json",
+    "workshop": "workshop.json",
+    "factory": "factory.json",
+    "legis": "legis.json",
+    "horus": "horus.json",
+    "mechanicalgen": "mechanicalgen.json",
+    "first-use": "first-use.json",
+    "port-chiron-install": "port-chiron-install.json"
+  }
+}

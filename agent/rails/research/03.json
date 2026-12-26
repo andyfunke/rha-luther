@@ -1,0 +1,65 @@
+{
+  "schema": "luther/1",
+  "rail": "research",
+  "question": "Can representation remove work from a model?",
+  "step": 3,
+  "total": 10,
+  "topic": {
+    "id": "convergence",
+    "title": "Convergence",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
+    "procedure": "Bind the claim to an actual revision and observation. Check the result at its destination and trace it back to the source promise. Preserve any unmet duty even if the intermediate checks are green.",
+    "example": "Tests may establish a correct library while the installer loads an older copy. The library and the installed application have different convergence horizons.",
+    "sources": [
+      "night",
+      "rubric"
+    ],
+    "related": [
+      "recipient",
+      "horizon",
+      "gate6",
+      "receipt"
+    ],
+    "referenced_by": [
+      "principles",
+      "superlativity",
+      "coherence",
+      "recipient",
+      "delivery"
+    ],
+    "rails": [
+      "research"
+    ],
+    "key": "luther:ed2b1ed459b9a72b13c1",
+    "aliases": [],
+    "relations": {
+      "recipient": "see also",
+      "horizon": "see also",
+      "gate6": "see also",
+      "receipt": "see also"
+    },
+    "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
+  },
+  "previous": "02.json",
+  "next": "04.json",
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    }
+  },
+  "links": {
+    "recipient": "../../topics/recipient.json",
+    "horizon": "../../topics/horizon.json",
+    "gate6": "../../topics/gate6.json",
+    "receipt": "../../topics/receipt.json"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 11,
+  "total": 11,
+  "topic": {
+    "id": "assay",
+    "title": "Mechanical generation trial",
+    "section": "Experiments",
+    "status": "Measured example",
+    "definition": "The Linux qualification used ten approved specifications and the pinned deterministic components to generate and execute tests and code.",
+    "procedure": "42 scopes each ran cases, inventory and write. Then 32 module emissions and 10 test processes completed. Those 168 subprocesses are a different measurement from the 915 generated tests.",
+    "example": "793 feature tests and 122 ROOT tests passed. Thirteen generator variants lacked a distinguishing example. The run does not cover the cost of writing the specifications or a full agent deployment.",
+    "sources": [
+      "regen",
+      "test"
+    ],
+    "related": [
+      "mechanicalgen",
+      "telemetry",
+      "testgen"
+    ],
+    "referenced_by": [
+      "mechanicalgen",
+      "battery",
+      "mechanical-testgen"
+    ],
+    "rails": [
+      "mechanical",
+      "duplex"
+    ],
+    "key": "luther:6db8f47d165760895075",
+    "aliases": [],
+    "relations": {
+      "mechanicalgen": "see also",
+      "telemetry": "see also",
+      "testgen": "see also"
+    },
+    "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3"
+  },
+  "previous": "10.json",
+  "next": null,
+  "sources": {
+    "regen": {
+      "title": "recursive-test-battery / evidence/regeneration.json",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/regeneration.json",
+      "sha256": "868e2cc548d92e70b3befa1bb5fc82d0d8135d8d87b806b03f223f5dd93a4e88"
+    },
+    "test": {
+      "title": "recursive-test-battery / qualify.py",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/qualify.py",
+      "sha256": "01e4fc2394b32f711283104368982bb0df216b0fe3ae293759b7cc95280aa2a6"
+    }
+  },
+  "links": {
+    "mechanicalgen": "../../topics/mechanicalgen.json",
+    "telemetry": "../../topics/telemetry.json",
+    "testgen": "../../topics/testgen.json"
+  }
+}

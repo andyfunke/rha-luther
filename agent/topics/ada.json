@@ -1,0 +1,95 @@
+{
+  "topic": {
+    "id": "ada",
+    "title": "Ada Lovelace",
+    "section": "Patrons",
+    "status": "Pinned procedure",
+    "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
+    "procedure": "Bind the occurrence and its endpoints, order prerequisites, select an eligible action and define what each return would permit. Revoke stale credit when a premise changes.",
+    "example": "A worker is active and still owns the assignment. Prepare the dependent work without assigning the same write to a second worker.",
+    "sources": [
+      "ada",
+      "night",
+      "lock"
+    ],
+    "related": [
+      "interpolate",
+      "parallax",
+      "obviate",
+      "continuation",
+      "artifactgen",
+      "recovery-continuation",
+      "port-ada-checkpoint"
+    ],
+    "referenced_by": [
+      "horizon",
+      "patron",
+      "interpolate",
+      "parallax",
+      "obviate",
+      "continuation",
+      "insertion",
+      "use-stage",
+      "artifactgen",
+      "recovery-continuation",
+      "port-ada-checkpoint"
+    ],
+    "rails": [
+      "directional"
+    ],
+    "operations": [
+      "interpolate",
+      "parallax",
+      "obviate"
+    ],
+    "sections": {
+      "Application in Luther": "Two three-section arrangements cover the same six exchanges. A reader who knows the sender can begin with the sender index. A reader comparing two Patrons can begin with their bilateral exchanges. Both arrangements can refer to the same canonical records."
+    },
+    "module": {
+      "id": "lovelace",
+      "repo": "andyfunke/lovelace",
+      "commit": "d4969169c5fc6113706b7add98289396d0b42083",
+      "entry": "references/patrons/lovelace/PROCEDURE.md"
+    },
+    "key": "luther:1be906cf2063de603952",
+    "aliases": [
+      "Lovelace"
+    ],
+    "relations": {
+      "interpolate": "performs",
+      "parallax": "performs",
+      "obviate": "performs",
+      "continuation": "see also",
+      "artifactgen": "related subject",
+      "recovery-continuation": "related subject",
+      "port-ada-checkpoint": "assigned operation"
+    },
+    "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
+  },
+  "sources": {
+    "ada": {
+      "title": "lovelace / skills/lovelace/SKILL.md",
+      "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md",
+      "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
+    },
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "interpolate": "interpolate.json",
+    "parallax": "parallax.json",
+    "obviate": "obviate.json",
+    "continuation": "continuation.json",
+    "artifactgen": "artifactgen.json",
+    "recovery-continuation": "recovery-continuation.json",
+    "port-ada-checkpoint": "port-ada-checkpoint.json"
+  }
+}

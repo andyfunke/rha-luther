@@ -1,0 +1,52 @@
+{
+  "schema": "luther/1",
+  "rail": "workshop",
+  "question": "When does a job need a specialist?",
+  "step": 6,
+  "total": 9,
+  "topic": {
+    "id": "use-guide",
+    "title": "Condense a return policy",
+    "section": "Hypothetical use cases",
+    "status": "Hypothetical",
+    "definition": "A support lead wants a one-screen guide that keeps every exception.",
+    "procedure": "Hecate expands deadlines and exceptions, then removes duplicate language. Megistus turns each retained branch into a decision and checks the finished guide against sample tickets.",
+    "example": "A defective item after the ordinary deadline must still reach the exception queue. If the guide rejects it, restore the missing branch.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "work-pair",
+      "reduction",
+      "upward"
+    ],
+    "referenced_by": [
+      "work-pair"
+    ],
+    "rails": [
+      "workshop"
+    ],
+    "key": "luther:4a385cc2970eec321c7b",
+    "aliases": [],
+    "relations": {
+      "work-pair": "see also",
+      "reduction": "see also",
+      "upward": "see also"
+    },
+    "revision": "757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "work-pair": "../../topics/work-pair.json",
+    "reduction": "../../topics/reduction.json",
+    "upward": "../../topics/upward.json"
+  }
+}

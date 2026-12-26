@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "id": "frozen",
+    "title": "Frozen tests",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "The preserved acceptance inventory, expectations and identities against which an implementation or repair is evaluated.",
+    "procedure": "Freeze the reference before candidate code. On a suspected test defect, retain the contradiction and seek an authorized correction. Preserve the old and new versions separately.",
+    "example": "Changing 2,000 to 2,001 in both the code and its test hides a cap regression. The earlier independent expectation must remain available.",
+    "sources": [
+      "megistus",
+      "recovery"
+    ],
+    "related": [
+      "healing",
+      "controls"
+    ],
+    "referenced_by": [
+      "boundary",
+      "testgen",
+      "oracle",
+      "parking"
+    ],
+    "rails": [
+      "tests"
+    ],
+    "key": "luther:0f721fc5e7ede49a5dea",
+    "aliases": [],
+    "relations": {
+      "healing": "see also",
+      "controls": "see also"
+    },
+    "revision": "d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1"
+  },
+  "sources": {
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "recovery": {
+      "title": "constellation / recovery/README.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+      "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+    }
+  },
+  "links": {
+    "healing": "healing.json",
+    "controls": "controls.json"
+  }
+}

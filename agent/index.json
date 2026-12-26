@@ -1,0 +1,299 @@
+{
+  "schema": "luther/1",
+  "default": "mechanical",
+  "entry": "rails/mechanical/01.json",
+  "graph": "graph.json",
+  "operations": "operations.json",
+  "glossary": "glossary.json",
+  "specimens": "specimens.json",
+  "questions": "questions.json",
+  "answers": "answers.json",
+  "rails": [
+    {
+      "id": "mechanical",
+      "title": "MechanicalGen",
+      "question": "When is the next model call unnecessary?",
+      "steps": [
+        "mechanicalgen",
+        "row",
+        "fit",
+        "archimedes",
+        "testgen",
+        "codegen",
+        "join",
+        "wiring",
+        "assay",
+        "open"
+      ],
+      "start": "rails/mechanical/01.json"
+    },
+    {
+      "id": "tests",
+      "title": "Inside TestGen",
+      "question": "How does a sentence become a test?",
+      "steps": [
+        "testgen",
+        "dispatch",
+        "hecate",
+        "enumerate",
+        "born",
+        "megistus",
+        "lower",
+        "archimedes",
+        "discriminate",
+        "parallax",
+        "frozen",
+        "root"
+      ],
+      "start": "rails/tests/01.json"
+    },
+    {
+      "id": "design",
+      "title": "A missing distinction",
+      "question": "When can no algorithm make the right decision?",
+      "steps": [
+        "dispatch-board",
+        "collision",
+        "negative-janus",
+        "daedalus",
+        "regress",
+        "negative",
+        "challenge",
+        "controls"
+      ],
+      "start": "rails/design/01.json"
+    },
+    {
+      "id": "repair",
+      "title": "One bad repair",
+      "question": "What must stay true when a defect is fixed?",
+      "steps": [
+        "parking",
+        "healing",
+        "ariadne",
+        "trace",
+        "flash",
+        "rollback",
+        "tombstone",
+        "gate6",
+        "delivery"
+      ],
+      "start": "rails/repair/01.json"
+    },
+    {
+      "id": "family",
+      "title": "The RHA family",
+      "question": "What belongs to the method, the portfolio and the product?",
+      "steps": [
+        "rha",
+        "principles",
+        "rhsa",
+        "search",
+        "rra",
+        "cra",
+        "constellation",
+        "loom",
+        "workshop",
+        "factory"
+      ],
+      "start": "rails/family/01.json"
+    },
+    {
+      "id": "gates",
+      "title": "Six judgments",
+      "question": "What would justify accepting this result?",
+      "steps": [
+        "jacquard",
+        "rubric-row",
+        "gates",
+        "gate1",
+        "gate2",
+        "discriminate",
+        "gate4",
+        "reconstruction",
+        "gate6"
+      ],
+      "start": "rails/gates/01.json"
+    },
+    {
+      "id": "research",
+      "title": "Workshop research",
+      "question": "Can representation remove work from a model?",
+      "steps": [
+        "superlativity",
+        "coherence",
+        "convergence",
+        "notation",
+        "assembly",
+        "quipu",
+        "jig",
+        "obviate",
+        "bitparallel",
+        "track"
+      ],
+      "start": "rails/research/01.json"
+    },
+    {
+      "id": "construction",
+      "title": "How Luther is built",
+      "question": "What does a fully linked compendium require?",
+      "steps": [
+        "root-promise",
+        "daedalus",
+        "recursive-construction",
+        "predecessor",
+        "hecate",
+        "expansion",
+        "reduction",
+        "admission",
+        "megistus",
+        "lower",
+        "occurrence",
+        "quipu",
+        "reverse-check",
+        "recovery-test"
+      ],
+      "start": "rails/construction/01.json"
+    },
+    {
+      "id": "workshop",
+      "title": "Choose a Patron",
+      "question": "When does a job need a specialist?",
+      "steps": [
+        "work-pair",
+        "specgen",
+        "hecate",
+        "megistus",
+        "use-bill",
+        "use-guide",
+        "use-stock",
+        "use-fix",
+        "use-stage"
+      ],
+      "start": "rails/workshop/01.json"
+    },
+    {
+      "id": "direction",
+      "title": "Inversion",
+      "question": "Does reversing a failure give us a better direction?",
+      "steps": [
+        "demerit",
+        "inversion",
+        "opposition",
+        "negative-janus",
+        "daedalus",
+        "self-generation",
+        "limits",
+        "authority"
+      ],
+      "start": "rails/direction/01.json"
+    },
+    {
+      "id": "artifacts",
+      "title": "ArtifactGen",
+      "question": "Which explanatory products establish the required distinctions?",
+      "steps": [
+        "artifactgen",
+        "transfer-register",
+        "decoder",
+        "interactions",
+        "reduce-cases",
+        "minimum-suite",
+        "artifact-credit",
+        "fit",
+        "reconstruction",
+        "recovery-test"
+      ],
+      "start": "rails/artifacts/01.json"
+    },
+    {
+      "id": "inquiry",
+      "title": "ResearchGen",
+      "question": "Which observation could distinguish the explanations?",
+      "steps": [
+        "rra",
+        "researchgen",
+        "gemma-study",
+        "assembly",
+        "janus",
+        "archimedes",
+        "decoder",
+        "minimum-suite",
+        "fit",
+        "evidence"
+      ],
+      "start": "rails/inquiry/01.json"
+    },
+    {
+      "id": "operator",
+      "title": "Commission and continuation",
+      "question": "What does the operator supply and receive?",
+      "steps": [
+        "first-use",
+        "constellation",
+        "factory",
+        "narrator",
+        "legis",
+        "order-conflict",
+        "dispatch",
+        "receipt",
+        "recovery-continuation",
+        "delivery"
+      ],
+      "start": "rails/operator/01.json"
+    },
+    {
+      "id": "directional",
+      "title": "Patron exchanges",
+      "question": "Which question does each recipient answer?",
+      "steps": [
+        "transfer-register",
+        "hecate",
+        "janus",
+        "daedalus",
+        "archimedes",
+        "artifactgen",
+        "ada",
+        "megistus"
+      ],
+      "start": "rails/directional/01.json"
+    },
+    {
+      "id": "representation",
+      "title": "Information and representation",
+      "question": "Which decisions remain for the recipient?",
+      "steps": [
+        "notation",
+        "density",
+        "semantic-compaction",
+        "superlative-generation",
+        "executable-table",
+        "bloom",
+        "async",
+        "track",
+        "atlas",
+        "quipu"
+      ],
+      "start": "rails/representation/01.json"
+    },
+    {
+      "id": "duplex",
+      "title": "From a lexical feature to an invoice",
+      "question": "What information determines the next operation?",
+      "steps": [
+        "specgen",
+        "row",
+        "obligation",
+        "fit",
+        "mechanical-testgen",
+        "codegen",
+        "mechanical-composition",
+        "wiring",
+        "recipient-entity",
+        "recipient",
+        "assay"
+      ],
+      "start": "rails/duplex/01.json"
+    }
+  ]
+}

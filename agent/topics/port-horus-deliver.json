@@ -1,0 +1,78 @@
+{
+  "topic": {
+    "id": "port-horus-deliver",
+    "title": "horus.deliver",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Deliver root and close actual requested endpoint",
+    "procedure": "Before any artifact send, Horus must obtain a fresh false-battery PASS bound to the current ticket, release subject and every TestGen proof, including ROOT integration. Deliver the unchanged qualified snapshot and preserve the independent recipient effect.",
+    "example": "Input ports: authority, release_snapshot, current_evidence, qualified_wire_matrix. Output ports: artifact, report, continuation.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-reproduce"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-reduce",
+      "port-megistus-wire-gate"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "authority",
+        "release_snapshot",
+        "current_evidence",
+        "qualified_wire_matrix"
+      ],
+      "outputs": [
+        "artifact",
+        "report",
+        "continuation"
+      ],
+      "actor": "horus",
+      "id": "horus.deliver"
+    },
+    "outputs": [
+      {
+        "from": "horus.deliver",
+        "emit": "artifact",
+        "to": "horus.reproduce",
+        "consume": "artifact",
+        "guard": "reproduction_required",
+        "scope": "native_lineage",
+        "occurrence": 22,
+        "condition": "The approved endpoint includes native reproduction, and installed runner is independently qualified."
+      }
+    ],
+    "key": "luther:f45edf72e0f2373d3399",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-reproduce": "supplies a port to"
+    },
+    "revision": "97849666b06775e6f755c5229ef657c418fa69f5367b57d1511505788a9a425a"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-reproduce": "port-horus-reproduce.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "topic": {
+    "id": "assembly",
+    "title": "Multipropositional assembly",
+    "section": "Research register",
+    "status": "Research",
+    "definition": "An assertion can contain several related assertions, which may themselves resolve recursively into identifiable obligations. Explicit relationships can narrow the space of plausible interpretations.",
+    "procedure": "Keep subject, type, literal, shared bindings and order visible. Compare a single target and a structured population under matched conditions before attributing a performance change.",
+    "example": "“Refuse an invalid refund” plus “keep the balance” plus “the next ride reads that balance” determines more behavior than any isolated sentence. The earlier Gemma comparison was uncontrolled.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "notation",
+      "obligation",
+      "coherence",
+      "gemma-study",
+      "semantic-compaction"
+    ],
+    "referenced_by": [
+      "notation",
+      "gemma-study",
+      "semantic-compaction"
+    ],
+    "rails": [
+      "research",
+      "inquiry"
+    ],
+    "key": "luther:4791c52859c8e3439a4f",
+    "aliases": [],
+    "relations": {
+      "notation": "see also",
+      "obligation": "see also",
+      "coherence": "see also",
+      "gemma-study": "related subject",
+      "semantic-compaction": "related subject"
+    },
+    "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "notation": "notation.json",
+    "obligation": "obligation.json",
+    "coherence": "coherence.json",
+    "gemma-study": "gemma-study.json",
+    "semantic-compaction": "semantic-compaction.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "topic": {
+    "id": "regress",
+    "title": "Regress",
+    "section": "Patron operations",
+    "status": "Doctrine",
+    "definition": "Work backward one attainment. Identify what would have to become available for the next recipient to advance.",
+    "procedure": "Name the recipient, decision time, current information and protected properties. State the missing predecessor as an input and output contract. Repeat only if the new obligation remains obstructed.",
+    "example": "The customer needs the right bill. The pricing function needs sheets. The converter needs a page count and an approved rounding rule.",
+    "sources": [
+      "daedalus",
+      "genesis"
+    ],
+    "related": [
+      "daedalus",
+      "horizon",
+      "negative"
+    ],
+    "referenced_by": [
+      "horizon",
+      "daedalus",
+      "negative"
+    ],
+    "rails": [
+      "design"
+    ],
+    "patron": "daedalus",
+    "key": "luther:da0cff36743e76fb9fa8",
+    "aliases": [],
+    "relations": {
+      "daedalus": "performed by",
+      "horizon": "see also",
+      "negative": "see also"
+    },
+    "revision": "1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab"
+  },
+  "sources": {
+    "daedalus": {
+      "title": "Daedalus · local skill / Execute",
+      "url": null,
+      "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "daedalus": "daedalus.json",
+    "horizon": "horizon.json",
+    "negative": "negative.json"
+  }
+}

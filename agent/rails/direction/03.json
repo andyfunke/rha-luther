@@ -1,0 +1,49 @@
+{
+  "schema": "luther/1",
+  "rail": "direction",
+  "question": "Does reversing a failure give us a better direction?",
+  "step": 3,
+  "total": 8,
+  "topic": {
+    "id": "opposition",
+    "title": "Directional maximum",
+    "section": "Constructing Luther",
+    "status": "Research distinction",
+    "definition": "Opposite directions are maximally separated on a line. Improvement depends on the goal and constraints.",
+    "procedure": "Invert a demerit, predict the recipient effect and test a boundary. Keep the direction only if the goal advances.",
+    "example": "Zero duplication can erase local context. Shared identity plus local position preserves both benefits.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "occurrence",
+      "harmonic"
+    ],
+    "referenced_by": [
+      "inversion"
+    ],
+    "rails": [
+      "direction"
+    ],
+    "key": "luther:81d21297422a3321e44c",
+    "aliases": [],
+    "relations": {
+      "occurrence": "see also",
+      "harmonic": "see also"
+    },
+    "revision": "948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9"
+  },
+  "previous": "02.json",
+  "next": "04.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "occurrence": "../../topics/occurrence.json",
+    "harmonic": "../../topics/harmonic.json"
+  }
+}

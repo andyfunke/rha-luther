@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": "obviate",
+    "title": "Obviate",
+    "section": "Patron operations",
+    "status": "Research",
+    "definition": "Proposed use of negative construction by Ada to eliminate an unnecessary computational demand.",
+    "procedure": "Locate a determination the current arrangement forces a worker to repeat. Change the arrangement and compare total work while checking the same recipient obligations.",
+    "example": "Bind ten references to one approved literal instead of asking ten workers to regenerate it. Include lookup and verification cost in the comparison.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "ada",
+      "jig",
+      "quipu"
+    ],
+    "referenced_by": [
+      "ada",
+      "jig"
+    ],
+    "rails": [
+      "research"
+    ],
+    "patron": "ada",
+    "key": "luther:51233fe5c01dd727ceb4",
+    "aliases": [],
+    "relations": {
+      "ada": "performed by",
+      "jig": "see also",
+      "quipu": "see also"
+    },
+    "revision": "07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "ada": "ada.json",
+    "jig": "jig.json",
+    "quipu": "quipu.json"
+  }
+}

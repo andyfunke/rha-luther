@@ -1,0 +1,53 @@
+{
+  "topic": {
+    "id": "async",
+    "title": "Asynchronous production and consumption",
+    "section": "Research and development",
+    "status": "Research proposal",
+    "definition": "Generation may advance while earlier outputs undergo independent transformations if the later work already has its necessary inputs.",
+    "procedure": "Determine which tasks depend on committed results. Preserve the revision and recipient of each output. Compare elapsed time, utilization and discarded work against a serial execution of the same duties.",
+    "example": "Independent rows can be prepared together. A row whose rule depends on an owner decision must wait for that decision.",
+    "sources": [
+      "night",
+      "genesis"
+    ],
+    "related": [
+      "track",
+      "notation",
+      "continuation"
+    ],
+    "referenced_by": [
+      "continuation",
+      "notation",
+      "track"
+    ],
+    "rails": [
+      "representation"
+    ],
+    "key": "luther:e192d114ee3f3ad0107b",
+    "aliases": [],
+    "relations": {
+      "track": "see also",
+      "notation": "see also",
+      "continuation": "see also"
+    },
+    "revision": "bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "track": "track.json",
+    "notation": "notation.json",
+    "continuation": "continuation.json"
+  }
+}

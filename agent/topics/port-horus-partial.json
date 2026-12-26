@@ -1,0 +1,62 @@
+{
+  "topic": {
+    "id": "port-horus-partial",
+    "title": "horus.partial",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Preserve recoverable partial work locally",
+    "procedure": "Keep incomplete artifacts, raw failures, return positions and residuals local for resumption. Never bypass the release gate.",
+    "example": "Input ports: settled_cut, current_evidence, saved_continuations_if_applicable. Output ports: artifact, report, continuation.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-defer",
+      "port-horus-settle"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "settled_cut",
+        "current_evidence",
+        "saved_continuations_if_applicable"
+      ],
+      "outputs": [
+        "artifact",
+        "report",
+        "continuation"
+      ],
+      "actor": "horus",
+      "id": "horus.partial"
+    },
+    "key": "luther:0ee80c5420b53062539c",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in"
+    },
+    "revision": "56e2aaa7a9e57af4a62b3bcdde8587c020ef3d038ac82a36dccaeb1506aa94f3"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json"
+  }
+}

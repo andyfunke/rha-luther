@@ -1,0 +1,81 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 6,
+  "total": 11,
+  "topic": {
+    "id": "codegen",
+    "title": "CodeGen",
+    "section": "Generation and recovery",
+    "status": "Pinned procedure",
+    "definition": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
+    "procedure": "The Python emitter consumes declared operations, ports and allowed bindings. A unique fitted answer can be written. Several rivals return choose. A valid later pick can select a survivor. Check files, hashes and any open positions before crediting delivery.",
+    "example": "The published Sheets module checks integer type and range, then returns -(-pages // 2). The generator can write this expression from the row. Guessing the tariff is outside that operation.",
+    "sources": [
+      "code",
+      "engine",
+      "lock"
+    ],
+    "related": [
+      "fit",
+      "mechanical-composition",
+      "open",
+      "join",
+      "delivery"
+    ],
+    "referenced_by": [
+      "megistus",
+      "mechanicalgen",
+      "fit",
+      "rail",
+      "row"
+    ],
+    "rails": [
+      "mechanical",
+      "duplex"
+    ],
+    "module": {
+      "id": "codegen",
+      "repo": "andyfunke/codegen",
+      "commit": "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+      "entry": "references/patrons/codegen/README.md"
+    },
+    "key": "luther:6c6fa535489567d0f069",
+    "aliases": [],
+    "relations": {
+      "fit": "see also",
+      "mechanical-composition": "see also",
+      "open": "see also",
+      "join": "see also",
+      "delivery": "see also"
+    },
+    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "code": {
+      "title": "codegen / README.md",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
+      "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+    },
+    "engine": {
+      "title": "codegen / engine.py",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+      "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "fit": "../../topics/fit.json",
+    "mechanical-composition": "../../topics/mechanical-composition.json",
+    "open": "../../topics/open.json",
+    "join": "../../topics/join.json",
+    "delivery": "../../topics/delivery.json"
+  }
+}

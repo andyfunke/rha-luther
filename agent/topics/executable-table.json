@@ -1,0 +1,53 @@
+{
+  "topic": {
+    "id": "executable-table",
+    "title": "Executable superlativity table",
+    "section": "Research and development",
+    "status": "Research proposal",
+    "definition": "A proposed reusable collection of transformations, applicability conditions and possible movements toward an intended result.",
+    "procedure": "Index a proposed operation by relevant conditions and expected effects. Compare its result with the current position. Examine whether reuse improves selection beyond a directionally reasonable first candidate.",
+    "example": "A proposed table might offer a boundary case when several competing interpretations still agree on the ordinary case. Its benefit would need measurement.",
+    "sources": [
+      "night",
+      "genesis"
+    ],
+    "related": [
+      "superlativity",
+      "bloom",
+      "insertion"
+    ],
+    "referenced_by": [
+      "superlativity",
+      "insertion",
+      "bloom"
+    ],
+    "rails": [
+      "representation"
+    ],
+    "key": "luther:7ff1432cecbc5f55c844",
+    "aliases": [],
+    "relations": {
+      "superlativity": "see also",
+      "bloom": "see also",
+      "insertion": "see also"
+    },
+    "revision": "b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "superlativity": "superlativity.json",
+    "bloom": "bloom.json",
+    "insertion": "insertion.json"
+  }
+}

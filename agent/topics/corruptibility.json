@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "id": "corruptibility",
+    "title": "Corruptibility",
+    "section": "Principles",
+    "status": "Research",
+    "definition": "Susceptibility of a consequential distinction to loss during a particular transformation. Its standing as a fourth cardinal operation is unsettled.",
+    "procedure": "Name the distinction and the crossing at risk. Test whether the transformed representation still permits the intended decision.",
+    "example": "Both sheet count and page count have integer type. Replacing their named ports with a bare number makes substitution easier.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "jig",
+      "join",
+      "demerit",
+      "corruption"
+    ],
+    "referenced_by": [
+      "demerit",
+      "jig",
+      "corruption"
+    ],
+    "rails": [],
+    "key": "luther:b4577f4768cfae1ba20b",
+    "aliases": [],
+    "relations": {
+      "jig": "see also",
+      "join": "see also",
+      "demerit": "see also",
+      "corruption": "related subject"
+    },
+    "revision": "486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "jig": "jig.json",
+    "join": "join.json",
+    "demerit": "demerit.json",
+    "corruption": "corruption.json"
+  }
+}

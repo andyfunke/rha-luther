@@ -1,0 +1,113 @@
+{
+  "schema": "luther/1",
+  "rail": "tests",
+  "question": "How does a sentence become a test?",
+  "step": 6,
+  "total": 12,
+  "topic": {
+    "id": "megistus",
+    "title": "Trismegistus",
+    "section": "Patrons",
+    "status": "Pinned procedure",
+    "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
+    "procedure": "Derive independent expectations, lower toward the endpoint, preserve the parent relation and recover the fulfilled obligations from evidence. A test-only commission can end with the suite. A product commission requires the recipient.",
+    "example": "A builder can supply two correct functions and still omit their required connection. Reconstruct the actual call before accepting the parent promise.",
+    "sources": [
+      "megistus",
+      "schedule",
+      "lock"
+    ],
+    "related": [
+      "lower",
+      "upward",
+      "gates",
+      "testgen",
+      "codegen",
+      "artifactgen",
+      "port-megistus-testgen",
+      "port-megistus-plan",
+      "port-megistus-code",
+      "port-megistus-root-integration-testgen",
+      "port-megistus-wire-gate"
+    ],
+    "referenced_by": [
+      "patron",
+      "lower",
+      "upward",
+      "recursive-construction",
+      "work-pair",
+      "artifactgen",
+      "port-megistus-testgen",
+      "port-megistus-plan",
+      "port-megistus-code",
+      "port-megistus-root-integration-testgen",
+      "port-megistus-wire-gate"
+    ],
+    "rails": [
+      "tests",
+      "construction",
+      "workshop",
+      "directional"
+    ],
+    "operations": [
+      "lower",
+      "upward"
+    ],
+    "module": {
+      "id": "trismegistus",
+      "repo": "andyfunke/trismegistus",
+      "commit": "1edc943df33cb28ff9147183e79ea727198ddf48",
+      "entry": "references/patrons/trismegistus/PROCEDURE.md"
+    },
+    "key": "luther:15b9d4cd024a3aa6df1f",
+    "aliases": [
+      "Megistus"
+    ],
+    "relations": {
+      "lower": "performs",
+      "upward": "performs",
+      "gates": "see also",
+      "testgen": "see also",
+      "codegen": "see also",
+      "artifactgen": "related subject",
+      "port-megistus-testgen": "assigned operation",
+      "port-megistus-plan": "assigned operation",
+      "port-megistus-code": "assigned operation",
+      "port-megistus-root-integration-testgen": "assigned operation",
+      "port-megistus-wire-gate": "assigned operation"
+    },
+    "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "lower": "../../topics/lower.json",
+    "upward": "../../topics/upward.json",
+    "gates": "../../topics/gates.json",
+    "testgen": "../../topics/testgen.json",
+    "codegen": "../../topics/codegen.json",
+    "artifactgen": "../../topics/artifactgen.json",
+    "port-megistus-testgen": "../../topics/port-megistus-testgen.json",
+    "port-megistus-plan": "../../topics/port-megistus-plan.json",
+    "port-megistus-code": "../../topics/port-megistus-code.json",
+    "port-megistus-root-integration-testgen": "../../topics/port-megistus-root-integration-testgen.json",
+    "port-megistus-wire-gate": "../../topics/port-megistus-wire-gate.json"
+  }
+}

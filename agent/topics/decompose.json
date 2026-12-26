@@ -1,0 +1,43 @@
+{
+  "topic": {
+    "id": "decompose",
+    "title": "Decomposition",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Separate a compound promise into individually addressable obligations while retaining their joint effect.",
+    "procedure": "Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.",
+    "example": "Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.",
+    "sources": [
+      "portfolio"
+    ],
+    "related": [
+      "jacquard",
+      "contract",
+      "root"
+    ],
+    "referenced_by": [
+      "principles"
+    ],
+    "rails": [],
+    "key": "luther:776a63b9882fd7ac117e",
+    "aliases": [],
+    "relations": {
+      "jacquard": "see also",
+      "contract": "see also",
+      "root": "see also"
+    },
+    "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
+  },
+  "sources": {
+    "portfolio": {
+      "title": "RHA Proposal Specifications / sections 3–6",
+      "url": null,
+      "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+    }
+  },
+  "links": {
+    "jacquard": "jacquard.json",
+    "contract": "contract.json",
+    "root": "root.json"
+  }
+}

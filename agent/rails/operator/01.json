@@ -1,0 +1,78 @@
+{
+  "schema": "luther/1",
+  "rail": "operator",
+  "question": "What does the operator supply and receive?",
+  "step": 1,
+  "total": 10,
+  "topic": {
+    "id": "first-use",
+    "title": "Constellation installation and first commission",
+    "section": "Specification and comprehension",
+    "status": "Pinned procedure",
+    "definition": "A compatible host can load the Constellation wrapper for a session or retain it as an agent skill. A request to install with a named specification also commissions execution.",
+    "procedure": "Resolve the exact attachment. Check selected module bytes and host bindings. Admit the authorized scope and preserve its identity. Record actual receipts and return only the qualified deliverable. Session loading can leave workspace records.",
+    "example": "The command “constellation install jacquardspec.md” includes go. Narration starts enabled. “Horus silent” and “Horus narrate” change the display. “Show log” and “Audit this handoff” inspect existing records.",
+    "sources": [
+      "wrapper",
+      "host",
+      "narrator"
+    ],
+    "related": [
+      "constellation",
+      "narrator",
+      "factory",
+      "workshop",
+      "source-rule",
+      "recovery-continuation"
+    ],
+    "referenced_by": [
+      "constellation",
+      "workshop",
+      "factory",
+      "narrator",
+      "source-rule",
+      "recovery-continuation"
+    ],
+    "rails": [
+      "operator"
+    ],
+    "key": "luther:e6f39b7213093755c8dd",
+    "aliases": [],
+    "relations": {
+      "constellation": "see also",
+      "narrator": "see also",
+      "factory": "see also",
+      "workshop": "see also",
+      "source-rule": "see also",
+      "recovery-continuation": "see also"
+    },
+    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+  },
+  "previous": null,
+  "next": "02.json",
+  "sources": {
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    },
+    "host": {
+      "title": "Constellation / host-binding.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/host-binding.md",
+      "sha256": "65150539d53a35ab21b9da454d2df9a0075804c360ce805f930b4367604051df"
+    },
+    "narrator": {
+      "title": "constellation / skills/chiron-constellation/references/narrator.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/narrator.md",
+      "sha256": "9157a54554070a33e8efb487bad19453827d3152270fa4f1ac9d11d0187bffb2"
+    }
+  },
+  "links": {
+    "constellation": "../../topics/constellation.json",
+    "narrator": "../../topics/narrator.json",
+    "factory": "../../topics/factory.json",
+    "workshop": "../../topics/workshop.json",
+    "source-rule": "../../topics/source-rule.json",
+    "recovery-continuation": "../../topics/recovery-continuation.json"
+  }
+}

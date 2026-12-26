@@ -1,0 +1,152 @@
+{
+  "topic": {
+    "id": "port-megistus-root-integration-testgen",
+    "title": "megistus.root_integration_testgen",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Lower the root's English sentences into integration tests",
+    "procedure": "One executable test for each sentence of the root suite, for required source edges, wrong/missing/stale/duplicate receivers and lawful controls, before generating integration wiring. Other eligible source epochs continue. Retain the exact sentence, test and writer identities for the release check.",
+    "example": "Input ports: authority, root, expected_ports. Output ports: integration_tests, defect, convergence_frame.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "megistus",
+      "rail",
+      "port-horus-wire",
+      "port-megistus-wire-gate",
+      "port-horus-settle",
+      "port-ada-checkpoint",
+      "port-horus-intervene",
+      "port-horus-born"
+    ],
+    "referenced_by": [
+      "megistus",
+      "port-horus-admit",
+      "port-horus-port-contract"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "authority",
+        "root",
+        "expected_ports"
+      ],
+      "outputs": [
+        "integration_tests",
+        "defect",
+        "convergence_frame"
+      ],
+      "actor": "trismegistus",
+      "id": "megistus.root_integration_testgen"
+    },
+    "outputs": [
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "integration_tests",
+        "to": "horus.wire",
+        "consume": "integration_tests",
+        "guard": "integration_tests_frozen",
+        "scope": "root",
+        "occurrence": 58,
+        "condition": "Root integration tests are frozen before actual root wiring."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "integration_tests",
+        "to": "megistus.wire_gate",
+        "consume": "integration_tests",
+        "guard": "integration_tests_frozen",
+        "scope": "root",
+        "occurrence": 64,
+        "condition": "Root integration tests are frozen before actual root wiring."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 69,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 86,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "current_observations",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 87,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "convergence_frame",
+        "to": "horus.intervene",
+        "consume": "convergence_frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 88,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.root_integration_testgen",
+        "emit": "integration_tests",
+        "to": "horus.born",
+        "consume": "integration_tests",
+        "guard": "candidate_returned",
+        "scope": "root",
+        "occurrence": 99,
+        "condition": "Actual test files and independent expectations exist."
+      }
+    ],
+    "key": "luther:9e3ac3eb349d4a42cb2f",
+    "aliases": [],
+    "relations": {
+      "megistus": "assigned to",
+      "rail": "declared in",
+      "port-horus-wire": "supplies a port to",
+      "port-megistus-wire-gate": "supplies a port to",
+      "port-horus-settle": "supplies a port to",
+      "port-ada-checkpoint": "supplies a port to",
+      "port-horus-intervene": "supplies a port to",
+      "port-horus-born": "supplies a port to"
+    },
+    "revision": "3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "megistus": "megistus.json",
+    "rail": "rail.json",
+    "port-horus-wire": "port-horus-wire.json",
+    "port-megistus-wire-gate": "port-megistus-wire-gate.json",
+    "port-horus-settle": "port-horus-settle.json",
+    "port-ada-checkpoint": "port-ada-checkpoint.json",
+    "port-horus-intervene": "port-horus-intervene.json",
+    "port-horus-born": "port-horus-born.json"
+  }
+}

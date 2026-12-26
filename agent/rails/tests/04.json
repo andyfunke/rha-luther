@@ -1,0 +1,63 @@
+{
+  "schema": "luther/1",
+  "rail": "tests",
+  "question": "How does a sentence become a test?",
+  "step": 4,
+  "total": 12,
+  "topic": {
+    "id": "enumerate",
+    "title": "Enumerate",
+    "section": "Patron operations",
+    "status": "Pinned procedure",
+    "definition": "Hecate makes consequential cases explicit within the authorized slice. The output is an addressable population that another procedure can consume.",
+    "procedure": "For a feature or ROOT, turn accepted obligations into numbered test sentences. Identify domain boundaries, refusals, interactions and conditions under which state must remain unchanged.",
+    "example": "An empty order, an odd final page and a Boolean presented as a page count exercise different obligations.",
+    "sources": [
+      "hecate",
+      "schedule"
+    ],
+    "related": [
+      "hecate",
+      "testgen",
+      "controls"
+    ],
+    "referenced_by": [
+      "principles",
+      "hecate",
+      "testgen",
+      "census",
+      "actor-testgen"
+    ],
+    "rails": [
+      "tests"
+    ],
+    "patron": "hecate",
+    "key": "luther:32ccfcefbf0538613cd0",
+    "aliases": [],
+    "relations": {
+      "hecate": "performed by",
+      "testgen": "see also",
+      "controls": "see also"
+    },
+    "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
+  },
+  "previous": "03.json",
+  "next": "05.json",
+  "sources": {
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "hecate": "../../topics/hecate.json",
+    "testgen": "../../topics/testgen.json",
+    "controls": "../../topics/controls.json"
+  }
+}

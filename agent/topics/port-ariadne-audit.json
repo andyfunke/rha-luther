@@ -1,0 +1,90 @@
+{
+  "topic": {
+    "id": "port-ariadne-audit",
+    "title": "ariadne.audit",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Rule from the receipts on what broke first and which epoch owns it",
+    "procedure": "Consume the entire reached defect and contrary-success population; name the earliest supported divergence, its cause and the responsible source node. She reads and repairs nothing; Horus grants the repair.",
+    "example": "Input ports: authority, settled_cut, current_evidence. Output ports: finding, unresolved, rivals.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "ariadne",
+      "rail",
+      "port-horus-flash",
+      "port-janus-compare"
+    ],
+    "referenced_by": [
+      "ariadne",
+      "port-janus-compare",
+      "port-horus-settle"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "authority",
+        "settled_cut",
+        "current_evidence"
+      ],
+      "outputs": [
+        "finding",
+        "unresolved",
+        "rivals"
+      ],
+      "actor": "ariadne",
+      "id": "ariadne.audit"
+    },
+    "outputs": [
+      {
+        "from": "ariadne.audit",
+        "emit": "finding",
+        "to": "horus.flash",
+        "consume": "finding",
+        "guard": "qualified_cause_and_repair_grant",
+        "scope": "responsible_epoch",
+        "occurrence": 16,
+        "condition": "Independent distinguishing evidence supports a responsible node and correction is granted."
+      },
+      {
+        "from": "ariadne.audit",
+        "emit": "rivals",
+        "to": "janus.compare",
+        "consume": "rivals",
+        "guard": "material_rivals",
+        "scope": "affected_occurrence",
+        "occurrence": 38,
+        "condition": "At least two supported alternatives predict different legitimate effects or collide on ownership."
+      }
+    ],
+    "key": "luther:bb62e08fa89656b154b8",
+    "aliases": [],
+    "relations": {
+      "ariadne": "assigned to",
+      "rail": "declared in",
+      "port-horus-flash": "supplies a port to",
+      "port-janus-compare": "supplies a port to"
+    },
+    "revision": "991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "ariadne": "ariadne.json",
+    "rail": "rail.json",
+    "port-horus-flash": "port-horus-flash.json",
+    "port-janus-compare": "port-janus-compare.json"
+  }
+}

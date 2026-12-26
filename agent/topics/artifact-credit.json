@@ -1,0 +1,53 @@
+{
+  "topic": {
+    "id": "artifact-credit",
+    "title": "Coverage of an explanatory artifact",
+    "section": "ArtifactGen and Archimedes",
+    "status": "Luther method",
+    "definition": "A coverage claim relates an artifact to a particular reader obligation under a stated interpretation.",
+    "procedure": "Record the passage, required observation, evidence and recipient. Credit a jointly necessary bundle only when all its parts are present. Recheck the assembled output for incompatible statements.",
+    "example": "An article can name both participants and omit their duties. Reading the fields back can establish literal preservation. Demonstrating comprehension requires a separate reader.",
+    "sources": [
+      "luther",
+      "fit"
+    ],
+    "related": [
+      "artifactgen",
+      "minimum-suite",
+      "recovery-test"
+    ],
+    "referenced_by": [
+      "minimum-suite",
+      "recovery-test",
+      "artifactgen"
+    ],
+    "rails": [
+      "artifacts"
+    ],
+    "key": "luther:72cae5c4d109208f6567",
+    "aliases": [],
+    "relations": {
+      "artifactgen": "see also",
+      "minimum-suite": "see also",
+      "recovery-test": "see also"
+    },
+    "revision": "c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    },
+    "fit": {
+      "title": "archimedes / archimedes.py",
+      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/archimedes.py",
+      "sha256": "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f"
+    }
+  },
+  "links": {
+    "artifactgen": "artifactgen.json",
+    "minimum-suite": "minimum-suite.json",
+    "recovery-test": "recovery-test.json"
+  }
+}

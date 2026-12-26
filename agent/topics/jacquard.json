@@ -1,0 +1,66 @@
+{
+  "topic": {
+    "id": "jacquard",
+    "title": "Jacquard",
+    "section": "Patrons",
+    "status": "Pinned procedure",
+    "definition": "Keeper of the authorized pattern. Each independently repairable duty remains traceable to what the owner asked for and to what the recipient must distinguish.",
+    "procedure": "Recover source, authority and scope. Freeze a rubric with controls and a witness before inspecting a candidate. Check forward coverage and independently reconstruct the promise backward from the delivered evidence.",
+    "example": "Replacing “keep the first occurrence” with “remove duplicates” loses ordering. A case with a repeated first item exposes the changed promise.",
+    "sources": [
+      "rubric",
+      "lock"
+    ],
+    "related": [
+      "rubric-row",
+      "controls",
+      "reconstruction",
+      "specgen"
+    ],
+    "referenced_by": [
+      "decompose",
+      "patron",
+      "specgen",
+      "rubric-row"
+    ],
+    "rails": [
+      "gates"
+    ],
+    "operations": [
+      "rubric-row"
+    ],
+    "module": {
+      "id": "jacquard",
+      "repo": "andyfunke/jacquard",
+      "commit": "5fa4a938a9fd20f8580a6caa0361e348ca6b8fed",
+      "entry": "references/patrons/jacquard/PROCEDURE.md"
+    },
+    "key": "luther:cd87aa4b2bb6f5565583",
+    "aliases": [],
+    "relations": {
+      "rubric-row": "performs",
+      "controls": "see also",
+      "reconstruction": "see also",
+      "specgen": "see also"
+    },
+    "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
+  },
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "rubric-row": "rubric-row.json",
+    "controls": "controls.json",
+    "reconstruction": "reconstruction.json",
+    "specgen": "specgen.json"
+  }
+}

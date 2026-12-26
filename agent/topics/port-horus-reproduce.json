@@ -1,0 +1,60 @@
+{
+  "topic": {
+    "id": "port-horus-reproduce",
+    "title": "horus.reproduce",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Commission each newly installed runner on the same literal source",
+    "procedure": "Only when commissioned, the installed Genesis parent builds child, and child builds grandchild using identical source under independent native controls; host assistance separately attributed.",
+    "example": "Input ports: artifact, authority, reproduction_commission. Output ports: descendant_artifact, lineage_report.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-deliver"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "artifact",
+        "authority",
+        "reproduction_commission"
+      ],
+      "outputs": [
+        "descendant_artifact",
+        "lineage_report"
+      ],
+      "actor": "horus",
+      "id": "horus.reproduce"
+    },
+    "key": "luther:22926dc9e5267fab8ad8",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in"
+    },
+    "revision": "5a7eb7ed5f9b85159967d7fa85a9fcebbc814773891c1467282c894ece980235"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json"
+  }
+}

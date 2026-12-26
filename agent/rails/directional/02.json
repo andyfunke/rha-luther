@@ -1,0 +1,158 @@
+{
+  "schema": "luther/1",
+  "rail": "directional",
+  "question": "Which question does each recipient answer?",
+  "step": 2,
+  "total": 8,
+  "topic": {
+    "id": "hecate",
+    "title": "Triple Hecate",
+    "section": "Patrons",
+    "status": "Pinned procedure",
+    "definition": "Hecate determines which constituents and relationships matter for one subject. Expansion asks what is missing. Reduction asks what can be removed under a preservation contract.",
+    "procedure": "Bind the charter, apply the selected mode through all three tiers, and return supported constituents, refusals and residuals. The factory restricts Hecate to the TestGen population for each feature and ROOT.",
+    "example": "An English test says “works for positive input.” Hecate can separate even, odd, boundary, invalid type and interaction cases. She does not own the repair.",
+    "sources": [
+      "hecate",
+      "schedule",
+      "genesis",
+      "lock"
+    ],
+    "related": [
+      "enumerate",
+      "expansion",
+      "reduction",
+      "admission",
+      "testgen",
+      "transfer-register",
+      "janus",
+      "daedalus",
+      "port-hecate-enumerate"
+    ],
+    "referenced_by": [
+      "patron",
+      "janus",
+      "daedalus",
+      "enumerate",
+      "expansion",
+      "reduction",
+      "admission",
+      "specgen",
+      "occurrence",
+      "recursive-construction",
+      "work-pair",
+      "transfer-register",
+      "port-hecate-enumerate"
+    ],
+    "rails": [
+      "tests",
+      "construction",
+      "workshop",
+      "directional"
+    ],
+    "operations": [
+      "enumerate",
+      "expansion",
+      "reduction",
+      "admission"
+    ],
+    "sections": {
+      "Workshop and factory": "General workshop examination can expand and reduce a population. The pinned factory assigns the Hecate node the narrower task of writing test sentences from the accepted specification slice. The scope of that assignment limits what the node does in that context."
+    },
+    "transfers": [
+      {
+        "sender": "hecate",
+        "recipient": "janus",
+        "input": "Rival readings or a proposed reduction and the distinctions it must preserve",
+        "result": "Compatible alternatives, common work, conditional work and a discriminating case",
+        "line": 62,
+        "source": "genesis",
+        "id": "genesis-62"
+      },
+      {
+        "sender": "janus",
+        "recipient": "hecate",
+        "input": "Surviving premises, defeated conjunctions, controls and open coverage",
+        "result": "A reduced or expanded account of consequential distinctions with exclusions justified",
+        "line": 63,
+        "source": "genesis",
+        "id": "genesis-63"
+      },
+      {
+        "sender": "hecate",
+        "recipient": "daedalus",
+        "input": "A specific missing requirement, unnecessary restriction or broken join with its parent and preservation conditions",
+        "result": "A candidate alteration and the immediate and downstream effects it predicts",
+        "line": 64,
+        "source": "genesis",
+        "id": "genesis-64"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "hecate",
+        "input": "Proposed nodes and joins, their alternatives, removal consequences and witnesses",
+        "result": "Separate admission findings on each consequential claim and join, plus the residual",
+        "line": 65,
+        "source": "genesis",
+        "id": "genesis-65"
+      }
+    ],
+    "module": {
+      "id": "triple-hecate",
+      "repo": "andyfunke/triple-hecate",
+      "commit": "0857ec73b20a43ad9787dc6544cf699b3d752605",
+      "entry": "references/patrons/triple-hecate/PROCEDURE.md"
+    },
+    "key": "luther:737829f35054a6255a99",
+    "aliases": [
+      "Hecate ↑↓"
+    ],
+    "relations": {
+      "enumerate": "performs",
+      "expansion": "performs",
+      "reduction": "performs",
+      "admission": "performs",
+      "testgen": "see also",
+      "transfer-register": "related subject",
+      "janus": "sends a workshop transfer to",
+      "daedalus": "sends a workshop transfer to",
+      "port-hecate-enumerate": "assigned operation"
+    },
+    "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
+  },
+  "previous": "01.json",
+  "next": "03.json",
+  "sources": {
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "enumerate": "../../topics/enumerate.json",
+    "expansion": "../../topics/expansion.json",
+    "reduction": "../../topics/reduction.json",
+    "admission": "../../topics/admission.json",
+    "testgen": "../../topics/testgen.json",
+    "transfer-register": "../../topics/transfer-register.json",
+    "janus": "../../topics/janus.json",
+    "daedalus": "../../topics/daedalus.json",
+    "port-hecate-enumerate": "../../topics/port-hecate-enumerate.json"
+  }
+}

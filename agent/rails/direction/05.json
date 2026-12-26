@@ -1,0 +1,152 @@
+{
+  "schema": "luther/1",
+  "rail": "direction",
+  "question": "Does reversing a failure give us a better direction?",
+  "step": 5,
+  "total": 8,
+  "topic": {
+    "id": "daedalus",
+    "title": "Daedalus",
+    "section": "Patrons",
+    "status": "Design procedure",
+    "definition": "Generates an architectural alteration when a recipient cannot attain a required effect with its available information, authority or capability. The standalone battery exercises a finite part of this procedure.",
+    "procedure": "Try direct use. Regress one attainment. Propose an intervening contract. Challenge the resulting join. If an effect simply has not been observed, install the observation before changing the design.",
+    "example": "Two histories give a renderer 50 pixels and an identical next shipment. They require different widths. Make current stock available, or move the calculation to the stock owner.",
+    "sources": [
+      "daedalus",
+      "doctrine",
+      "genesis"
+    ],
+    "related": [
+      "negative",
+      "regress",
+      "challenge",
+      "collision",
+      "battery",
+      "recursive-construction",
+      "quipu",
+      "decoder",
+      "transfer-register",
+      "atlas",
+      "hecate",
+      "janus"
+    ],
+    "referenced_by": [
+      "patron",
+      "hecate",
+      "janus",
+      "negative",
+      "regress",
+      "challenge",
+      "collision",
+      "dispatch-board",
+      "use-stock",
+      "decoder",
+      "transfer-register",
+      "atlas"
+    ],
+    "rails": [
+      "design",
+      "construction",
+      "direction",
+      "directional"
+    ],
+    "operations": [
+      "negative",
+      "regress",
+      "challenge"
+    ],
+    "sections": {
+      "Recipient distinction": "If a recipient is required to distinguish two permissible worlds that its available information and state cannot distinguish, the architecture is missing a consequential distinction.",
+      "Application in Luther": "The same pair of Patrons appears twice with reversed duties. Preserving direction supplies the smallest missing distinction for these six transfers. More than one duty in the same direction would require an additional identifier."
+    },
+    "transfers": [
+      {
+        "sender": "hecate",
+        "recipient": "daedalus",
+        "input": "A specific missing requirement, unnecessary restriction or broken join with its parent and preservation conditions",
+        "result": "A candidate alteration and the immediate and downstream effects it predicts",
+        "line": 64,
+        "source": "genesis",
+        "id": "genesis-64"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "hecate",
+        "input": "Proposed nodes and joins, their alternatives, removal consequences and witnesses",
+        "result": "Separate admission findings on each consequential claim and join, plus the residual",
+        "line": 65,
+        "source": "genesis",
+        "id": "genesis-65"
+      },
+      {
+        "sender": "janus",
+        "recipient": "daedalus",
+        "input": "A counterexample or consequential difference between permissible worlds and any common support",
+        "result": "A changed handoff or alternative decomposition that addresses the obstruction",
+        "line": 66,
+        "source": "genesis",
+        "id": "genesis-66"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "janus",
+        "input": "A proposed path, its assumptions and a claim about a recipient",
+        "result": "A meaningful rival or a world preserving the premises while defeating the claim, or an explicit unresolved search",
+        "line": 67,
+        "source": "genesis",
+        "id": "genesis-67"
+      }
+    ],
+    "key": "luther:c057cb781df32d151b51",
+    "aliases": [],
+    "relations": {
+      "negative": "performs",
+      "regress": "performs",
+      "challenge": "performs",
+      "collision": "see also",
+      "battery": "see also",
+      "recursive-construction": "reapplied in",
+      "quipu": "illustrated by",
+      "decoder": "obstruction identified by",
+      "transfer-register": "related subject",
+      "atlas": "related subject",
+      "hecate": "sends a workshop transfer to",
+      "janus": "sends a workshop transfer to"
+    },
+    "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+  },
+  "previous": "04.json",
+  "next": "06.json",
+  "sources": {
+    "daedalus": {
+      "title": "Daedalus · local skill / Execute",
+      "url": null,
+      "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+    },
+    "doctrine": {
+      "title": "Daedalus · local doctrine / recipient distinction",
+      "url": null,
+      "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "negative": "../../topics/negative.json",
+    "regress": "../../topics/regress.json",
+    "challenge": "../../topics/challenge.json",
+    "collision": "../../topics/collision.json",
+    "battery": "../../topics/battery.json",
+    "recursive-construction": "../../topics/recursive-construction.json",
+    "quipu": "../../topics/quipu.json",
+    "decoder": "../../topics/decoder.json",
+    "transfer-register": "../../topics/transfer-register.json",
+    "atlas": "../../topics/atlas.json",
+    "hecate": "../../topics/hecate.json",
+    "janus": "../../topics/janus.json"
+  }
+}

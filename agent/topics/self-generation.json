@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": "self-generation",
+    "title": "Daedalus and self-generation",
+    "section": "Constructing Luther",
+    "status": "Hypothesis",
+    "definition": "A missing contract can serve as the next input to the same design procedure.",
+    "procedure": "Regress branches until an existing capability suffices, an owner decision is needed or a prior unresolved state repeats. Reuse the shared nodes. Record assumptions.",
+    "example": "The need for a return route generates a reverse index. A desired training outcome still needs a reader study.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "limits",
+      "correspondence",
+      "sufficiency"
+    ],
+    "referenced_by": [
+      "recursive-construction"
+    ],
+    "rails": [
+      "direction"
+    ],
+    "key": "luther:47048cd27b15bbf619f2",
+    "aliases": [],
+    "relations": {
+      "limits": "see also",
+      "correspondence": "see also",
+      "sufficiency": "see also"
+    },
+    "revision": "072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "limits": "limits.json",
+    "correspondence": "correspondence.json",
+    "sufficiency": "sufficiency.json"
+  }
+}

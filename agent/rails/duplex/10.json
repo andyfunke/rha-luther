@@ -1,0 +1,67 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 10,
+  "total": 11,
+  "topic": {
+    "id": "recipient",
+    "title": "Recipient effect",
+    "section": "Contracts and evidence",
+    "status": "Doctrine",
+    "definition": "The observable result at the component, user or system for whom the obligation exists. Acknowledgment and subsequent use are different observations.",
+    "procedure": "Bind the observation to the relevant artifact, recipient, occurrence and time. Preserve unknown consumption when only return evidence exists.",
+    "example": "A generator wrote the corrected file. The installed reader may still use the previous one. Read the bill produced by the installed copy.",
+    "sources": [
+      "rubric",
+      "schedule"
+    ],
+    "related": [
+      "receipt",
+      "convergence",
+      "delivery",
+      "recipient-entity"
+    ],
+    "referenced_by": [
+      "convergence",
+      "evidence",
+      "contract",
+      "receipt",
+      "delivery",
+      "predecessor",
+      "recipient-entity"
+    ],
+    "rails": [
+      "duplex"
+    ],
+    "key": "luther:34d72de046b22fb799e6",
+    "aliases": [],
+    "relations": {
+      "receipt": "see also",
+      "convergence": "see also",
+      "delivery": "see also",
+      "recipient-entity": "effect observed at"
+    },
+    "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
+  },
+  "previous": "09.json",
+  "next": "11.json",
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "receipt": "../../topics/receipt.json",
+    "convergence": "../../topics/convergence.json",
+    "delivery": "../../topics/delivery.json",
+    "recipient-entity": "../../topics/recipient-entity.json"
+  }
+}

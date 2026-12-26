@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "id": "open",
+    "title": "Open work",
+    "section": "Verification",
+    "status": "Doctrine",
+    "definition": "An unresolved obligation or generation position. Missing evidence, uncertainty and a trustworthy contradiction require distinct returns.",
+    "procedure": "Name the missing decision, who can settle it and what may proceed independently. Distinguish an open position in emitted code from a rival entire answer.",
+    "example": "The engine can write the determined operations while listing a function that no supplied row defines. Do not count that write as closure.",
+    "sources": [
+      "rubric",
+      "engine"
+    ],
+    "related": [
+      "continuation",
+      "gate6"
+    ],
+    "referenced_by": [
+      "mechanicalgen",
+      "codegen",
+      "gate6",
+      "intake"
+    ],
+    "rails": [
+      "mechanical"
+    ],
+    "key": "luther:9a027b2df34e8f05c793",
+    "aliases": [],
+    "relations": {
+      "continuation": "see also",
+      "gate6": "see also"
+    },
+    "revision": "3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4"
+  },
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    },
+    "engine": {
+      "title": "codegen / engine.py",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+      "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+    }
+  },
+  "links": {
+    "continuation": "continuation.json",
+    "gate6": "gate6.json"
+  }
+}

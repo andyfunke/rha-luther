@@ -1,0 +1,94 @@
+{
+  "topic": {
+    "id": "port-horus-root-join",
+    "title": "horus.root_join",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Compose current root and run independent root controls",
+    "procedure": "Consume the exact qualified wired artifact, complete actual wire matrix, accepted epoch commits and frozen root tests. Independently verify the assembled root's actual required product and recipient behavior and accepted literal. Do not accept a root merely from locally qualified branches.",
+    "example": "Input ports: root, authority, root_frozen_tests, all_required_epoch_qualified, root_integration_if_applicable, qualified_wiring, qualified_wire_matrix. Output ports: root_qualified, defect.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-reduce",
+      "port-horus-settle"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-born",
+      "port-horus-epoch-qualify",
+      "port-megistus-wire-gate"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "root",
+        "authority",
+        "root_frozen_tests",
+        "all_required_epoch_qualified",
+        "root_integration_if_applicable",
+        "qualified_wiring",
+        "qualified_wire_matrix"
+      ],
+      "outputs": [
+        "root_qualified",
+        "defect"
+      ],
+      "actor": "horus",
+      "id": "horus.root_join"
+    },
+    "outputs": [
+      {
+        "from": "horus.root_join",
+        "emit": "root_qualified",
+        "to": "horus.reduce",
+        "consume": "root_qualified",
+        "guard": "qualified_root",
+        "scope": "run",
+        "occurrence": 20,
+        "condition": "The root artifact independently qualifies against exact source and accepted tests."
+      },
+      {
+        "from": "horus.root_join",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 31,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      }
+    ],
+    "key": "luther:4c008135cf9ef1c850b1",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-reduce": "supplies a port to",
+      "port-horus-settle": "supplies a port to"
+    },
+    "revision": "a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-reduce": "port-horus-reduce.json",
+    "port-horus-settle": "port-horus-settle.json"
+  }
+}

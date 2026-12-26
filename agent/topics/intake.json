@@ -1,0 +1,44 @@
+{
+  "topic": {
+    "id": "intake",
+    "title": "Loom snapshot intake",
+    "section": "Experiments",
+    "status": "Local observation",
+    "definition": "The original RHA document reader and the Constellation mechanical reader recognize different contract structures.",
+    "procedure": "The original reader issued 25 commissions from 51 rules. A diagnostic copy separated external citations and gave the role table an Epoch header. The mechanical reader then recognized 25 cards and 35 edges.",
+    "example": "The subsequent eligibility check found 131 gaps and zero eligible cards. A successful intake is a separate claim from executable TestGen or an installed application.",
+    "sources": [
+      "loom"
+    ],
+    "related": [
+      "legis",
+      "loom",
+      "open"
+    ],
+    "referenced_by": [
+      "loom",
+      "legis"
+    ],
+    "rails": [],
+    "key": "luther:4684d13d5b82c4fd6670",
+    "aliases": [],
+    "relations": {
+      "legis": "see also",
+      "loom": "see also",
+      "open": "see also"
+    },
+    "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb"
+  },
+  "sources": {
+    "loom": {
+      "title": "JL-01 · snapshot and local intake, 26 December 2026",
+      "url": null,
+      "sha256": "3f09fc704c9799e3d358efcd9e41b7a6320f2d626f36d2afb2858b9eac7c3511"
+    }
+  },
+  "links": {
+    "legis": "legis.json",
+    "loom": "loom.json",
+    "open": "open.json"
+  }
+}

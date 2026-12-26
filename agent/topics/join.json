@@ -1,0 +1,64 @@
+{
+  "topic": {
+    "id": "join",
+    "title": "Join",
+    "section": "Contracts and evidence",
+    "status": "Executable example",
+    "definition": "The place where independently produced results must work together. A join can be wrong while every individual constituent is correct.",
+    "procedure": "Observe the actual argument at the crossing and the downstream result. Compare the integrated behavior against the parent obligation. Keep unchanged leaf behavior as a control.",
+    "example": "ink(sheets(3)) bills 14 cents. ink(3) bills 21. The alternative probe calls the same leaf modules in a different arrangement.",
+    "sources": [
+      "duplex",
+      "replay"
+    ],
+    "related": [
+      "contract",
+      "root",
+      "wiring",
+      "recipient-entity"
+    ],
+    "referenced_by": [
+      "coherence",
+      "corruptibility",
+      "challenge",
+      "mechanical-composition",
+      "codegen",
+      "contract",
+      "root",
+      "gate4",
+      "wiring",
+      "correspondence",
+      "recipient-entity"
+    ],
+    "rails": [
+      "mechanical"
+    ],
+    "key": "luther:aa94f0528e75c09a2cdf",
+    "aliases": [],
+    "relations": {
+      "contract": "see also",
+      "root": "see also",
+      "wiring": "see also",
+      "recipient-entity": "related subject"
+    },
+    "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
+  },
+  "sources": {
+    "duplex": {
+      "title": "recursive-test-battery / specs/cascade01-duplex.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/specs/cascade01-duplex.md",
+      "sha256": "1e553f8742660e4fff9789b59e52583293b3e0909328da2c7e8b355f29f4b803"
+    },
+    "replay": {
+      "title": "recursive-test-battery / evidence/worlds.json",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/worlds.json",
+      "sha256": "1bacb3d8d83ebffa4fcc7a5b1d95f668b809ae44eec228c931f92b5e8ef748e3"
+    }
+  },
+  "links": {
+    "contract": "contract.json",
+    "root": "root.json",
+    "wiring": "wiring.json",
+    "recipient-entity": "recipient-entity.json"
+  }
+}

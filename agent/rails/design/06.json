@@ -1,0 +1,65 @@
+{
+  "schema": "luther/1",
+  "rail": "design",
+  "question": "When can no algorithm make the right decision?",
+  "step": 6,
+  "total": 8,
+  "topic": {
+    "id": "negative",
+    "title": "Negative construction",
+    "section": "Patron operations",
+    "status": "Design procedure",
+    "definition": "Infer what an architecture must supply by identifying what obstructs fulfillment. The output is a proposed change with a reason and a deciding test.",
+    "procedure": "Given available substrate A and effect Z, attempt A → Z. If it fails, regress to the nearest missing condition B. Propose A → B → Z. Preserve the initial obligation separately from this particular means.",
+    "example": "A renderer might receive stock directly, retrieve it by a stable pointer or receive the final width from the inventory service. Each requires a different check.",
+    "sources": [
+      "daedalus",
+      "doctrine"
+    ],
+    "related": [
+      "daedalus",
+      "regress",
+      "collision",
+      "challenge"
+    ],
+    "referenced_by": [
+      "daedalus",
+      "reduction",
+      "regress",
+      "collision"
+    ],
+    "rails": [
+      "design"
+    ],
+    "patron": "daedalus",
+    "key": "luther:a5eb9ffcfb8a7d976611",
+    "aliases": [],
+    "relations": {
+      "daedalus": "performed by",
+      "regress": "see also",
+      "collision": "see also",
+      "challenge": "see also"
+    },
+    "revision": "43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "daedalus": {
+      "title": "Daedalus · local skill / Execute",
+      "url": null,
+      "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+    },
+    "doctrine": {
+      "title": "Daedalus · local doctrine / recipient distinction",
+      "url": null,
+      "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
+    }
+  },
+  "links": {
+    "daedalus": "../../topics/daedalus.json",
+    "regress": "../../topics/regress.json",
+    "collision": "../../topics/collision.json",
+    "challenge": "../../topics/challenge.json"
+  }
+}

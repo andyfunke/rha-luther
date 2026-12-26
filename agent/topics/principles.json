@@ -1,0 +1,58 @@
+{
+  "topic": {
+    "id": "principles",
+    "title": "Five invariants",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Decomposition, enumeration, recursion, demarcation and convergence describe the method applied to one evolving subject.",
+    "procedure": "Identify addressable constituents. Enumerate what matters. Reapply the method to residuals. Establish responsibility and authority. Check whether the required outcome holds.",
+    "example": "A list of components misses interactions. Repeating the procedure on a join can reveal an obligation neither component owns alone.",
+    "sources": [
+      "portfolio",
+      "hecate"
+    ],
+    "related": [
+      "decompose",
+      "enumerate",
+      "recursion",
+      "boundary",
+      "convergence"
+    ],
+    "referenced_by": [
+      "rha",
+      "cra"
+    ],
+    "rails": [
+      "family"
+    ],
+    "key": "luther:a8f11f765db443a96385",
+    "aliases": [],
+    "relations": {
+      "decompose": "see also",
+      "enumerate": "see also",
+      "recursion": "see also",
+      "boundary": "see also",
+      "convergence": "see also"
+    },
+    "revision": "f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6"
+  },
+  "sources": {
+    "portfolio": {
+      "title": "RHA Proposal Specifications / sections 3–6",
+      "url": null,
+      "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+    },
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    }
+  },
+  "links": {
+    "decompose": "decompose.json",
+    "enumerate": "enumerate.json",
+    "recursion": "recursion.json",
+    "boundary": "boundary.json",
+    "convergence": "convergence.json"
+  }
+}

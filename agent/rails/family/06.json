@@ -1,0 +1,52 @@
+{
+  "schema": "luther/1",
+  "rail": "family",
+  "question": "What belongs to the method, the portfolio and the product?",
+  "step": 6,
+  "total": 10,
+  "topic": {
+    "id": "cra",
+    "title": "CRA",
+    "section": "RHA family",
+    "status": "Portfolio",
+    "definition": "Cascading Reasoning Algorithm. The portfolio generalizes expansion and contraction to reasoning problems beyond software.",
+    "procedure": "Expand the relevant possibilities, conditions and dependencies. Contract toward resolutions justified by evidence. Reapply either operation if a residual changes the question.",
+    "example": "A plan can be internally consistent and still omit an affected recipient. Reopen the population before reducing it again. CRA and RRA are recorded separately.",
+    "sources": [
+      "portfolio"
+    ],
+    "related": [
+      "principles",
+      "expansion",
+      "reduction"
+    ],
+    "referenced_by": [
+      "rha"
+    ],
+    "rails": [
+      "family"
+    ],
+    "key": "luther:4a8176888fdb9b74e816",
+    "aliases": [],
+    "relations": {
+      "principles": "see also",
+      "expansion": "see also",
+      "reduction": "see also"
+    },
+    "revision": "5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "portfolio": {
+      "title": "RHA Proposal Specifications / sections 3–6",
+      "url": null,
+      "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+    }
+  },
+  "links": {
+    "principles": "../../topics/principles.json",
+    "expansion": "../../topics/expansion.json",
+    "reduction": "../../topics/reduction.json"
+  }
+}

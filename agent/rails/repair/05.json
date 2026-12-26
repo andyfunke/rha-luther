@@ -1,0 +1,56 @@
+{
+  "schema": "luther/1",
+  "rail": "repair",
+  "question": "What must stay true when a defect is fixed?",
+  "step": 5,
+  "total": 9,
+  "topic": {
+    "id": "flash",
+    "title": "Flash Healing",
+    "section": "Generation and recovery",
+    "status": "Scoped exercise",
+    "definition": "A targeted repair within the healing procedure. A supported cause, writable owner and a bounded candidate narrow what is allowed to change.",
+    "procedure": "Use the ruling and the frozen baseline. Test the candidate on affected duties before full requalification. Preserve rejected candidates and pending obligations.",
+    "example": "The controlled cap exercise deliberately forced survivor review. Its repair generator recognizes that named fault. It does not establish autonomous diagnosis of an unfamiliar application.",
+    "sources": [
+      "recovery"
+    ],
+    "related": [
+      "healing",
+      "ariadne",
+      "parking",
+      "recovery-continuation"
+    ],
+    "referenced_by": [
+      "healing",
+      "recovery-continuation"
+    ],
+    "rails": [
+      "repair"
+    ],
+    "key": "luther:fb989824cccb5667245e",
+    "aliases": [],
+    "relations": {
+      "healing": "see also",
+      "ariadne": "see also",
+      "parking": "see also",
+      "recovery-continuation": "related subject"
+    },
+    "revision": "c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f"
+  },
+  "previous": "04.json",
+  "next": "06.json",
+  "sources": {
+    "recovery": {
+      "title": "constellation / recovery/README.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+      "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+    }
+  },
+  "links": {
+    "healing": "../../topics/healing.json",
+    "ariadne": "../../topics/ariadne.json",
+    "parking": "../../topics/parking.json",
+    "recovery-continuation": "../../topics/recovery-continuation.json"
+  }
+}

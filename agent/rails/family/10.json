@@ -1,0 +1,67 @@
+{
+  "schema": "luther/1",
+  "rail": "family",
+  "question": "What belongs to the method, the portfolio and the product?",
+  "step": 10,
+  "total": 10,
+  "topic": {
+    "id": "factory",
+    "title": "One-shot factory",
+    "section": "RHA family",
+    "status": "Operating mode",
+    "definition": "One approved commission initiates the applicable construction, checks, repair and delivery work. The number of internal jobs is independent of the number of user commands.",
+    "procedure": "Follow settled contracts across epochs. An unresolved decision with different permissible outcomes returns to the owner. A missing tool returns to the host.",
+    "example": "A single instruction can start ten jobs. An unavailable compiler still needs a named disposition and a continuation.",
+    "sources": [
+      "wrapper",
+      "genesis"
+    ],
+    "related": [
+      "rail",
+      "root",
+      "horus",
+      "delivery",
+      "first-use"
+    ],
+    "referenced_by": [
+      "constellation",
+      "loom",
+      "first-use"
+    ],
+    "rails": [
+      "family",
+      "operator"
+    ],
+    "key": "luther:33f00a99400d73efcf59",
+    "aliases": [],
+    "relations": {
+      "rail": "see also",
+      "root": "see also",
+      "horus": "see also",
+      "delivery": "see also",
+      "first-use": "related subject"
+    },
+    "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
+  },
+  "previous": "09.json",
+  "next": null,
+  "sources": {
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "rail": "../../topics/rail.json",
+    "root": "../../topics/root.json",
+    "horus": "../../topics/horus.json",
+    "delivery": "../../topics/delivery.json",
+    "first-use": "../../topics/first-use.json"
+  }
+}

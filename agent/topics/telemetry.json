@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "id": "telemetry",
+    "title": "Telemetry",
+    "section": "Contracts and evidence",
+    "status": "Measured example",
+    "definition": "Measurements of execution. Record the actor, operator, target, timestamp, duration, outcome and any provider-reported usage with each occurrence.",
+    "procedure": "Separate elapsed time from summed worker durations. Count repeated usage IDs once. Distinguish a measured zero from missing usage. Group by operation kind before comparing totals.",
+    "example": "The historical audit contains 1,148 records. Of these, 598 were mechanical, 87 worker-mode and 463 rule dispositions. No historical token bill can be inferred.",
+    "sources": [
+      "audit",
+      "archive"
+    ],
+    "related": [
+      "receipt",
+      "ledger",
+      "narrator"
+    ],
+    "referenced_by": [
+      "receipt",
+      "ledger",
+      "assay"
+    ],
+    "rails": [],
+    "key": "luther:c629abe025d70c7f4e2b",
+    "aliases": [],
+    "relations": {
+      "receipt": "see also",
+      "ledger": "see also",
+      "narrator": "see also"
+    },
+    "revision": "833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f"
+  },
+  "sources": {
+    "audit": {
+      "title": "recursive-test-battery / HORUS.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/HORUS.md",
+      "sha256": "fe047e6ab9cb8eab692bfbfc3b638d4ec41c468a202673d070bd7e7f69c5e3af"
+    },
+    "archive": {
+      "title": "recursive-test-battery / evidence/archive-counts.json",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/archive-counts.json",
+      "sha256": "4a67cd3dc8d6ff4cd76aeb85fe05f660079c8ccdf479db4cd11b9940d54aac2d"
+    }
+  },
+  "links": {
+    "receipt": "receipt.json",
+    "ledger": "ledger.json",
+    "narrator": "narrator.json"
+  }
+}

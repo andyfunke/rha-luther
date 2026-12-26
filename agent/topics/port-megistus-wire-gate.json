@@ -1,0 +1,156 @@
+{
+  "topic": {
+    "id": "port-megistus-wire-gate",
+    "title": "megistus.wire_gate",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Independent forward/reverse qualification of the integrated wire graph",
+    "procedure": "Execute frozen integration controls on the actual composed artifact, compiler/native and lawful/adverse recipient checks. Keep receipts of actual producer-to-recipient effects, and qualify all required wiring edges with current G1-G6 and exact accepted commit lineage. Retain observed matrix and open residuals.",
+    "example": "Input ports: authority, expected_ports, integration_tests, swarm_deliveries, wired_candidate, wire_matrix, current_evidence. Output ports: qualified_wiring, qualified_wire_matrix, defect, convergence_frame.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "megistus",
+      "rail",
+      "port-horus-root-join",
+      "port-horus-deliver",
+      "port-horus-settle",
+      "port-ada-checkpoint",
+      "port-horus-intervene"
+    ],
+    "referenced_by": [
+      "megistus",
+      "port-horus-port-contract",
+      "port-megistus-root-integration-testgen",
+      "port-horus-swarm-collect",
+      "port-horus-wire"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "authority",
+        "expected_ports",
+        "integration_tests",
+        "swarm_deliveries",
+        "wired_candidate",
+        "wire_matrix",
+        "current_evidence"
+      ],
+      "outputs": [
+        "qualified_wiring",
+        "qualified_wire_matrix",
+        "defect",
+        "convergence_frame"
+      ],
+      "actor": "trismegistus",
+      "id": "megistus.wire_gate"
+    },
+    "outputs": [
+      {
+        "from": "megistus.wire_gate",
+        "emit": "qualified_wiring",
+        "to": "horus.root_join",
+        "consume": "qualified_wiring",
+        "guard": "all_required_wiring_qualified",
+        "scope": "root",
+        "occurrence": 65,
+        "condition": "Independent current integration tests and actual recipient observations qualify every applicable required wire; missing or contested wiring remains open and prevents root acceptance."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "qualified_wire_matrix",
+        "to": "horus.root_join",
+        "consume": "qualified_wire_matrix",
+        "guard": "all_required_wiring_qualified",
+        "scope": "root",
+        "occurrence": 66,
+        "condition": "Independent current integration tests and actual recipient observations qualify every applicable required wire; missing or contested wiring remains open and prevents root acceptance."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "qualified_wire_matrix",
+        "to": "horus.deliver",
+        "consume": "qualified_wire_matrix",
+        "guard": "qualified_root",
+        "scope": "run",
+        "occurrence": 67,
+        "condition": "The root artifact independently qualifies against exact source and accepted tests."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 73,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 89,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "current_observations",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 90,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.wire_gate",
+        "emit": "convergence_frame",
+        "to": "horus.intervene",
+        "consume": "convergence_frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 91,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      }
+    ],
+    "key": "luther:db72391b028e856b9fa9",
+    "aliases": [],
+    "relations": {
+      "megistus": "assigned to",
+      "rail": "declared in",
+      "port-horus-root-join": "supplies a port to",
+      "port-horus-deliver": "supplies a port to",
+      "port-horus-settle": "supplies a port to",
+      "port-ada-checkpoint": "supplies a port to",
+      "port-horus-intervene": "supplies a port to"
+    },
+    "revision": "711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "megistus": "megistus.json",
+    "rail": "rail.json",
+    "port-horus-root-join": "port-horus-root-join.json",
+    "port-horus-deliver": "port-horus-deliver.json",
+    "port-horus-settle": "port-horus-settle.json",
+    "port-ada-checkpoint": "port-ada-checkpoint.json",
+    "port-horus-intervene": "port-horus-intervene.json"
+  }
+}

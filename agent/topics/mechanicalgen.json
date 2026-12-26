@@ -1,0 +1,80 @@
+{
+  "topic": {
+    "id": "mechanicalgen",
+    "title": "MechanicalGen",
+    "section": "Generation and recovery",
+    "status": "Working synthesis",
+    "definition": "MechanicalGen is the family of procedures that can write the determined parts directly and return the remaining decisions explicitly.",
+    "procedure": "A generator supplies candidate outputs, a check against the available rows and a description of behavior. Archimedes groups the surviving answers. The engine can emit a determined result, name the rival choices or report that nothing fits. Inspect open positions even after a write.",
+    "example": "On even page counts, rounding up and down agree. A single odd order distinguishes them. The executable row fixes the rule. The engine still needs an independent check that its output and caller preserve the owner’s intent.",
+    "sources": [
+      "engine",
+      "arch",
+      "code"
+    ],
+    "related": [
+      "fit",
+      "row",
+      "testgen",
+      "codegen",
+      "mechanical-composition",
+      "open",
+      "assay",
+      "artifactgen"
+    ],
+    "referenced_by": [
+      "constellation",
+      "mechanical-composition",
+      "assay"
+    ],
+    "rails": [
+      "mechanical"
+    ],
+    "sections": {
+      "Specification and determination": "A lexical feature can admit several implementations. The instruction to charge seven cents per unit leaves the billing unit unspecified. Add the requirement that duplex pages are billed by physical sheet. The question becomes whether the expressions available to the generator determine one bill for every allowed input.",
+      "Candidate behaviors": "For an even page count, rounding the quotient up and rounding it down agree. Three pages separates them. Two expressions for rounding up agree over the admitted integer domain. Fitting the examples leaves an equivalence class relative to the candidate population and observations. A unique survivor can still be wrong if the source row encoded the wrong unit.",
+      "Generation and composition": "TestGen provides observations that discriminate among alternatives. CodeGen emits the determined implementation for the supported rows. The billing function accepts an integer, so its input type cannot distinguish a page count from a sheet count. Only the actual caller establishes which quantity crosses that boundary.",
+      "Limit of the evidence": "The example exercises a finite family of candidate expressions. Specifying the unit, choosing observations and determining the independence of the examiner remain consequential work. A run of generated tests establishes outcomes for its declared cases and revision."
+    },
+    "key": "luther:85bce5ae1266cb7f6bc0",
+    "aliases": [],
+    "relations": {
+      "fit": "see also",
+      "row": "see also",
+      "testgen": "see also",
+      "codegen": "see also",
+      "mechanical-composition": "see also",
+      "open": "see also",
+      "assay": "see also",
+      "artifactgen": "related determination"
+    },
+    "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
+  },
+  "sources": {
+    "engine": {
+      "title": "codegen / engine.py",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+      "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+    },
+    "arch": {
+      "title": "archimedes / README.md",
+      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
+      "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
+    },
+    "code": {
+      "title": "codegen / README.md",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
+      "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+    }
+  },
+  "links": {
+    "fit": "fit.json",
+    "row": "row.json",
+    "testgen": "testgen.json",
+    "codegen": "codegen.json",
+    "mechanical-composition": "mechanical-composition.json",
+    "open": "open.json",
+    "assay": "assay.json",
+    "artifactgen": "artifactgen.json"
+  }
+}
