@@ -16,26 +16,28 @@
       "night"
     ],
     "related": [
+      "notation",
       "superlativity",
       "semantic-compaction",
       "superlative-generation"
     ],
     "referenced_by": [
+      "notation",
       "semantic-compaction",
       "superlative-generation"
     ],
     "rails": [
-      "research",
       "representation"
     ],
     "key": "luther:e0fd95fc98c471c27ccb",
     "aliases": [],
     "relations": {
+      "notation": "see also",
       "superlativity": "see also",
       "semantic-compaction": "related subject",
       "superlative-generation": "related subject"
     },
-    "revision": "37c834a1dc42a559b5e050690163691be8fb25f8e424bfccccb57809daf6ccb0"
+    "revision": "3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5"
   },
   "previous": "01.json",
   "next": "03.json",
@@ -47,6 +49,7 @@
     }
   },
   "links": {
+    "notation": "../../topics/notation.json",
     "superlativity": "../../topics/superlativity.json",
     "semantic-compaction": "../../topics/semantic-compaction.json",
     "superlative-generation": "../../topics/superlative-generation.json"

@@ -23,14 +23,12 @@
       "recovery-continuation"
     ],
     "referenced_by": [
-      "loom",
       "factory",
       "horus",
       "codegen",
       "recipient",
       "gate6",
-      "recovery-continuation",
-      "loom-local"
+      "recovery-continuation"
     ],
     "rails": [
       "repair",

@@ -23,8 +23,7 @@
       "factory",
       "workshop",
       "source-rule",
-      "recovery-continuation",
-      "loom"
+      "recovery-continuation"
     ],
     "referenced_by": [
       "constellation",
@@ -45,10 +44,9 @@
       "factory": "see also",
       "workshop": "see also",
       "source-rule": "see also",
-      "recovery-continuation": "see also",
-      "loom": "local desktop option"
+      "recovery-continuation": "see also"
     },
-    "revision": "be86e9a906f8767ec6379c3141731c8d01b88e720bda9c4bb2f25de9cf4a37e4"
+    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
   },
   "previous": null,
   "next": "02.json",
@@ -75,7 +73,6 @@
     "factory": "../../topics/factory.json",
     "workshop": "../../topics/workshop.json",
     "source-rule": "../../topics/source-rule.json",
-    "recovery-continuation": "../../topics/recovery-continuation.json",
-    "loom": "../../topics/loom.json"
+    "recovery-continuation": "../../topics/recovery-continuation.json"
   }
 }

@@ -23,7 +23,8 @@
     "referenced_by": [
       "mechanicalgen",
       "codegen",
-      "gate6"
+      "gate6",
+      "intake"
     ],
     "rails": [
       "mechanical"

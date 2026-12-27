@@ -31,7 +31,6 @@
       "mechanical-testgen"
     ],
     "referenced_by": [
-      "loom",
       "hecate",
       "megistus",
       "archimedes",

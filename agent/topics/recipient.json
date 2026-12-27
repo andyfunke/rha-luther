@@ -24,8 +24,7 @@
       "receipt",
       "delivery",
       "predecessor",
-      "recipient-entity",
-      "loom-local"
+      "recipient-entity"
     ],
     "rails": [
       "duplex"

@@ -1,6 +1,5 @@
 # Luther | Interactive RHA compendium
 [Workshop transfers](agent/topics/transfer-register.json) carry sender, recipient, input and result. [Static operations](agent/operations.json) retain source and destination ports. [Exercises](agent/questions.json) are separate from [reference answers](agent/answers.json).
-[Loom](agent/topics/loom.json) is in active development and incomplete. See [MacBook installation](agent/topics/loom-mac.json) and [local inference verification](agent/topics/loom-local.json).
 Start at [Rail index](agent/index.json) or [MechanicalGen](agent/rails/mechanical/01.json).
 Each packet contains a canonical topic, procedure, example, scope label and source references.
 Resolve next relative to the current packet. Stop at null. Follow links optionally. Deduplicate topic IDs when walking across rails. A link is a reading relationship, not an execution receipt.

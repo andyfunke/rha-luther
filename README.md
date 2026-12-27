@@ -6,13 +6,6 @@ Luther documents the Recursive Healing Algorithm (RHA), its Patrons, and the pro
 
 The compendium and the [Luther agent skill](https://github.com/andyfunke/luther-skill) work together. **The skill applies RHA’s own Patrons to the task of understanding RHA.** If you already run RHA through your AI assistant, you can use that same conversation as a human-in-the-loop instruction manual. You supply the problem and decide what matters. Your assistant can explain the relevant operation, use your corrections and apply the result to your work.
 
-## Jacquard’s Loom
-
-[Jacquard’s Loom](https://andyfunke.github.io/rha-luther/article-loom.html) is the local desktop harness for developing and verifying software with local AI. **Current development · Incomplete.** The desktop workshop and the end-to-end construction runner have separate platform requirements.
-
-- [Install the desktop workshop on a MacBook](https://andyfunke.github.io/rha-luther/article-loom-mac.html)
-- [Connect a local model such as Gemma and verify both inference and delivery](https://andyfunke.github.io/rha-luther/article-loom-local.html)
-
 ## How to use Luther
 
 - **Read independently.** Start with [MechanicalGen from specification to invoice](https://andyfunke.github.io/rha-luther/mechanical.html). Follow one request through specification, generation and billing. Use the [subject index](https://andyfunke.github.io/rha-luther/) or [alphabetical index](https://andyfunke.github.io/rha-luther/alphabetical.html) for individual terms.

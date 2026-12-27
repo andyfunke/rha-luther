@@ -21,7 +21,6 @@
     ],
     "referenced_by": [
       "rha",
-      "loom",
       "recursion",
       "horus",
       "ariadne",
