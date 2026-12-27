@@ -22,7 +22,6 @@
     ],
     "referenced_by": [
       "megistus",
-      "gate4",
       "port-horus-port-contract",
       "port-megistus-root-integration-testgen",
       "port-horus-swarm-collect",

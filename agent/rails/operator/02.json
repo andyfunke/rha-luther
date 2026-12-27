@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "operator",
-  "rail_revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
   "question": "What does the operator supply and receive?",
   "step": 2,
   "total": 10,
@@ -41,7 +40,7 @@
     "aliases": [],
     "relations": {
       "patron": "see also",
-      "loom": "see also",
+      "loom": "desktop harness",
       "workshop": "see also",
       "factory": "see also",
       "legis": "see also",
@@ -50,7 +49,7 @@
       "first-use": "operator procedure",
       "port-chiron-install": "assigned operation"
     },
-    "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+    "revision": "2d843ef28166af046f2d29e65b5a0785cace7dfce1c7b9349230348aab703895"
   },
   "previous": "01.json",
   "next": "03.json",

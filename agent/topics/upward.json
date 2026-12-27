@@ -13,15 +13,11 @@
     "related": [
       "megistus",
       "reconstruction",
-      "gate4",
-      "decompose",
-      "recursion",
-      "healing"
+      "gate4"
     ],
     "referenced_by": [
       "megistus",
       "lower",
-      "root",
       "reconstruction",
       "reverse-check",
       "work-pair",
@@ -34,12 +30,9 @@
     "relations": {
       "megistus": "performed by",
       "reconstruction": "see also",
-      "gate4": "see also",
-      "decompose": "If all children pass and the parent fails, check whether the split lost a duty.",
-      "recursion": "If the check bypassed the caller, qualify the check and return to the same order.",
-      "healing": "Route a supported defect to repair, retaining unaffected evidence."
+      "gate4": "see also"
     },
-    "revision": "32ca0746c94e4454740dd385353ae7622fbfbd97902aae7b7c3794302c4aaef6"
+    "revision": "8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194"
   },
   "sources": {
     "megistus": {
@@ -51,9 +44,6 @@
   "links": {
     "megistus": "megistus.json",
     "reconstruction": "reconstruction.json",
-    "gate4": "gate4.json",
-    "decompose": "decompose.json",
-    "recursion": "recursion.json",
-    "healing": "healing.json"
+    "gate4": "gate4.json"
   }
 }

@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "duplex",
-  "rail_revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055",
   "question": "What information determines the next operation?",
   "step": 8,
   "total": 11,
@@ -21,14 +20,15 @@
       "join",
       "controls",
       "challenge",
-      "discriminate"
+      "loom-local"
     ],
     "referenced_by": [
       "join",
       "gate4",
       "battery",
       "recovery-test",
-      "use-bill"
+      "use-bill",
+      "loom-local"
     ],
     "rails": [
       "mechanical",
@@ -40,9 +40,9 @@
       "join": "see also",
       "controls": "see also",
       "challenge": "see also",
-      "discriminate": "One page conceals the bypass. Two pages expose it even with identical rounding results."
+      "loom-local": "applied check"
     },
-    "revision": "2f921143caadc4f9b96058b59ab052f46cd425d1a4057a146d2cb85e0ea15a8e"
+    "revision": "2ceeb68cdee9817f72fa4bbba57c1459e3594b1bbbaa19e6ebf12b88d182a0e9"
   },
   "previous": "07.json",
   "next": "09.json",
@@ -62,6 +62,6 @@
     "join": "../../topics/join.json",
     "controls": "../../topics/controls.json",
     "challenge": "../../topics/challenge.json",
-    "discriminate": "../../topics/discriminate.json"
+    "loom-local": "../../topics/loom-local.json"
   }
 }

@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "workshop",
-  "rail_revision": "b2c7208f4535a3ee4caaa0673b03ef226a05fc899be6a0a7e23cd53561751de6",
   "question": "When does a job need a specialist?",
   "step": 4,
   "total": 9,

@@ -13,13 +13,11 @@
     ],
     "related": [
       "upward",
-      "gates",
-      "gate6"
+      "gates"
     ],
     "referenced_by": [
       "jacquard",
       "upward",
-      "recipient",
       "gates",
       "recovery-test",
       "reverse-check"
@@ -32,10 +30,9 @@
     "aliases": [],
     "relations": {
       "upward": "see also",
-      "gates": "see also",
-      "gate6": "A recovered path still leaves the question of other mandatory occurrences."
+      "gates": "see also"
     },
-    "revision": "87b752e52b9598be88d601a71e1924182455153c93c0e68c80ff2de34f46e24a"
+    "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d"
   },
   "sources": {
     "rubric": {
@@ -51,7 +48,6 @@
   },
   "links": {
     "upward": "upward.json",
-    "gates": "gates.json",
-    "gate6": "gate6.json"
+    "gates": "gates.json"
   }
 }

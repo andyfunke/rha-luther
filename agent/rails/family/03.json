@@ -1,10 +1,9 @@
 {
   "schema": "luther/1",
   "rail": "family",
-  "rail_revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218",
   "question": "What belongs to the method, the portfolio and the product?",
   "step": 3,
-  "total": 10,
+  "total": 12,
   "topic": {
     "id": "rhsa",
     "title": "RHSA",

@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "inquiry",
-  "rail_revision": "f03bfc4f04995c7270ee1907e572b28a5df87e28637d164f78e82abbc160686d",
   "question": "Which observation could distinguish the explanations?",
   "step": 3,
   "total": 10,
@@ -18,11 +17,9 @@
     ],
     "related": [
       "researchgen",
-      "assembly",
-      "notation"
+      "assembly"
     ],
     "referenced_by": [
-      "notation",
       "assembly",
       "researchgen"
     ],
@@ -33,10 +30,9 @@
     "aliases": [],
     "relations": {
       "researchgen": "see also",
-      "assembly": "see also",
-      "notation": "see also"
+      "assembly": "see also"
     },
-    "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e"
+    "revision": "bf8a79a9a3e6b0688baae339474c2c4f7c08f484ce3404d14dce7f9fe39d6668"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -49,7 +45,6 @@
   },
   "links": {
     "researchgen": "../../topics/researchgen.json",
-    "assembly": "../../topics/assembly.json",
-    "notation": "../../topics/notation.json"
+    "assembly": "../../topics/assembly.json"
   }
 }

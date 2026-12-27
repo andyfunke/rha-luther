@@ -16,12 +16,10 @@
       "receipt"
     ],
     "referenced_by": [
-      "ariadne",
-      "root"
+      "ariadne"
     ],
     "rails": [
-      "repair",
-      "invoice"
+      "repair"
     ],
     "patron": "ariadne",
     "key": "luther:371360a624b11187e973",

@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "tests",
-  "rail_revision": "3d5239ea4a2c6fec11bf716987c41e0e5caf1263759159e64e600a2838c55ad9",
   "question": "How does a sentence become a test?",
   "step": 7,
   "total": 12,

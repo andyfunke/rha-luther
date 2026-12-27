@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "operator",
-  "rail_revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
   "question": "What does the operator supply and receive?",
   "step": 1,
   "total": 10,
@@ -24,7 +23,8 @@
       "factory",
       "workshop",
       "source-rule",
-      "recovery-continuation"
+      "recovery-continuation",
+      "loom"
     ],
     "referenced_by": [
       "constellation",
@@ -45,9 +45,10 @@
       "factory": "see also",
       "workshop": "see also",
       "source-rule": "see also",
-      "recovery-continuation": "see also"
+      "recovery-continuation": "see also",
+      "loom": "local desktop option"
     },
-    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+    "revision": "be86e9a906f8767ec6379c3141731c8d01b88e720bda9c4bb2f25de9cf4a37e4"
   },
   "previous": null,
   "next": "02.json",
@@ -74,6 +75,7 @@
     "factory": "../../topics/factory.json",
     "workshop": "../../topics/workshop.json",
     "source-rule": "../../topics/source-rule.json",
-    "recovery-continuation": "../../topics/recovery-continuation.json"
+    "recovery-continuation": "../../topics/recovery-continuation.json",
+    "loom": "../../topics/loom.json"
   }
 }

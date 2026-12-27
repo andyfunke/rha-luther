@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "research",
-  "rail_revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71",
   "question": "Can representation remove work from a model?",
   "step": 10,
   "total": 10,
@@ -17,13 +16,11 @@
       "night"
     ],
     "related": [
-      "notation",
       "receipt",
       "jig",
       "async"
     ],
     "referenced_by": [
-      "notation",
       "async"
     ],
     "rails": [
@@ -33,12 +30,11 @@
     "key": "luther:4bd22834a3888b26fda6",
     "aliases": [],
     "relations": {
-      "notation": "see also",
       "receipt": "see also",
       "jig": "see also",
       "async": "related subject"
     },
-    "revision": "3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6"
+    "revision": "5786ef3b4773241481fa86fd39ce9b2eee76ac0439d5b4db169438285b9540ea"
   },
   "previous": "09.json",
   "next": null,
@@ -50,7 +46,6 @@
     }
   },
   "links": {
-    "notation": "../../topics/notation.json",
     "receipt": "../../topics/receipt.json",
     "jig": "../../topics/jig.json",
     "async": "../../topics/async.json"

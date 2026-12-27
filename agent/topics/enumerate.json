@@ -14,8 +14,7 @@
     "related": [
       "hecate",
       "testgen",
-      "controls",
-      "independent"
+      "controls"
     ],
     "referenced_by": [
       "principles",
@@ -33,10 +32,9 @@
     "relations": {
       "hecate": "performed by",
       "testgen": "see also",
-      "controls": "see also",
-      "independent": "A population copied from the candidate alone cannot reveal all its omissions. An independent list still has bounds."
+      "controls": "see also"
     },
-    "revision": "ba034da5700da6b077d49c3b99428ca95d58de742de00581e8deb002caaa3fcb"
+    "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
   },
   "sources": {
     "hecate": {
@@ -53,7 +51,6 @@
   "links": {
     "hecate": "hecate.json",
     "testgen": "testgen.json",
-    "controls": "controls.json",
-    "independent": "independent.json"
+    "controls": "controls.json"
   }
 }

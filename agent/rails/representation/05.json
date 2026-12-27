@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "representation",
-  "rail_revision": "aa690f042e56b252bf16d2870793f770d4f6f6c512fe7b006cf0a3185ce2cfbe",
   "question": "Which decisions remain for the recipient?",
   "step": 5,
   "total": 10,

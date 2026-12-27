@@ -13,12 +13,10 @@
     ],
     "related": [
       "track",
-      "notation",
       "continuation"
     ],
     "referenced_by": [
       "continuation",
-      "notation",
       "track"
     ],
     "rails": [
@@ -28,10 +26,9 @@
     "aliases": [],
     "relations": {
       "track": "see also",
-      "notation": "see also",
       "continuation": "see also"
     },
-    "revision": "bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98"
+    "revision": "ef69f4ee873f9903216473b88490f923bda46aec03fc3c118056dec98bd0d093"
   },
   "sources": {
     "night": {
@@ -47,7 +44,6 @@
   },
   "links": {
     "track": "track.json",
-    "notation": "notation.json",
     "continuation": "continuation.json"
   }
 }

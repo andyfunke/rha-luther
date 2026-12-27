@@ -1,5 +1,8 @@
-# Luther / Recursive Healing Algorithm
-Read [the complete worked argument](start.txt) or [start at order X](agent/rails/invoice/01.json).
-Reuse definitions by key and revision. Keep every occurrence, its rail revision, position, question and continuation. Next gives document order. Outcomes give conditional paths. Stop at a hold until its missing observation is available. A return can revisit a definition without repeating the same question.
-[Graph](agent/graph.json) · [Paths](agent/index.json) · [Operations](agent/operations.json) · [Evidence](evidence/experiments.json)
-RHA keeps the original promise available for examination after work is divided. Every listed part can pass while the promise fails. A missing relationship, the division itself or the check that missed the fault can become the next subject. Return its answer to the question that prompted it. Preserve earlier results within their scope and keep unresolved duties visible.
+# Luther | Interactive RHA compendium
+[Workshop transfers](agent/topics/transfer-register.json) carry sender, recipient, input and result. [Static operations](agent/operations.json) retain source and destination ports. [Exercises](agent/questions.json) are separate from [reference answers](agent/answers.json).
+[Loom](agent/topics/loom.json) is in active development and incomplete. See [MacBook installation](agent/topics/loom-mac.json) and [local inference verification](agent/topics/loom-local.json).
+Start at [Rail index](agent/index.json) or [MechanicalGen](agent/rails/mechanical/01.json).
+Each packet contains a canonical topic, procedure, example, scope label and source references.
+Resolve next relative to the current packet. Stop at null. Follow links optionally. Deduplicate topic IDs when walking across rails. A link is a reading relationship, not an execution receipt.
+For full context use [Graph](agent/graph.json). Incoming links are referenced_by. Keep conflicting names and research status with claims. Local source labels and hashes identify context unavailable on the public web.
+[Finite experimental data](evidence/experiments.json) includes generated module text and bounded witnesses.

@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "repair",
-  "rail_revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d",
   "question": "What must stay true when a defect is fixed?",
   "step": 2,
   "total": 9,
@@ -27,10 +26,10 @@
     ],
     "referenced_by": [
       "rha",
+      "loom",
       "recursion",
       "horus",
       "ariadne",
-      "upward",
       "oracle",
       "flash",
       "rollback",
@@ -49,10 +48,10 @@
       "flash": "see also",
       "rollback": "see also",
       "tombstone": "see also",
-      "parking": "A repair can restore the cap while damaging the base rate.",
+      "parking": "see also",
       "oracle": "checks against"
     },
-    "revision": "6792d2937c527996b57c3c4c49733d41ccc4cd650364762dfe3d815e9b295daf"
+    "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
   },
   "previous": "01.json",
   "next": "03.json",

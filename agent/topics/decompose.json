@@ -16,20 +16,17 @@
       "root"
     ],
     "referenced_by": [
-      "principles",
-      "upward"
+      "principles"
     ],
-    "rails": [
-      "invoice"
-    ],
+    "rails": [],
     "key": "luther:776a63b9882fd7ac117e",
     "aliases": [],
     "relations": {
       "jacquard": "see also",
       "contract": "see also",
-      "root": "A conversion can belong to the assembled order even when neither leaf owns it."
+      "root": "see also"
     },
-    "revision": "f956874ce560981d5eab7e322cf8be0d253a99b82310db07256e4c1e21d4962e"
+    "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
   },
   "sources": {
     "portfolio": {

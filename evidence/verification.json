@@ -1,10 +1,10 @@
 {
   "scope": "Luther register integrity and bounded fixture checks only",
-  "inherited": 106,
+  "inherited": 180,
   "topics": 182,
-  "links": 789,
+  "links": 794,
   "rails": 16,
-  "positions": 158,
+  "positions": 160,
   "paths": [
     "rha constellation mechanicalgen fit archimedes",
     "testgen actor-testgen enumerate hecate",
@@ -21,7 +21,9 @@
     "root-promise linked occurrence",
     "root-promise recovery-test challenge",
     "healing oracle",
-    "janus harmonic"
+    "janus harmonic",
+    "constellation loom loom-mac loom-local",
+    "loom loom-local wiring"
   ],
   "rejected": [
     "delete required branch",
@@ -32,5 +34,5 @@
     "claim Patron execution from component tests"
   ],
   "orderInvariant": true,
-  "graph_sha256": "60f2ac6f62a1e0945dfc738d00cb13b08ce7c116880ac5f55bbbb7b80e5e5fb9"
+  "graph_sha256": "5ad6fd3a93e6d864e6afe59768ee6a58024d896a381661e10247e51b9d593d32"
 }

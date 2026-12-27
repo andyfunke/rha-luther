@@ -1,0 +1,65 @@
+{
+  "schema": "luther/1",
+  "rail": "family",
+  "question": "What belongs to the method, the portfolio and the product?",
+  "step": 11,
+  "total": 12,
+  "topic": {
+    "id": "workshop",
+    "title": "Workshop",
+    "section": "RHA family",
+    "status": "Operating mode",
+    "definition": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
+    "procedure": "Start from a desired observation, regress to a reachable condition and expose changes in authority or intent for review. Preserve the difference between a hypothesis and an approved row.",
+    "example": "A print shop says “per unit.” Compare page-based and sheet-based tariffs on a three-page job before settling the rule.",
+    "sources": [
+      "genesis"
+    ],
+    "related": [
+      "specgen",
+      "janus",
+      "horizon",
+      "work-pair",
+      "first-use",
+      "loom"
+    ],
+    "referenced_by": [
+      "constellation",
+      "loom",
+      "authority",
+      "first-use",
+      "loom-mac"
+    ],
+    "rails": [
+      "family"
+    ],
+    "key": "luther:e81bbae572e7c2d27964",
+    "aliases": [],
+    "relations": {
+      "specgen": "see also",
+      "janus": "see also",
+      "horizon": "see also",
+      "work-pair": "usually starts with",
+      "first-use": "related subject",
+      "loom": "desktop workshop"
+    },
+    "revision": "fa266fa3dde89a2a1c0e88e88733b314150ca8ddc8cf84b095f1d33891c307a3"
+  },
+  "previous": "10.json",
+  "next": "12.json",
+  "sources": {
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "specgen": "../../topics/specgen.json",
+    "janus": "../../topics/janus.json",
+    "horizon": "../../topics/horizon.json",
+    "work-pair": "../../topics/work-pair.json",
+    "first-use": "../../topics/first-use.json",
+    "loom": "../../topics/loom.json"
+  }
+}

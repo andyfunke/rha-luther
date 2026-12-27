@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "operator",
-  "rail_revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
   "question": "What does the operator supply and receive?",
   "step": 3,
   "total": 10,
@@ -22,7 +21,8 @@
       "root",
       "horus",
       "delivery",
-      "first-use"
+      "first-use",
+      "loom"
     ],
     "referenced_by": [
       "constellation",
@@ -40,9 +40,10 @@
       "root": "see also",
       "horus": "see also",
       "delivery": "see also",
-      "first-use": "related subject"
+      "first-use": "related subject",
+      "loom": "development target"
     },
-    "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
+    "revision": "d05fa7a42aabc43cec9030e7030114828b38604af44c32e8f35f43f9c8bbd39e"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -63,6 +64,7 @@
     "root": "../../topics/root.json",
     "horus": "../../topics/horus.json",
     "delivery": "../../topics/delivery.json",
-    "first-use": "../../topics/first-use.json"
+    "first-use": "../../topics/first-use.json",
+    "loom": "../../topics/loom.json"
   }
 }

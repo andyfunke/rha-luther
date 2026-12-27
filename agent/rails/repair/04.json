@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "repair",
-  "rail_revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d",
   "question": "What must stay true when a defect is fixed?",
   "step": 4,
   "total": 9,
@@ -22,12 +21,10 @@
       "receipt"
     ],
     "referenced_by": [
-      "ariadne",
-      "root"
+      "ariadne"
     ],
     "rails": [
-      "repair",
-      "invoice"
+      "repair"
     ],
     "patron": "ariadne",
     "key": "luther:371360a624b11187e973",

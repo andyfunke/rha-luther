@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "research",
-  "rail_revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71",
   "question": "Can representation remove work from a model?",
   "step": 6,
   "total": 10,
@@ -19,11 +18,11 @@
     ],
     "related": [
       "supergit",
-      "notation",
       "occurrence",
       "reduce-cases",
       "transfer-register",
-      "atlas"
+      "atlas",
+      "assembly"
     ],
     "referenced_by": [
       "daedalus",
@@ -45,13 +44,13 @@
     "aliases": [],
     "relations": {
       "supergit": "see also",
-      "notation": "see also",
       "occurrence": "locates",
       "reduce-cases": "related subject",
       "transfer-register": "related subject",
-      "atlas": "related subject"
+      "atlas": "related subject",
+      "assembly": "related subject"
     },
-    "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+    "revision": "14e40dcd5c001763fb564a01bac34b811f09bfb2f32ecde4e5ea76615ddc3b51"
   },
   "previous": "05.json",
   "next": "07.json",
@@ -69,10 +68,10 @@
   },
   "links": {
     "supergit": "../../topics/supergit.json",
-    "notation": "../../topics/notation.json",
     "occurrence": "../../topics/occurrence.json",
     "reduce-cases": "../../topics/reduce-cases.json",
     "transfer-register": "../../topics/transfer-register.json",
-    "atlas": "../../topics/atlas.json"
+    "atlas": "../../topics/atlas.json",
+    "assembly": "../../topics/assembly.json"
   }
 }

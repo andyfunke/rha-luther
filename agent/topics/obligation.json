@@ -12,11 +12,9 @@
     ],
     "related": [
       "contract",
-      "controls",
-      "authority"
+      "controls"
     ],
     "referenced_by": [
-      "rha",
       "contract",
       "assembly"
     ],
@@ -27,10 +25,9 @@
     "aliases": [],
     "relations": {
       "contract": "see also",
-      "controls": "see also",
-      "authority": "An unsettled billing unit changes the expected result and requires a decision."
+      "controls": "see also"
     },
-    "revision": "8d562beda31c738a1a49d261b9270d0eb1005040e7c57f4578ba558ce5d185d4"
+    "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
   },
   "sources": {
     "rubric": {
@@ -41,7 +38,6 @@
   },
   "links": {
     "contract": "contract.json",
-    "controls": "controls.json",
-    "authority": "authority.json"
+    "controls": "controls.json"
   }
 }

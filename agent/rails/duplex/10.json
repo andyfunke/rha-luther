@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "duplex",
-  "rail_revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055",
   "question": "What information determines the next operation?",
   "step": 10,
   "total": 11,
@@ -21,33 +20,30 @@
       "receipt",
       "convergence",
       "delivery",
-      "recipient-entity",
-      "reconstruction"
+      "recipient-entity"
     ],
     "referenced_by": [
       "convergence",
-      "horizon",
       "evidence",
       "contract",
       "receipt",
       "delivery",
       "predecessor",
-      "recipient-entity"
+      "recipient-entity",
+      "loom-local"
     ],
     "rails": [
-      "duplex",
-      "invoice"
+      "duplex"
     ],
     "key": "luther:34d72de046b22fb799e6",
     "aliases": [],
     "relations": {
-      "receipt": "Ask exactly what this record establishes.",
+      "receipt": "see also",
       "convergence": "see also",
       "delivery": "see also",
-      "recipient-entity": "effect observed at",
-      "reconstruction": "Trace the observed result back to the original duty and its occurrence."
+      "recipient-entity": "effect observed at"
     },
-    "revision": "2e9b1e4443c7e679cb0e3906c4fbff017230796bf0db0a715f5027a89e48f498"
+    "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
   },
   "previous": "09.json",
   "next": "11.json",
@@ -67,7 +63,6 @@
     "receipt": "../../topics/receipt.json",
     "convergence": "../../topics/convergence.json",
     "delivery": "../../topics/delivery.json",
-    "recipient-entity": "../../topics/recipient-entity.json",
-    "reconstruction": "../../topics/reconstruction.json"
+    "recipient-entity": "../../topics/recipient-entity.json"
   }
 }

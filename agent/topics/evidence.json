@@ -18,7 +18,8 @@
     ],
     "referenced_by": [
       "search",
-      "source-rule"
+      "source-rule",
+      "loom-local"
     ],
     "rails": [
       "inquiry"

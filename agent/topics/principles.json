@@ -28,13 +28,13 @@
     "key": "luther:a8f11f765db443a96385",
     "aliases": [],
     "relations": {
-      "decompose": "Splitting work retains a check of the combined effect.",
-      "enumerate": "Identify the cases and crossings owed within the authorized scope.",
-      "recursion": "Bind the smaller question to its caller and stopping conditions.",
-      "boundary": "The repair worker may lack authority to change the expected result.",
-      "convergence": "Locate the effect at the destination for this occurrence."
+      "decompose": "see also",
+      "enumerate": "see also",
+      "recursion": "see also",
+      "boundary": "see also",
+      "convergence": "see also"
     },
-    "revision": "10b5b7fe53d9fe315403d236bbeb61712440122aa9235dc308cfa90c99528bda"
+    "revision": "f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6"
   },
   "sources": {
     "portfolio": {

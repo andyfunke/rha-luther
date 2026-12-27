@@ -20,7 +20,6 @@
     ],
     "referenced_by": [
       "horus",
-      "join",
       "port-horus-born",
       "port-horus-epoch-qualify",
       "port-horus-port-contract",

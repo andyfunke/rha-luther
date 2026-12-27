@@ -16,7 +16,6 @@
       "source-rule"
     ],
     "referenced_by": [
-      "obligation",
       "limits",
       "preserve",
       "source-rule"

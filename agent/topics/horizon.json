@@ -14,8 +14,7 @@
     "related": [
       "regress",
       "ada",
-      "parallax",
-      "recipient"
+      "parallax"
     ],
     "referenced_by": [
       "workshop",
@@ -30,10 +29,9 @@
     "relations": {
       "regress": "see also",
       "ada": "see also",
-      "parallax": "see also",
-      "recipient": "Identify the observation still owed at the next destination."
+      "parallax": "see also"
     },
-    "revision": "23f990804d89243def98f25e00fa2e9b7c091cbb2f70172186246a5758ab44ff"
+    "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
   },
   "sources": {
     "night": {
@@ -50,7 +48,6 @@
   "links": {
     "regress": "regress.json",
     "ada": "ada.json",
-    "parallax": "parallax.json",
-    "recipient": "recipient.json"
+    "parallax": "parallax.json"
   }
 }

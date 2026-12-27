@@ -18,7 +18,6 @@
       "receipt"
     ],
     "referenced_by": [
-      "rha",
       "principles",
       "superlativity",
       "coherence",
@@ -32,11 +31,11 @@
     "aliases": [],
     "relations": {
       "recipient": "see also",
-      "horizon": "Separate credit for the local expression from credit for the installed application.",
+      "horizon": "see also",
       "gate6": "see also",
       "receipt": "see also"
     },
-    "revision": "602115b06bac858c9ceda9eacdef9d4a6062da29d26786247b9e0ce9d4bea034"
+    "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
   },
   "sources": {
     "night": {

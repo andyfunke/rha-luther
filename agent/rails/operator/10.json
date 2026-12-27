@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "operator",
-  "rail_revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
   "question": "What does the operator supply and receive?",
   "step": 10,
   "total": 10,
@@ -24,12 +23,14 @@
       "recovery-continuation"
     ],
     "referenced_by": [
+      "loom",
       "factory",
       "horus",
       "codegen",
       "recipient",
       "gate6",
-      "recovery-continuation"
+      "recovery-continuation",
+      "loom-local"
     ],
     "rails": [
       "repair",

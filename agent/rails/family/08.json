@@ -1,60 +1,115 @@
 {
   "schema": "luther/1",
   "rail": "family",
-  "rail_revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218",
   "question": "What belongs to the method, the portfolio and the product?",
   "step": 8,
-  "total": 10,
+  "total": 12,
   "topic": {
     "id": "loom",
     "title": "Jacquard’s Loom",
-    "section": "RHA family",
-    "status": "Product specification",
-    "definition": "A proposed local operator interface for RHA. A user can commission work, inspect authority and cost, pause at an assignment boundary and recover evidence from the same run.",
-    "procedure": "The interface and the harness have separate contracts. The surface shows what was requested, what ran and what returned. RHA must supply the execution and evidence behind that display.",
-    "example": "A window showing 25 issued commissions establishes intake. A separate installed-product trial must establish whether the software was built and can be used.",
-    "sources": [
-      "loom"
+    "aliases": [
+      "Jacquard's Loom",
+      "Loom",
+      "local intelligence",
+      "local harness",
+      "Gemma",
+      "MacBook"
     ],
+    "section": "RHA family",
+    "status": "Current development · Incomplete",
+    "sources": [
+      "luther",
+      "loom",
+      "loom-workshop",
+      "loom-package",
+      "wrapper"
+    ],
+    "definition": "Jacquard’s Loom is the desktop harness for building software with local AI in the RHA project. It brings the procedures described in Constellation into a project workspace. The goal is an end-to-end reliability rail from the original request through specification, generation, testing, correction and delivery. Development is ongoing and the complete shipping workflow is still under qualification.",
+    "procedure": "Create a project and open its chat. Select a model in Settings. State the required result. In the W1 workshop, “Triple Hecate twice” produces two expansions for inspection. “Jacquard the resultant” writes a specification to project files. Run is a separate action. Check the runner supported by your build before commissioning execution.",
+    "example": "Suppose a local Gemma model proposes code that bills three duplex pages as three sheets. An approved specification can require two sheets and a 14-cent invoice. An independent check of the exported program can then expose the wrong call even if the individual functions pass.",
+    "sections": {
+      "What Loom adds to a local model": "A model can suggest a specification, test or implementation. The harness gives those proposals a project context, preserves the agreed requirements, and makes it possible to compare the resulting artifact with an independently expected outcome. A plausible reply alone cannot establish that a program is ready to ship.",
+      "Can I use it on a MacBook?": "Yes. The desktop workshop has a macOS source-build path. See MacBook installation below for commands and the distinction between running the desktop app and running a construction job.",
+      "Can I use my own model?": "Yes. The local provider accepts a compatible local model server. For example, load a suitable Gemma model in LM Studio. Use the local verification guide below to check the connection and test an output.",
+      "Current scope": "The public W1 documentation describes a single Python module for Run and export of larger specifications. Treat the scope of a later build as a separate question. Local inference, a completed build and a qualified deliverable each require their own evidence."
+    },
     "related": [
+      "loom-mac",
+      "loom-local",
       "constellation",
       "workshop",
       "factory",
-      "intake"
+      "specgen",
+      "testgen",
+      "codegen",
+      "healing",
+      "delivery"
     ],
     "referenced_by": [
       "constellation",
-      "intake"
+      "workshop",
+      "factory",
+      "first-use",
+      "loom-mac",
+      "loom-local"
     ],
     "rails": [
       "family"
     ],
-    "sections": {
-      "Scope of the snapshot": "The available Loom snapshot is a historical exercise. Its intake and bounded checks provide evidence about those exercises. The snapshot does not define the current application or certify an installed product."
-    },
-    "key": "luther:af0267a2ce80e6f59377",
-    "aliases": [],
     "relations": {
+      "loom-mac": "MacBook installation",
+      "loom-local": "verify local intelligence",
       "constellation": "see also",
       "workshop": "see also",
       "factory": "see also",
-      "intake": "see also"
+      "specgen": "see also",
+      "testgen": "see also",
+      "codegen": "see also",
+      "healing": "see also",
+      "delivery": "see also"
     },
-    "revision": "83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78"
+    "key": "luther:af0267a2ce80e6f59377",
+    "revision": "b1243cd857c7a26312e43cc1ddcdf510cbfd1b9d8222c172484191e6f580daf0"
   },
   "previous": "07.json",
   "next": "09.json",
   "sources": {
-    "loom": {
-      "title": "JL-01 · snapshot and local intake, 26 December 2026",
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
       "url": null,
-      "sha256": "3f09fc704c9799e3d358efcd9e41b7a6320f2d626f36d2afb2858b9eac7c3511"
+      "sha256": null
+    },
+    "loom": {
+      "title": "Loom desktop and local model instructions",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/README.md",
+      "sha256": null
+    },
+    "loom-workshop": {
+      "title": "Loom W1 workshop guide",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/docs/WORKSHOP.md",
+      "sha256": null
+    },
+    "loom-package": {
+      "title": "Loom desktop build targets",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/package.json",
+      "sha256": null
+    },
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
     }
   },
   "links": {
+    "loom-mac": "../../topics/loom-mac.json",
+    "loom-local": "../../topics/loom-local.json",
     "constellation": "../../topics/constellation.json",
     "workshop": "../../topics/workshop.json",
     "factory": "../../topics/factory.json",
-    "intake": "../../topics/intake.json"
+    "specgen": "../../topics/specgen.json",
+    "testgen": "../../topics/testgen.json",
+    "codegen": "../../topics/codegen.json",
+    "healing": "../../topics/healing.json",
+    "delivery": "../../topics/delivery.json"
   }
 }

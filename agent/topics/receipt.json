@@ -32,7 +32,8 @@
       "telemetry",
       "track",
       "source-rule",
-      "order-conflict"
+      "order-conflict",
+      "loom-local"
     ],
     "rails": [
       "operator"
@@ -40,13 +41,13 @@
     "key": "luther:e70b876226c24a71e85f",
     "aliases": [],
     "relations": {
-      "recipient": "An acknowledgment can coexist with a consumer using the previous file.",
+      "recipient": "see also",
       "telemetry": "see also",
       "parallax": "see also",
       "source-rule": "related subject",
       "order-conflict": "related subject"
     },
-    "revision": "b5d03d2723d8d8be9d3ccd07aab638841e9736111bf75c57be0d3ecebc53c05b"
+    "revision": "0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71"
   },
   "sources": {
     "schedule": {

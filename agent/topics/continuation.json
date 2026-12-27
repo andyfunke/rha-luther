@@ -16,8 +16,7 @@
       "dispatch",
       "receipt",
       "recovery-continuation",
-      "async",
-      "root"
+      "async"
     ],
     "referenced_by": [
       "recursion",
@@ -36,10 +35,9 @@
       "dispatch": "see also",
       "receipt": "see also",
       "recovery-continuation": "related subject",
-      "async": "related subject",
-      "root": "Resume the original parent check when the revised observer can examine it."
+      "async": "related subject"
     },
-    "revision": "22bda140c3c8d8c94895fe30315faa72550e7d972e8fe179ccb354e9b4b66851"
+    "revision": "e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75"
   },
   "sources": {
     "ada": {
@@ -58,7 +56,6 @@
     "dispatch": "dispatch.json",
     "receipt": "receipt.json",
     "recovery-continuation": "recovery-continuation.json",
-    "async": "async.json",
-    "root": "root.json"
+    "async": "async.json"
   }
 }

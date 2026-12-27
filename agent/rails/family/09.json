@@ -1,62 +1,84 @@
 {
   "schema": "luther/1",
   "rail": "family",
-  "rail_revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218",
   "question": "What belongs to the method, the portfolio and the product?",
   "step": 9,
-  "total": 10,
+  "total": 12,
   "topic": {
-    "id": "workshop",
-    "title": "Workshop",
-    "section": "RHA family",
-    "status": "Operating mode",
-    "definition": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
-    "procedure": "Start from a desired observation, regress to a reachable condition and expose changes in authority or intent for review. Preserve the difference between a hypothesis and an approved row.",
-    "example": "A print shop says “per unit.” Compare page-based and sheet-based tariffs on a three-page job before settling the rule.",
-    "sources": [
-      "genesis"
+    "id": "loom-mac",
+    "title": "MacBook installation for Jacquard’s Loom",
+    "aliases": [
+      "macOS",
+      "MacBook",
+      "Mac install",
+      "DMG",
+      "Apple Mac"
     ],
+    "section": "RHA family",
+    "status": "Current development · Incomplete",
+    "sources": [
+      "loom",
+      "loom-package",
+      "loom-release",
+      "loom-workshop"
+    ],
+    "definition": "Yes. You can install the Loom desktop workshop on a MacBook by building the macOS disk image from source. The W1 preview release reviewed for this entry supplied a Windows executable. Check the release page for newer Mac downloads.",
+    "procedure": "With Node.js 24 and Git available, obtain the public Loom source and enter its chat directory. Install the locked dependencies with npm ci. Launch the workshop with npm start. To create an installer, quit the workshop and run npm run dist on the Mac.",
+    "example": "After launching the desktop app, open a project chat and confirm that Settings offers a local provider. That checks workshop availability. A local inference request and an actual software construction run are separate checks.",
+    "sections": {
+      "Build the desktop app on macOS": "Run the following commands in Terminal from a directory where you want the checkout. Review the source and build scripts before running them.",
+      "Terminal": "git clone https://github.com/andyfunke/loom-harness.git\ncd loom-harness/chat\ngit checkout --detach d0fd052234f40ec1aabc6f9334895bf8247e704a\nnpm ci\nnpm start",
+      "Create the disk image": "After closing the app, run npm run dist from the same chat directory. Open the resulting .dmg in dist and copy Loom into Applications. The source describes unsigned builds. Use your normal software trust policy. These steps document the pinned build configuration. A Mac installation was not independently tested for this entry.",
+      "Before planning an offline session": "Download dependencies, the model runtime and the chosen model first. Model size and memory needs vary. Check the local server independently before connecting Loom.",
+      "Construction support": "The W1 guide describes Windows construction using WSL, Python and bubblewrap. A macOS desktop build alone cannot establish native parity for that runner. Check execution support for the release you use."
+    },
     "related": [
-      "specgen",
-      "janus",
-      "horizon",
-      "work-pair",
-      "first-use"
+      "loom",
+      "loom-local",
+      "workshop"
     ],
     "referenced_by": [
-      "constellation",
       "loom",
-      "authority",
-      "first-use"
+      "loom-local"
     ],
     "rails": [
       "family"
     ],
-    "key": "luther:e81bbae572e7c2d27964",
-    "aliases": [],
     "relations": {
-      "specgen": "see also",
-      "janus": "see also",
-      "horizon": "see also",
-      "work-pair": "usually starts with",
-      "first-use": "related subject"
+      "loom": "see also",
+      "loom-local": "see also",
+      "workshop": "see also"
     },
-    "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+    "key": "luther:6ee9b09fef2643d7a460",
+    "revision": "12b68127720f0c8c1ed7ee3f84313e83d0bf265d102f5f57db51c1bfaa90ea2c"
   },
   "previous": "08.json",
   "next": "10.json",
   "sources": {
-    "genesis": {
-      "title": "Daedalus Genesis brainstorm · workshop and factory",
-      "url": null,
-      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    "loom": {
+      "title": "Loom desktop and local model instructions",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/README.md",
+      "sha256": null
+    },
+    "loom-package": {
+      "title": "Loom desktop build targets",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/package.json",
+      "sha256": null
+    },
+    "loom-release": {
+      "title": "Loom public releases and available downloads",
+      "url": "https://github.com/andyfunke/loom-harness/releases",
+      "sha256": null
+    },
+    "loom-workshop": {
+      "title": "Loom W1 workshop guide",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/docs/WORKSHOP.md",
+      "sha256": null
     }
   },
   "links": {
-    "specgen": "../../topics/specgen.json",
-    "janus": "../../topics/janus.json",
-    "horizon": "../../topics/horizon.json",
-    "work-pair": "../../topics/work-pair.json",
-    "first-use": "../../topics/first-use.json"
+    "loom": "../../topics/loom.json",
+    "loom-local": "../../topics/loom-local.json",
+    "workshop": "../../topics/workshop.json"
   }
 }

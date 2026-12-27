@@ -14,35 +14,27 @@
     "related": [
       "testgen",
       "join",
-      "gate4",
-      "upward",
-      "port-horus-root-join",
-      "trace"
+      "gate4"
     ],
     "referenced_by": [
       "factory",
       "decompose",
       "lower",
       "testgen",
-      "continuation",
       "join",
       "actor-testgen"
     ],
     "rails": [
-      "tests",
-      "invoice"
+      "tests"
     ],
     "key": "luther:3a24dc3a8c01b7daf5e6",
     "aliases": [],
     "relations": {
       "testgen": "see also",
-      "join": "Inspect the actual argument and downstream behavior.",
-      "gate4": "Require a composition judgment on the assembly.",
-      "upward": "Challenge the parent even when every listed child passes.",
-      "port-horus-root-join": "Consume qualified wiring and independent root expectations before crediting the assembly.",
-      "trace": "When the price fails and the producer is unseen, recover the same-order value path before assigning a repair."
+      "join": "see also",
+      "gate4": "see also"
     },
-    "revision": "da087a439d4ff6574d1f42e97c5070e74480a4708d550d0992c0b930856471d6"
+    "revision": "05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c"
   },
   "sources": {
     "schedule": {
@@ -59,9 +51,6 @@
   "links": {
     "testgen": "testgen.json",
     "join": "join.json",
-    "gate4": "gate4.json",
-    "upward": "upward.json",
-    "port-horus-root-join": "port-horus-root-join.json",
-    "trace": "trace.json"
+    "gate4": "gate4.json"
   }
 }

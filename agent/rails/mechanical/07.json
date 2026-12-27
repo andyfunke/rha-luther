@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "mechanical",
-  "rail_revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1",
   "question": "When is the next model call unnecessary?",
   "step": 7,
   "total": 10,
@@ -21,8 +20,7 @@
       "contract",
       "root",
       "wiring",
-      "recipient-entity",
-      "port-horus-wire"
+      "recipient-entity"
     ],
     "referenced_by": [
       "coherence",
@@ -38,19 +36,17 @@
       "recipient-entity"
     ],
     "rails": [
-      "mechanical",
-      "invoice"
+      "mechanical"
     ],
     "key": "luther:aa94f0528e75c09a2cdf",
     "aliases": [],
     "relations": {
       "contract": "see also",
       "root": "see also",
-      "wiring": "Hold the leaf bodies fixed and vary only the caller.",
-      "recipient-entity": "related subject",
-      "port-horus-wire": "Construct the expected connections and identify the actual bindings."
+      "wiring": "see also",
+      "recipient-entity": "related subject"
     },
-    "revision": "58948198e05821c445b94949d71b6d340ce48eda521a2a91d913175c0f556603"
+    "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
   },
   "previous": "06.json",
   "next": "08.json",
@@ -70,7 +66,6 @@
     "contract": "../../topics/contract.json",
     "root": "../../topics/root.json",
     "wiring": "../../topics/wiring.json",
-    "recipient-entity": "../../topics/recipient-entity.json",
-    "port-horus-wire": "../../topics/port-horus-wire.json"
+    "recipient-entity": "../../topics/recipient-entity.json"
   }
 }

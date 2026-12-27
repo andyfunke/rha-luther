@@ -1,6 +1,6 @@
 {
   "schema": "luther/1",
-  "version": "2.0",
+  "version": "1.1",
   "rails": {
     "mechanical": {
       "id": "mechanical",
@@ -17,8 +17,7 @@
         "wiring",
         "assay",
         "open"
-      ],
-      "revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1"
+      ]
     },
     "tests": {
       "id": "tests",
@@ -37,8 +36,7 @@
         "parallax",
         "frozen",
         "root"
-      ],
-      "revision": "3d5239ea4a2c6fec11bf716987c41e0e5caf1263759159e64e600a2838c55ad9"
+      ]
     },
     "design": {
       "id": "design",
@@ -53,8 +51,7 @@
         "negative",
         "challenge",
         "controls"
-      ],
-      "revision": "e8ac2c6a7f8926e77e54405473fcb9657c6cc39877359af821b4fe8a96207405"
+      ]
     },
     "repair": {
       "id": "repair",
@@ -70,8 +67,7 @@
         "tombstone",
         "gate6",
         "delivery"
-      ],
-      "revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d"
+      ]
     },
     "family": {
       "id": "family",
@@ -86,10 +82,11 @@
         "cra",
         "constellation",
         "loom",
+        "loom-mac",
+        "loom-local",
         "workshop",
         "factory"
-      ],
-      "revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218"
+      ]
     },
     "gates": {
       "id": "gates",
@@ -105,8 +102,7 @@
         "gate4",
         "reconstruction",
         "gate6"
-      ],
-      "revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715"
+      ]
     },
     "research": {
       "id": "research",
@@ -116,15 +112,14 @@
         "superlativity",
         "coherence",
         "convergence",
-        "notation",
+        "density",
         "assembly",
         "quipu",
         "jig",
         "obviate",
         "bitparallel",
         "track"
-      ],
-      "revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71"
+      ]
     },
     "construction": {
       "id": "construction",
@@ -145,8 +140,7 @@
         "quipu",
         "reverse-check",
         "recovery-test"
-      ],
-      "revision": "7cb7ba57b073040113e14489aa3a0411a9df56511dd7b83826022f25152f1793"
+      ]
     },
     "workshop": {
       "id": "workshop",
@@ -162,8 +156,7 @@
         "use-stock",
         "use-fix",
         "use-stage"
-      ],
-      "revision": "b2c7208f4535a3ee4caaa0673b03ef226a05fc899be6a0a7e23cd53561751de6"
+      ]
     },
     "direction": {
       "id": "direction",
@@ -178,8 +171,7 @@
         "self-generation",
         "limits",
         "authority"
-      ],
-      "revision": "6228e6db422fb566b94d8909a705a990e43c7cd7ff2bd0708e947fc98ed4fba6"
+      ]
     },
     "artifacts": {
       "id": "artifacts",
@@ -196,8 +188,7 @@
         "fit",
         "reconstruction",
         "recovery-test"
-      ],
-      "revision": "2b4c2c6527dd216bb636ea263894646f87b3ad3bd791ec8e495b496f6719a27b"
+      ]
     },
     "inquiry": {
       "id": "inquiry",
@@ -214,8 +205,7 @@
         "minimum-suite",
         "fit",
         "evidence"
-      ],
-      "revision": "f03bfc4f04995c7270ee1907e572b28a5df87e28637d164f78e82abbc160686d"
+      ]
     },
     "operator": {
       "id": "operator",
@@ -232,8 +222,7 @@
         "receipt",
         "recovery-continuation",
         "delivery"
-      ],
-      "revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8"
+      ]
     },
     "directional": {
       "id": "directional",
@@ -248,15 +237,14 @@
         "artifactgen",
         "ada",
         "megistus"
-      ],
-      "revision": "e3a7665786cb5994abd6a5dd6bc4f061835cf437f581b6406b751d1cb6ec7cf1"
+      ]
     },
     "representation": {
       "id": "representation",
       "title": "Information and representation",
       "question": "Which decisions remain for the recipient?",
       "steps": [
-        "notation",
+        "assembly",
         "density",
         "semantic-compaction",
         "superlative-generation",
@@ -266,8 +254,7 @@
         "track",
         "atlas",
         "quipu"
-      ],
-      "revision": "aa690f042e56b252bf16d2870793f770d4f6f6c512fe7b006cf0a3185ce2cfbe"
+      ]
     },
     "duplex": {
       "id": "duplex",
@@ -285,237 +272,7 @@
         "recipient-entity",
         "recipient",
         "assay"
-      ],
-      "revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055"
-    },
-    "invoice": {
-      "id": "invoice",
-      "title": "One order, four questions",
-      "question": "What does a passing test let us conclude?",
-      "steps": [
-        "root",
-        "recursion",
-        "root",
-        "trace",
-        "join",
-        "decompose",
-        "join",
-        "root",
-        "discriminate",
-        "root",
-        "open",
-        "recipient",
-        "gate6"
-      ],
-      "occurrences": [
-        {
-          "id": "A",
-          "topic": "root",
-          "question": "The test passes. What did it exercise?",
-          "observation": "The sheet counter returns two. Billing charges fourteen cents for two units. The test connects the functions itself. Both calculations pass, but the test supplied the very connection the shop needs us to examine.",
-          "branches": [
-            [
-              "observer",
-              "Examine the test that passed"
-            ]
-          ],
-          "kind": "investigate",
-          "parent": "commission"
-        },
-        {
-          "id": "observer",
-          "topic": "recursion",
-          "question": "Can this check catch the wrong caller?",
-          "observation": "Suspend the invoice question. Give the check two callers using the same functions. One sends the sheet count to billing. The other sends the page count. Require the check to accept the first and expose the second. If it cannot reach the shop’s caller, report that gap. Suppose it now passes both controls.",
-          "branches": [
-            [
-              "B",
-              "Return to order X on the unchanged candidate"
-            ]
-          ],
-          "kind": "subsidiary question",
-          "parent": "A"
-        },
-        {
-          "id": "B",
-          "topic": "root",
-          "question": "The invoice says 21¢. Who should fix it?",
-          "observation": "On revision r1 the revised observer sees three units enter billing and a charge of twenty-one cents. The check succeeded. The invoice failed. Billing multiplied its input correctly. Choose only what the evidence supports. Several failures can coexist.",
-          "branches": [
-            [
-              "trace",
-              "We have no observation of what the counter sent"
-            ],
-            [
-              "crossing",
-              "The counter sent two and billing received three"
-            ],
-            [
-              "count",
-              "The counter sent three and billing received three"
-            ],
-            [
-              "bypass",
-              "The call trace shows that the caller skipped the counter"
-            ]
-          ],
-          "kind": "resume",
-          "parent": "A"
-        },
-        {
-          "id": "trace",
-          "topic": "trace",
-          "question": "What did the counter send on this order?",
-          "observation": "Keep the incorrect price on record. Recover the value path for X on r1. A separate successful call to the counter cannot answer this question. If the trace is unavailable, leave responsibility open.",
-          "branches": [
-            [
-              "B",
-              "Return with evidence for this order"
-            ]
-          ],
-          "kind": "missing evidence",
-          "parent": "B"
-        },
-        {
-          "id": "crossing",
-          "topic": "join",
-          "question": "Where did two become three?",
-          "observation": "The contract requires unchanged transfer. Inspect the crossing between the two observations. Identify the substitution before assigning a repair. Keep the correct count and arithmetic.",
-          "branches": [
-            [
-              "B",
-              "Revisit the assignment with the crossing identified"
-            ]
-          ],
-          "kind": "investigate",
-          "parent": "B"
-        },
-        {
-          "id": "count",
-          "topic": "decompose",
-          "question": "Was the count already wrong?",
-          "observation": "Yes. Inspect which pages entered the counter and how it rounded. Agreement between the two observed values still leaves open whether the caller used that result. After correcting a supported fault, exercise the caller again.",
-          "branches": [
-            [
-              "B",
-              "Reconsider the remaining evidence"
-            ]
-          ],
-          "kind": "investigate",
-          "parent": "B"
-        },
-        {
-          "id": "bypass",
-          "topic": "join",
-          "question": "The trace establishes a bypass",
-          "observation": "Here the caller really did send pages straight to billing. Change that connection. Preserve the tested functions, recheck affected controls and repeat order X on the successor revision r2. The recorded expression experiment demonstrates this particular difference. The shop and repair history are illustrative.",
-          "branches": [
-            [
-              "C",
-              "Recheck X on the corrected candidate"
-            ]
-          ],
-          "kind": "witnessed fault",
-          "parent": "B"
-        },
-        {
-          "id": "C",
-          "topic": "root",
-          "question": "The local price is right. What remains?",
-          "observation": "Two units enter billing on r2 and the price is fourteen cents. Keep the r1 failure on r1. Credit the local price for X. The correct number alone cannot establish that the caller used the counter or that the shop runs this revision.",
-          "branches": [
-            [
-              "constant",
-              "Challenge the inference about use"
-            ],
-            [
-              "D",
-              "Follow the delivery to the shop"
-            ]
-          ],
-          "kind": "successor revision",
-          "parent": "B"
-        },
-        {
-          "id": "constant",
-          "topic": "discriminate",
-          "question": "What if the caller always sends two?",
-          "observation": "Three pages cannot separate a correct caller from one that discards the count and sends two. Try five pages. The correct caller charges twenty-one cents. The constant caller charges fourteen. This separates that rival. Other implementations could pass both cases. Inspect the actual connection for a claim about use.",
-          "branches": [
-            [
-              "C",
-              "Return to the local claim"
-            ]
-          ],
-          "kind": "subsidiary question",
-          "parent": "C"
-        },
-        {
-          "id": "D",
-          "topic": "root",
-          "question": "What did the shop receive?",
-          "observation": "First the shop acknowledges the file. That establishes transfer. Later it supplies a fourteen-cent invoice for X. That establishes the observed price. Which revision produced it? Follow the observation about the running application.",
-          "branches": [
-            [
-              "unknown",
-              "The loaded revision is unknown"
-            ],
-            [
-              "old",
-              "The shop used r1"
-            ],
-            [
-              "current",
-              "The shop used r2"
-            ]
-          ],
-          "kind": "change of destination",
-          "parent": "commission"
-        },
-        {
-          "id": "unknown",
-          "topic": "open",
-          "question": "Keep the price. Leave installation open.",
-          "observation": "Ask for an observation binding the running revision to X. Stop here until it is available.",
-          "branches": [
-            [
-              "D",
-              "Resume when the revision is observed"
-            ]
-          ],
-          "kind": "hold",
-          "parent": "D"
-        },
-        {
-          "id": "old",
-          "topic": "recipient",
-          "question": "A correct price survives a failed delivery",
-          "observation": "The shop ran r1. Preserve the observed price. Investigate installation and routing. Recheck the installed order after correction.",
-          "branches": [
-            [
-              "D",
-              "Return with a new shop observation"
-            ]
-          ],
-          "kind": "reopen delivery",
-          "parent": "D"
-        },
-        {
-          "id": "current",
-          "topic": "gate6",
-          "question": "Both observations hold for X",
-          "observation": "The shop used r2 and charged fourteen cents. These two observations support those two claims for this order. Any separately required connection, input range or protected behavior still needs its own evidence.",
-          "branches": [
-            [
-              "limits",
-              "Examine what these observations leave open"
-            ]
-          ],
-          "kind": "bounded result",
-          "parent": "D"
-        }
-      ],
-      "revision": "b4b8811181328039e06a3d3faa61c7ac6ada0871f49b8f8b9f1c79569b4b47e3"
+      ]
     }
   },
   "topics": {
@@ -524,9 +281,9 @@
       "title": "RHA",
       "section": "RHA family",
       "status": "Doctrine",
-      "definition": "RHA keeps the original promise available for examination after work is divided. Every listed part can pass while the promise fails. A missing relationship, the division itself or the check that missed the fault can become the next subject. Return its answer to the question that prompted it. Preserve earlier results within their scope and keep unresolved duties visible.",
+      "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
       "procedure": "Preserve what has been verified, identify the earliest consequential discrepancy, change its cause, then check the affected result again. Stop with an explicit gap when no supported move remains.",
-      "example": "A test can supply a missing connection itself. Examine the observer and return to the same order through the actual caller.",
+      "example": "An AI can produce a plausible program and a plausible account of why it works. Neither demonstrates what the customer receives.",
       "sources": [
         "family"
       ],
@@ -538,10 +295,7 @@
         "cra",
         "healing",
         "root-promise",
-        "source-rule",
-        "obligation",
-        "recursion",
-        "convergence"
+        "source-rule"
       ],
       "referenced_by": [
         "rra",
@@ -554,19 +308,16 @@
       "key": "luther:39602d818b9949c2d05a",
       "aliases": [],
       "relations": {
-        "principles": "Trace the same promise through its five invariants.",
+        "principles": "see also",
         "constellation": "see also",
         "rhsa": "see also",
         "rra": "see also",
         "cra": "see also",
         "healing": "see also",
         "root-promise": "defines scope of",
-        "source-rule": "scope of evidence",
-        "obligation": "Retains the original duty against which the plan itself can be examined.",
-        "recursion": "A failed observation can make the observer itself the next subject. Its answer belongs to the original case.",
-        "convergence": "Limits a claim to the result observed under the approved conditions."
+        "source-rule": "scope of evidence"
       },
-      "revision": "cf90193c797ac27f984e88e351b8950eb711f266409bda7be1facf43452e75b9"
+      "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
     },
     "rra": {
       "id": "rra",
@@ -733,7 +484,7 @@
       "aliases": [],
       "relations": {
         "patron": "see also",
-        "loom": "see also",
+        "loom": "desktop harness",
         "workshop": "see also",
         "factory": "see also",
         "legis": "see also",
@@ -742,44 +493,74 @@
         "first-use": "operator procedure",
         "port-chiron-install": "assigned operation"
       },
-      "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+      "revision": "2d843ef28166af046f2d29e65b5a0785cace7dfce1c7b9349230348aab703895"
     },
     "loom": {
       "id": "loom",
       "title": "Jacquard’s Loom",
-      "section": "RHA family",
-      "status": "Product specification",
-      "definition": "A proposed local operator interface for RHA. A user can commission work, inspect authority and cost, pause at an assignment boundary and recover evidence from the same run.",
-      "procedure": "The interface and the harness have separate contracts. The surface shows what was requested, what ran and what returned. RHA must supply the execution and evidence behind that display.",
-      "example": "A window showing 25 issued commissions establishes intake. A separate installed-product trial must establish whether the software was built and can be used.",
-      "sources": [
-        "loom"
+      "aliases": [
+        "Jacquard's Loom",
+        "Loom",
+        "local intelligence",
+        "local harness",
+        "Gemma",
+        "MacBook"
       ],
+      "section": "RHA family",
+      "status": "Current development · Incomplete",
+      "sources": [
+        "luther",
+        "loom",
+        "loom-workshop",
+        "loom-package",
+        "wrapper"
+      ],
+      "definition": "Jacquard’s Loom is the desktop harness for building software with local AI in the RHA project. It brings the procedures described in Constellation into a project workspace. The goal is an end-to-end reliability rail from the original request through specification, generation, testing, correction and delivery. Development is ongoing and the complete shipping workflow is still under qualification.",
+      "procedure": "Create a project and open its chat. Select a model in Settings. State the required result. In the W1 workshop, “Triple Hecate twice” produces two expansions for inspection. “Jacquard the resultant” writes a specification to project files. Run is a separate action. Check the runner supported by your build before commissioning execution.",
+      "example": "Suppose a local Gemma model proposes code that bills three duplex pages as three sheets. An approved specification can require two sheets and a 14-cent invoice. An independent check of the exported program can then expose the wrong call even if the individual functions pass.",
+      "sections": {
+        "What Loom adds to a local model": "A model can suggest a specification, test or implementation. The harness gives those proposals a project context, preserves the agreed requirements, and makes it possible to compare the resulting artifact with an independently expected outcome. A plausible reply alone cannot establish that a program is ready to ship.",
+        "Can I use it on a MacBook?": "Yes. The desktop workshop has a macOS source-build path. See MacBook installation below for commands and the distinction between running the desktop app and running a construction job.",
+        "Can I use my own model?": "Yes. The local provider accepts a compatible local model server. For example, load a suitable Gemma model in LM Studio. Use the local verification guide below to check the connection and test an output.",
+        "Current scope": "The public W1 documentation describes a single Python module for Run and export of larger specifications. Treat the scope of a later build as a separate question. Local inference, a completed build and a qualified deliverable each require their own evidence."
+      },
       "related": [
+        "loom-mac",
+        "loom-local",
         "constellation",
         "workshop",
         "factory",
-        "intake"
+        "specgen",
+        "testgen",
+        "codegen",
+        "healing",
+        "delivery"
       ],
       "referenced_by": [
         "constellation",
-        "intake"
+        "workshop",
+        "factory",
+        "first-use",
+        "loom-mac",
+        "loom-local"
       ],
       "rails": [
         "family"
       ],
-      "sections": {
-        "Scope of the snapshot": "The available Loom snapshot is a historical exercise. Its intake and bounded checks provide evidence about those exercises. The snapshot does not define the current application or certify an installed product."
-      },
-      "key": "luther:af0267a2ce80e6f59377",
-      "aliases": [],
       "relations": {
+        "loom-mac": "MacBook installation",
+        "loom-local": "verify local intelligence",
         "constellation": "see also",
         "workshop": "see also",
         "factory": "see also",
-        "intake": "see also"
+        "specgen": "see also",
+        "testgen": "see also",
+        "codegen": "see also",
+        "healing": "see also",
+        "delivery": "see also"
       },
-      "revision": "83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78"
+      "key": "luther:af0267a2ce80e6f59377",
+      "revision": "b1243cd857c7a26312e43cc1ddcdf510cbfd1b9d8222c172484191e6f580daf0"
     },
     "workshop": {
       "id": "workshop",
@@ -797,13 +578,15 @@
         "janus",
         "horizon",
         "work-pair",
-        "first-use"
+        "first-use",
+        "loom"
       ],
       "referenced_by": [
         "constellation",
         "loom",
         "authority",
-        "first-use"
+        "first-use",
+        "loom-mac"
       ],
       "rails": [
         "family"
@@ -815,9 +598,10 @@
         "janus": "see also",
         "horizon": "see also",
         "work-pair": "usually starts with",
-        "first-use": "related subject"
+        "first-use": "related subject",
+        "loom": "desktop workshop"
       },
-      "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+      "revision": "fa266fa3dde89a2a1c0e88e88733b314150ca8ddc8cf84b095f1d33891c307a3"
     },
     "factory": {
       "id": "factory",
@@ -836,7 +620,8 @@
         "root",
         "horus",
         "delivery",
-        "first-use"
+        "first-use",
+        "loom"
       ],
       "referenced_by": [
         "constellation",
@@ -854,9 +639,10 @@
         "root": "see also",
         "horus": "see also",
         "delivery": "see also",
-        "first-use": "related subject"
+        "first-use": "related subject",
+        "loom": "development target"
       },
-      "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
+      "revision": "d05fa7a42aabc43cec9030e7030114828b38604af44c32e8f35f43f9c8bbd39e"
     },
     "principles": {
       "id": "principles",
@@ -887,13 +673,13 @@
       "key": "luther:a8f11f765db443a96385",
       "aliases": [],
       "relations": {
-        "decompose": "Splitting work retains a check of the combined effect.",
-        "enumerate": "Identify the cases and crossings owed within the authorized scope.",
-        "recursion": "Bind the smaller question to its caller and stopping conditions.",
-        "boundary": "The repair worker may lack authority to change the expected result.",
-        "convergence": "Locate the effect at the destination for this occurrence."
+        "decompose": "see also",
+        "enumerate": "see also",
+        "recursion": "see also",
+        "boundary": "see also",
+        "convergence": "see also"
       },
-      "revision": "10b5b7fe53d9fe315403d236bbeb61712440122aa9235dc308cfa90c99528bda"
+      "revision": "f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6"
     },
     "decompose": {
       "id": "decompose",
@@ -912,20 +698,17 @@
         "root"
       ],
       "referenced_by": [
-        "principles",
-        "upward"
+        "principles"
       ],
-      "rails": [
-        "invoice"
-      ],
+      "rails": [],
       "key": "luther:776a63b9882fd7ac117e",
       "aliases": [],
       "relations": {
         "jacquard": "see also",
         "contract": "see also",
-        "root": "A conversion can belong to the assembled order even when neither leaf owns it."
+        "root": "see also"
       },
-      "revision": "f956874ce560981d5eab7e322cf8be0d253a99b82310db07256e4c1e21d4962e"
+      "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
     },
     "recursion": {
       "id": "recursion",
@@ -941,29 +724,21 @@
       "related": [
         "healing",
         "battery",
-        "continuation",
-        "port-horus-reopen",
-        "recovery-test"
+        "continuation"
       ],
       "referenced_by": [
-        "rha",
         "rra",
-        "principles",
-        "upward"
+        "principles"
       ],
-      "rails": [
-        "invoice"
-      ],
+      "rails": [],
       "key": "luther:7bb3daffbece6faf7bbb",
       "aliases": [],
       "relations": {
         "healing": "see also",
         "battery": "see also",
-        "continuation": "Preserve the caller, the question, the permitted return and the condition for resumption.",
-        "port-horus-reopen": "When a premise changes, this operation selects affected work for reopening. It illustrates only that part of recursion.",
-        "recovery-test": "Can the reader recover where this question must return?"
+        "continuation": "see also"
       },
-      "revision": "f7cf65c956c6de45b8efbf2f20f645cd0e8be4c4697c801217bce08a943138b8"
+      "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
     },
     "boundary": {
       "id": "boundary",
@@ -1093,7 +868,6 @@
         "receipt"
       ],
       "referenced_by": [
-        "rha",
         "principles",
         "superlativity",
         "coherence",
@@ -1107,11 +881,11 @@
       "aliases": [],
       "relations": {
         "recipient": "see also",
-        "horizon": "Separate credit for the local expression from credit for the installed application.",
+        "horizon": "see also",
         "gate6": "see also",
         "receipt": "see also"
       },
-      "revision": "602115b06bac858c9ceda9eacdef9d4a6062da29d26786247b9e0ce9d4bea034"
+      "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
     },
     "horizon": {
       "id": "horizon",
@@ -1128,8 +902,7 @@
       "related": [
         "regress",
         "ada",
-        "parallax",
-        "recipient"
+        "parallax"
       ],
       "referenced_by": [
         "workshop",
@@ -1144,10 +917,9 @@
       "relations": {
         "regress": "see also",
         "ada": "see also",
-        "parallax": "see also",
-        "recipient": "Identify the observation still owed at the next destination."
+        "parallax": "see also"
       },
-      "revision": "23f990804d89243def98f25e00fa2e9b7c091cbb2f70172186246a5758ab44ff"
+      "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
     },
     "demerit": {
       "id": "demerit",
@@ -2124,8 +1896,7 @@
       "related": [
         "hecate",
         "testgen",
-        "controls",
-        "independent"
+        "controls"
       ],
       "referenced_by": [
         "principles",
@@ -2143,10 +1914,9 @@
       "relations": {
         "hecate": "performed by",
         "testgen": "see also",
-        "controls": "see also",
-        "independent": "A population copied from the candidate alone cannot reveal all its omissions. An independent list still has bounds."
+        "controls": "see also"
       },
-      "revision": "ba034da5700da6b077d49c3b99428ca95d58de742de00581e8deb002caaa3fcb"
+      "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
     },
     "expansion": {
       "id": "expansion",
@@ -2556,12 +2326,10 @@
         "receipt"
       ],
       "referenced_by": [
-        "ariadne",
-        "root"
+        "ariadne"
       ],
       "rails": [
-        "repair",
-        "invoice"
+        "repair"
       ],
       "patron": "ariadne",
       "key": "luther:371360a624b11187e973",
@@ -2623,15 +2391,11 @@
       "related": [
         "megistus",
         "reconstruction",
-        "gate4",
-        "decompose",
-        "recursion",
-        "healing"
+        "gate4"
       ],
       "referenced_by": [
         "megistus",
         "lower",
-        "root",
         "reconstruction",
         "reverse-check",
         "work-pair",
@@ -2644,12 +2408,9 @@
       "relations": {
         "megistus": "performed by",
         "reconstruction": "see also",
-        "gate4": "see also",
-        "decompose": "If all children pass and the parent fails, check whether the split lost a duty.",
-        "recursion": "If the check bypassed the caller, qualify the check and return to the same order.",
-        "healing": "Route a supported defect to repair, retaining unaffected evidence."
+        "gate4": "see also"
       },
-      "revision": "32ca0746c94e4454740dd385353ae7622fbfbd97902aae7b7c3794302c4aaef6"
+      "revision": "8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194"
     },
     "dispatch": {
       "id": "dispatch",
@@ -2835,7 +2596,6 @@
         "mechanicalgen",
         "codegen",
         "oracle",
-        "discriminate",
         "minimum-suite",
         "artifactgen",
         "researchgen"
@@ -2985,6 +2745,7 @@
         "work-pair"
       ],
       "referenced_by": [
+        "loom",
         "workshop",
         "jacquard",
         "rail",
@@ -3035,10 +2796,10 @@
         "frozen",
         "root",
         "actor-testgen",
-        "mechanical-testgen",
-        "port-megistus-root-integration-testgen"
+        "mechanical-testgen"
       ],
       "referenced_by": [
+        "loom",
         "hecate",
         "megistus",
         "archimedes",
@@ -3047,7 +2808,6 @@
         "mechanicalgen",
         "rail",
         "root",
-        "discriminate",
         "assay"
       ],
       "rails": [
@@ -3072,10 +2832,9 @@
         "frozen": "see also",
         "root": "see also",
         "actor-testgen": "assigns",
-        "mechanical-testgen": "also names",
-        "port-megistus-root-integration-testgen": "For ROOT integration, derive adverse and lawful receiver cases before wiring."
+        "mechanical-testgen": "also names"
       },
-      "revision": "468b5ca97b1e32f8bf2fc5a596c9b33f6285bd6525153a27281d9df24a7610ac"
+      "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
     },
     "codegen": {
       "id": "codegen",
@@ -3098,6 +2857,7 @@
         "delivery"
       ],
       "referenced_by": [
+        "loom",
         "megistus",
         "mechanicalgen",
         "fit",
@@ -3177,14 +2937,13 @@
       "related": [
         "rail",
         "horus",
-        "intake",
         "epoch",
-        "order-conflict"
+        "order-conflict",
+        "source-rule"
       ],
       "referenced_by": [
         "constellation",
         "rail",
-        "intake",
         "order-conflict"
       ],
       "rails": [
@@ -3201,11 +2960,11 @@
       "relations": {
         "rail": "see also",
         "horus": "see also",
-        "intake": "see also",
         "epoch": "see also",
-        "order-conflict": "related subject"
+        "order-conflict": "related subject",
+        "source-rule": "scope of instructions"
       },
-      "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+      "revision": "cfd0fdb38e6b69d4f46bf4bcd72062edc5569030885836988ac2cdb7fccaf73c"
     },
     "healing": {
       "id": "healing",
@@ -3229,10 +2988,10 @@
       ],
       "referenced_by": [
         "rha",
+        "loom",
         "recursion",
         "horus",
         "ariadne",
-        "upward",
         "oracle",
         "flash",
         "rollback",
@@ -3251,10 +3010,10 @@
         "flash": "see also",
         "rollback": "see also",
         "tombstone": "see also",
-        "parking": "A repair can restore the cap while damaging the base rate.",
+        "parking": "see also",
         "oracle": "checks against"
       },
-      "revision": "6792d2937c527996b57c3c4c49733d41ccc4cd650364762dfe3d815e9b295daf"
+      "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
     },
     "flash": {
       "id": "flash",
@@ -3341,8 +3100,7 @@
         "dispatch",
         "receipt",
         "recovery-continuation",
-        "async",
-        "root"
+        "async"
       ],
       "referenced_by": [
         "recursion",
@@ -3361,10 +3119,9 @@
         "dispatch": "see also",
         "receipt": "see also",
         "recovery-continuation": "related subject",
-        "async": "related subject",
-        "root": "Resume the original parent check when the revised observer can examine it."
+        "async": "related subject"
       },
-      "revision": "22bda140c3c8d8c94895fe30315faa72550e7d972e8fe179ccb354e9b4b66851"
+      "revision": "e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75"
     },
     "evidence": {
       "id": "evidence",
@@ -3385,7 +3142,8 @@
       ],
       "referenced_by": [
         "search",
-        "source-rule"
+        "source-rule",
+        "loom-local"
       ],
       "rails": [
         "inquiry"
@@ -3482,11 +3240,9 @@
       ],
       "related": [
         "contract",
-        "controls",
-        "authority"
+        "controls"
       ],
       "referenced_by": [
-        "rha",
         "contract",
         "assembly"
       ],
@@ -3497,10 +3253,9 @@
       "aliases": [],
       "relations": {
         "contract": "see also",
-        "controls": "see also",
-        "authority": "An unsettled billing unit changes the expected result and requires a decision."
+        "controls": "see also"
       },
-      "revision": "8d562beda31c738a1a49d261b9270d0eb1005040e7c57f4578ba558ce5d185d4"
+      "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
     },
     "contract": {
       "id": "contract",
@@ -3554,8 +3309,7 @@
         "contract",
         "root",
         "wiring",
-        "recipient-entity",
-        "port-horus-wire"
+        "recipient-entity"
       ],
       "referenced_by": [
         "coherence",
@@ -3571,19 +3325,17 @@
         "recipient-entity"
       ],
       "rails": [
-        "mechanical",
-        "invoice"
+        "mechanical"
       ],
       "key": "luther:aa94f0528e75c09a2cdf",
       "aliases": [],
       "relations": {
         "contract": "see also",
         "root": "see also",
-        "wiring": "Hold the leaf bodies fixed and vary only the caller.",
-        "recipient-entity": "related subject",
-        "port-horus-wire": "Construct the expected connections and identify the actual bindings."
+        "wiring": "see also",
+        "recipient-entity": "related subject"
       },
-      "revision": "58948198e05821c445b94949d71b6d340ce48eda521a2a91d913175c0f556603"
+      "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
     },
     "recipient": {
       "id": "recipient",
@@ -3601,33 +3353,30 @@
         "receipt",
         "convergence",
         "delivery",
-        "recipient-entity",
-        "reconstruction"
+        "recipient-entity"
       ],
       "referenced_by": [
         "convergence",
-        "horizon",
         "evidence",
         "contract",
         "receipt",
         "delivery",
         "predecessor",
-        "recipient-entity"
+        "recipient-entity",
+        "loom-local"
       ],
       "rails": [
-        "duplex",
-        "invoice"
+        "duplex"
       ],
       "key": "luther:34d72de046b22fb799e6",
       "aliases": [],
       "relations": {
-        "receipt": "Ask exactly what this record establishes.",
+        "receipt": "see also",
         "convergence": "see also",
         "delivery": "see also",
-        "recipient-entity": "effect observed at",
-        "reconstruction": "Trace the observed result back to the original duty and its occurrence."
+        "recipient-entity": "effect observed at"
       },
-      "revision": "2e9b1e4443c7e679cb0e3906c4fbff017230796bf0db0a715f5027a89e48f498"
+      "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
     },
     "root": {
       "id": "root",
@@ -3644,35 +3393,27 @@
       "related": [
         "testgen",
         "join",
-        "gate4",
-        "upward",
-        "port-horus-root-join",
-        "trace"
+        "gate4"
       ],
       "referenced_by": [
         "factory",
         "decompose",
         "lower",
         "testgen",
-        "continuation",
         "join",
         "actor-testgen"
       ],
       "rails": [
-        "tests",
-        "invoice"
+        "tests"
       ],
       "key": "luther:3a24dc3a8c01b7daf5e6",
       "aliases": [],
       "relations": {
         "testgen": "see also",
-        "join": "Inspect the actual argument and downstream behavior.",
-        "gate4": "Require a composition judgment on the assembly.",
-        "upward": "Challenge the parent even when every listed child passes.",
-        "port-horus-root-join": "Consume qualified wiring and independent root expectations before crediting the assembly.",
-        "trace": "When the price fails and the producer is unseen, recover the same-order value path before assigning a repair."
+        "join": "see also",
+        "gate4": "see also"
       },
-      "revision": "da087a439d4ff6574d1f42e97c5070e74480a4708d550d0992c0b930856471d6"
+      "revision": "05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c"
     },
     "epoch": {
       "id": "epoch",
@@ -3740,7 +3481,8 @@
         "telemetry",
         "track",
         "source-rule",
-        "order-conflict"
+        "order-conflict",
+        "loom-local"
       ],
       "rails": [
         "operator"
@@ -3748,13 +3490,13 @@
       "key": "luther:e70b876226c24a71e85f",
       "aliases": [],
       "relations": {
-        "recipient": "An acknowledgment can coexist with a consumer using the previous file.",
+        "recipient": "see also",
         "telemetry": "see also",
         "parallax": "see also",
         "source-rule": "related subject",
         "order-conflict": "related subject"
       },
-      "revision": "b5d03d2723d8d8be9d3ccd07aab638841e9736111bf75c57be0d3ecebc53c05b"
+      "revision": "0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71"
     },
     "supergit": {
       "id": "supergit",
@@ -3912,12 +3654,14 @@
         "recovery-continuation"
       ],
       "referenced_by": [
+        "loom",
         "factory",
         "horus",
         "codegen",
         "recipient",
         "gate6",
-        "recovery-continuation"
+        "recovery-continuation",
+        "loom-local"
       ],
       "rails": [
         "repair",
@@ -4055,22 +3799,18 @@
         "gates",
         "controls",
         "minimum-suite",
-        "lawful-variation",
-        "fit",
-        "testgen"
+        "lawful-variation"
       ],
       "referenced_by": [
         "archimedes",
         "testgen",
         "gates",
         "controls",
-        "wiring",
         "lawful-variation"
       ],
       "rails": [
         "tests",
-        "gates",
-        "invoice"
+        "gates"
       ],
       "key": "luther:6ce15b290687b5c57a0e",
       "aliases": [],
@@ -4078,11 +3818,9 @@
         "gates": "see also",
         "controls": "see also",
         "minimum-suite": "see also",
-        "lawful-variation": "related subject",
-        "fit": "Odd counts separate the two rounding policies in this example.",
-        "testgen": "Construct the check that distinguishes these arrangements."
+        "lawful-variation": "related subject"
       },
-      "revision": "e8e0053cd0f0138f80df198bf07e637c5f504e1adeaacc52e4fb339f87c9082d"
+      "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464"
     },
     "gate4": {
       "id": "gate4",
@@ -4099,8 +3837,7 @@
       "related": [
         "gates",
         "join",
-        "wiring",
-        "port-megistus-wire-gate"
+        "wiring"
       ],
       "referenced_by": [
         "upward",
@@ -4115,10 +3852,9 @@
       "relations": {
         "gates": "see also",
         "join": "see also",
-        "wiring": "The wrong caller defeats an inference from correct parts to correct composition.",
-        "port-megistus-wire-gate": "Exercise the composed candidate and retain the observed wiring matrix."
+        "wiring": "see also"
       },
-      "revision": "c9d3f2e55c42fe2ea19069746721b5b8eaf2c6a9e2fdf1c503f6ef118275cd5b"
+      "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9"
     },
     "reconstruction": {
       "id": "reconstruction",
@@ -4134,13 +3870,11 @@
       ],
       "related": [
         "upward",
-        "gates",
-        "gate6"
+        "gates"
       ],
       "referenced_by": [
         "jacquard",
         "upward",
-        "recipient",
         "gates",
         "recovery-test",
         "reverse-check"
@@ -4153,10 +3887,9 @@
       "aliases": [],
       "relations": {
         "upward": "see also",
-        "gates": "see also",
-        "gate6": "A recovered path still leaves the question of other mandatory occurrences."
+        "gates": "see also"
       },
-      "revision": "87b752e52b9598be88d601a71e1924182455153c93c0e68c80ff2de34f46e24a"
+      "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d"
     },
     "gate6": {
       "id": "gate6",
@@ -4173,30 +3906,26 @@
       "related": [
         "gates",
         "open",
-        "delivery",
-        "port-horus-settle"
+        "delivery"
       ],
       "referenced_by": [
         "convergence",
         "delivery",
         "gates",
-        "reconstruction",
         "open"
       ],
       "rails": [
         "repair",
-        "gates",
-        "invoice"
+        "gates"
       ],
       "key": "luther:36d0efdc4e553d85ed12",
       "aliases": [],
       "relations": {
         "gates": "see also",
-        "open": "Preserve missing evidence separately from a witnessed contradiction.",
-        "delivery": "see also",
-        "port-horus-settle": "Gathering terminal dispositions preserves unknowns. A settled collection can contain failures."
+        "open": "see also",
+        "delivery": "see also"
       },
-      "revision": "907d1ab61004372c2180c2c11c63efccfcb8edc43835aad9f68970292b318c44"
+      "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
     },
     "controls": {
       "id": "controls",
@@ -4367,12 +4096,10 @@
       "referenced_by": [
         "mechanicalgen",
         "codegen",
-        "gate6",
-        "intake"
+        "gate6"
       ],
       "rails": [
-        "mechanical",
-        "invoice"
+        "mechanical"
       ],
       "key": "luther:9a027b2df34e8f05c793",
       "aliases": [],
@@ -4500,14 +4227,15 @@
         "join",
         "controls",
         "challenge",
-        "discriminate"
+        "loom-local"
       ],
       "referenced_by": [
         "join",
         "gate4",
         "battery",
         "recovery-test",
-        "use-bill"
+        "use-bill",
+        "loom-local"
       ],
       "rails": [
         "mechanical",
@@ -4519,9 +4247,9 @@
         "join": "see also",
         "controls": "see also",
         "challenge": "see also",
-        "discriminate": "One page conceals the bypass. Two pages expose it even with identical rounding results."
+        "loom-local": "applied check"
       },
-      "revision": "2f921143caadc4f9b96058b59ab052f46cd425d1a4057a146d2cb85e0ea15a8e"
+      "revision": "2ceeb68cdee9817f72fa4bbba57c1459e3594b1bbbaa19e6ebf12b88d182a0e9"
     },
     "dispatch-board": {
       "id": "dispatch-board",
@@ -4625,36 +4353,6 @@
       },
       "revision": "e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa"
     },
-    "intake": {
-      "id": "intake",
-      "title": "Loom snapshot intake",
-      "section": "Experiments",
-      "status": "Local observation",
-      "definition": "The original RHA document reader and the Constellation mechanical reader recognize different contract structures.",
-      "procedure": "The original reader issued 25 commissions from 51 rules. A diagnostic copy separated external citations and gave the role table an Epoch header. The mechanical reader then recognized 25 cards and 35 edges.",
-      "example": "The subsequent eligibility check found 131 gaps and zero eligible cards. A successful intake is a separate claim from executable TestGen or an installed application.",
-      "sources": [
-        "loom"
-      ],
-      "related": [
-        "legis",
-        "loom",
-        "open"
-      ],
-      "referenced_by": [
-        "loom",
-        "legis"
-      ],
-      "rails": [],
-      "key": "luther:4684d13d5b82c4fd6670",
-      "aliases": [],
-      "relations": {
-        "legis": "see also",
-        "loom": "see also",
-        "open": "see also"
-      },
-      "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb"
-    },
     "quipu": {
       "id": "quipu",
       "title": "Quipu",
@@ -4669,11 +4367,11 @@
       ],
       "related": [
         "supergit",
-        "notation",
         "occurrence",
         "reduce-cases",
         "transfer-register",
-        "atlas"
+        "atlas",
+        "assembly"
       ],
       "referenced_by": [
         "daedalus",
@@ -4695,57 +4393,13 @@
       "aliases": [],
       "relations": {
         "supergit": "see also",
-        "notation": "see also",
         "occurrence": "locates",
         "reduce-cases": "related subject",
         "transfer-register": "related subject",
-        "atlas": "related subject"
+        "atlas": "related subject",
+        "assembly": "related subject"
       },
-      "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
-    },
-    "notation": {
-      "id": "notation",
-      "title": "Loom Notation",
-      "section": "Research register",
-      "status": "Research",
-      "definition": "A proposed representation for dispatching LLM work. It aims to reduce what the recipient has to infer and to make repeated transformations mechanical.",
-      "procedure": "Start with the job, its settled operands and the desired output. Choose a grammar or prism that exposes the relationships relevant to this receiver. Measure ingestion, generation, validation and rework separately.",
-      "example": "A shorter prompt that loses a negation is denser and less useful. A longer table can remove ambiguity and reduce the total work.",
-      "sources": [
-        "night"
-      ],
-      "related": [
-        "assembly",
-        "density",
-        "track",
-        "gemma-study",
-        "async",
-        "semantic-compaction"
-      ],
-      "referenced_by": [
-        "quipu",
-        "assembly",
-        "density",
-        "track",
-        "gemma-study",
-        "async",
-        "semantic-compaction"
-      ],
-      "rails": [
-        "research",
-        "representation"
-      ],
-      "key": "luther:efd137e1d395dc182671",
-      "aliases": [],
-      "relations": {
-        "assembly": "see also",
-        "density": "see also",
-        "track": "see also",
-        "gemma-study": "related subject",
-        "async": "related subject",
-        "semantic-compaction": "related subject"
-      },
-      "revision": "445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1"
+      "revision": "14e40dcd5c001763fb564a01bac34b811f09bfb2f32ecde4e5ea76615ddc3b51"
     },
     "assembly": {
       "id": "assembly",
@@ -4759,31 +4413,30 @@
         "night"
       ],
       "related": [
-        "notation",
         "obligation",
         "coherence",
         "gemma-study",
         "semantic-compaction"
       ],
       "referenced_by": [
-        "notation",
+        "quipu",
         "gemma-study",
         "semantic-compaction"
       ],
       "rails": [
         "research",
-        "inquiry"
+        "inquiry",
+        "representation"
       ],
       "key": "luther:4791c52859c8e3439a4f",
       "aliases": [],
       "relations": {
-        "notation": "see also",
         "obligation": "see also",
         "coherence": "see also",
         "gemma-study": "related subject",
         "semantic-compaction": "related subject"
       },
-      "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2"
+      "revision": "85d56704f7242cf08b9fc8874afbb629f16e2e78c070d829f24b265724021a42"
     },
     "density": {
       "id": "density",
@@ -4797,28 +4450,26 @@
         "night"
       ],
       "related": [
-        "notation",
         "superlativity",
         "semantic-compaction",
         "superlative-generation"
       ],
       "referenced_by": [
-        "notation",
         "semantic-compaction",
         "superlative-generation"
       ],
       "rails": [
+        "research",
         "representation"
       ],
       "key": "luther:e0fd95fc98c471c27ccb",
       "aliases": [],
       "relations": {
-        "notation": "see also",
         "superlativity": "see also",
         "semantic-compaction": "related subject",
         "superlative-generation": "related subject"
       },
-      "revision": "3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5"
+      "revision": "37c834a1dc42a559b5e050690163691be8fb25f8e424bfccccb57809daf6ccb0"
     },
     "jig": {
       "id": "jig",
@@ -4896,13 +4547,11 @@
         "night"
       ],
       "related": [
-        "notation",
         "receipt",
         "jig",
         "async"
       ],
       "referenced_by": [
-        "notation",
         "async"
       ],
       "rails": [
@@ -4912,12 +4561,11 @@
       "key": "luther:4bd22834a3888b26fda6",
       "aliases": [],
       "relations": {
-        "notation": "see also",
         "receipt": "see also",
         "jig": "see also",
         "async": "related subject"
       },
-      "revision": "3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6"
+      "revision": "5786ef3b4773241481fa86fd39ce9b2eee76ac0439d5b4db169438285b9540ea"
     },
     "insertion": {
       "id": "insertion",
@@ -5039,7 +4687,6 @@
         "limits"
       ],
       "referenced_by": [
-        "enumerate",
         "census"
       ],
       "rails": [],
@@ -5120,7 +4767,7 @@
       "status": "Proposed study",
       "definition": "Can someone reconstruct a procedure from published entries alone?",
       "procedure": "Hide the author’s explanation. Give a new reader the packet, inputs and a defective result. Require the correct intervention, endpoint and remaining uncertainty.",
-      "example": "One page hides a billing bypass. Two pages expose it while leaving both rounding rules in agreement. Ask which alternatives the observation separates.",
+      "example": "Ask why an odd page count exposes the bad billing connection. A reader who only names the two functions has missed the join.",
       "sources": [
         "luther"
       ],
@@ -5131,7 +4778,6 @@
         "artifact-credit"
       ],
       "referenced_by": [
-        "recursion",
         "root-promise",
         "sufficiency",
         "artifact-credit"
@@ -5145,10 +4791,10 @@
       "relations": {
         "challenge": "see also",
         "reconstruction": "see also",
-        "wiring": "Ask which two alternatives the input separates. Oddness alone does not establish wiring discrimination.",
+        "wiring": "see also",
         "artifact-credit": "related subject"
       },
-      "revision": "6e58bb7129f6beae898e4b0b46630c5e8159a2c0b69fb6f12775d3a9da48d930"
+      "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620"
     },
     "recursive-construction": {
       "id": "recursive-construction",
@@ -5455,7 +5101,6 @@
         "source-rule"
       ],
       "referenced_by": [
-        "obligation",
         "limits",
         "preserve",
         "source-rule"
@@ -6209,11 +5854,9 @@
       ],
       "related": [
         "researchgen",
-        "assembly",
-        "notation"
+        "assembly"
       ],
       "referenced_by": [
-        "notation",
         "assembly",
         "researchgen"
       ],
@@ -6224,10 +5867,9 @@
       "aliases": [],
       "relations": {
         "researchgen": "see also",
-        "assembly": "see also",
-        "notation": "see also"
+        "assembly": "see also"
       },
-      "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e"
+      "revision": "bf8a79a9a3e6b0688baae339474c2c4f7c08f484ce3404d14dce7f9fe39d6668"
     },
     "recipient-entity": {
       "id": "recipient-entity",
@@ -6350,6 +5992,7 @@
       ],
       "referenced_by": [
         "rha",
+        "legis",
         "evidence",
         "receipt",
         "authority",
@@ -6475,7 +6118,8 @@
         "factory",
         "workshop",
         "source-rule",
-        "recovery-continuation"
+        "recovery-continuation",
+        "loom"
       ],
       "referenced_by": [
         "constellation",
@@ -6496,9 +6140,10 @@
         "factory": "see also",
         "workshop": "see also",
         "source-rule": "see also",
-        "recovery-continuation": "see also"
+        "recovery-continuation": "see also",
+        "loom": "local desktop option"
       },
-      "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+      "revision": "be86e9a906f8767ec6379c3141731c8d01b88e720bda9c4bb2f25de9cf4a37e4"
     },
     "atlas": {
       "id": "atlas",
@@ -6615,12 +6260,10 @@
       ],
       "related": [
         "track",
-        "notation",
         "continuation"
       ],
       "referenced_by": [
         "continuation",
-        "notation",
         "track"
       ],
       "rails": [
@@ -6630,10 +6273,9 @@
       "aliases": [],
       "relations": {
         "track": "see also",
-        "notation": "see also",
         "continuation": "see also"
       },
-      "revision": "bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98"
+      "revision": "ef69f4ee873f9903216473b88490f923bda46aec03fc3c118056dec98bd0d093"
     },
     "semantic-compaction": {
       "id": "semantic-compaction",
@@ -6649,11 +6291,9 @@
       "related": [
         "density",
         "assembly",
-        "notation",
         "superlative-generation"
       ],
       "referenced_by": [
-        "notation",
         "assembly",
         "density",
         "superlative-generation"
@@ -6666,10 +6306,9 @@
       "relations": {
         "density": "see also",
         "assembly": "see also",
-        "notation": "see also",
         "superlative-generation": "see also"
       },
-      "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e"
+      "revision": "c66b5f3d02f5bee411fdc193f4dc40a18137de63ffcb0bae9829f6a2573b38e2"
     },
     "superlative-generation": {
       "id": "superlative-generation",
@@ -8001,7 +7640,6 @@
         "rail"
       ],
       "referenced_by": [
-        "recursion",
         "horus",
         "port-horus-flash",
         "port-horus-intervene"
@@ -8154,7 +7792,6 @@
       ],
       "referenced_by": [
         "horus",
-        "root",
         "port-horus-born",
         "port-horus-epoch-qualify",
         "port-megistus-wire-gate"
@@ -8385,7 +8022,6 @@
       ],
       "referenced_by": [
         "horus",
-        "gate6",
         "port-hecate-enumerate",
         "port-megistus-testgen",
         "port-horus-born",
@@ -8678,7 +8314,6 @@
       ],
       "referenced_by": [
         "megistus",
-        "testgen",
         "port-horus-admit",
         "port-horus-port-contract"
       ],
@@ -8971,7 +8606,6 @@
       ],
       "referenced_by": [
         "horus",
-        "join",
         "port-horus-born",
         "port-horus-epoch-qualify",
         "port-horus-port-contract",
@@ -9073,7 +8707,6 @@
       ],
       "referenced_by": [
         "megistus",
-        "gate4",
         "port-horus-port-contract",
         "port-megistus-root-integration-testgen",
         "port-horus-swarm-collect",
@@ -9256,6 +8889,110 @@
         "port-horus-reopen": "supplies a port to"
       },
       "revision": "6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7"
+    },
+    "loom-mac": {
+      "id": "loom-mac",
+      "title": "MacBook installation for Jacquard’s Loom",
+      "aliases": [
+        "macOS",
+        "MacBook",
+        "Mac install",
+        "DMG",
+        "Apple Mac"
+      ],
+      "section": "RHA family",
+      "status": "Current development · Incomplete",
+      "sources": [
+        "loom",
+        "loom-package",
+        "loom-release",
+        "loom-workshop"
+      ],
+      "definition": "Yes. You can install the Loom desktop workshop on a MacBook by building the macOS disk image from source. The W1 preview release reviewed for this entry supplied a Windows executable. Check the release page for newer Mac downloads.",
+      "procedure": "With Node.js 24 and Git available, obtain the public Loom source and enter its chat directory. Install the locked dependencies with npm ci. Launch the workshop with npm start. To create an installer, quit the workshop and run npm run dist on the Mac.",
+      "example": "After launching the desktop app, open a project chat and confirm that Settings offers a local provider. That checks workshop availability. A local inference request and an actual software construction run are separate checks.",
+      "sections": {
+        "Build the desktop app on macOS": "Run the following commands in Terminal from a directory where you want the checkout. Review the source and build scripts before running them.",
+        "Terminal": "git clone https://github.com/andyfunke/loom-harness.git\ncd loom-harness/chat\ngit checkout --detach d0fd052234f40ec1aabc6f9334895bf8247e704a\nnpm ci\nnpm start",
+        "Create the disk image": "After closing the app, run npm run dist from the same chat directory. Open the resulting .dmg in dist and copy Loom into Applications. The source describes unsigned builds. Use your normal software trust policy. These steps document the pinned build configuration. A Mac installation was not independently tested for this entry.",
+        "Before planning an offline session": "Download dependencies, the model runtime and the chosen model first. Model size and memory needs vary. Check the local server independently before connecting Loom.",
+        "Construction support": "The W1 guide describes Windows construction using WSL, Python and bubblewrap. A macOS desktop build alone cannot establish native parity for that runner. Check execution support for the release you use."
+      },
+      "related": [
+        "loom",
+        "loom-local",
+        "workshop"
+      ],
+      "referenced_by": [
+        "loom",
+        "loom-local"
+      ],
+      "rails": [
+        "family"
+      ],
+      "relations": {
+        "loom": "see also",
+        "loom-local": "see also",
+        "workshop": "see also"
+      },
+      "key": "luther:6ee9b09fef2643d7a460",
+      "revision": "12b68127720f0c8c1ed7ee3f84313e83d0bf265d102f5f57db51c1bfaa90ea2c"
+    },
+    "loom-local": {
+      "id": "loom-local",
+      "title": "Using and verifying local intelligence in Loom",
+      "aliases": [
+        "Gemma",
+        "LM Studio",
+        "local inference",
+        "verify local intelligence",
+        "offline AI",
+        "localhost"
+      ],
+      "section": "RHA family",
+      "status": "Current development · Incomplete",
+      "sources": [
+        "loom",
+        "loom-workshop",
+        "luther"
+      ],
+      "definition": "Loom can send requests to a local OpenAI-compatible inference server. Verification has two parts. Confirm which model actually processed a request, then independently check whether the resulting software meets its specification.",
+      "procedure": "In LM Studio, load a model that fits the machine, such as a suitable Gemma variant, and start the local server. In Loom Settings select local, enter the server address and use the exact model identifier advertised by that server. The documented LM Studio example uses http://127.0.0.1:1234/v1 with no key. Use the actual port and authentication settings of your server.",
+      "example": "For a first software check, specify seven cents per physical duplex sheet. Ask for a one-module calculation and run the exported result separately. Zero, one, three and five pages should yield 0, 7, 14 and 21 cents. A correct chat answer does not exercise the exported program.",
+      "sections": {
+        "Check the request": "Use a new project chat and a harmless, unique test phrase. Send it once. Match the time, model ID and request in the local server log to the response in Loom. A model label or a token counter alone does not establish where inference occurred.",
+        "Check the connection independently": "After setup, disconnect external networking while leaving the local server running. Submit a different request and observe a new server event and response. Stop the local server and repeat with another fresh request. Investigate any continuing answer for caching, another backend or a fallback. Restart the server, reselect the intended model and retest.",
+        "Interpret the evidence": "A successful isolated trial supports local inference for those requests. It cannot establish that every tool or future operation stays offline. Check external services and project permissions separately before using sensitive material.",
+        "Check the delivery": "Record the approved rule, model and project revision. Compare the actual output with independent expected values. If the example works only in the conversation, or the build has no compatible runner, report the remaining work. A release claim also requires the intended recipient to use the correct artifact."
+      },
+      "related": [
+        "loom",
+        "loom-mac",
+        "receipt",
+        "evidence",
+        "wiring",
+        "recipient",
+        "delivery"
+      ],
+      "referenced_by": [
+        "loom",
+        "wiring",
+        "loom-mac"
+      ],
+      "rails": [
+        "family"
+      ],
+      "relations": {
+        "loom": "see also",
+        "loom-mac": "see also",
+        "receipt": "see also",
+        "evidence": "see also",
+        "wiring": "see also",
+        "recipient": "see also",
+        "delivery": "see also"
+      },
+      "key": "luther:7312909f8789f9254d3a",
+      "revision": "cf3022312684c2cb15c772fdb2b28ccb3d8a02c7cd6e0c9e765c2b167c7244f1"
     }
   },
   "sources": {
@@ -9280,9 +9017,9 @@
       "sha256": "25bd63e3215d27e3667be5f2737c6690570a44263dcd791d3c889e029d60f6d6"
     },
     "loom": {
-      "title": "JL-01 · snapshot and local intake, 26 December 2026",
-      "url": null,
-      "sha256": "3f09fc704c9799e3d358efcd9e41b7a6320f2d626f36d2afb2858b9eac7c3511"
+      "title": "Loom desktop and local model instructions",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/README.md",
+      "sha256": null
     },
     "night": {
       "title": "Patron Night Research · retained register",
@@ -9503,342 +9240,21 @@
       "title": "Luther · six-transfer reconstruction",
       "url": "evidence/Receipt.json",
       "sha256": "2d8a2327fbd4a9209803d094db5b6ce591974d85fa666968a82ef56264a25ab0"
+    },
+    "loom-package": {
+      "title": "Loom desktop build targets",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/chat/package.json",
+      "sha256": null
+    },
+    "loom-workshop": {
+      "title": "Loom W1 workshop guide",
+      "url": "https://github.com/andyfunke/loom-harness/blob/d0fd052234f40ec1aabc6f9334895bf8247e704a/docs/WORKSHOP.md",
+      "sha256": null
+    },
+    "loom-release": {
+      "title": "Loom public releases and available downloads",
+      "url": "https://github.com/andyfunke/loom-harness/releases",
+      "sha256": null
     }
-  },
-  "default": "invoice",
-  "editorial_relationships": [
-    {
-      "source": "rha",
-      "target": "obligation",
-      "assertion": "Retains the original duty against which the plan itself can be examined.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "rha",
-      "target": "recursion",
-      "assertion": "A failed observation can make the observer itself the next subject. Its answer belongs to the original case.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "rha",
-      "target": "convergence",
-      "assertion": "Limits a claim to the result observed under the approved conditions.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "principles",
-      "target": "decompose",
-      "assertion": "Splitting work retains a check of the combined effect.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "principles",
-      "target": "enumerate",
-      "assertion": "Identify the cases and crossings owed within the authorized scope.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "principles",
-      "target": "recursion",
-      "assertion": "Bind the smaller question to its caller and stopping conditions.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "principles",
-      "target": "boundary",
-      "assertion": "The repair worker may lack authority to change the expected result.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "principles",
-      "target": "convergence",
-      "assertion": "Locate the effect at the destination for this occurrence.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "obligation",
-      "target": "authority",
-      "assertion": "An unsettled billing unit changes the expected result and requires a decision.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "decompose",
-      "target": "root",
-      "assertion": "A conversion can belong to the assembled order even when neither leaf owns it.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "enumerate",
-      "target": "independent",
-      "assertion": "A population copied from the candidate alone cannot reveal all its omissions. An independent list still has bounds.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "root",
-      "target": "upward",
-      "assertion": "Challenge the parent even when every listed child passes.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "upward",
-      "target": "decompose",
-      "assertion": "If all children pass and the parent fails, check whether the split lost a duty.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "upward",
-      "target": "recursion",
-      "assertion": "If the check bypassed the caller, qualify the check and return to the same order.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "recursion",
-      "target": "continuation",
-      "assertion": "Preserve the caller, the question, the permitted return and the condition for resumption.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "continuation",
-      "target": "root",
-      "assertion": "Resume the original parent check when the revised observer can examine it.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "root",
-      "target": "join",
-      "assertion": "Inspect the actual argument and downstream behavior.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "join",
-      "target": "wiring",
-      "assertion": "Hold the leaf bodies fixed and vary only the caller.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "wiring",
-      "target": "discriminate",
-      "assertion": "One page conceals the bypass. Two pages expose it even with identical rounding results.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "discriminate",
-      "target": "fit",
-      "assertion": "Odd counts separate the two rounding policies in this example.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "gate4",
-      "target": "wiring",
-      "assertion": "The wrong caller defeats an inference from correct parts to correct composition.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "receipt",
-      "target": "recipient",
-      "assertion": "An acknowledgment can coexist with a consumer using the previous file.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "convergence",
-      "target": "horizon",
-      "assertion": "Separate credit for the local expression from credit for the installed application.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "horizon",
-      "target": "recipient",
-      "assertion": "Identify the observation still owed at the next destination.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "recipient",
-      "target": "reconstruction",
-      "assertion": "Trace the observed result back to the original duty and its occurrence.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "reconstruction",
-      "target": "gate6",
-      "assertion": "A recovered path still leaves the question of other mandatory occurrences.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "gate6",
-      "target": "open",
-      "assertion": "Preserve missing evidence separately from a witnessed contradiction.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "healing",
-      "target": "parking",
-      "assertion": "A repair can restore the cap while damaging the base rate.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "recovery-test",
-      "target": "wiring",
-      "assertion": "Ask which two alternatives the input separates. Oddness alone does not establish wiring discrimination.",
-      "existing": true,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "testgen",
-      "target": "port-megistus-root-integration-testgen",
-      "assertion": "For ROOT integration, derive adverse and lawful receiver cases before wiring.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "join",
-      "target": "port-horus-wire",
-      "assertion": "Construct the expected connections and identify the actual bindings.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "gate4",
-      "target": "port-megistus-wire-gate",
-      "assertion": "Exercise the composed candidate and retain the observed wiring matrix.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": false
-    },
-    {
-      "source": "root",
-      "target": "port-horus-root-join",
-      "assertion": "Consume qualified wiring and independent root expectations before crediting the assembly.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "recursion",
-      "target": "port-horus-reopen",
-      "assertion": "When a premise changes, this operation selects affected work for reopening. It illustrates only that part of recursion.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "gate6",
-      "target": "port-horus-settle",
-      "assertion": "Gathering terminal dispositions preserves unknowns. A settled collection can contain failures.",
-      "existing": false,
-      "origin": "parent",
-      "source_reachable_before": true
-    },
-    {
-      "source": "rha",
-      "target": "principles",
-      "assertion": "Trace the same promise through its five invariants.",
-      "existing": true,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "root",
-      "target": "gate4",
-      "assertion": "Require a composition judgment on the assembly.",
-      "existing": true,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "recipient",
-      "target": "receipt",
-      "assertion": "Ask exactly what this record establishes.",
-      "existing": true,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "upward",
-      "target": "healing",
-      "assertion": "Route a supported defect to repair, retaining unaffected evidence.",
-      "existing": false,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "recursion",
-      "target": "recovery-test",
-      "assertion": "Can the reader recover where this question must return?",
-      "existing": false,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "discriminate",
-      "target": "testgen",
-      "assertion": "Construct the check that distinguishes these arrangements.",
-      "existing": false,
-      "origin": "bridge",
-      "source_reachable_before": true
-    },
-    {
-      "source": "root",
-      "target": "trace",
-      "assertion": "When the price fails and the producer is unseen, recover the same-order value path before assigning a repair."
-    }
-  ]
+  }
 }

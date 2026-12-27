@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "duplex",
-  "rail_revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055",
   "question": "What information determines the next operation?",
   "step": 7,
   "total": 11,

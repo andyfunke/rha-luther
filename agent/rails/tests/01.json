@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "tests",
-  "rail_revision": "3d5239ea4a2c6fec11bf716987c41e0e5caf1263759159e64e600a2838c55ad9",
   "question": "How does a sentence become a test?",
   "step": 1,
   "total": 12,
@@ -29,10 +28,10 @@
       "frozen",
       "root",
       "actor-testgen",
-      "mechanical-testgen",
-      "port-megistus-root-integration-testgen"
+      "mechanical-testgen"
     ],
     "referenced_by": [
+      "loom",
       "hecate",
       "megistus",
       "archimedes",
@@ -41,7 +40,6 @@
       "mechanicalgen",
       "rail",
       "root",
-      "discriminate",
       "assay"
     ],
     "rails": [
@@ -66,10 +64,9 @@
       "frozen": "see also",
       "root": "see also",
       "actor-testgen": "assigns",
-      "mechanical-testgen": "also names",
-      "port-megistus-root-integration-testgen": "For ROOT integration, derive adverse and lawful receiver cases before wiring."
+      "mechanical-testgen": "also names"
     },
-    "revision": "468b5ca97b1e32f8bf2fc5a596c9b33f6285bd6525153a27281d9df24a7610ac"
+    "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
   },
   "previous": null,
   "next": "02.json",
@@ -105,7 +102,6 @@
     "frozen": "../../topics/frozen.json",
     "root": "../../topics/root.json",
     "actor-testgen": "../../topics/actor-testgen.json",
-    "mechanical-testgen": "../../topics/mechanical-testgen.json",
-    "port-megistus-root-integration-testgen": "../../topics/port-megistus-root-integration-testgen.json"
+    "mechanical-testgen": "../../topics/mechanical-testgen.json"
   }
 }

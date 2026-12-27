@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "repair",
-  "rail_revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d",
   "question": "What must stay true when a defect is fixed?",
   "step": 8,
   "total": 9,
@@ -20,30 +19,26 @@
     "related": [
       "gates",
       "open",
-      "delivery",
-      "port-horus-settle"
+      "delivery"
     ],
     "referenced_by": [
       "convergence",
       "delivery",
       "gates",
-      "reconstruction",
       "open"
     ],
     "rails": [
       "repair",
-      "gates",
-      "invoice"
+      "gates"
     ],
     "key": "luther:36d0efdc4e553d85ed12",
     "aliases": [],
     "relations": {
       "gates": "see also",
-      "open": "Preserve missing evidence separately from a witnessed contradiction.",
-      "delivery": "see also",
-      "port-horus-settle": "Gathering terminal dispositions preserves unknowns. A settled collection can contain failures."
+      "open": "see also",
+      "delivery": "see also"
     },
-    "revision": "907d1ab61004372c2180c2c11c63efccfcb8edc43835aad9f68970292b318c44"
+    "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
   },
   "previous": "07.json",
   "next": "09.json",
@@ -62,7 +57,6 @@
   "links": {
     "gates": "../../topics/gates.json",
     "open": "../../topics/open.json",
-    "delivery": "../../topics/delivery.json",
-    "port-horus-settle": "../../topics/port-horus-settle.json"
+    "delivery": "../../topics/delivery.json"
   }
 }

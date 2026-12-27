@@ -23,10 +23,10 @@
       "frozen",
       "root",
       "actor-testgen",
-      "mechanical-testgen",
-      "port-megistus-root-integration-testgen"
+      "mechanical-testgen"
     ],
     "referenced_by": [
+      "loom",
       "hecate",
       "megistus",
       "archimedes",
@@ -35,7 +35,6 @@
       "mechanicalgen",
       "rail",
       "root",
-      "discriminate",
       "assay"
     ],
     "rails": [
@@ -60,10 +59,9 @@
       "frozen": "see also",
       "root": "see also",
       "actor-testgen": "assigns",
-      "mechanical-testgen": "also names",
-      "port-megistus-root-integration-testgen": "For ROOT integration, derive adverse and lawful receiver cases before wiring."
+      "mechanical-testgen": "also names"
     },
-    "revision": "468b5ca97b1e32f8bf2fc5a596c9b33f6285bd6525153a27281d9df24a7610ac"
+    "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
   },
   "sources": {
     "schedule": {
@@ -97,7 +95,6 @@
     "frozen": "frozen.json",
     "root": "root.json",
     "actor-testgen": "actor-testgen.json",
-    "mechanical-testgen": "mechanical-testgen.json",
-    "port-megistus-root-integration-testgen": "port-megistus-root-integration-testgen.json"
+    "mechanical-testgen": "mechanical-testgen.json"
   }
 }

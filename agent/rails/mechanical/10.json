@@ -1,7 +1,6 @@
 {
   "schema": "luther/1",
   "rail": "mechanical",
-  "rail_revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1",
   "question": "When is the next model call unnecessary?",
   "step": 10,
   "total": 10,
@@ -24,12 +23,10 @@
     "referenced_by": [
       "mechanicalgen",
       "codegen",
-      "gate6",
-      "intake"
+      "gate6"
     ],
     "rails": [
-      "mechanical",
-      "invoice"
+      "mechanical"
     ],
     "key": "luther:9a027b2df34e8f05c793",
     "aliases": [],
