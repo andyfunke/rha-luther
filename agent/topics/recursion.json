@@ -13,21 +13,29 @@
     "related": [
       "healing",
       "battery",
-      "continuation"
+      "continuation",
+      "port-horus-reopen",
+      "recovery-test"
     ],
     "referenced_by": [
+      "rha",
       "rra",
-      "principles"
+      "principles",
+      "upward"
     ],
-    "rails": [],
+    "rails": [
+      "invoice"
+    ],
     "key": "luther:7bb3daffbece6faf7bbb",
     "aliases": [],
     "relations": {
       "healing": "see also",
       "battery": "see also",
-      "continuation": "see also"
+      "continuation": "Preserve the caller, the question, the permitted return and the condition for resumption.",
+      "port-horus-reopen": "When a premise changes, this operation selects affected work for reopening. It illustrates only that part of recursion.",
+      "recovery-test": "Can the reader recover where this question must return?"
     },
-    "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+    "revision": "f7cf65c956c6de45b8efbf2f20f645cd0e8be4c4697c801217bce08a943138b8"
   },
   "sources": {
     "portfolio": {
@@ -39,6 +47,8 @@
   "links": {
     "healing": "healing.json",
     "battery": "battery.json",
-    "continuation": "continuation.json"
+    "continuation": "continuation.json",
+    "port-horus-reopen": "port-horus-reopen.json",
+    "recovery-test": "recovery-test.json"
   }
 }

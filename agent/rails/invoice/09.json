@@ -1,0 +1,98 @@
+{
+  "schema": "luther/1",
+  "rail": "invoice",
+  "rail_revision": "b4b8811181328039e06a3d3faa61c7ac6ada0871f49b8f8b9f1c79569b4b47e3",
+  "question": "What does a passing test let us conclude?",
+  "step": 9,
+  "total": 13,
+  "topic": {
+    "id": "discriminate",
+    "title": "G3 · Discrimination",
+    "section": "Verification",
+    "status": "Doctrine",
+    "definition": "Can the observer distinguish a consequential wrong result while accepting a lawful variation?",
+    "procedure": "Hold the observer fixed. Present a supported positive, a nearest adverse change and a harmless alternative. Check the reason for each decision.",
+    "example": "A checker accepting every result misses the adverse case. One rejecting everything loses the lawful control.",
+    "sources": [
+      "hecate",
+      "megistus",
+      "arch"
+    ],
+    "related": [
+      "gates",
+      "controls",
+      "minimum-suite",
+      "lawful-variation",
+      "fit",
+      "testgen"
+    ],
+    "referenced_by": [
+      "archimedes",
+      "testgen",
+      "gates",
+      "controls",
+      "wiring",
+      "lawful-variation"
+    ],
+    "rails": [
+      "tests",
+      "gates",
+      "invoice"
+    ],
+    "key": "luther:6ce15b290687b5c57a0e",
+    "aliases": [],
+    "relations": {
+      "gates": "see also",
+      "controls": "see also",
+      "minimum-suite": "see also",
+      "lawful-variation": "related subject",
+      "fit": "Odd counts separate the two rounding policies in this example.",
+      "testgen": "Construct the check that distinguishes these arrangements."
+    },
+    "revision": "e8e0053cd0f0138f80df198bf07e637c5f504e1adeaacc52e4fb339f87c9082d"
+  },
+  "previous": "08.json",
+  "next": "10.json",
+  "sources": {
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    },
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "arch": {
+      "title": "archimedes / README.md",
+      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
+      "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
+    }
+  },
+  "links": {
+    "gates": "../../topics/gates.json",
+    "controls": "../../topics/controls.json",
+    "minimum-suite": "../../topics/minimum-suite.json",
+    "lawful-variation": "../../topics/lawful-variation.json",
+    "fit": "../../topics/fit.json",
+    "testgen": "../../topics/testgen.json"
+  },
+  "occurrence": {
+    "id": "constant",
+    "topic": "discriminate",
+    "question": "What if the caller always sends two?",
+    "observation": "Three pages cannot separate a correct caller from one that discards the count and sends two. Try five pages. The correct caller charges twenty-one cents. The constant caller charges fourteen. This separates that rival. Other implementations could pass both cases. Inspect the actual connection for a claim about use.",
+    "branches": [
+      [
+        "C",
+        "Return to the local claim"
+      ]
+    ],
+    "kind": "subsidiary question",
+    "parent": "C"
+  },
+  "outcomes": {
+    "C": "08.json"
+  }
+}

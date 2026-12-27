@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "artifacts",
+  "rail_revision": "2b4c2c6527dd216bb636ea263894646f87b3ad3bd791ec8e495b496f6719a27b",
   "question": "Which explanatory products establish the required distinctions?",
   "step": 3,
   "total": 10,

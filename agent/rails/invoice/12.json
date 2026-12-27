@@ -1,0 +1,90 @@
+{
+  "schema": "luther/1",
+  "rail": "invoice",
+  "rail_revision": "b4b8811181328039e06a3d3faa61c7ac6ada0871f49b8f8b9f1c79569b4b47e3",
+  "question": "What does a passing test let us conclude?",
+  "step": 12,
+  "total": 13,
+  "topic": {
+    "id": "recipient",
+    "title": "Recipient effect",
+    "section": "Contracts and evidence",
+    "status": "Doctrine",
+    "definition": "The observable result at the component, user or system for whom the obligation exists. Acknowledgment and subsequent use are different observations.",
+    "procedure": "Bind the observation to the relevant artifact, recipient, occurrence and time. Preserve unknown consumption when only return evidence exists.",
+    "example": "A generator wrote the corrected file. The installed reader may still use the previous one. Read the bill produced by the installed copy.",
+    "sources": [
+      "rubric",
+      "schedule"
+    ],
+    "related": [
+      "receipt",
+      "convergence",
+      "delivery",
+      "recipient-entity",
+      "reconstruction"
+    ],
+    "referenced_by": [
+      "convergence",
+      "horizon",
+      "evidence",
+      "contract",
+      "receipt",
+      "delivery",
+      "predecessor",
+      "recipient-entity"
+    ],
+    "rails": [
+      "duplex",
+      "invoice"
+    ],
+    "key": "luther:34d72de046b22fb799e6",
+    "aliases": [],
+    "relations": {
+      "receipt": "Ask exactly what this record establishes.",
+      "convergence": "see also",
+      "delivery": "see also",
+      "recipient-entity": "effect observed at",
+      "reconstruction": "Trace the observed result back to the original duty and its occurrence."
+    },
+    "revision": "2e9b1e4443c7e679cb0e3906c4fbff017230796bf0db0a715f5027a89e48f498"
+  },
+  "previous": "11.json",
+  "next": "13.json",
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "receipt": "../../topics/receipt.json",
+    "convergence": "../../topics/convergence.json",
+    "delivery": "../../topics/delivery.json",
+    "recipient-entity": "../../topics/recipient-entity.json",
+    "reconstruction": "../../topics/reconstruction.json"
+  },
+  "occurrence": {
+    "id": "old",
+    "topic": "recipient",
+    "question": "A correct price survives a failed delivery",
+    "observation": "The shop ran r1. Preserve the observed price. Investigate installation and routing. Recheck the installed order after correction.",
+    "branches": [
+      [
+        "D",
+        "Return with a new shop observation"
+      ]
+    ],
+    "kind": "reopen delivery",
+    "parent": "D"
+  },
+  "outcomes": {
+    "D": "10.json"
+  }
+}

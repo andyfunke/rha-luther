@@ -15,15 +15,14 @@
       "join",
       "controls",
       "challenge",
-      "loom-local"
+      "discriminate"
     ],
     "referenced_by": [
       "join",
       "gate4",
       "battery",
       "recovery-test",
-      "use-bill",
-      "loom-local"
+      "use-bill"
     ],
     "rails": [
       "mechanical",
@@ -35,9 +34,9 @@
       "join": "see also",
       "controls": "see also",
       "challenge": "see also",
-      "loom-local": "applied check"
+      "discriminate": "One page conceals the bypass. Two pages expose it even with identical rounding results."
     },
-    "revision": "2ceeb68cdee9817f72fa4bbba57c1459e3594b1bbbaa19e6ebf12b88d182a0e9"
+    "revision": "2f921143caadc4f9b96058b59ab052f46cd425d1a4057a146d2cb85e0ea15a8e"
   },
   "sources": {
     "duplex": {
@@ -55,6 +54,6 @@
     "join": "join.json",
     "controls": "controls.json",
     "challenge": "challenge.json",
-    "loom-local": "loom-local.json"
+    "discriminate": "discriminate.json"
   }
 }

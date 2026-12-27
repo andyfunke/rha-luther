@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "inquiry",
+  "rail_revision": "f03bfc4f04995c7270ee1907e572b28a5df87e28637d164f78e82abbc160686d",
   "question": "Which observation could distinguish the explanations?",
   "step": 10,
   "total": 10,
@@ -23,8 +24,7 @@
     ],
     "referenced_by": [
       "search",
-      "source-rule",
-      "loom-local"
+      "source-rule"
     ],
     "rails": [
       "inquiry"

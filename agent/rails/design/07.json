@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "design",
+  "rail_revision": "e8ac2c6a7f8926e77e54405473fcb9657c6cc39877359af821b4fe8a96207405",
   "question": "When can no algorithm make the right decision?",
   "step": 7,
   "total": 8,

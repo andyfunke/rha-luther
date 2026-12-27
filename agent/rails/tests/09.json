@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "tests",
+  "rail_revision": "3d5239ea4a2c6fec11bf716987c41e0e5caf1263759159e64e600a2838c55ad9",
   "question": "How does a sentence become a test?",
   "step": 9,
   "total": 12,
@@ -21,18 +22,22 @@
       "gates",
       "controls",
       "minimum-suite",
-      "lawful-variation"
+      "lawful-variation",
+      "fit",
+      "testgen"
     ],
     "referenced_by": [
       "archimedes",
       "testgen",
       "gates",
       "controls",
+      "wiring",
       "lawful-variation"
     ],
     "rails": [
       "tests",
-      "gates"
+      "gates",
+      "invoice"
     ],
     "key": "luther:6ce15b290687b5c57a0e",
     "aliases": [],
@@ -40,9 +45,11 @@
       "gates": "see also",
       "controls": "see also",
       "minimum-suite": "see also",
-      "lawful-variation": "related subject"
+      "lawful-variation": "related subject",
+      "fit": "Odd counts separate the two rounding policies in this example.",
+      "testgen": "Construct the check that distinguishes these arrangements."
     },
-    "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464"
+    "revision": "e8e0053cd0f0138f80df198bf07e637c5f504e1adeaacc52e4fb339f87c9082d"
   },
   "previous": "08.json",
   "next": "10.json",
@@ -67,6 +74,8 @@
     "gates": "../../topics/gates.json",
     "controls": "../../topics/controls.json",
     "minimum-suite": "../../topics/minimum-suite.json",
-    "lawful-variation": "../../topics/lawful-variation.json"
+    "lawful-variation": "../../topics/lawful-variation.json",
+    "fit": "../../topics/fit.json",
+    "testgen": "../../topics/testgen.json"
   }
 }

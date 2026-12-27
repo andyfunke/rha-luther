@@ -16,18 +16,22 @@
       "gates",
       "controls",
       "minimum-suite",
-      "lawful-variation"
+      "lawful-variation",
+      "fit",
+      "testgen"
     ],
     "referenced_by": [
       "archimedes",
       "testgen",
       "gates",
       "controls",
+      "wiring",
       "lawful-variation"
     ],
     "rails": [
       "tests",
-      "gates"
+      "gates",
+      "invoice"
     ],
     "key": "luther:6ce15b290687b5c57a0e",
     "aliases": [],
@@ -35,9 +39,11 @@
       "gates": "see also",
       "controls": "see also",
       "minimum-suite": "see also",
-      "lawful-variation": "related subject"
+      "lawful-variation": "related subject",
+      "fit": "Odd counts separate the two rounding policies in this example.",
+      "testgen": "Construct the check that distinguishes these arrangements."
     },
-    "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464"
+    "revision": "e8e0053cd0f0138f80df198bf07e637c5f504e1adeaacc52e4fb339f87c9082d"
   },
   "sources": {
     "hecate": {
@@ -60,6 +66,8 @@
     "gates": "gates.json",
     "controls": "controls.json",
     "minimum-suite": "minimum-suite.json",
-    "lawful-variation": "lawful-variation.json"
+    "lawful-variation": "lawful-variation.json",
+    "fit": "fit.json",
+    "testgen": "testgen.json"
   }
 }

@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "duplex",
+  "rail_revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055",
   "question": "What information determines the next operation?",
   "step": 3,
   "total": 11,
@@ -17,9 +18,11 @@
     ],
     "related": [
       "contract",
-      "controls"
+      "controls",
+      "authority"
     ],
     "referenced_by": [
+      "rha",
       "contract",
       "assembly"
     ],
@@ -30,9 +33,10 @@
     "aliases": [],
     "relations": {
       "contract": "see also",
-      "controls": "see also"
+      "controls": "see also",
+      "authority": "An unsettled billing unit changes the expected result and requires a decision."
     },
-    "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
+    "revision": "8d562beda31c738a1a49d261b9270d0eb1005040e7c57f4578ba558ce5d185d4"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -45,6 +49,7 @@
   },
   "links": {
     "contract": "../../topics/contract.json",
-    "controls": "../../topics/controls.json"
+    "controls": "../../topics/controls.json",
+    "authority": "../../topics/authority.json"
   }
 }

@@ -16,8 +16,7 @@
       "root",
       "horus",
       "delivery",
-      "first-use",
-      "loom"
+      "first-use"
     ],
     "referenced_by": [
       "constellation",
@@ -35,10 +34,9 @@
       "root": "see also",
       "horus": "see also",
       "delivery": "see also",
-      "first-use": "related subject",
-      "loom": "development target"
+      "first-use": "related subject"
     },
-    "revision": "d05fa7a42aabc43cec9030e7030114828b38604af44c32e8f35f43f9c8bbd39e"
+    "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
   },
   "sources": {
     "wrapper": {
@@ -57,7 +55,6 @@
     "root": "root.json",
     "horus": "horus.json",
     "delivery": "delivery.json",
-    "first-use": "first-use.json",
-    "loom": "loom.json"
+    "first-use": "first-use.json"
   }
 }

@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "mechanical",
+  "rail_revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1",
   "question": "When is the next model call unnecessary?",
   "step": 5,
   "total": 10,
@@ -28,10 +29,10 @@
       "frozen",
       "root",
       "actor-testgen",
-      "mechanical-testgen"
+      "mechanical-testgen",
+      "port-megistus-root-integration-testgen"
     ],
     "referenced_by": [
-      "loom",
       "hecate",
       "megistus",
       "archimedes",
@@ -40,6 +41,7 @@
       "mechanicalgen",
       "rail",
       "root",
+      "discriminate",
       "assay"
     ],
     "rails": [
@@ -64,9 +66,10 @@
       "frozen": "see also",
       "root": "see also",
       "actor-testgen": "assigns",
-      "mechanical-testgen": "also names"
+      "mechanical-testgen": "also names",
+      "port-megistus-root-integration-testgen": "For ROOT integration, derive adverse and lawful receiver cases before wiring."
     },
-    "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
+    "revision": "468b5ca97b1e32f8bf2fc5a596c9b33f6285bd6525153a27281d9df24a7610ac"
   },
   "previous": "04.json",
   "next": "06.json",
@@ -102,6 +105,7 @@
     "frozen": "../../topics/frozen.json",
     "root": "../../topics/root.json",
     "actor-testgen": "../../topics/actor-testgen.json",
-    "mechanical-testgen": "../../topics/mechanical-testgen.json"
+    "mechanical-testgen": "../../topics/mechanical-testgen.json",
+    "port-megistus-root-integration-testgen": "../../topics/port-megistus-root-integration-testgen.json"
   }
 }

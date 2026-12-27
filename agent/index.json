@@ -1,7 +1,7 @@
 {
   "schema": "luther/1",
-  "default": "mechanical",
-  "entry": "rails/mechanical/01.json",
+  "default": "invoice",
+  "entry": "rails/invoice/01.json",
   "graph": "graph.json",
   "operations": "operations.json",
   "glossary": "glossary.json",
@@ -25,6 +25,7 @@
         "assay",
         "open"
       ],
+      "revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1",
       "start": "rails/mechanical/01.json"
     },
     {
@@ -45,6 +46,7 @@
         "frozen",
         "root"
       ],
+      "revision": "3d5239ea4a2c6fec11bf716987c41e0e5caf1263759159e64e600a2838c55ad9",
       "start": "rails/tests/01.json"
     },
     {
@@ -61,6 +63,7 @@
         "challenge",
         "controls"
       ],
+      "revision": "e8ac2c6a7f8926e77e54405473fcb9657c6cc39877359af821b4fe8a96207405",
       "start": "rails/design/01.json"
     },
     {
@@ -78,6 +81,7 @@
         "gate6",
         "delivery"
       ],
+      "revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d",
       "start": "rails/repair/01.json"
     },
     {
@@ -93,11 +97,10 @@
         "cra",
         "constellation",
         "loom",
-        "loom-mac",
-        "loom-local",
         "workshop",
         "factory"
       ],
+      "revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218",
       "start": "rails/family/01.json"
     },
     {
@@ -115,6 +118,7 @@
         "reconstruction",
         "gate6"
       ],
+      "revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715",
       "start": "rails/gates/01.json"
     },
     {
@@ -125,7 +129,7 @@
         "superlativity",
         "coherence",
         "convergence",
-        "density",
+        "notation",
         "assembly",
         "quipu",
         "jig",
@@ -133,6 +137,7 @@
         "bitparallel",
         "track"
       ],
+      "revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71",
       "start": "rails/research/01.json"
     },
     {
@@ -155,6 +160,7 @@
         "reverse-check",
         "recovery-test"
       ],
+      "revision": "7cb7ba57b073040113e14489aa3a0411a9df56511dd7b83826022f25152f1793",
       "start": "rails/construction/01.json"
     },
     {
@@ -172,6 +178,7 @@
         "use-fix",
         "use-stage"
       ],
+      "revision": "b2c7208f4535a3ee4caaa0673b03ef226a05fc899be6a0a7e23cd53561751de6",
       "start": "rails/workshop/01.json"
     },
     {
@@ -188,6 +195,7 @@
         "limits",
         "authority"
       ],
+      "revision": "6228e6db422fb566b94d8909a705a990e43c7cd7ff2bd0708e947fc98ed4fba6",
       "start": "rails/direction/01.json"
     },
     {
@@ -206,6 +214,7 @@
         "reconstruction",
         "recovery-test"
       ],
+      "revision": "2b4c2c6527dd216bb636ea263894646f87b3ad3bd791ec8e495b496f6719a27b",
       "start": "rails/artifacts/01.json"
     },
     {
@@ -224,6 +233,7 @@
         "fit",
         "evidence"
       ],
+      "revision": "f03bfc4f04995c7270ee1907e572b28a5df87e28637d164f78e82abbc160686d",
       "start": "rails/inquiry/01.json"
     },
     {
@@ -242,6 +252,7 @@
         "recovery-continuation",
         "delivery"
       ],
+      "revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
       "start": "rails/operator/01.json"
     },
     {
@@ -258,6 +269,7 @@
         "ada",
         "megistus"
       ],
+      "revision": "e3a7665786cb5994abd6a5dd6bc4f061835cf437f581b6406b751d1cb6ec7cf1",
       "start": "rails/directional/01.json"
     },
     {
@@ -265,7 +277,7 @@
       "title": "Information and representation",
       "question": "Which decisions remain for the recipient?",
       "steps": [
-        "assembly",
+        "notation",
         "density",
         "semantic-compaction",
         "superlative-generation",
@@ -276,6 +288,7 @@
         "atlas",
         "quipu"
       ],
+      "revision": "aa690f042e56b252bf16d2870793f770d4f6f6c512fe7b006cf0a3185ce2cfbe",
       "start": "rails/representation/01.json"
     },
     {
@@ -295,7 +308,238 @@
         "recipient",
         "assay"
       ],
+      "revision": "702560b1af639e59a014fe4e005f62f26b4676480d0b9bd0776ea874c81e5055",
       "start": "rails/duplex/01.json"
+    },
+    {
+      "id": "invoice",
+      "title": "One order, four questions",
+      "question": "What does a passing test let us conclude?",
+      "steps": [
+        "root",
+        "recursion",
+        "root",
+        "trace",
+        "join",
+        "decompose",
+        "join",
+        "root",
+        "discriminate",
+        "root",
+        "open",
+        "recipient",
+        "gate6"
+      ],
+      "occurrences": [
+        {
+          "id": "A",
+          "topic": "root",
+          "question": "The test passes. What did it exercise?",
+          "observation": "The sheet counter returns two. Billing charges fourteen cents for two units. The test connects the functions itself. Both calculations pass, but the test supplied the very connection the shop needs us to examine.",
+          "branches": [
+            [
+              "observer",
+              "Examine the test that passed"
+            ]
+          ],
+          "kind": "investigate",
+          "parent": "commission"
+        },
+        {
+          "id": "observer",
+          "topic": "recursion",
+          "question": "Can this check catch the wrong caller?",
+          "observation": "Suspend the invoice question. Give the check two callers using the same functions. One sends the sheet count to billing. The other sends the page count. Require the check to accept the first and expose the second. If it cannot reach the shop’s caller, report that gap. Suppose it now passes both controls.",
+          "branches": [
+            [
+              "B",
+              "Return to order X on the unchanged candidate"
+            ]
+          ],
+          "kind": "subsidiary question",
+          "parent": "A"
+        },
+        {
+          "id": "B",
+          "topic": "root",
+          "question": "The invoice says 21¢. Who should fix it?",
+          "observation": "On revision r1 the revised observer sees three units enter billing and a charge of twenty-one cents. The check succeeded. The invoice failed. Billing multiplied its input correctly. Choose only what the evidence supports. Several failures can coexist.",
+          "branches": [
+            [
+              "trace",
+              "We have no observation of what the counter sent"
+            ],
+            [
+              "crossing",
+              "The counter sent two and billing received three"
+            ],
+            [
+              "count",
+              "The counter sent three and billing received three"
+            ],
+            [
+              "bypass",
+              "The call trace shows that the caller skipped the counter"
+            ]
+          ],
+          "kind": "resume",
+          "parent": "A"
+        },
+        {
+          "id": "trace",
+          "topic": "trace",
+          "question": "What did the counter send on this order?",
+          "observation": "Keep the incorrect price on record. Recover the value path for X on r1. A separate successful call to the counter cannot answer this question. If the trace is unavailable, leave responsibility open.",
+          "branches": [
+            [
+              "B",
+              "Return with evidence for this order"
+            ]
+          ],
+          "kind": "missing evidence",
+          "parent": "B"
+        },
+        {
+          "id": "crossing",
+          "topic": "join",
+          "question": "Where did two become three?",
+          "observation": "The contract requires unchanged transfer. Inspect the crossing between the two observations. Identify the substitution before assigning a repair. Keep the correct count and arithmetic.",
+          "branches": [
+            [
+              "B",
+              "Revisit the assignment with the crossing identified"
+            ]
+          ],
+          "kind": "investigate",
+          "parent": "B"
+        },
+        {
+          "id": "count",
+          "topic": "decompose",
+          "question": "Was the count already wrong?",
+          "observation": "Yes. Inspect which pages entered the counter and how it rounded. Agreement between the two observed values still leaves open whether the caller used that result. After correcting a supported fault, exercise the caller again.",
+          "branches": [
+            [
+              "B",
+              "Reconsider the remaining evidence"
+            ]
+          ],
+          "kind": "investigate",
+          "parent": "B"
+        },
+        {
+          "id": "bypass",
+          "topic": "join",
+          "question": "The trace establishes a bypass",
+          "observation": "Here the caller really did send pages straight to billing. Change that connection. Preserve the tested functions, recheck affected controls and repeat order X on the successor revision r2. The recorded expression experiment demonstrates this particular difference. The shop and repair history are illustrative.",
+          "branches": [
+            [
+              "C",
+              "Recheck X on the corrected candidate"
+            ]
+          ],
+          "kind": "witnessed fault",
+          "parent": "B"
+        },
+        {
+          "id": "C",
+          "topic": "root",
+          "question": "The local price is right. What remains?",
+          "observation": "Two units enter billing on r2 and the price is fourteen cents. Keep the r1 failure on r1. Credit the local price for X. The correct number alone cannot establish that the caller used the counter or that the shop runs this revision.",
+          "branches": [
+            [
+              "constant",
+              "Challenge the inference about use"
+            ],
+            [
+              "D",
+              "Follow the delivery to the shop"
+            ]
+          ],
+          "kind": "successor revision",
+          "parent": "B"
+        },
+        {
+          "id": "constant",
+          "topic": "discriminate",
+          "question": "What if the caller always sends two?",
+          "observation": "Three pages cannot separate a correct caller from one that discards the count and sends two. Try five pages. The correct caller charges twenty-one cents. The constant caller charges fourteen. This separates that rival. Other implementations could pass both cases. Inspect the actual connection for a claim about use.",
+          "branches": [
+            [
+              "C",
+              "Return to the local claim"
+            ]
+          ],
+          "kind": "subsidiary question",
+          "parent": "C"
+        },
+        {
+          "id": "D",
+          "topic": "root",
+          "question": "What did the shop receive?",
+          "observation": "First the shop acknowledges the file. That establishes transfer. Later it supplies a fourteen-cent invoice for X. That establishes the observed price. Which revision produced it? Follow the observation about the running application.",
+          "branches": [
+            [
+              "unknown",
+              "The loaded revision is unknown"
+            ],
+            [
+              "old",
+              "The shop used r1"
+            ],
+            [
+              "current",
+              "The shop used r2"
+            ]
+          ],
+          "kind": "change of destination",
+          "parent": "commission"
+        },
+        {
+          "id": "unknown",
+          "topic": "open",
+          "question": "Keep the price. Leave installation open.",
+          "observation": "Ask for an observation binding the running revision to X. Stop here until it is available.",
+          "branches": [
+            [
+              "D",
+              "Resume when the revision is observed"
+            ]
+          ],
+          "kind": "hold",
+          "parent": "D"
+        },
+        {
+          "id": "old",
+          "topic": "recipient",
+          "question": "A correct price survives a failed delivery",
+          "observation": "The shop ran r1. Preserve the observed price. Investigate installation and routing. Recheck the installed order after correction.",
+          "branches": [
+            [
+              "D",
+              "Return with a new shop observation"
+            ]
+          ],
+          "kind": "reopen delivery",
+          "parent": "D"
+        },
+        {
+          "id": "current",
+          "topic": "gate6",
+          "question": "Both observations hold for X",
+          "observation": "The shop used r2 and charged fourteen cents. These two observations support those two claims for this order. Any separately required connection, input range or protected behavior still needs its own evidence.",
+          "branches": [
+            [
+              "limits",
+              "Examine what these observations leave open"
+            ]
+          ],
+          "kind": "bounded result",
+          "parent": "D"
+        }
+      ],
+      "revision": "b4b8811181328039e06a3d3faa61c7ac6ada0871f49b8f8b9f1c79569b4b47e3",
+      "start": "rails/invoice/01.json"
     }
   ]
 }

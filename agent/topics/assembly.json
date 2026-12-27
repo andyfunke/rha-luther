@@ -11,30 +11,31 @@
       "night"
     ],
     "related": [
+      "notation",
       "obligation",
       "coherence",
       "gemma-study",
       "semantic-compaction"
     ],
     "referenced_by": [
-      "quipu",
+      "notation",
       "gemma-study",
       "semantic-compaction"
     ],
     "rails": [
       "research",
-      "inquiry",
-      "representation"
+      "inquiry"
     ],
     "key": "luther:4791c52859c8e3439a4f",
     "aliases": [],
     "relations": {
+      "notation": "see also",
       "obligation": "see also",
       "coherence": "see also",
       "gemma-study": "related subject",
       "semantic-compaction": "related subject"
     },
-    "revision": "85d56704f7242cf08b9fc8874afbb629f16e2e78c070d829f24b265724021a42"
+    "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2"
   },
   "sources": {
     "night": {
@@ -44,6 +45,7 @@
     }
   },
   "links": {
+    "notation": "notation.json",
     "obligation": "obligation.json",
     "coherence": "coherence.json",
     "gemma-study": "gemma-study.json",

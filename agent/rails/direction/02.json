@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "direction",
+  "rail_revision": "6228e6db422fb566b94d8909a705a990e43c7cd7ff2bd0708e947fc98ed4fba6",
   "question": "Does reversing a failure give us a better direction?",
   "step": 2,
   "total": 8,

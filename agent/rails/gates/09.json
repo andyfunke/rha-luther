@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "gates",
+  "rail_revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715",
   "question": "What would justify accepting this result?",
   "step": 9,
   "total": 9,
@@ -19,26 +20,30 @@
     "related": [
       "gates",
       "open",
-      "delivery"
+      "delivery",
+      "port-horus-settle"
     ],
     "referenced_by": [
       "convergence",
       "delivery",
       "gates",
+      "reconstruction",
       "open"
     ],
     "rails": [
       "repair",
-      "gates"
+      "gates",
+      "invoice"
     ],
     "key": "luther:36d0efdc4e553d85ed12",
     "aliases": [],
     "relations": {
       "gates": "see also",
-      "open": "see also",
-      "delivery": "see also"
+      "open": "Preserve missing evidence separately from a witnessed contradiction.",
+      "delivery": "see also",
+      "port-horus-settle": "Gathering terminal dispositions preserves unknowns. A settled collection can contain failures."
     },
-    "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
+    "revision": "907d1ab61004372c2180c2c11c63efccfcb8edc43835aad9f68970292b318c44"
   },
   "previous": "08.json",
   "next": null,
@@ -57,6 +62,7 @@
   "links": {
     "gates": "../../topics/gates.json",
     "open": "../../topics/open.json",
-    "delivery": "../../topics/delivery.json"
+    "delivery": "../../topics/delivery.json",
+    "port-horus-settle": "../../topics/port-horus-settle.json"
   }
 }

@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "gates",
+  "rail_revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715",
   "question": "What would justify accepting this result?",
   "step": 3,
   "total": 9,

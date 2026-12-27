@@ -1,41 +1,53 @@
 {
   "schema": "luther/1",
   "rail": "research",
+  "rail_revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71",
   "question": "Can representation remove work from a model?",
   "step": 4,
   "total": 10,
   "topic": {
-    "id": "density",
-    "title": "Notation density",
+    "id": "notation",
+    "title": "Loom Notation",
     "section": "Research register",
     "status": "Research",
-    "definition": "Useful information per unit of representation. Semantic compaction asks how economically a particular receiver retains consequential distinctions. Superlative generation asks whether the resulting job advances the outcome.",
-    "procedure": "Measure size, preserved distinctions and end-to-end effect separately. A shorter representation may require more downstream inference or repairs.",
-    "example": "Replacing a table with a pointer saves repeated text only if each reader can retrieve the right revision and interpret it correctly.",
+    "definition": "A proposed representation for dispatching LLM work. It aims to reduce what the recipient has to infer and to make repeated transformations mechanical.",
+    "procedure": "Start with the job, its settled operands and the desired output. Choose a grammar or prism that exposes the relationships relevant to this receiver. Measure ingestion, generation, validation and rework separately.",
+    "example": "A shorter prompt that loses a negation is denser and less useful. A longer table can remove ambiguity and reduce the total work.",
     "sources": [
       "night"
     ],
     "related": [
-      "superlativity",
-      "semantic-compaction",
-      "superlative-generation"
+      "assembly",
+      "density",
+      "track",
+      "gemma-study",
+      "async",
+      "semantic-compaction"
     ],
     "referenced_by": [
-      "semantic-compaction",
-      "superlative-generation"
+      "quipu",
+      "assembly",
+      "density",
+      "track",
+      "gemma-study",
+      "async",
+      "semantic-compaction"
     ],
     "rails": [
       "research",
       "representation"
     ],
-    "key": "luther:e0fd95fc98c471c27ccb",
+    "key": "luther:efd137e1d395dc182671",
     "aliases": [],
     "relations": {
-      "superlativity": "see also",
-      "semantic-compaction": "related subject",
-      "superlative-generation": "related subject"
+      "assembly": "see also",
+      "density": "see also",
+      "track": "see also",
+      "gemma-study": "related subject",
+      "async": "related subject",
+      "semantic-compaction": "related subject"
     },
-    "revision": "37c834a1dc42a559b5e050690163691be8fb25f8e424bfccccb57809daf6ccb0"
+    "revision": "445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1"
   },
   "previous": "03.json",
   "next": "05.json",
@@ -47,8 +59,11 @@
     }
   },
   "links": {
-    "superlativity": "../../topics/superlativity.json",
-    "semantic-compaction": "../../topics/semantic-compaction.json",
-    "superlative-generation": "../../topics/superlative-generation.json"
+    "assembly": "../../topics/assembly.json",
+    "density": "../../topics/density.json",
+    "track": "../../topics/track.json",
+    "gemma-study": "../../topics/gemma-study.json",
+    "async": "../../topics/async.json",
+    "semantic-compaction": "../../topics/semantic-compaction.json"
   }
 }

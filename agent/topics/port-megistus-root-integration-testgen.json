@@ -23,6 +23,7 @@
     ],
     "referenced_by": [
       "megistus",
+      "testgen",
       "port-horus-admit",
       "port-horus-port-contract"
     ],

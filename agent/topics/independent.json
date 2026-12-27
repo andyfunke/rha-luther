@@ -16,6 +16,7 @@
       "limits"
     ],
     "referenced_by": [
+      "enumerate",
       "census"
     ],
     "rails": [],

@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "representation",
+  "rail_revision": "aa690f042e56b252bf16d2870793f770d4f6f6c512fe7b006cf0a3185ce2cfbe",
   "question": "Which decisions remain for the recipient?",
   "step": 3,
   "total": 10,
@@ -18,9 +19,11 @@
     "related": [
       "density",
       "assembly",
+      "notation",
       "superlative-generation"
     ],
     "referenced_by": [
+      "notation",
       "assembly",
       "density",
       "superlative-generation"
@@ -33,9 +36,10 @@
     "relations": {
       "density": "see also",
       "assembly": "see also",
+      "notation": "see also",
       "superlative-generation": "see also"
     },
-    "revision": "c66b5f3d02f5bee411fdc193f4dc40a18137de63ffcb0bae9829f6a2573b38e2"
+    "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -49,6 +53,7 @@
   "links": {
     "density": "../../topics/density.json",
     "assembly": "../../topics/assembly.json",
+    "notation": "../../topics/notation.json",
     "superlative-generation": "../../topics/superlative-generation.json"
   }
 }

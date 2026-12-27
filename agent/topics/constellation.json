@@ -35,7 +35,7 @@
     "aliases": [],
     "relations": {
       "patron": "see also",
-      "loom": "desktop harness",
+      "loom": "see also",
       "workshop": "see also",
       "factory": "see also",
       "legis": "see also",
@@ -44,7 +44,7 @@
       "first-use": "operator procedure",
       "port-chiron-install": "assigned operation"
     },
-    "revision": "2d843ef28166af046f2d29e65b5a0785cace7dfce1c7b9349230348aab703895"
+    "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
   },
   "sources": {
     "wrapper": {

@@ -1,17 +1,18 @@
 {
   "schema": "luther/1",
   "rail": "family",
+  "rail_revision": "9eb208edfc739965d7a06b9d6b59070a73769fe09c66f849ccbfd9dbf6883218",
   "question": "What belongs to the method, the portfolio and the product?",
   "step": 1,
-  "total": 12,
+  "total": 10,
   "topic": {
     "id": "rha",
     "title": "RHA",
     "section": "RHA family",
     "status": "Doctrine",
-    "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
+    "definition": "RHA keeps the original promise available for examination after work is divided. Every listed part can pass while the promise fails. A missing relationship, the division itself or the check that missed the fault can become the next subject. Return its answer to the question that prompted it. Preserve earlier results within their scope and keep unresolved duties visible.",
     "procedure": "Preserve what has been verified, identify the earliest consequential discrepancy, change its cause, then check the affected result again. Stop with an explicit gap when no supported move remains.",
-    "example": "An AI can produce a plausible program and a plausible account of why it works. Neither demonstrates what the customer receives.",
+    "example": "A test can supply a missing connection itself. Examine the observer and return to the same order through the actual caller.",
     "sources": [
       "family"
     ],
@@ -23,7 +24,10 @@
       "cra",
       "healing",
       "root-promise",
-      "source-rule"
+      "source-rule",
+      "obligation",
+      "recursion",
+      "convergence"
     ],
     "referenced_by": [
       "rra",
@@ -36,16 +40,19 @@
     "key": "luther:39602d818b9949c2d05a",
     "aliases": [],
     "relations": {
-      "principles": "see also",
+      "principles": "Trace the same promise through its five invariants.",
       "constellation": "see also",
       "rhsa": "see also",
       "rra": "see also",
       "cra": "see also",
       "healing": "see also",
       "root-promise": "defines scope of",
-      "source-rule": "scope of evidence"
+      "source-rule": "scope of evidence",
+      "obligation": "Retains the original duty against which the plan itself can be examined.",
+      "recursion": "A failed observation can make the observer itself the next subject. Its answer belongs to the original case.",
+      "convergence": "Limits a claim to the result observed under the approved conditions."
     },
-    "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
+    "revision": "cf90193c797ac27f984e88e351b8950eb711f266409bda7be1facf43452e75b9"
   },
   "previous": null,
   "next": "02.json",
@@ -64,6 +71,9 @@
     "cra": "../../topics/cra.json",
     "healing": "../../topics/healing.json",
     "root-promise": "../../topics/root-promise.json",
-    "source-rule": "../../topics/source-rule.json"
+    "source-rule": "../../topics/source-rule.json",
+    "obligation": "../../topics/obligation.json",
+    "recursion": "../../topics/recursion.json",
+    "convergence": "../../topics/convergence.json"
   }
 }

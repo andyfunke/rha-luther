@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "gates",
+  "rail_revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715",
   "question": "What would justify accepting this result?",
   "step": 7,
   "total": 9,
@@ -19,7 +20,8 @@
     "related": [
       "gates",
       "join",
-      "wiring"
+      "wiring",
+      "port-megistus-wire-gate"
     ],
     "referenced_by": [
       "upward",
@@ -34,9 +36,10 @@
     "relations": {
       "gates": "see also",
       "join": "see also",
-      "wiring": "see also"
+      "wiring": "The wrong caller defeats an inference from correct parts to correct composition.",
+      "port-megistus-wire-gate": "Exercise the composed candidate and retain the observed wiring matrix."
     },
-    "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9"
+    "revision": "c9d3f2e55c42fe2ea19069746721b5b8eaf2c6a9e2fdf1c503f6ef118275cd5b"
   },
   "previous": "06.json",
   "next": "08.json",
@@ -55,6 +58,7 @@
   "links": {
     "gates": "../../topics/gates.json",
     "join": "../../topics/join.json",
-    "wiring": "../../topics/wiring.json"
+    "wiring": "../../topics/wiring.json",
+    "port-megistus-wire-gate": "../../topics/port-megistus-wire-gate.json"
   }
 }

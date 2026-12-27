@@ -18,10 +18,12 @@
     "referenced_by": [
       "mechanicalgen",
       "codegen",
-      "gate6"
+      "gate6",
+      "intake"
     ],
     "rails": [
-      "mechanical"
+      "mechanical",
+      "invoice"
     ],
     "key": "luther:9a027b2df34e8f05c793",
     "aliases": [],

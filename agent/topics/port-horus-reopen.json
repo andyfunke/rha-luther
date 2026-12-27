@@ -16,6 +16,7 @@
       "rail"
     ],
     "referenced_by": [
+      "recursion",
       "horus",
       "port-horus-flash",
       "port-horus-intervene"

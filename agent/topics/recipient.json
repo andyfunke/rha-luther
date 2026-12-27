@@ -15,30 +15,33 @@
       "receipt",
       "convergence",
       "delivery",
-      "recipient-entity"
+      "recipient-entity",
+      "reconstruction"
     ],
     "referenced_by": [
       "convergence",
+      "horizon",
       "evidence",
       "contract",
       "receipt",
       "delivery",
       "predecessor",
-      "recipient-entity",
-      "loom-local"
+      "recipient-entity"
     ],
     "rails": [
-      "duplex"
+      "duplex",
+      "invoice"
     ],
     "key": "luther:34d72de046b22fb799e6",
     "aliases": [],
     "relations": {
-      "receipt": "see also",
+      "receipt": "Ask exactly what this record establishes.",
       "convergence": "see also",
       "delivery": "see also",
-      "recipient-entity": "effect observed at"
+      "recipient-entity": "effect observed at",
+      "reconstruction": "Trace the observed result back to the original duty and its occurrence."
     },
-    "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
+    "revision": "2e9b1e4443c7e679cb0e3906c4fbff017230796bf0db0a715f5027a89e48f498"
   },
   "sources": {
     "rubric": {
@@ -56,6 +59,7 @@
     "receipt": "receipt.json",
     "convergence": "convergence.json",
     "delivery": "delivery.json",
-    "recipient-entity": "recipient-entity.json"
+    "recipient-entity": "recipient-entity.json",
+    "reconstruction": "reconstruction.json"
   }
 }

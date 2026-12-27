@@ -15,13 +15,14 @@
     "related": [
       "rail",
       "horus",
+      "intake",
       "epoch",
-      "order-conflict",
-      "source-rule"
+      "order-conflict"
     ],
     "referenced_by": [
       "constellation",
       "rail",
+      "intake",
       "order-conflict"
     ],
     "rails": [
@@ -38,11 +39,11 @@
     "relations": {
       "rail": "see also",
       "horus": "see also",
+      "intake": "see also",
       "epoch": "see also",
-      "order-conflict": "related subject",
-      "source-rule": "scope of instructions"
+      "order-conflict": "related subject"
     },
-    "revision": "cfd0fdb38e6b69d4f46bf4bcd72062edc5569030885836988ac2cdb7fccaf73c"
+    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
   },
   "sources": {
     "legis": {
@@ -64,8 +65,8 @@
   "links": {
     "rail": "rail.json",
     "horus": "horus.json",
+    "intake": "intake.json",
     "epoch": "epoch.json",
-    "order-conflict": "order-conflict.json",
-    "source-rule": "source-rule.json"
+    "order-conflict": "order-conflict.json"
   }
 }

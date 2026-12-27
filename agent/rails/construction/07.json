@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "construction",
+  "rail_revision": "7cb7ba57b073040113e14489aa3a0411a9df56511dd7b83826022f25152f1793",
   "question": "What does a fully linked compendium require?",
   "step": 7,
   "total": 14,

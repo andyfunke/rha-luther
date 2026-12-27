@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "operator",
+  "rail_revision": "8f3d3ef08dfc2a2b2ffc13a6af50cfa2b61c168e4396ce931843a2eb7d99d5f8",
   "question": "What does the operator supply and receive?",
   "step": 5,
   "total": 10,
@@ -20,13 +21,14 @@
     "related": [
       "rail",
       "horus",
+      "intake",
       "epoch",
-      "order-conflict",
-      "source-rule"
+      "order-conflict"
     ],
     "referenced_by": [
       "constellation",
       "rail",
+      "intake",
       "order-conflict"
     ],
     "rails": [
@@ -43,11 +45,11 @@
     "relations": {
       "rail": "see also",
       "horus": "see also",
+      "intake": "see also",
       "epoch": "see also",
-      "order-conflict": "related subject",
-      "source-rule": "scope of instructions"
+      "order-conflict": "related subject"
     },
-    "revision": "cfd0fdb38e6b69d4f46bf4bcd72062edc5569030885836988ac2cdb7fccaf73c"
+    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
   },
   "previous": "04.json",
   "next": "06.json",
@@ -71,8 +73,8 @@
   "links": {
     "rail": "../../topics/rail.json",
     "horus": "../../topics/horus.json",
+    "intake": "../../topics/intake.json",
     "epoch": "../../topics/epoch.json",
-    "order-conflict": "../../topics/order-conflict.json",
-    "source-rule": "../../topics/source-rule.json"
+    "order-conflict": "../../topics/order-conflict.json"
   }
 }

@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "construction",
+  "rail_revision": "7cb7ba57b073040113e14489aa3a0411a9df56511dd7b83826022f25152f1793",
   "question": "What does a fully linked compendium require?",
   "step": 14,
   "total": 14,
@@ -11,7 +12,7 @@
     "status": "Proposed study",
     "definition": "Can someone reconstruct a procedure from published entries alone?",
     "procedure": "Hide the author’s explanation. Give a new reader the packet, inputs and a defective result. Require the correct intervention, endpoint and remaining uncertainty.",
-    "example": "Ask why an odd page count exposes the bad billing connection. A reader who only names the two functions has missed the join.",
+    "example": "One page hides a billing bypass. Two pages expose it while leaving both rounding rules in agreement. Ask which alternatives the observation separates.",
     "sources": [
       "luther"
     ],
@@ -22,6 +23,7 @@
       "artifact-credit"
     ],
     "referenced_by": [
+      "recursion",
       "root-promise",
       "sufficiency",
       "artifact-credit"
@@ -35,10 +37,10 @@
     "relations": {
       "challenge": "see also",
       "reconstruction": "see also",
-      "wiring": "see also",
+      "wiring": "Ask which two alternatives the input separates. Oddness alone does not establish wiring discrimination.",
       "artifact-credit": "related subject"
     },
-    "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620"
+    "revision": "6e58bb7129f6beae898e4b0b46630c5e8159a2c0b69fb6f12775d3a9da48d930"
   },
   "previous": "13.json",
   "next": null,

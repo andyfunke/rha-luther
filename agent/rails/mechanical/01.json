@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "mechanical",
+  "rail_revision": "632de190483aa7f0bc961e0bb497ba9f9b5be8bbde1e9fabe5f7451f5afa8da1",
   "question": "When is the next model call unnecessary?",
   "step": 1,
   "total": 10,

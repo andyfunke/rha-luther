@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "gates",
+  "rail_revision": "fca3f828ab6fb179768ea49ccd4ba06d377febe3d3dbc9b9063572eed0c2f715",
   "question": "What would justify accepting this result?",
   "step": 8,
   "total": 9,
@@ -18,11 +19,13 @@
     ],
     "related": [
       "upward",
-      "gates"
+      "gates",
+      "gate6"
     ],
     "referenced_by": [
       "jacquard",
       "upward",
+      "recipient",
       "gates",
       "recovery-test",
       "reverse-check"
@@ -35,9 +38,10 @@
     "aliases": [],
     "relations": {
       "upward": "see also",
-      "gates": "see also"
+      "gates": "see also",
+      "gate6": "A recovered path still leaves the question of other mandatory occurrences."
     },
-    "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d"
+    "revision": "87b752e52b9598be88d601a71e1924182455153c93c0e68c80ff2de34f46e24a"
   },
   "previous": "07.json",
   "next": "09.json",
@@ -55,6 +59,7 @@
   },
   "links": {
     "upward": "../../topics/upward.json",
-    "gates": "../../topics/gates.json"
+    "gates": "../../topics/gates.json",
+    "gate6": "../../topics/gate6.json"
   }
 }

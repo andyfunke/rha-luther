@@ -19,6 +19,7 @@
     ],
     "referenced_by": [
       "horus",
+      "root",
       "port-horus-born",
       "port-horus-epoch-qualify",
       "port-megistus-wire-gate"

@@ -14,7 +14,8 @@
     "related": [
       "gates",
       "join",
-      "wiring"
+      "wiring",
+      "port-megistus-wire-gate"
     ],
     "referenced_by": [
       "upward",
@@ -29,9 +30,10 @@
     "relations": {
       "gates": "see also",
       "join": "see also",
-      "wiring": "see also"
+      "wiring": "The wrong caller defeats an inference from correct parts to correct composition.",
+      "port-megistus-wire-gate": "Exercise the composed candidate and retain the observed wiring matrix."
     },
-    "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9"
+    "revision": "c9d3f2e55c42fe2ea19069746721b5b8eaf2c6a9e2fdf1c503f6ef118275cd5b"
   },
   "sources": {
     "hecate": {
@@ -48,6 +50,7 @@
   "links": {
     "gates": "gates.json",
     "join": "join.json",
-    "wiring": "wiring.json"
+    "wiring": "wiring.json",
+    "port-megistus-wire-gate": "port-megistus-wire-gate.json"
   }
 }

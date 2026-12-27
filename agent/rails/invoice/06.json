@@ -1,0 +1,71 @@
+{
+  "schema": "luther/1",
+  "rail": "invoice",
+  "rail_revision": "b4b8811181328039e06a3d3faa61c7ac6ada0871f49b8f8b9f1c79569b4b47e3",
+  "question": "What does a passing test let us conclude?",
+  "step": 6,
+  "total": 13,
+  "topic": {
+    "id": "decompose",
+    "title": "Decomposition",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Separate a compound promise into individually addressable obligations while retaining their joint effect.",
+    "procedure": "Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.",
+    "example": "Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.",
+    "sources": [
+      "portfolio"
+    ],
+    "related": [
+      "jacquard",
+      "contract",
+      "root"
+    ],
+    "referenced_by": [
+      "principles",
+      "upward"
+    ],
+    "rails": [
+      "invoice"
+    ],
+    "key": "luther:776a63b9882fd7ac117e",
+    "aliases": [],
+    "relations": {
+      "jacquard": "see also",
+      "contract": "see also",
+      "root": "A conversion can belong to the assembled order even when neither leaf owns it."
+    },
+    "revision": "f956874ce560981d5eab7e322cf8be0d253a99b82310db07256e4c1e21d4962e"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "portfolio": {
+      "title": "RHA Proposal Specifications / sections 3–6",
+      "url": null,
+      "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+    }
+  },
+  "links": {
+    "jacquard": "../../topics/jacquard.json",
+    "contract": "../../topics/contract.json",
+    "root": "../../topics/root.json"
+  },
+  "occurrence": {
+    "id": "count",
+    "topic": "decompose",
+    "question": "Was the count already wrong?",
+    "observation": "Yes. Inspect which pages entered the counter and how it rounded. Agreement between the two observed values still leaves open whether the caller used that result. After correcting a supported fault, exercise the caller again.",
+    "branches": [
+      [
+        "B",
+        "Reconsider the remaining evidence"
+      ]
+    ],
+    "kind": "investigate",
+    "parent": "B"
+  },
+  "outcomes": {
+    "B": "03.json"
+  }
+}

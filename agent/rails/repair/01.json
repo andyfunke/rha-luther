@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "repair",
+  "rail_revision": "38f38c370f2dfef90dbb74afaba01309e912a111bc8710be5dd18feac1df279d",
   "question": "What must stay true when a defect is fixed?",
   "step": 1,
   "total": 9,

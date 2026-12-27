@@ -1,6 +1,7 @@
 {
   "schema": "luther/1",
   "rail": "research",
+  "rail_revision": "311731b1a709638c3ba111df5ea45134a34a2129f4bdb38a18bbd3445f479e71",
   "question": "Can representation remove work from a model?",
   "step": 2,
   "total": 10,

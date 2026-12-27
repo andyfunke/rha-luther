@@ -19,6 +19,7 @@
     ],
     "referenced_by": [
       "horus",
+      "gate6",
       "port-hecate-enumerate",
       "port-megistus-testgen",
       "port-horus-born",
