@@ -1,6 +1,6 @@
 # RHA Universe
 [Complete reading edition](https://andyfunke.github.io/rha-luther/master.html)
-The initial HTML contains the study guide, all 61 full articles with prior art and proposed investigations, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
+The initial HTML contains the study guide, all 59 full articles with prior art and proposed investigations, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
 [Current guide](https://andyfunke.github.io/rha-luther/guide.html)
 [Term records](https://andyfunke.github.io/rha-luther/RHA-Universe.jsonl)
 [Research records](https://andyfunke.github.io/rha-luther/RHA-Research.jsonl)

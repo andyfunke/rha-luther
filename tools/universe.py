@@ -12,7 +12,7 @@ def read(name):return (SRC/name).read_text('utf8')
 def records(name):return [json.loads(x) for x in read(name+'.jsonl').splitlines()]
 terms=records('RHA-Universe')
 papers=records('RHA-Research')
-assert len(terms)==61 and len(papers)==123
+assert len(terms)==59 and len(papers)==123
 def slug(x):return re.sub('[^a-z0-9]+','-',x.lower()).strip('-')
 def link(url,name,style=''):return f'<a href="{escape(url,quote=True)}" class="{style}">{escape(name)}</a>'
 def toc(items):return ''.join(link(u,n,'jump') for u,n in items)
@@ -119,23 +119,23 @@ def edition(host,dest):
   articles_text.append('<section id="'+filename[:-5]+'">'+section+'</section>')
  contents=toc([('#articles','Subject articles'),('#current','01 Â· Study guide'),('#g-precedents','Prior work'),('#g-experiments','Laboratory'),('#vocabulary','02 Â· All terms'),('#proposals','03 Â· All proposals'),('#bibliography','04 Â· Sources'),('#history','05 Â· Archived edition'),('#end-of-wiki','End marker')])
  full='<div class="tag">RHA Universe Â· Complete reading edition</div><p>Use sections 1â€“4 for the current study material. Section 5 reproduces the historical Luther compendium for comparison. All reading text is present in this document. External papers, executables and downloadable datasets remain linked. Check for the end marker before claiming complete coverage.</p>'
- for ident,prefix,body in [('current','g-',guide),('vocabulary','t-','<h1>Glossary Â· 61 entries</h1>'+glossarybody),('proposals','q-',research),('bibliography','l-',library)]:
+ for ident,prefix,body in [('current','g-',guide),('vocabulary','t-','<h1>Glossary Â· 59 entries</h1>'+glossarybody),('proposals','q-',research),('bibliography','l-',library)]:
   if ident=='vocabulary':
    full+='<div id="articles"><h1>RHA articles</h1>'+toc([('#'+article_url(r)[:-5],r['term']) for r in terms])+'\n'.join(articles_text)+'</div>'
   full+=f'<div id="{ident}">'+combine(body,prefix)+'</div>\n'
- full+='<div class="legacy" id="history"><h2>Archive Â· Historical Luther edition</h2><p>The text below belongs to the earlier wiki. Use its procedures and measurements in their original scope.</p>'+old+'</div><p id="end-of-wiki">End of RHA Universe Â· 61 articles and their glossary entries Â· 123 proposals Â· Luther archive included.</p>'
+ full+='<div class="legacy" id="history"><h2>Archive Â· Historical Luther edition</h2><p>The text below belongs to the earlier wiki. Use its procedures and measurements in their original scope.</p>'+old+'</div><p id="end-of-wiki">End of RHA Universe Â· 59 articles and their glossary entries Â· 123 proposals Â· Luther archive included.</p>'
  files={
  **pages,
  'index.html':page('index.html','Recursive Healing Algorithm',home(terms),script=True),
  'guide.html':page('guide.html','Study guide',guide,menu),
- 'terms.html':page('terms.html','Glossary','<h1>Glossary</h1>'+filterbox('61 subjects')+glossarybody,alphabet,True),
+ 'terms.html':page('terms.html','Glossary','<h1>Glossary</h1>'+filterbox('59 subjects')+glossarybody,alphabet,True),
  'inquiry.html':page('inquiry.html','Research',research.replace('</h1>','</h1>'+filterbox('123 proposals'),1),areas,True),
  'library.html':page('library.html','Library',library.replace('</h1>', '</h1>'+downloads,1),libnav),
  'master.html':page('master.html','Complete text',full,contents),
  'universe.css':read('site.css'),'universe.js':read('site.js'),
  'llms.txt':f'''# RHA Universe
 [Complete reading edition]({origin}master.html)
-The initial HTML contains the study guide, all 61 full articles with prior art and proposed investigations, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
+The initial HTML contains the study guide, all 59 full articles with prior art and proposed investigations, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
 [Current guide]({origin}guide.html)
 [Term records]({origin}RHA-Universe.jsonl)
 [Research records]({origin}RHA-Research.jsonl)

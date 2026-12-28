@@ -2,7 +2,7 @@
 
 [Open the study guide](https://andyfunke.github.io/rha-luther/) · [Complete text for bots](https://andyfunke.github.io/rha-luther/master.html) · [Luther archive](https://andyfunke.github.io/rha-luther/archive.html)
 
-The public edition includes the guide, 61 RHA articles and their glossary entries, 123 research proposals, sources and the historical compendium in one HTML response. Search the article index from any subject page. Each RHA subject has a stable entry page and links to related readings. The final marker is end-of-wiki.
+The public edition includes the guide, 59 RHA articles and their glossary entries, 123 research proposals, sources and the historical compendium in one HTML response. Search the article index from any subject page. Each RHA subject has a stable entry page and links to related readings. The final marker is end-of-wiki.
 
 Edit the current material under tools/edition and run python -B tools/export.py. Commit the generated root files with their sources. The exporter rebuilds the historical compendium against the original index and checks it byte for byte before rendering the new edition. Keep legacy article routes stable. The archive ZIP contains the complete previous site.
 

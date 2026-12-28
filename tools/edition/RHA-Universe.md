@@ -54,13 +54,11 @@ The first three questions can have different answers. A cheaper test may improve
 
 ## From an idea to an obligation
 
-The shop owner decides what “free” means. The programmer can derive a bill once that decision is made. In Constellation, a Jacquard row keeps the rule, the condition that activates it and the observation that tests it together. An adverse twin changes what should happen. An invariant twin changes the input while preserving the required result.
+The shop owner decides what “free” means. The programmer can derive a bill once that decision is made. In Constellation, a Jacquard row keeps the rule, the condition that activates it and the observation that tests it together.
 
 | Term | Meaning | What to inspect |
 |---|---|---|
 | Jacquard row | A traceable rendering of one rule or branch with conditions, declaration, examples, witness and source. | Follow R01.2 from the overnight rule to the computed duration. One sentence may need several rows. |
-| Adverse twin | A nearby case chosen to demand a materially different observation. | Move the departure from minute 30 to 31 and expect a higher bill. |
-| Invariant twin | A changed case that must preserve a selected observation. | Shift both times by one minute without changing duration. |
 
 ## Turning disagreement into a test
 
@@ -153,7 +151,7 @@ A **PASS** needs a bounded claim and current support. **FAIL** records a contrad
 
 ### Transfer exercise | The print shop
 
-The [duplex example][duplex] charges seven cents per physical sheet. Three pages require two sheets and cost 14 cents. Use two pages as the adverse twin (7 cents) and four as the invariant twin (14 cents). A correct checker accepts all three correct answers. “Adverse” means the observation must change. Rejecting the two-page input would itself be a defect.
+The [duplex example][duplex] charges seven cents per physical sheet. Three pages require two sheets and cost 14 cents. Two pages cost 7 cents. Four pages still cost 14 cents. The checker should accept all three correct bills.
 
 Now give billing the page count directly. It returns 21 cents for three pages even though each function works on its own. Ask students to explain why the error resembles Parking C and to design a probe that detects both mistakes without hard-coding either price.
 

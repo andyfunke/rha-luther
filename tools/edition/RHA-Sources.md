@@ -4,7 +4,7 @@
 
 The earlier edition contained 10 Charter chapters, 192 articles and 123 research proposals. The new base keeps the seminar sequence and Parking problem. It incorporates the five invariants, six judgments, directed Patron exchanges, decoder criterion, controls, repair evidence and research routes. Detailed operator contracts and historical demonstrations remain reference readings. Use the current [entry contract](https://github.com/andyfunke/constellation/blob/790dfba4fca39c3a4ecb91bb31d622e11b679fd7/skills/chiron-constellation/SKILL.md) for execution authority.
 
-**Editorial corrections.** Negative construction infers a design requirement from an obstruction. Fault injection tests an examiner. An adverse twin can be a valid input demanding a changed answer. The engineering and portfolio expansions of RHSA are indexed separately. The general schedule and an actual job history answer different questions.
+**Editorial corrections.** Negative construction infers a design requirement from an obstruction. Fault injection tests an examiner. The engineering and portfolio expansions of RHSA are indexed separately. The general schedule and an actual job history answer different questions.
 
 [Source revision](https://github.com/andyfunke/rha-luther/tree/0b2732e8a0a9da6b55ab561544d4b8fb10204f1d) · Master SHA-256 `bc5b1e8ef85f0a06c95e7daf9271a465a1cbc52da1d4e62b31a8cf3310593ac7`. Links open the live edition. Keys identify the earlier source subjects. Research pins are preserved in [JSONL](RHA-Research.jsonl).
 
@@ -15,7 +15,6 @@ Each reference is related reading. Some entries apply an older idea to a new exa
 | Study term | Related reading |
 |---|---|
 | [Ada Lovelace / Ada / Lovelace](RHA-Universe.md#who-does-what) | [Ada Lovelace](https://andyfunke.github.io/rha-luther/master.html#article-ada) |
-| [Adverse twin](RHA-Universe.md#from-an-idea-to-an-obligation) | [Positive, adverse and invariant twins](https://andyfunke.github.io/rha-luther/master.html#article-controls) |
 | [Archimedes](RHA-Universe.md#who-does-what) | [Archimedes](https://andyfunke.github.io/rha-luther/master.html#article-archimedes) |
 | [Ariadne](RHA-Universe.md#who-does-what) | [Ariadne](https://andyfunke.github.io/rha-luther/master.html#article-ariadne) |
 | [ArtifactGen](RHA-Universe.md#turning-disagreement-into-a-test) | [ArtifactGen](https://andyfunke.github.io/rha-luther/master.html#article-artifactgen) |
@@ -46,7 +45,6 @@ Each reference is related reading. Some entries apply an older idea to a new exa
 | [Genesis](RHA-Universe.md#who-does-what) | [One-shot factory](https://andyfunke.github.io/rha-luther/master.html#article-factory) |
 | [Harmonic / Superlative Echoance](RHA-Universe.md#foundations) | [Harmonic](https://andyfunke.github.io/rha-luther/master.html#article-harmonic) |
 | [Horus / Nexus / Superrunner](RHA-Universe.md#who-does-what) | [Horus](https://andyfunke.github.io/rha-luther/master.html#article-horus) |
-| [Invariant twin](RHA-Universe.md#from-an-idea-to-an-obligation) | [Positive, adverse and invariant twins](https://andyfunke.github.io/rha-luther/master.html#article-controls) |
 | [Jacquard](RHA-Universe.md#who-does-what) | [Jacquard](https://andyfunke.github.io/rha-luther/master.html#article-jacquard) |
 | [Jacquard row](RHA-Universe.md#from-an-idea-to-an-obligation) | [Jacquard row](https://andyfunke.github.io/rha-luther/master.html#article-row) |
 | [Janus](RHA-Universe.md#who-does-what) | [Janus](https://andyfunke.github.io/rha-luther/master.html#article-janus) |
