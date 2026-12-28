@@ -22,7 +22,8 @@
       "transfer-register",
       "janus",
       "daedalus",
-      "port-hecate-enumerate"
+      "port-hecate-enumerate",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "patron",
@@ -37,7 +38,8 @@
       "recursive-construction",
       "work-pair",
       "transfer-register",
-      "port-hecate-enumerate"
+      "port-hecate-enumerate",
+      "rha-techno-exchange"
     ],
     "rails": [
       "tests",
@@ -111,7 +113,8 @@
       "transfer-register": "related subject",
       "janus": "sends a workshop transfer to",
       "daedalus": "sends a workshop transfer to",
-      "port-hecate-enumerate": "assigned operation"
+      "port-hecate-enumerate": "assigned operation",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
   },
@@ -146,6 +149,7 @@
     "transfer-register": "transfer-register.json",
     "janus": "janus.json",
     "daedalus": "daedalus.json",
-    "port-hecate-enumerate": "port-hecate-enumerate.json"
+    "port-hecate-enumerate": "port-hecate-enumerate.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

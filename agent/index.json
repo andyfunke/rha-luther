@@ -1,7 +1,7 @@
 {
   "schema": "luther/1",
-  "default": "mechanical",
-  "entry": "rails/mechanical/01.json",
+  "default": "charter",
+  "entry": "rails/charter/01.json",
   "graph": "graph.json",
   "operations": "operations.json",
   "glossary": "glossary.json",
@@ -9,6 +9,24 @@
   "questions": "questions.json",
   "answers": "answers.json",
   "rails": [
+    {
+      "id": "charter",
+      "title": "The RHA Technological Charter",
+      "question": "How can the same decomposition advance engineering capability and reliability?",
+      "steps": [
+        "rha-techno-charter",
+        "rha-techno-capability",
+        "rha-techno-workshop",
+        "rha-techno-exchange",
+        "rha-techno-continuation",
+        "rha-techno-fidelity",
+        "rha-techno-example",
+        "rha-techno-competition",
+        "rha-techno-evidence",
+        "rha-techno-reader"
+      ],
+      "start": "rails/charter/01.json"
+    },
     {
       "id": "mechanical",
       "title": "MechanicalGen",
@@ -295,5 +313,6 @@
       ],
       "start": "rails/duplex/01.json"
     }
-  ]
+  ],
+  "charter": "charter.txt"
 }

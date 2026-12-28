@@ -17,7 +17,9 @@
       "rollback",
       "tombstone",
       "parking",
-      "oracle"
+      "oracle",
+      "rha-techno-continuation",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "rha",
@@ -30,7 +32,9 @@
       "frozen",
       "tombstone",
       "parking",
-      "use-fix"
+      "use-fix",
+      "rha-techno-continuation",
+      "rha-techno-fidelity"
     ],
     "rails": [
       "repair"
@@ -43,7 +47,9 @@
       "rollback": "see also",
       "tombstone": "see also",
       "parking": "see also",
-      "oracle": "checks against"
+      "oracle": "checks against",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision.",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
   },
@@ -65,6 +71,8 @@
     "rollback": "rollback.json",
     "tombstone": "tombstone.json",
     "parking": "parking.json",
-    "oracle": "oracle.json"
+    "oracle": "oracle.json",
+    "rha-techno-continuation": "rha-techno-continuation.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

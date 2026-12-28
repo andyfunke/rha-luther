@@ -14,12 +14,14 @@
     "related": [
       "daedalus",
       "horizon",
-      "negative"
+      "negative",
+      "rha-techno-workshop"
     ],
     "referenced_by": [
       "horizon",
       "daedalus",
-      "negative"
+      "negative",
+      "rha-techno-workshop"
     ],
     "rails": [
       "design"
@@ -30,7 +32,8 @@
     "relations": {
       "daedalus": "performed by",
       "horizon": "see also",
-      "negative": "see also"
+      "negative": "see also",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
     "revision": "1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab"
   },
@@ -49,6 +52,7 @@
   "links": {
     "daedalus": "daedalus.json",
     "horizon": "horizon.json",
-    "negative": "negative.json"
+    "negative": "negative.json",
+    "rha-techno-workshop": "rha-techno-workshop.json"
   }
 }

@@ -20,14 +20,16 @@
     "related": [
       "ada",
       "born",
-      "receipt"
+      "receipt",
+      "rha-techno-continuation"
     ],
     "referenced_by": [
       "horizon",
       "ada",
       "born",
       "testgen",
-      "receipt"
+      "receipt",
+      "rha-techno-continuation"
     ],
     "rails": [
       "tests"
@@ -38,7 +40,8 @@
     "relations": {
       "ada": "performed by",
       "born": "see also",
-      "receipt": "see also"
+      "receipt": "see also",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
     "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
   },
@@ -64,6 +67,7 @@
   "links": {
     "ada": "../../topics/ada.json",
     "born": "../../topics/born.json",
-    "receipt": "../../topics/receipt.json"
+    "receipt": "../../topics/receipt.json",
+    "rha-techno-continuation": "../../topics/rha-techno-continuation.json"
   }
 }

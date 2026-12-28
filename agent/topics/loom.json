@@ -14,11 +14,15 @@
       "constellation",
       "workshop",
       "factory",
-      "intake"
+      "intake",
+      "rha-techno-charter",
+      "rha-techno-competition"
     ],
     "referenced_by": [
       "constellation",
-      "intake"
+      "intake",
+      "rha-techno-charter",
+      "rha-techno-competition"
     ],
     "rails": [
       "family"
@@ -32,7 +36,9 @@
       "constellation": "see also",
       "workshop": "see also",
       "factory": "see also",
-      "intake": "see also"
+      "intake": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-competition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence."
     },
     "revision": "83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78"
   },
@@ -47,6 +53,8 @@
     "constellation": "constellation.json",
     "workshop": "workshop.json",
     "factory": "factory.json",
-    "intake": "intake.json"
+    "intake": "intake.json",
+    "rha-techno-charter": "rha-techno-charter.json",
+    "rha-techno-competition": "rha-techno-competition.json"
   }
 }

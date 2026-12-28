@@ -19,11 +19,13 @@
     "related": [
       "gates",
       "hecate",
-      "controls"
+      "controls",
+      "rha-techno-workshop"
     ],
     "referenced_by": [
       "hecate",
-      "expansion"
+      "expansion",
+      "rha-techno-workshop"
     ],
     "rails": [
       "construction"
@@ -34,7 +36,8 @@
     "relations": {
       "gates": "see also",
       "hecate": "performed by",
-      "controls": "see also"
+      "controls": "see also",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
     "revision": "7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5"
   },
@@ -55,6 +58,7 @@
   "links": {
     "gates": "../../topics/gates.json",
     "hecate": "../../topics/hecate.json",
-    "controls": "../../topics/controls.json"
+    "controls": "../../topics/controls.json",
+    "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
   }
 }

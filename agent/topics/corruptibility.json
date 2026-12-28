@@ -14,12 +14,14 @@
       "jig",
       "join",
       "demerit",
-      "corruption"
+      "corruption",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "demerit",
       "jig",
-      "corruption"
+      "corruption",
+      "rha-techno-fidelity"
     ],
     "rails": [],
     "key": "luther:b4577f4768cfae1ba20b",
@@ -28,7 +30,8 @@
       "jig": "see also",
       "join": "see also",
       "demerit": "see also",
-      "corruption": "related subject"
+      "corruption": "related subject",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07"
   },
@@ -43,6 +46,7 @@
     "jig": "jig.json",
     "join": "join.json",
     "demerit": "demerit.json",
-    "corruption": "corruption.json"
+    "corruption": "corruption.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

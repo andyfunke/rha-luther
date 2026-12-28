@@ -23,7 +23,8 @@
       "researchgen",
       "hecate",
       "daedalus",
-      "port-janus-compare"
+      "port-janus-compare",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "workshop",
@@ -40,7 +41,8 @@
       "use-stock",
       "transfer-register",
       "researchgen",
-      "port-janus-compare"
+      "port-janus-compare",
+      "rha-techno-exchange"
     ],
     "rails": [
       "inquiry",
@@ -107,7 +109,8 @@
       "researchgen": "related subject",
       "hecate": "sends a workshop transfer to",
       "daedalus": "sends a workshop transfer to",
-      "port-janus-compare": "assigned operation"
+      "port-janus-compare": "assigned operation",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
   },
@@ -143,6 +146,7 @@
     "researchgen": "researchgen.json",
     "hecate": "hecate.json",
     "daedalus": "daedalus.json",
-    "port-janus-compare": "port-janus-compare.json"
+    "port-janus-compare": "port-janus-compare.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

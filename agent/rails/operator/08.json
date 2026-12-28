@@ -21,7 +21,8 @@
       "telemetry",
       "parallax",
       "source-rule",
-      "order-conflict"
+      "order-conflict",
+      "rha-techno-evidence"
     ],
     "referenced_by": [
       "convergence",
@@ -37,7 +38,8 @@
       "telemetry",
       "track",
       "source-rule",
-      "order-conflict"
+      "order-conflict",
+      "rha-techno-evidence"
     ],
     "rails": [
       "operator"
@@ -49,7 +51,8 @@
       "telemetry": "see also",
       "parallax": "see also",
       "source-rule": "related subject",
-      "order-conflict": "related subject"
+      "order-conflict": "related subject",
+      "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
     "revision": "0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71"
   },
@@ -72,6 +75,7 @@
     "telemetry": "../../topics/telemetry.json",
     "parallax": "../../topics/parallax.json",
     "source-rule": "../../topics/source-rule.json",
-    "order-conflict": "../../topics/order-conflict.json"
+    "order-conflict": "../../topics/order-conflict.json",
+    "rha-techno-evidence": "../../topics/rha-techno-evidence.json"
   }
 }

@@ -14,12 +14,14 @@
     "related": [
       "mechanicalgen",
       "telemetry",
-      "testgen"
+      "testgen",
+      "rha-techno-evidence"
     ],
     "referenced_by": [
       "mechanicalgen",
       "battery",
-      "mechanical-testgen"
+      "mechanical-testgen",
+      "rha-techno-evidence"
     ],
     "rails": [
       "mechanical",
@@ -30,7 +32,8 @@
     "relations": {
       "mechanicalgen": "see also",
       "telemetry": "see also",
-      "testgen": "see also"
+      "testgen": "see also",
+      "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
     "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3"
   },
@@ -49,6 +52,7 @@
   "links": {
     "mechanicalgen": "mechanicalgen.json",
     "telemetry": "telemetry.json",
-    "testgen": "testgen.json"
+    "testgen": "testgen.json",
+    "rha-techno-evidence": "rha-techno-evidence.json"
   }
 }

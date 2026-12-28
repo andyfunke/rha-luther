@@ -24,7 +24,8 @@
       "daedalus",
       "quipu",
       "decoder",
-      "interactions"
+      "interactions",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "hecate",
@@ -33,7 +34,8 @@
       "quipu",
       "artifactgen",
       "decoder",
-      "interactions"
+      "interactions",
+      "rha-techno-exchange"
     ],
     "rails": [
       "artifacts",
@@ -104,7 +106,8 @@
       "daedalus": "see also",
       "quipu": "see also",
       "decoder": "related subject",
-      "interactions": "related subject"
+      "interactions": "related subject",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
   },
@@ -134,6 +137,7 @@
     "daedalus": "../../topics/daedalus.json",
     "quipu": "../../topics/quipu.json",
     "decoder": "../../topics/decoder.json",
-    "interactions": "../../topics/interactions.json"
+    "interactions": "../../topics/interactions.json",
+    "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
   }
 }

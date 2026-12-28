@@ -16,7 +16,9 @@
       "hecate",
       "janus",
       "row",
-      "work-pair"
+      "work-pair",
+      "rha-techno-workshop",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "workshop",
@@ -25,7 +27,9 @@
       "limits",
       "authority",
       "work-pair",
-      "use-bill"
+      "use-bill",
+      "rha-techno-workshop",
+      "rha-techno-example"
     ],
     "rails": [
       "workshop",
@@ -41,7 +45,9 @@
       "hecate": "see also",
       "janus": "see also",
       "row": "see also",
-      "work-pair": "uses"
+      "work-pair": "uses",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
   },
@@ -62,6 +68,8 @@
     "hecate": "hecate.json",
     "janus": "janus.json",
     "row": "row.json",
-    "work-pair": "work-pair.json"
+    "work-pair": "work-pair.json",
+    "rha-techno-workshop": "rha-techno-workshop.json",
+    "rha-techno-example": "rha-techno-example.json"
   }
 }

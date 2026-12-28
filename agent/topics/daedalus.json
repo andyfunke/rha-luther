@@ -24,7 +24,8 @@
       "transfer-register",
       "atlas",
       "hecate",
-      "janus"
+      "janus",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "patron",
@@ -38,7 +39,8 @@
       "use-stock",
       "decoder",
       "transfer-register",
-      "atlas"
+      "atlas",
+      "rha-techno-exchange"
     ],
     "rails": [
       "design",
@@ -107,7 +109,8 @@
       "transfer-register": "related subject",
       "atlas": "related subject",
       "hecate": "sends a workshop transfer to",
-      "janus": "sends a workshop transfer to"
+      "janus": "sends a workshop transfer to",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
   },
@@ -140,6 +143,7 @@
     "transfer-register": "transfer-register.json",
     "atlas": "atlas.json",
     "hecate": "hecate.json",
-    "janus": "janus.json"
+    "janus": "janus.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

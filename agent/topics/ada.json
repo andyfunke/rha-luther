@@ -19,7 +19,8 @@
       "continuation",
       "artifactgen",
       "recovery-continuation",
-      "port-ada-checkpoint"
+      "port-ada-checkpoint",
+      "rha-techno-continuation"
     ],
     "referenced_by": [
       "horizon",
@@ -32,7 +33,8 @@
       "use-stage",
       "artifactgen",
       "recovery-continuation",
-      "port-ada-checkpoint"
+      "port-ada-checkpoint",
+      "rha-techno-continuation"
     ],
     "rails": [
       "directional"
@@ -62,7 +64,8 @@
       "continuation": "see also",
       "artifactgen": "related subject",
       "recovery-continuation": "related subject",
-      "port-ada-checkpoint": "assigned operation"
+      "port-ada-checkpoint": "assigned operation",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
     "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
   },
@@ -90,6 +93,7 @@
     "continuation": "continuation.json",
     "artifactgen": "artifactgen.json",
     "recovery-continuation": "recovery-continuation.json",
-    "port-ada-checkpoint": "port-ada-checkpoint.json"
+    "port-ada-checkpoint": "port-ada-checkpoint.json",
+    "rha-techno-continuation": "rha-techno-continuation.json"
   }
 }

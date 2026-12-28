@@ -15,7 +15,8 @@
       "hecate",
       "fit",
       "negative",
-      "reduce-cases"
+      "reduce-cases",
+      "rha-techno-capability"
     ],
     "referenced_by": [
       "cra",
@@ -26,7 +27,8 @@
       "preserve",
       "work-pair",
       "use-guide",
-      "reduce-cases"
+      "reduce-cases",
+      "rha-techno-capability"
     ],
     "rails": [
       "construction"
@@ -38,7 +40,8 @@
       "hecate": "performed by",
       "fit": "see also",
       "negative": "see also",
-      "reduce-cases": "related subject"
+      "reduce-cases": "related subject",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
     "revision": "c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95"
   },
@@ -58,6 +61,7 @@
     "hecate": "hecate.json",
     "fit": "fit.json",
     "negative": "negative.json",
-    "reduce-cases": "reduce-cases.json"
+    "reduce-cases": "reduce-cases.json",
+    "rha-techno-capability": "rha-techno-capability.json"
   }
 }

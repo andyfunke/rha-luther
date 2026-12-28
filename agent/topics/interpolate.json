@@ -14,11 +14,13 @@
     "related": [
       "ada",
       "horizon",
-      "continuation"
+      "continuation",
+      "rha-techno-continuation"
     ],
     "referenced_by": [
       "ada",
-      "use-stage"
+      "use-stage",
+      "rha-techno-continuation"
     ],
     "rails": [],
     "patron": "ada",
@@ -27,7 +29,8 @@
     "relations": {
       "ada": "performed by",
       "horizon": "see also",
-      "continuation": "see also"
+      "continuation": "see also",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
     "revision": "a4833f0a4af89e55331e24a386cb98e7b88954b7b3c11db9dfc3c60a6c9dac91"
   },
@@ -46,6 +49,7 @@
   "links": {
     "ada": "ada.json",
     "horizon": "horizon.json",
-    "continuation": "continuation.json"
+    "continuation": "continuation.json",
+    "rha-techno-continuation": "rha-techno-continuation.json"
   }
 }

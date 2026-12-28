@@ -292,5 +292,65 @@
     "definition": "Recorded measurements of execution, including duration, token usage, operation counts, targets and outcomes.",
     "topic": "telemetry",
     "line": 92
+  },
+  {
+    "name": "The RHA Technological Charter",
+    "definition": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+    "topic": "rha-techno-charter",
+    "line": 1
+  },
+  {
+    "name": "The Externalization of Engineering Intelligence",
+    "definition": "Separate inference from the work of selecting, preserving and checking each assignment.",
+    "topic": "rha-techno-capability",
+    "line": 1
+  },
+  {
+    "name": "The Engineering of Specifications",
+    "definition": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+    "topic": "rha-techno-workshop",
+    "line": 1
+  },
+  {
+    "name": "The Composition of Patron Intelligence",
+    "definition": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
+    "topic": "rha-techno-exchange",
+    "line": 1
+  },
+  {
+    "name": "The Architecture of Continuation",
+    "definition": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision.",
+    "topic": "rha-techno-continuation",
+    "line": 1
+  },
+  {
+    "name": "Congruency, Fidelity and Reliability",
+    "definition": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient.",
+    "topic": "rha-techno-fidelity",
+    "line": 1
+  },
+  {
+    "name": "The Complete Engineering Undertaking",
+    "definition": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice.",
+    "topic": "rha-techno-example",
+    "line": 1
+  },
+  {
+    "name": "The Competitive and Economic Proposition",
+    "definition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence.",
+    "topic": "rha-techno-competition",
+    "line": 1
+  },
+  {
+    "name": "The Demonstration of Technological Advantage",
+    "definition": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions.",
+    "topic": "rha-techno-evidence",
+    "line": 1
+  },
+  {
+    "name": "Instructions for Interpreting the RHA Portfolio",
+    "definition": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA.",
+    "topic": "rha-techno-reader",
+    "line": 1
   }
 ]

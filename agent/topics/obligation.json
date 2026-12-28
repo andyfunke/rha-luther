@@ -12,11 +12,13 @@
     ],
     "related": [
       "contract",
-      "controls"
+      "controls",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "contract",
-      "assembly"
+      "assembly",
+      "rha-techno-fidelity"
     ],
     "rails": [
       "duplex"
@@ -25,7 +27,8 @@
     "aliases": [],
     "relations": {
       "contract": "see also",
-      "controls": "see also"
+      "controls": "see also",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
   },
@@ -38,6 +41,7 @@
   },
   "links": {
     "contract": "contract.json",
-    "controls": "controls.json"
+    "controls": "controls.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

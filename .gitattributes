@@ -1,0 +1,2 @@
+agent/charter.txt text eol=lf
+agent/charter/*.md text eol=lf

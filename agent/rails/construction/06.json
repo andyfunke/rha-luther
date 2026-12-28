@@ -17,12 +17,14 @@
     ],
     "related": [
       "hecate",
-      "admission"
+      "admission",
+      "rha-techno-capability"
     ],
     "referenced_by": [
       "cra",
       "hecate",
-      "work-pair"
+      "work-pair",
+      "rha-techno-capability"
     ],
     "rails": [
       "construction"
@@ -32,7 +34,8 @@
     "aliases": [],
     "relations": {
       "hecate": "performed by",
-      "admission": "see also"
+      "admission": "see also",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
     "revision": "aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb"
   },
@@ -47,6 +50,7 @@
   },
   "links": {
     "hecate": "../../topics/hecate.json",
-    "admission": "../../topics/admission.json"
+    "admission": "../../topics/admission.json",
+    "rha-techno-capability": "../../topics/rha-techno-capability.json"
   }
 }

@@ -19,11 +19,13 @@
       "recipient",
       "receipt",
       "controls",
-      "source-rule"
+      "source-rule",
+      "rha-techno-evidence"
     ],
     "referenced_by": [
       "search",
-      "source-rule"
+      "source-rule",
+      "rha-techno-evidence"
     ],
     "rails": [
       "inquiry"
@@ -34,7 +36,8 @@
       "recipient": "see also",
       "receipt": "see also",
       "controls": "see also",
-      "source-rule": "related subject"
+      "source-rule": "related subject",
+      "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
     "revision": "184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b"
   },
@@ -51,6 +54,7 @@
     "recipient": "../../topics/recipient.json",
     "receipt": "../../topics/receipt.json",
     "controls": "../../topics/controls.json",
-    "source-rule": "../../topics/source-rule.json"
+    "source-rule": "../../topics/source-rule.json",
+    "rha-techno-evidence": "../../topics/rha-techno-evidence.json"
   }
 }

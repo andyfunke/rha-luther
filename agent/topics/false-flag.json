@@ -13,11 +13,13 @@
     "related": [
       "janus",
       "negative-janus",
-      "exo"
+      "exo",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "exo",
-      "janus"
+      "janus",
+      "rha-techno-fidelity"
     ],
     "rails": [],
     "patron": "janus",
@@ -26,7 +28,8 @@
     "relations": {
       "janus": "performed by",
       "negative-janus": "see also",
-      "exo": "see also"
+      "exo": "see also",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2"
   },
@@ -40,6 +43,7 @@
   "links": {
     "janus": "janus.json",
     "negative-janus": "negative-janus.json",
-    "exo": "exo.json"
+    "exo": "exo.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

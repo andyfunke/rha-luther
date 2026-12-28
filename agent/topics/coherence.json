@@ -14,11 +14,15 @@
     "related": [
       "superlativity",
       "convergence",
-      "join"
+      "join",
+      "rha-techno-charter",
+      "rha-techno-workshop"
     ],
     "referenced_by": [
       "superlativity",
-      "assembly"
+      "assembly",
+      "rha-techno-charter",
+      "rha-techno-workshop"
     ],
     "rails": [
       "research"
@@ -28,7 +32,9 @@
     "relations": {
       "superlativity": "see also",
       "convergence": "see also",
-      "join": "see also"
+      "join": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
     "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
   },
@@ -47,6 +53,8 @@
   "links": {
     "superlativity": "superlativity.json",
     "convergence": "convergence.json",
-    "join": "join.json"
+    "join": "join.json",
+    "rha-techno-charter": "rha-techno-charter.json",
+    "rha-techno-workshop": "rha-techno-workshop.json"
   }
 }

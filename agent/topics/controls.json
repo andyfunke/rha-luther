@@ -14,7 +14,8 @@
     "related": [
       "discriminate",
       "row",
-      "lawful-variation"
+      "lawful-variation",
+      "rha-techno-evidence"
     ],
     "referenced_by": [
       "jacquard",
@@ -29,7 +30,8 @@
       "wiring",
       "paired",
       "independent",
-      "lawful-variation"
+      "lawful-variation",
+      "rha-techno-evidence"
     ],
     "rails": [
       "design"
@@ -39,7 +41,8 @@
     "relations": {
       "discriminate": "see also",
       "row": "see also",
-      "lawful-variation": "related subject"
+      "lawful-variation": "related subject",
+      "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
     "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc"
   },
@@ -58,6 +61,7 @@
   "links": {
     "discriminate": "discriminate.json",
     "row": "row.json",
-    "lawful-variation": "lawful-variation.json"
+    "lawful-variation": "lawful-variation.json",
+    "rha-techno-evidence": "rha-techno-evidence.json"
   }
 }

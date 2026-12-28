@@ -20,12 +20,16 @@
       "mechanical-composition",
       "open",
       "assay",
-      "artifactgen"
+      "artifactgen",
+      "rha-techno-capability",
+      "rha-techno-competition"
     ],
     "referenced_by": [
       "constellation",
       "mechanical-composition",
-      "assay"
+      "assay",
+      "rha-techno-capability",
+      "rha-techno-competition"
     ],
     "rails": [
       "mechanical"
@@ -46,7 +50,9 @@
       "mechanical-composition": "see also",
       "open": "see also",
       "assay": "see also",
-      "artifactgen": "related determination"
+      "artifactgen": "related determination",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment.",
+      "rha-techno-competition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence."
     },
     "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
   },
@@ -75,6 +81,8 @@
     "mechanical-composition": "mechanical-composition.json",
     "open": "open.json",
     "assay": "assay.json",
-    "artifactgen": "artifactgen.json"
+    "artifactgen": "artifactgen.json",
+    "rha-techno-capability": "rha-techno-capability.json",
+    "rha-techno-competition": "rha-techno-competition.json"
   }
 }

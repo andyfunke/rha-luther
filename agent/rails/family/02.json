@@ -21,11 +21,13 @@
       "enumerate",
       "recursion",
       "boundary",
-      "convergence"
+      "convergence",
+      "rha-techno-charter"
     ],
     "referenced_by": [
       "rha",
-      "cra"
+      "cra",
+      "rha-techno-charter"
     ],
     "rails": [
       "family"
@@ -37,7 +39,8 @@
       "enumerate": "see also",
       "recursion": "see also",
       "boundary": "see also",
-      "convergence": "see also"
+      "convergence": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
     "revision": "f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6"
   },
@@ -60,6 +63,7 @@
     "enumerate": "../../topics/enumerate.json",
     "recursion": "../../topics/recursion.json",
     "boundary": "../../topics/boundary.json",
-    "convergence": "../../topics/convergence.json"
+    "convergence": "../../topics/convergence.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json"
   }
 }

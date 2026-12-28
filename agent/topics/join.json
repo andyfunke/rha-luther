@@ -15,7 +15,8 @@
       "contract",
       "root",
       "wiring",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "coherence",
@@ -28,7 +29,8 @@
       "gate4",
       "wiring",
       "correspondence",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-exchange"
     ],
     "rails": [
       "mechanical"
@@ -39,7 +41,8 @@
       "contract": "see also",
       "root": "see also",
       "wiring": "see also",
-      "recipient-entity": "related subject"
+      "recipient-entity": "related subject",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
   },
@@ -59,6 +62,7 @@
     "contract": "contract.json",
     "root": "root.json",
     "wiring": "wiring.json",
-    "recipient-entity": "recipient-entity.json"
+    "recipient-entity": "recipient-entity.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

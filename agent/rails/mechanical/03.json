@@ -22,7 +22,8 @@
       "positive-janus",
       "codegen",
       "artifactgen",
-      "researchgen"
+      "researchgen",
+      "rha-techno-capability"
     ],
     "referenced_by": [
       "archimedes",
@@ -33,7 +34,8 @@
       "oracle",
       "minimum-suite",
       "artifactgen",
-      "researchgen"
+      "researchgen",
+      "rha-techno-capability"
     ],
     "rails": [
       "mechanical",
@@ -50,7 +52,8 @@
       "positive-janus": "see also",
       "codegen": "see also",
       "artifactgen": "related subject",
-      "researchgen": "related subject"
+      "researchgen": "related subject",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
     "revision": "af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165"
   },
@@ -74,6 +77,7 @@
     "positive-janus": "../../topics/positive-janus.json",
     "codegen": "../../topics/codegen.json",
     "artifactgen": "../../topics/artifactgen.json",
-    "researchgen": "../../topics/researchgen.json"
+    "researchgen": "../../topics/researchgen.json",
+    "rha-techno-capability": "../../topics/rha-techno-capability.json"
   }
 }

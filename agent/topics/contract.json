@@ -14,7 +14,8 @@
       "obligation",
       "join",
       "recipient",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "decompose",
@@ -22,7 +23,8 @@
       "obligation",
       "join",
       "predecessor",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-exchange"
     ],
     "rails": [],
     "key": "luther:708913c22e16a75b335b",
@@ -31,7 +33,8 @@
       "obligation": "see also",
       "join": "see also",
       "recipient": "see also",
-      "recipient-entity": "related subject"
+      "recipient-entity": "related subject",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241"
   },
@@ -46,6 +49,7 @@
     "obligation": "obligation.json",
     "join": "join.json",
     "recipient": "recipient.json",
-    "recipient-entity": "recipient-entity.json"
+    "recipient-entity": "recipient-entity.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

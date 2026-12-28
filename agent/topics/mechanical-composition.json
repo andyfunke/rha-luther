@@ -14,12 +14,14 @@
     "related": [
       "mechanicalgen",
       "jig",
-      "join"
+      "join",
+      "rha-techno-capability"
     ],
     "referenced_by": [
       "mechanicalgen",
       "codegen",
-      "jig"
+      "jig",
+      "rha-techno-capability"
     ],
     "rails": [
       "duplex"
@@ -29,7 +31,8 @@
     "relations": {
       "mechanicalgen": "see also",
       "jig": "see also",
-      "join": "see also"
+      "join": "see also",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
     "revision": "868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb"
   },
@@ -48,6 +51,7 @@
   "links": {
     "mechanicalgen": "mechanicalgen.json",
     "jig": "jig.json",
-    "join": "join.json"
+    "join": "join.json",
+    "rha-techno-capability": "rha-techno-capability.json"
   }
 }

@@ -24,13 +24,15 @@
       "horus",
       "mechanicalgen",
       "first-use",
-      "port-chiron-install"
+      "port-chiron-install",
+      "rha-techno-charter"
     ],
     "referenced_by": [
       "rha",
       "loom",
       "first-use",
-      "port-chiron-install"
+      "port-chiron-install",
+      "rha-techno-charter"
     ],
     "rails": [
       "family",
@@ -47,7 +49,8 @@
       "horus": "see also",
       "mechanicalgen": "includes",
       "first-use": "operator procedure",
-      "port-chiron-install": "assigned operation"
+      "port-chiron-install": "assigned operation",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
     "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
   },
@@ -69,6 +72,7 @@
     "horus": "../../topics/horus.json",
     "mechanicalgen": "../../topics/mechanicalgen.json",
     "first-use": "../../topics/first-use.json",
-    "port-chiron-install": "../../topics/port-chiron-install.json"
+    "port-chiron-install": "../../topics/port-chiron-install.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json"
   }
 }

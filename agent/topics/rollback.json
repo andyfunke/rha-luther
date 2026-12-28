@@ -13,13 +13,15 @@
     "related": [
       "tombstone",
       "healing",
-      "parking"
+      "parking",
+      "rha-techno-continuation"
     ],
     "referenced_by": [
       "ariadne",
       "healing",
       "tombstone",
-      "parking"
+      "parking",
+      "rha-techno-continuation"
     ],
     "rails": [
       "repair"
@@ -29,7 +31,8 @@
     "relations": {
       "tombstone": "see also",
       "healing": "see also",
-      "parking": "see also"
+      "parking": "see also",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
     "revision": "6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1"
   },
@@ -43,6 +46,7 @@
   "links": {
     "tombstone": "tombstone.json",
     "healing": "healing.json",
-    "parking": "parking.json"
+    "parking": "parking.json",
+    "rha-techno-continuation": "rha-techno-continuation.json"
   }
 }

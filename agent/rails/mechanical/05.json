@@ -28,7 +28,8 @@
       "frozen",
       "root",
       "actor-testgen",
-      "mechanical-testgen"
+      "mechanical-testgen",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "hecate",
@@ -39,7 +40,8 @@
       "mechanicalgen",
       "rail",
       "root",
-      "assay"
+      "assay",
+      "rha-techno-example"
     ],
     "rails": [
       "mechanical",
@@ -63,7 +65,8 @@
       "frozen": "see also",
       "root": "see also",
       "actor-testgen": "assigns",
-      "mechanical-testgen": "also names"
+      "mechanical-testgen": "also names",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
   },
@@ -101,6 +104,7 @@
     "frozen": "../../topics/frozen.json",
     "root": "../../topics/root.json",
     "actor-testgen": "../../topics/actor-testgen.json",
-    "mechanical-testgen": "../../topics/mechanical-testgen.json"
+    "mechanical-testgen": "../../topics/mechanical-testgen.json",
+    "rha-techno-example": "../../topics/rha-techno-example.json"
   }
 }

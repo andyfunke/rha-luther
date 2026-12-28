@@ -19,7 +19,8 @@
     "related": [
       "testgen",
       "join",
-      "gate4"
+      "gate4",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "factory",
@@ -27,7 +28,8 @@
       "lower",
       "testgen",
       "join",
-      "actor-testgen"
+      "actor-testgen",
+      "rha-techno-fidelity"
     ],
     "rails": [
       "tests"
@@ -37,7 +39,8 @@
     "relations": {
       "testgen": "see also",
       "join": "see also",
-      "gate4": "see also"
+      "gate4": "see also",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c"
   },
@@ -58,6 +61,7 @@
   "links": {
     "testgen": "../../topics/testgen.json",
     "join": "../../topics/join.json",
-    "gate4": "../../topics/gate4.json"
+    "gate4": "../../topics/gate4.json",
+    "rha-techno-fidelity": "../../topics/rha-techno-fidelity.json"
   }
 }

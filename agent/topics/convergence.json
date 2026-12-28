@@ -15,14 +15,20 @@
       "recipient",
       "horizon",
       "gate6",
-      "receipt"
+      "receipt",
+      "rha-techno-charter",
+      "rha-techno-workshop",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "principles",
       "superlativity",
       "coherence",
       "recipient",
-      "delivery"
+      "delivery",
+      "rha-techno-charter",
+      "rha-techno-workshop",
+      "rha-techno-fidelity"
     ],
     "rails": [
       "research"
@@ -33,7 +39,10 @@
       "recipient": "see also",
       "horizon": "see also",
       "gate6": "see also",
-      "receipt": "see also"
+      "receipt": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
   },
@@ -53,6 +62,9 @@
     "recipient": "recipient.json",
     "horizon": "horizon.json",
     "gate6": "gate6.json",
-    "receipt": "receipt.json"
+    "receipt": "receipt.json",
+    "rha-techno-charter": "rha-techno-charter.json",
+    "rha-techno-workshop": "rha-techno-workshop.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

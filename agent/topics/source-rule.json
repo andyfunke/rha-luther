@@ -15,7 +15,9 @@
       "receipt",
       "evidence",
       "order-conflict",
-      "first-use"
+      "first-use",
+      "rha-techno-fidelity",
+      "rha-techno-reader"
     ],
     "referenced_by": [
       "rha",
@@ -23,7 +25,9 @@
       "receipt",
       "authority",
       "order-conflict",
-      "first-use"
+      "first-use",
+      "rha-techno-fidelity",
+      "rha-techno-reader"
     ],
     "rails": [],
     "key": "luther:c28bb63abf1be8c3fafd",
@@ -33,7 +37,9 @@
       "receipt": "see also",
       "evidence": "see also",
       "order-conflict": "see also",
-      "first-use": "related subject"
+      "first-use": "related subject",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient.",
+      "rha-techno-reader": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA."
     },
     "revision": "ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483"
   },
@@ -49,6 +55,8 @@
     "receipt": "receipt.json",
     "evidence": "evidence.json",
     "order-conflict": "order-conflict.json",
-    "first-use": "first-use.json"
+    "first-use": "first-use.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json",
+    "rha-techno-reader": "rha-techno-reader.json"
   }
 }

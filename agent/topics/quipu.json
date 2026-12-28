@@ -17,7 +17,8 @@
       "occurrence",
       "reduce-cases",
       "transfer-register",
-      "atlas"
+      "atlas",
+      "rha-techno-exchange"
     ],
     "referenced_by": [
       "daedalus",
@@ -28,7 +29,8 @@
       "correspondence",
       "reduce-cases",
       "transfer-register",
-      "atlas"
+      "atlas",
+      "rha-techno-exchange"
     ],
     "rails": [
       "research",
@@ -43,7 +45,8 @@
       "occurrence": "locates",
       "reduce-cases": "related subject",
       "transfer-register": "related subject",
-      "atlas": "related subject"
+      "atlas": "related subject",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
     "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
   },
@@ -65,6 +68,7 @@
     "occurrence": "occurrence.json",
     "reduce-cases": "reduce-cases.json",
     "transfer-register": "transfer-register.json",
-    "atlas": "atlas.json"
+    "atlas": "atlas.json",
+    "rha-techno-exchange": "rha-techno-exchange.json"
   }
 }

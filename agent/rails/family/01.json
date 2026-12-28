@@ -23,12 +23,16 @@
       "cra",
       "healing",
       "root-promise",
-      "source-rule"
+      "source-rule",
+      "rha-techno-charter",
+      "rha-techno-reader"
     ],
     "referenced_by": [
       "rra",
       "rhsa",
-      "root-promise"
+      "root-promise",
+      "rha-techno-charter",
+      "rha-techno-reader"
     ],
     "rails": [
       "family"
@@ -43,7 +47,9 @@
       "cra": "see also",
       "healing": "see also",
       "root-promise": "defines scope of",
-      "source-rule": "scope of evidence"
+      "source-rule": "scope of evidence",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-reader": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA."
     },
     "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
   },
@@ -64,6 +70,8 @@
     "cra": "../../topics/cra.json",
     "healing": "../../topics/healing.json",
     "root-promise": "../../topics/root-promise.json",
-    "source-rule": "../../topics/source-rule.json"
+    "source-rule": "../../topics/source-rule.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json",
+    "rha-techno-reader": "../../topics/rha-techno-reader.json"
   }
 }

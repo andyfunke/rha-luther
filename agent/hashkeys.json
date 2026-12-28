@@ -1656,5 +1656,111 @@
       "source_sha256": "8c413de12c6dd0d833d819565d1f91e44e3b40b3b550d2e5a2eabb0f7854959b",
       "path": "guides/specimens.html"
     }
+  },
+  "charter": {
+    "document": "agent/charter.txt",
+    "sha256": "429cb2daf856809518921708860cd88c194df387d1791f983078ee1f509262d8",
+    "pages": {
+      "article-rha-techno-charter.html": {
+        "key": "luther:33e1ac2368c3dd035607",
+        "body_sha256": "4126939f4c46755b4fa4ae325e68023eb01a02943062c5676b6896b55692ffaa",
+        "source_key": "luther:9464e38fba90af368bfc",
+        "source_sha256": "ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+        "revision": "ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+        "source": "agent/charter/rha-techno-charter.md",
+        "path": "articles/charter/article-rha-techno-charter.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-capability.html": {
+        "key": "luther:ef36fea59e8cf71901a4",
+        "body_sha256": "57cfa800bfd87539dd00ef7e42a9dc9bc566f78534ef094b9c9ef1d1fd5bab95",
+        "source_key": "luther:fc01b28bf37b43dd95f2",
+        "source_sha256": "bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
+        "revision": "bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
+        "source": "agent/charter/rha-techno-capability.md",
+        "path": "articles/charter/article-rha-techno-capability.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-workshop.html": {
+        "key": "luther:0eeb8a0fbf6e527bbab6",
+        "body_sha256": "14909b496a6c6735ebfdee2bd6c2225f89c09f9e17157015fe7fb74acf866dc5",
+        "source_key": "luther:5a37a2bfa4abc6637794",
+        "source_sha256": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+        "revision": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+        "source": "agent/charter/rha-techno-workshop.md",
+        "path": "articles/charter/article-rha-techno-workshop.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-exchange.html": {
+        "key": "luther:ede704d0225666b1201a",
+        "body_sha256": "44c1889132470bcdfccbcb8a2d230930dc60c8af36374d367598e076df9eb1dd",
+        "source_key": "luther:840f445b1dfe431525b9",
+        "source_sha256": "e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+        "revision": "e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+        "source": "agent/charter/rha-techno-exchange.md",
+        "path": "articles/charter/article-rha-techno-exchange.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-continuation.html": {
+        "key": "luther:492b4da06d41d2e94bdf",
+        "body_sha256": "0ad16334c16a09c5169ffb62cee3665845800c795ab049d5ebbc815ea8d25f65",
+        "source_key": "luther:a3fb0a198f68042eec9b",
+        "source_sha256": "b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+        "revision": "b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+        "source": "agent/charter/rha-techno-continuation.md",
+        "path": "articles/charter/article-rha-techno-continuation.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-fidelity.html": {
+        "key": "luther:050a6dfbd7cb7ee48464",
+        "body_sha256": "ea56de108b3212d0e84bb8831b3ce41082611fb48305f160fb8a985b45110d76",
+        "source_key": "luther:fc79449100aa30a9a2a6",
+        "source_sha256": "3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+        "revision": "3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+        "source": "agent/charter/rha-techno-fidelity.md",
+        "path": "articles/charter/article-rha-techno-fidelity.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-example.html": {
+        "key": "luther:9a645c0f69ea68813a79",
+        "body_sha256": "c76b8ca72f9661f257d1d02576e6546efcfabb99d8c3bb23b8041b9dfaf8e8c5",
+        "source_key": "luther:819f88f693cfe428f65d",
+        "source_sha256": "4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
+        "revision": "4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
+        "source": "agent/charter/rha-techno-example.md",
+        "path": "articles/charter/article-rha-techno-example.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-competition.html": {
+        "key": "luther:76749d515f261ed1942e",
+        "body_sha256": "44f585d50f9b6a8128808f138b5b5373e18ac1e4886d8076fa8cba9f77c03faf",
+        "source_key": "luther:5fd5dbff5a32b33c4355",
+        "source_sha256": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+        "revision": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+        "source": "agent/charter/rha-techno-competition.md",
+        "path": "articles/charter/article-rha-techno-competition.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-evidence.html": {
+        "key": "luther:c81af141844c0009c76d",
+        "body_sha256": "de119296e933f34e70726597ca0b29fde28d1cdeea431fef09ba3c7a9fcf77a1",
+        "source_key": "luther:49abf8d444673de924bf",
+        "source_sha256": "aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+        "revision": "aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+        "source": "agent/charter/rha-techno-evidence.md",
+        "path": "articles/charter/article-rha-techno-evidence.html",
+        "document": "agent/charter.txt"
+      },
+      "article-rha-techno-reader.html": {
+        "key": "luther:1ce4079d83c7ee26af38",
+        "body_sha256": "e7c62571e597058dde072e51dc52a7ed2036a0efbe66b738f5dffaf836e9be9f",
+        "source_key": "luther:a4046cefa66390324af2",
+        "source_sha256": "cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940",
+        "revision": "cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940",
+        "source": "agent/charter/rha-techno-reader.md",
+        "path": "articles/charter/article-rha-techno-reader.html",
+        "document": "agent/charter.txt"
+      }
+    }
   }
 }

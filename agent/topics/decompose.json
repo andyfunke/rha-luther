@@ -13,10 +13,12 @@
     "related": [
       "jacquard",
       "contract",
-      "root"
+      "root",
+      "rha-techno-charter"
     ],
     "referenced_by": [
-      "principles"
+      "principles",
+      "rha-techno-charter"
     ],
     "rails": [],
     "key": "luther:776a63b9882fd7ac117e",
@@ -24,7 +26,8 @@
     "relations": {
       "jacquard": "see also",
       "contract": "see also",
-      "root": "see also"
+      "root": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
     "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
   },
@@ -38,6 +41,7 @@
   "links": {
     "jacquard": "jacquard.json",
     "contract": "contract.json",
-    "root": "root.json"
+    "root": "root.json",
+    "rha-techno-charter": "rha-techno-charter.json"
   }
 }

@@ -20,13 +20,17 @@
       "rubric-row",
       "controls",
       "reconstruction",
-      "specgen"
+      "specgen",
+      "rha-techno-exchange",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "decompose",
       "patron",
       "specgen",
-      "rubric-row"
+      "rubric-row",
+      "rha-techno-exchange",
+      "rha-techno-example"
     ],
     "rails": [
       "gates"
@@ -46,7 +50,9 @@
       "rubric-row": "performs",
       "controls": "see also",
       "reconstruction": "see also",
-      "specgen": "see also"
+      "specgen": "see also",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
   },
@@ -68,6 +74,8 @@
     "rubric-row": "../../topics/rubric-row.json",
     "controls": "../../topics/controls.json",
     "reconstruction": "../../topics/reconstruction.json",
-    "specgen": "../../topics/specgen.json"
+    "specgen": "../../topics/specgen.json",
+    "rha-techno-exchange": "../../topics/rha-techno-exchange.json",
+    "rha-techno-example": "../../topics/rha-techno-example.json"
   }
 }

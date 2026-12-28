@@ -17,14 +17,16 @@
       "mechanical-composition",
       "open",
       "join",
-      "delivery"
+      "delivery",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "megistus",
       "mechanicalgen",
       "fit",
       "rail",
-      "row"
+      "row",
+      "rha-techno-example"
     ],
     "rails": [
       "mechanical",
@@ -43,7 +45,8 @@
       "mechanical-composition": "see also",
       "open": "see also",
       "join": "see also",
-      "delivery": "see also"
+      "delivery": "see also",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
   },
@@ -69,6 +72,7 @@
     "mechanical-composition": "mechanical-composition.json",
     "open": "open.json",
     "join": "join.json",
-    "delivery": "delivery.json"
+    "delivery": "delivery.json",
+    "rha-techno-example": "rha-techno-example.json"
   }
 }

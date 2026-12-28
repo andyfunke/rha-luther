@@ -17,7 +17,9 @@
       "insertion",
       "executable-table",
       "bloom",
-      "superlative-generation"
+      "superlative-generation",
+      "rha-techno-charter",
+      "rha-techno-workshop"
     ],
     "referenced_by": [
       "coherence",
@@ -27,7 +29,9 @@
       "inversion",
       "executable-table",
       "bloom",
-      "superlative-generation"
+      "superlative-generation",
+      "rha-techno-charter",
+      "rha-techno-workshop"
     ],
     "rails": [
       "research"
@@ -41,7 +45,9 @@
       "insertion": "see also",
       "executable-table": "related subject",
       "bloom": "related subject",
-      "superlative-generation": "related subject"
+      "superlative-generation": "related subject",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
     "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
   },
@@ -59,6 +65,8 @@
     "insertion": "insertion.json",
     "executable-table": "executable-table.json",
     "bloom": "bloom.json",
-    "superlative-generation": "superlative-generation.json"
+    "superlative-generation": "superlative-generation.json",
+    "rha-techno-charter": "rha-techno-charter.json",
+    "rha-techno-workshop": "rha-techno-workshop.json"
   }
 }

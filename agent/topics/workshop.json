@@ -15,13 +15,17 @@
       "janus",
       "horizon",
       "work-pair",
-      "first-use"
+      "first-use",
+      "rha-techno-workshop",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "constellation",
       "loom",
       "authority",
-      "first-use"
+      "first-use",
+      "rha-techno-workshop",
+      "rha-techno-example"
     ],
     "rails": [
       "family"
@@ -33,7 +37,9 @@
       "janus": "see also",
       "horizon": "see also",
       "work-pair": "usually starts with",
-      "first-use": "related subject"
+      "first-use": "related subject",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
   },
@@ -49,6 +55,8 @@
     "janus": "janus.json",
     "horizon": "horizon.json",
     "work-pair": "work-pair.json",
-    "first-use": "first-use.json"
+    "first-use": "first-use.json",
+    "rha-techno-workshop": "rha-techno-workshop.json",
+    "rha-techno-example": "rha-techno-example.json"
   }
 }

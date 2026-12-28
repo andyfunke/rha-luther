@@ -13,11 +13,13 @@
     "related": [
       "epoch",
       "frozen",
-      "ariadne"
+      "ariadne",
+      "rha-techno-charter"
     ],
     "referenced_by": [
       "principles",
-      "epoch"
+      "epoch",
+      "rha-techno-charter"
     ],
     "rails": [],
     "key": "luther:f33131875db8a8963689",
@@ -25,7 +27,8 @@
     "relations": {
       "epoch": "see also",
       "frozen": "see also",
-      "ariadne": "see also"
+      "ariadne": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
     "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18"
   },
@@ -39,6 +42,7 @@
   "links": {
     "epoch": "epoch.json",
     "frozen": "frozen.json",
-    "ariadne": "ariadne.json"
+    "ariadne": "ariadne.json",
+    "rha-techno-charter": "rha-techno-charter.json"
   }
 }

@@ -18,14 +18,16 @@
     "related": [
       "rubric-row",
       "contract",
-      "codegen"
+      "codegen",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "mechanicalgen",
       "specgen",
       "rubric-row",
       "controls",
-      "mechanical-testgen"
+      "mechanical-testgen",
+      "rha-techno-example"
     ],
     "rails": [
       "mechanical",
@@ -36,7 +38,8 @@
     "relations": {
       "rubric-row": "see also",
       "contract": "see also",
-      "codegen": "see also"
+      "codegen": "see also",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4"
   },
@@ -52,6 +55,7 @@
   "links": {
     "rubric-row": "../../topics/rubric-row.json",
     "contract": "../../topics/contract.json",
-    "codegen": "../../topics/codegen.json"
+    "codegen": "../../topics/codegen.json",
+    "rha-techno-example": "../../topics/rha-techno-example.json"
   }
 }

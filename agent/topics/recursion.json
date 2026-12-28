@@ -13,11 +13,15 @@
     "related": [
       "healing",
       "battery",
-      "continuation"
+      "continuation",
+      "rha-techno-charter",
+      "rha-techno-continuation"
     ],
     "referenced_by": [
       "rra",
-      "principles"
+      "principles",
+      "rha-techno-charter",
+      "rha-techno-continuation"
     ],
     "rails": [],
     "key": "luther:7bb3daffbece6faf7bbb",
@@ -25,7 +29,9 @@
     "relations": {
       "healing": "see also",
       "battery": "see also",
-      "continuation": "see also"
+      "continuation": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
     "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
   },
@@ -39,6 +45,8 @@
   "links": {
     "healing": "healing.json",
     "battery": "battery.json",
-    "continuation": "continuation.json"
+    "continuation": "continuation.json",
+    "rha-techno-charter": "rha-techno-charter.json",
+    "rha-techno-continuation": "rha-techno-continuation.json"
   }
 }

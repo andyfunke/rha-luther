@@ -20,10 +20,14 @@
       "janus",
       "ariadne",
       "daedalus",
-      "archimedes"
+      "archimedes",
+      "rha-techno-exchange",
+      "rha-techno-reader"
     ],
     "referenced_by": [
-      "constellation"
+      "constellation",
+      "rha-techno-exchange",
+      "rha-techno-reader"
     ],
     "rails": [],
     "key": "luther:bdd389af190c012e9492",
@@ -37,7 +41,9 @@
       "janus": "profile",
       "ariadne": "profile",
       "daedalus": "profile",
-      "archimedes": "profile"
+      "archimedes": "profile",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
+      "rha-techno-reader": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA."
     },
     "revision": "e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
   },
@@ -62,6 +68,8 @@
     "janus": "janus.json",
     "ariadne": "ariadne.json",
     "daedalus": "daedalus.json",
-    "archimedes": "archimedes.json"
+    "archimedes": "archimedes.json",
+    "rha-techno-exchange": "rha-techno-exchange.json",
+    "rha-techno-reader": "rha-techno-reader.json"
   }
 }

@@ -1,0 +1,1320 @@
+RHA TECHNOLOGICAL CHARTER  /  The composition of engineering intelligence
+
+RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.
+
+Read the ten articles in order. Distinguish design contracts, observed execution and measured advantage. Body hashes cover exactly the indicated UTF-8 bytes.
+
+<<< BEGIN luther:33e1ac2368c3dd035607 | 5517 bytes | sha256 4126939f4c46755b4fa4ae325e68023eb01a02943062c5676b6896b55692ffaa >>>
+SECTION Technological Charter
+STATUS Doctrine
+ARTICLE 00
+REV ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6
+SOURCE luther:9464e38fba90af368bfc   agent/charter/rha-techno-charter.md
+
+# The RHA Technological Charter
+
+## The composition of engineering intelligence
+
+The Recursive Healing Algorithm, or RHA, is a family of procedures concerned with the production, examination, correction and fulfillment of complex undertakings.
+
+Its application to software engineering proceeds from the proposition that a substantial portion of the reasoning required to develop software possesses an identifiable logical structure that can be expressed, examined, preserved and composed independently of the particular intelligence performing that reasoning.
+
+The technological undertaking of RHA is to discover those structures, develop procedures capable of performing them, establish the relationships through which their products become useful to one another, and employ their composition in the fulfillment of engineering commissions.
+
+The intelligence participating in this undertaking may be human, artificial, mechanical or some combination thereof.
+
+The procedures retain their identities across changes in the intelligence assigned to perform them.
+
+The system is intended to derive two principal advantages from this arrangement.
+
+### The advancement of engineering capability
+
+An intelligence capable of performing the individual operations necessary to fulfill an undertaking may lack the independent capacity to discover, organize, preserve and execute the complete undertaking.
+
+By supplying the procedures, structure, persistence and continuation necessary to compose those operations, RHA seeks to increase the complexity of the engineering work that can be successfully undertaken with a given intelligence.
+
+The practical consequence is the possibility of enabling small, locally operated models to perform engineering work that would otherwise require a more capable intelligence, greater human supervision or a larger expenditure of inference.
+
+### The advancement of engineering reliability
+
+The explicit decomposition and preservation of an engineering undertaking make its constituents and their relationships available for examination.
+
+RHA seeks to establish whether the specification faithfully expresses the commission, whether the implementation is congruent with the specification, and whether the resulting artifact produces the intended effects for its recipients.
+
+Discrepancies discovered during this process become inputs to subsequent operations responsible for identifying, correcting and reexamining their causes.
+
+### The unity of the two advantages
+
+The decomposition that makes an undertaking tractable also makes the undertaking examinable.
+
+The demarcation that permits the assignment of work also permits the determination of responsibility.
+
+The preservation that permits reasoning to continue across separate acts of inference also permits the investigation of earlier decisions.
+
+The enumeration that establishes a population of work also establishes a population against which claims of completeness may be examined.
+
+The recursion that permits the treatment of residual problems also permits the correction of discovered discrepancies.
+
+The convergence that terminates an undertaking also provides the standard against which its fulfillment is evaluated.
+
+These relationships establish the common technological foundation of capability and reliability within RHA.
+
+## The foundational syllogism
+
+1. Complex engineering undertakings require numerous interdependent acts of reasoning.
+2. Many of these acts possess logical structures that can be independently specified.
+3. Independently specified logical operations can be assigned to suitable intelligences.
+4. The products of those operations can be preserved and composed through explicit relationships.
+5. The ability to perform an individual operation does not necessarily imply the ability to independently organize the complete undertaking.
+6. A system capable of organizing and preserving the operations can assume responsibilities that would otherwise reside within the participating intelligence.
+7. A system capable of examining the relationships between those operations can establish where the undertaking has departed from its obligations.
+8. A system capable of returning discovered discrepancies to the appropriate operation can undertake their correction.
+
+**Consequently, the engineering capability and reliability of a composed system may exceed those of its participating intelligence operating independently.**
+
+The magnitude, applicability and economic value of that advantage are empirical questions.
+
+## Scope
+
+The software engineering application of RHA extends from the development of the commission and its specification through the construction, examination, delivery and observation of the resulting artifact.
+
+Specification development is itself an engineering undertaking.
+
+The reliability of the implementation is inseparable from the reliability of the specification under which it was produced.
+
+The reliability of the specification is inseparable from the preservation of the intention and authority from which it was derived.
+
+### Canonical relationships
+
+- RHA `[luther:39602d818b9949c2d05a]`
+- Five invariants `[luther:a8f11f765db443a96385]`
+- Superlativity `[luther:7eb24222e520bd7a8e01]`
+- Coherence `[luther:ce7418581d14ba2f9fdf]`
+- Convergence `[luther:ed2b1ed459b9a72b13c1]`
+
+<<< END luther:33e1ac2368c3dd035607 >>>
+
+<<< BEGIN luther:ef36fea59e8cf71901a4 | 6113 bytes | sha256 57cfa800bfd87539dd00ef7e42a9dc9bc566f78534ef094b9c9ef1d1fd5bab95 >>>
+SECTION Technological Charter
+STATUS Doctrine and Architectural Proposition
+ARTICLE 01
+REV bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798
+SOURCE luther:fc01b28bf37b43dd95f2   agent/charter/rha-techno-capability.md
+
+# The Externalization of Engineering Intelligence
+
+## The distribution of reasoning responsibility
+
+An artificial intelligence commissioned to develop a software product may be required to undertake several distinct responsibilities.
+
+It must discover the implications of the request, identify consequential ambiguities, determine the population of necessary work, establish an architecture, select an order of operations, preserve earlier decisions, generate constituent artifacts, examine their relationships, recognize defects and determine when the undertaking has been fulfilled.
+
+The capacity to perform each of these responsibilities varies independently.
+
+An intelligence may be an excellent producer of individual functions and an inadequate architect of large systems.
+
+An intelligence may recognize a contradiction when presented with its constituent premises and fail to discover that contradiction when those premises are distributed across a large commission.
+
+An intelligence may generate a correct test for a specified condition while failing to discover that the condition requires examination.
+
+An intelligence may perform a correct operation repeatedly and still fail to organize those operations into a functioning product.
+
+These distinctions are consequential to the design of an engineering harness.
+
+## The hypothesis of externalization
+
+Where a reasoning responsibility can be expressed as an identifiable procedure, some portion of the responsibility can be transferred from the independent judgment of the participating intelligence into the structure of the engineering system.
+
+Examples include:
+
+| Reasoning responsibility | Externalizable structure |
+|---|---|
+| Remembering the commission | Preserved and addressable authority |
+| Discovering applicable work | Enumeration procedures |
+| Managing complexity | Decomposition procedures |
+| Discovering implications | Expansion procedures |
+| Eliminating unnecessary work | Preservation-aware reduction |
+| Examining alternatives | Comparative procedures |
+| Determining prerequisites | Regression |
+| Preserving relationships | Explicit dependencies and joins |
+| Selecting subsequent work | Continuation procedures |
+| Examining completion | Enumerated obligations and corresponding observations |
+| Investigating discrepancies | Diagnostic procedures |
+| Retaining successful work | Revision and evidence preservation |
+
+The intelligence performing the operation remains responsible for those portions of the operation that require its judgment.
+
+The purpose of externalization is to determine which responsibilities can be discharged by established procedures, which require inference, which require additional evidence and which require an exercise of authority.
+
+## The distinction between inference and orchestration
+
+An inference produces a judgment, construction, prediction, interpretation or other result from the information available to the intelligence.
+
+An orchestration establishes the circumstances under which that inference becomes necessary, the material supplied to it, the operation it must perform, the permitted scope of its work and the disposition of its result.
+
+A capable orchestration can preserve information beyond the duration of an inference, return a result to a subsequent inference, select a different intelligence for a particular responsibility and examine whether an inference fulfilled the operation assigned to it.
+
+The same intelligence may participate in thousands of distinct assignments without independently holding the complete engineering undertaking in its immediate context.
+
+## Mechanical determination
+
+Some portions of an engineering undertaking become sufficiently determined by their inputs that a mechanical procedure can produce the required result directly.
+
+MechanicalGen identifies and exploits such circumstances.
+
+The significance of this determination extends beyond reductions in inference expenditure.
+
+Every successfully mechanicalized responsibility removes a recurring demand upon probabilistic generation and makes the conditions of its production available for direct examination.
+
+When determination is incomplete, the remaining decision must be exposed.
+
+The existence of a mechanical procedure does not authorize the invention of information necessary to complete it.
+
+## Effective engineering capability
+
+For a specified intelligence, commission population, allowance and acceptance standard, effective engineering capability is the population of undertakings that the complete system can successfully fulfill.
+
+This capability depends upon:
+
+- The participating intelligence.
+- The quality of the available information.
+- The procedures applied to that information.
+- The decomposition of the undertaking.
+- The composition of the operations.
+- The preservation of significant relationships.
+- The capacity to discover and correct discrepancies.
+- The available computational and human resources.
+
+The capability of the underlying model constitutes one variable within this larger system.
+
+## The small-model proposition
+
+A small model may be incapable of independently producing a complete engineering artifact while remaining capable of performing the bounded operations through which that artifact can be constructed.
+
+RHA seeks to exploit this difference.
+
+An increase in effective engineering capability is established when the composed system fulfills an undertaking that the relevant comparison system fails to fulfill under declared conditions.
+
+The use of additional computation, human intervention, privileged information or greater allowances must remain visible in the comparison.
+
+### Canonical relationships
+
+- MechanicalGen `[luther:85bce5ae1266cb7f6bc0]`
+- Enumerate `[luther:32ccfcefbf0538613cd0]`
+- Expansion `[luther:e4bed4bfe6600f302493]`
+- Determination through reduction `[luther:b54d61a6820dbc5d311e]`
+
+<<< END luther:ef36fea59e8cf71901a4 >>>
+
+<<< BEGIN luther:0eeb8a0fbf6e527bbab6 | 6383 bytes | sha256 14909b496a6c6735ebfdee2bd6c2225f89c09f9e17157015fe7fb74acf866dc5 >>>
+SECTION Technological Charter
+STATUS Doctrine
+ARTICLE 02
+REV 93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006
+SOURCE luther:5a37a2bfa4abc6637794   agent/charter/rha-techno-workshop.md
+
+# The Engineering of Specifications
+
+## The specification as a commissioned artifact
+
+The development of a specification is an engineering undertaking possessing its own inputs, transformations, decisions, dependencies, defects, observations and conditions of fulfillment.
+
+A specification may be commissioned, developed, examined, corrected, accepted and delivered independently of the implementation it subsequently authorizes.
+
+The production of a satisfactory specification is therefore a first-class application of RHA.
+
+This distinction is fundamental to the scope of the technology.
+
+An intelligence supplied with a complete specification has already been furnished with the product of substantial engineering work.
+
+The ability to generate an implementation from such a specification demonstrates a different capability from the ability to develop the specification itself.
+
+Both capabilities are necessary to the complete application of RHA to software engineering.
+
+## Workshop
+
+Workshop is the mode of development applicable to undertakings in which consequential decisions remain unsettled.
+
+The commissioner may possess a desired effect without possessing a complete description of its means of realization.
+
+A candidate may possess a desirable property without having demonstrated that its realization is compatible with the other obligations of the undertaking.
+
+An implementation may suggest an opportunity that requires reconsideration of the specification.
+
+Workshop provides the circumstances under which these possibilities can be developed, compared, examined and submitted for acceptance.
+
+### Enumeration
+
+Enumeration establishes the population of subjects requiring consideration.
+
+Depending upon the undertaking, the population may include:
+
+- Actors and recipients.
+- Permissible inputs.
+- States and transitions.
+- Requirements and prohibitions.
+- Dependencies.
+- Environmental conditions.
+- Alternative interpretations.
+- Failure conditions.
+- Interactions between constituents.
+- Observable consequences.
+- Conditions of acceptance.
+
+The purpose of enumeration is to make the relevant population available to subsequent operations.
+
+The limits of the population must remain visible.
+
+A population cannot be treated as exhaustive solely because an intelligence has completed its enumeration.
+
+### Decomposition
+
+Decomposition identifies constituents through which an undertaking can be understood, assigned, developed or examined.
+
+Every consequential decomposition introduces two responsibilities.
+
+The individual constituents must be sufficient for their assigned duties.
+
+Their composition must remain sufficient for the undertaking from which they were derived.
+
+The second responsibility survives the successful completion of every individual constituent.
+
+### Expansion
+
+Expansion develops the implications of existing information.
+
+Where multiple independent dimensions are present, their combinations may reveal conditions absent from the isolated examination of each dimension.
+
+For example, a description of user permissions, document states and available operations may appear individually satisfactory while their combinations expose unauthorized behavior.
+
+Where Cartesian expansion is applicable, the dimensions, permissible values, exclusions, resulting combinations and correspondence to their observations must be preserved.
+
+Counts establish the size of a population. Execution establishes which members were exercised. Examination establishes which obligations were verified. Residuals establish what remains open.
+
+### Reduction
+
+Reduction seeks to eliminate unnecessary work while preserving the distinctions material to the undertaking.
+
+A reduction may consolidate equivalent cases, remove unsupported alternatives, exclude impossible combinations or determine that a particular operation has become unnecessary.
+
+The justification of the reduction is itself consequential.
+
+An unjustified reduction can remove the only case capable of exposing a defect.
+
+### Regression and recomposition
+
+Regression begins with a desired observation and investigates the conditions necessary to make that observation attainable.
+
+Recomposition investigates whether the available constituents and their relationships collectively produce that observation.
+
+The two directions permit a comparison between what the existing undertaking can produce and what the intended undertaking requires.
+
+The difference identifies work that may remain undiscovered when development proceeds in only one direction.
+
+## The three questions of development
+
+Workshop is informed by three distinguishable questions.
+
+**Superlativity**
+
+Does the proposed change advance the undertaking in a declared direction relative to its present condition?
+
+**Coherence**
+
+Can the proposed change and the obligations that must be preserved be realized together under the applicable conditions?
+
+**Convergence**
+
+Has the required effect occurred for the intended recipient under the approved conditions?
+
+These questions possess different standards of evidence.
+
+A promising candidate may lack an established common realization.
+
+A coherent candidate may remain unimplemented.
+
+An implemented candidate may fail to produce the required recipient effect.
+
+The existence of these principles does not establish the existence of an executable operation for each principle.
+
+## Authority in specification development
+
+A logical operation may reveal an ambiguity, identify its consequences, construct alternatives or recommend a candidate.
+
+A consequential choice remains subject to the authority governing the commission.
+
+Where two permissible interpretations produce materially different recipient effects, the engineering system must preserve the distinction until the applicable authority settles it or expressly delegates the decision.
+
+The capacity to discover a decision and the authority to make that decision are separate.
+
+### Canonical relationships
+
+- Workshop `[luther:e81bbae572e7c2d27964]`
+- SpecGen `[luther:2d91dd0f918ec60da595]`
+- Superlativity `[luther:7eb24222e520bd7a8e01]`
+- Coherence `[luther:ce7418581d14ba2f9fdf]`
+- Convergence `[luther:ed2b1ed459b9a72b13c1]`
+
+<<< END luther:0eeb8a0fbf6e527bbab6 >>>
+
+<<< BEGIN luther:ede704d0225666b1201a | 8873 bytes | sha256 44c1889132470bcdfccbcb8a2d230930dc60c8af36374d367598e076df9eb1dd >>>
+SECTION Technological Charter
+STATUS Doctrine and Architectural Proposition
+ARTICLE 03
+REV e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8
+SOURCE luther:840f445b1dfe431525b9   agent/charter/rha-techno-exchange.md
+
+# The Composition of Patron Intelligence
+
+## The Patron as an independently identifiable operation
+
+A Patron is the identity of a compound procedure possessing a particular operating responsibility.
+
+Its identity is retained through the definition of its subject, inputs, transformations, permitted actions, outputs and relationships to other procedures.
+
+A Patron may be performed by an intelligence capable of discharging its assigned responsibility.
+
+The identity of the Patron and the identity of the intelligence performing it are independently significant.
+
+Multiple Patrons may be performed by the same intelligence where the applicable conditions permit it.
+
+A single Patron may employ multiple intelligences or mechanical operations in the discharge of its responsibility.
+
+Where independent examination is required, the binding of an intelligence must preserve that independence.
+
+## The significance of Patron mythology
+
+The historical and mythological identities of the Patrons encode operating responsibilities.
+
+The mythology supplies a means of retaining and communicating the semantics of the procedure, its characteristic actions and its relationships to other procedures.
+
+An interpretation of a Patron must therefore investigate what its identity signifies operationally.
+
+Knowing the name of a Patron establishes neither its invocation nor the successful discharge of its duties.
+
+## The technological significance of input and output
+
+The individual procedure establishes a capability.
+
+The input and output contract establishes the circumstances under which that capability can contribute to another capability.
+
+An output is consequential when it changes what its recipient can determine, construct, exclude, examine or undertake.
+
+The design of a Patron exchange therefore begins with the recipient.
+
+What work must the recipient perform?
+
+What information does that work require?
+
+What distinctions must survive the transfer?
+
+What responsibility must the sender discharge to make the recipient's operation possible?
+
+What new product becomes available after the recipient performs its operation?
+
+Where does that product go?
+
+What earlier conclusion might it invalidate?
+
+These questions establish the structure of a transformative exchange.
+
+## The complete exchange
+
+A consequential exchange may require the preservation of:
+
+| Constituent | Responsibility |
+|---|---|
+| Parent duty | Identifies the undertaking to which the exchange contributes. |
+| Authority | Identifies the decisions and constraints governing the exchange. |
+| Revision | Identifies the applicable state of the work. |
+| Sender | Identifies the operation responsible for producing the input. |
+| Recipient | Identifies the operation responsible for transforming the input. |
+| Occurrence | Distinguishes this application from other applications of the same procedure. |
+| Input | Establishes the material available to the recipient. |
+| Protected conditions | Establishes what the transformation must preserve. |
+| Transformation | Establishes the work assigned to the recipient. |
+| Output | Establishes the product of that work. |
+| Consumption | Establishes how a subsequent operation used the product. |
+| Reopening condition | Establishes what may require reconsideration. |
+| Residual | Preserves unresolved obligations and unavailable information. |
+
+The necessity of each constituent depends upon the applicable procedure and commission.
+
+Their purpose is to make the exchange examinable and its consequences recoverable.
+
+## Directionality
+
+The exchange from one Patron to another may possess entirely different execution semantics from the exchange between the same Patrons in the opposite direction.
+
+The direction identifies a responsibility.
+
+A return may produce information unavailable to the originating operation when it established the original transfer.
+
+That information may alter the population of work, invalidate a proposed reduction, establish a counterexample, expose an unnecessary restriction or require a new construction.
+
+## The six directed Workshop exchanges
+
+The relationship among Triple Hecate, Janus and Daedalus supplies an illustrative instance of this principle.
+
+| Direction | Input | Product of the recipient |
+|---|---|---|
+| Hecate → Janus | Rival readings, proposed reductions and protected distinctions | Compatible alternatives, common work, conditional work and a discriminating case |
+| Janus → Hecate | Surviving premises, defeated conjunctions, controls and open coverage | A revised population of consequential distinctions with justified exclusions |
+| Hecate → Daedalus | A missing obligation, unnecessary restriction or defective join | A candidate alteration with predicted immediate and downstream effects |
+| Daedalus → Hecate | Proposed constituents, joins, alternatives and removal consequences | Findings concerning the admission of each consequential claim and relationship |
+| Janus → Daedalus | A counterexample or consequential difference between permissible alternatives | A revised decomposition or handoff addressing the identified obstruction |
+| Daedalus → Janus | A proposed path, its assumptions and a claim concerning a recipient | A meaningful rival, a counterexample preserving the premises or an explicitly unresolved search |
+
+The three Patrons possess six distinct directed relationships in this arrangement.
+
+Each relationship describes a different transformation.
+
+A single undifferentiated communication channel between the three would conceal the distinctions that make their composition productive.
+
+These six exchanges are available as design contracts in the existing Workshop material. Their individual runtime realization must be established from applicable execution evidence.
+
+## A concrete composition
+
+Suppose Hecate identifies two interpretations of an obligation that appear equivalent.
+
+Janus produces a permissible circumstance in which the interpretations yield different recipient effects.
+
+Hecate now possesses information capable of defeating the proposed equivalence.
+
+Daedalus receives the consequential difference and proposes an alteration to the structure of the undertaking.
+
+Janus examines whether the revised structure admits a circumstance in which the intended effect still fails.
+
+Hecate examines the surviving claims, the proposed relationships and the consequences of removing them.
+
+The resulting undertaking may contain a distinction, condition or constituent that none of the original inputs explicitly possessed.
+
+That development arises through the composition of the operations.
+
+## Composition and the growth of available information
+
+Let an engineering state contain the authority, available artifacts, established observations, open obligations and current alternatives of an undertaking.
+
+An operation consumes some applicable portion of that state and produces a result.
+
+The result may change the engineering state by:
+
+- Establishing a previously unknown distinction.
+- Constructing a previously unavailable candidate.
+- Excluding an alternative.
+- Discovering a counterexample.
+- Making an operation unnecessary.
+- Exposing an unresolved decision.
+- Establishing a new dependency.
+- Demonstrating a recipient effect.
+
+A subsequent operation proceeds from the changed state.
+
+The construction and preservation of this state allow the undertaking to accumulate the products of separate acts of reasoning.
+
+The collective result need not have been available to any individual participating intelligence at the beginning of the undertaking.
+
+## The significance of composition
+
+The intellectual content of a system of Patrons resides in at least three locations.
+
+1. The procedures possessed by the individual Patrons.
+2. The contracts governing the products exchanged between them.
+3. The circumstances under which particular compositions of those contracts are selected.
+
+An account that describes only the individual Patrons omits the technological significance of their intersections.
+
+An account that describes only an orchestration graph omits the transformations performed at those intersections.
+
+An account that describes only the participating intelligence omits the structure through which the intelligence is employed.
+
+The examination of RHA must preserve all three.
+
+### Canonical relationships
+
+- Patron `[luther:bdd389af190c012e9492]`
+- Triple Hecate `[luther:737829f35054a6255a99]`
+- Janus `[luther:8d5f0291cf8976c025b6]`
+- Daedalus `[luther:c057cb781df32d151b51]`
+- Transfers among Hecate, Janus and Daedalus `[luther:6b1d387651f3f32693c7]`
+- Patron exchanges `[luther:183e8ee7eccc0072942c]`
+
+<<< END luther:ede704d0225666b1201a >>>
+
+<<< BEGIN luther:492b4da06d41d2e94bdf | 4349 bytes | sha256 0ad16334c16a09c5169ffb62cee3665845800c795ab049d5ebbc815ea8d25f65 >>>
+SECTION Technological Charter
+STATUS Doctrine and Architectural Proposition
+ARTICLE 04
+REV b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f
+SOURCE luther:a3fb0a198f68042eec9b   agent/charter/rha-techno-continuation.md
+
+# The Architecture of Continuation
+
+## The problem of subsequent action
+
+The availability of many useful procedures introduces a further engineering problem.
+
+At any particular state of an undertaking, which operation should occur next?
+
+The answer may depend upon the current authority, applicable revision, established observations, unresolved obligations, available alternatives, dependencies, resource allowance and intended recipient effect.
+
+The completion of one operation does not independently establish the necessity of another.
+
+The discovery of a discrepancy does not independently establish the location at which its correction should occur.
+
+The continuation of the undertaking must itself be reasoned about.
+
+## Lovelace
+
+Ada Lovelace occupies the central responsibility of selecting an applicable continuation for an exact caller under the current conditions of the undertaking.
+
+The selection of a continuation involves the identification of available work, the ordering of applicable dependencies and the selection of an attainable advancement.
+
+The productive consequence of an exchange depends upon the ability of the system to recognize what the result makes possible.
+
+A newly established counterexample may require the reconsideration of a specification.
+
+A newly established equivalence may eliminate a substantial population of unnecessary work.
+
+A failure in an implementation may expose an earlier defect in its architecture.
+
+A completed examination may establish that no supported continuation remains.
+
+The decision concerning what follows must preserve the scope and authority of the undertaking.
+
+## Forward and return propulsion
+
+Forward propulsion develops the undertaking toward an intended effect.
+
+Return propulsion carries consequential information toward a location at which the conditions responsible for a discrepancy can be altered.
+
+The return path may cross multiple completed stages.
+
+An implementation discrepancy might return to CodeGen.
+
+An inadequate test might return to TestGen.
+
+An incompatible interface might return to an architectural decision.
+
+A contradiction between accepted requirements might return to Workshop.
+
+An unauthorized interpretation might return to the commissioner.
+
+The responsible location is determined by the discrepancy and its cause.
+
+## Recursive development
+
+The result of an operation may expose a subordinate undertaking requiring its own enumeration, decomposition, assignment, examination and convergence.
+
+The subordinate undertaking remains related to the parent duty from which it arose.
+
+The successful completion of the subordinate undertaking must return a product capable of contributing to the parent undertaking.
+
+A successful subordinate execution is insufficient when its product remains unconsumed by the parent.
+
+## The preservation of advancement
+
+A correction should preserve established work wherever that work remains applicable.
+
+Where a revision changes the conditions under which earlier evidence was obtained, the affected evidence must be examined for continued applicability.
+
+Where an unaffected result remains supported, the system may preserve it.
+
+This distinction is necessary to prevent the expenditure of resources on indiscriminate repetition while retaining responsibility for consequential changes.
+
+## Termination
+
+A continuation may terminate because:
+
+- The required recipient effect has been established.
+- The remaining obligation requires an exercise of authority.
+- A necessary resource is unavailable.
+- The available allowance has been exhausted.
+- The remaining alternatives have been defeated under the stated search conditions.
+- No supported continuation has been established.
+
+These conditions have different meanings.
+
+The termination of computation does not independently establish the fulfillment of the commission.
+
+### Canonical relationships
+
+- Ada Lovelace `[luther:1be906cf2063de603952]`
+- Interpolate `[luther:72bea4a069387edca3cf]`
+- Parallax `[luther:ebf8ac1a259240f28bf2]`
+- Convergence horizon `[luther:ad0d7f7e0b1ae70a7ee4]`
+- Supergit `[luther:e9f163bbdcd152c986a1]`
+
+<<< END luther:492b4da06d41d2e94bdf >>>
+
+<<< BEGIN luther:050a6dfbd7cb7ee48464 | 6378 bytes | sha256 ea56de108b3212d0e84bb8831b3ce41082611fb48305f160fb8a985b45110d76 >>>
+SECTION Technological Charter
+STATUS Doctrine
+ARTICLE 05
+REV 3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5
+SOURCE luther:fc79449100aa30a9a2a6   agent/charter/rha-techno-fidelity.md
+
+# Congruency, Fidelity and Reliability
+
+## The subject of reliability
+
+The subject of reliability in RHA is the fulfillment of the commissioned undertaking through the transformations by which it is realized.
+
+For software engineering, those transformations may include the development of a specification, architecture, construction plan, tests, implementation, assembled product and delivered behavior.
+
+Each transformation possesses an opportunity to preserve, omit, corrupt or introduce information.
+
+A satisfactory account of reliability must address the relationships between these artifacts and the authority from which they derive.
+
+## Congruency
+
+Congruency is the correspondence between applicable obligations and their realization in related engineering artifacts.
+
+An examination of congruency may investigate:
+
+- Whether each applicable specification obligation possesses a corresponding realization.
+- Whether each consequential implementation behavior possesses applicable authority.
+- Whether the architecture preserves the dependencies necessary to fulfill the specification.
+- Whether tests examine the behavior assigned to them.
+- Whether constituent interfaces agree under the conditions in which they interact.
+- Whether the assembled implementation preserves the relationships established between its constituents.
+
+Congruency must be examined in the directions necessary to discover both omissions and unauthorized additions.
+
+## Fidelity
+
+Fidelity is the preservation of consequential meaning, distinctions, constraints and intended effects through the transformations of an undertaking.
+
+An examination of fidelity may investigate:
+
+- Whether the specification expresses the intention of the commissioner.
+- Whether decomposition preserves the duties of the parent.
+- Whether reduction preserves consequential distinctions.
+- Whether substitutions preserve the conditions under which the original result was required.
+- Whether successive revisions preserve previously protected obligations.
+- Whether the delivered behavior realizes the effect for which the undertaking was commissioned.
+
+Fidelity requires the preservation of a relationship to the originating authority and intended recipient.
+
+## The propagation of error
+
+A succession of engineering artifacts may exhibit internal congruency while preserving a common error.
+
+A defective interpretation may be admitted into a specification.
+
+An architecture may faithfully express that interpretation.
+
+Tests may accurately examine it.
+
+An implementation may satisfy those tests.
+
+The resulting artifact may fail the commissioner.
+
+The agreement of the downstream artifacts establishes the consistency of their shared interpretation. The fidelity of that interpretation remains a separate question.
+
+This possibility supplies one of the principal reasons for including specification development within the engineering reliability undertaking.
+
+## The insufficiency of isolated success
+
+| Observation | What the observation may establish | What remains to be established |
+|---|---|---|
+| A specification exists | A description has been produced | Its sufficiency and fidelity |
+| Every requirement has a test | A correspondence has been recorded | Whether each test examines the consequential behavior |
+| Every test passes | The implementation satisfies the exercised assertions | Whether the assertions are adequate |
+| Every component functions | Constituent behavior has been observed | Whether their composition fulfills the parent undertaking |
+| The product builds | A construction procedure succeeded | Whether the artifact functions in its destination |
+| The product has been delivered | Transfer has occurred | Whether the intended recipient experiences the required effect |
+| An agent reports completion | A producer has made a completion claim | Whether independent evidence supports the claim |
+
+These observations may constitute valuable evidence.
+
+Their authority is limited to what they establish.
+
+## The relationship to CI/CD
+
+Continuous integration and continuous delivery provide valuable mechanisms for constructing, examining, integrating and delivering software.
+
+Those mechanisms can execute substantial portions of a reliability procedure, including sophisticated examinations of requirements and behavior.
+
+RHA addresses the additional questions of how the obligations were derived, whether their derivation preserved the commission, whether the population of examinations is sufficient, which transformation introduced a discrepancy and what operation is responsible for correcting its cause.
+
+A CI/CD system may participate in the realization of RHA.
+
+The successful execution of a delivery pipeline establishes only the claims supported by its actual examinations.
+
+## Reliability through correction
+
+When a discrepancy is discovered, the objective is to identify the earliest consequential cause that can be supported by the available evidence, correct the responsible condition and reexamine the affected result.
+
+The location at which a discrepancy becomes visible may differ from the location at which it originated.
+
+The evidence supporting earlier success must remain available for comparison.
+
+A correction may reopen obligations previously believed to be fulfilled.
+
+The system must preserve those reopened obligations until their disposition is established.
+
+## Convergence
+
+Convergence occurs when the intended recipient experiences the required effect for the applicable occurrence under the approved conditions with protected obligations intact.
+
+Claims of convergence must identify the subject, revision, recipient, conditions, observation and remaining limitations.
+
+Convergence at one level of an undertaking does not automatically establish convergence at a parent level.
+
+The complete reliability proposition therefore joins specification fidelity, implementation congruency, examination, correction and observed fulfillment.
+
+### Canonical relationships
+
+- Convergence `[luther:ed2b1ed459b9a72b13c1]`
+- Self-healing `[luther:ca046d285597fa83fbb6]`
+- Authority and evidence `[luther:c28bb63abf1be8c3fafd]`
+- False Flag `[luther:c2598d2fb9416a1cfa03]`
+
+<<< END luther:050a6dfbd7cb7ee48464 >>>
+
+<<< BEGIN luther:9a645c0f69ea68813a79 | 5327 bytes | sha256 c76b8ca72f9661f257d1d02576e6546efcfabb99d8c3bb23b8041b9dfaf8e8c5 >>>
+SECTION Technological Charter
+STATUS Doctrine and Illustrative Construction
+ARTICLE 06
+REV 4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e
+SOURCE luther:819f88f693cfe428f65d   agent/charter/rha-techno-example.md
+
+# The Complete Engineering Undertaking
+
+## An illustrative commission
+
+A print shop commissions a billing application.
+
+The commissioner supplies the instruction:
+
+> Charge seven cents per unit.
+
+The apparent simplicity of this instruction conceals an unresolved question.
+
+Does a unit refer to a printed page or a physical sheet?
+
+The difference becomes consequential when a customer prints a three-page document using both sides of a sheet.
+
+The page interpretation produces a charge of twenty-one cents.
+
+The sheet interpretation produces a charge of fourteen cents.
+
+Either implementation can be internally consistent.
+
+Either implementation can possess a complete collection of tests supporting its selected interpretation.
+
+The original instruction does not determine which charge the customer should receive.
+
+## Workshop development
+
+The undertaking begins with the discovery of the consequential distinction.
+
+Hecate may expose the rival interpretations and the conditions under which they become material.
+
+Janus may construct the three-page duplex example as a circumstance in which the interpretations yield different recipient effects.
+
+Daedalus may propose a structure that separates billable-unit determination from tariff application.
+
+The commissioner may establish that the physical sheet is the authorized billing unit.
+
+The accepted decision now supplies information that can be employed throughout the remainder of the undertaking.
+
+The resulting specification is an engineering product.
+
+## Enumeration of applicable conditions
+
+The undertaking may require examination of:
+
+- Simplex and duplex printing.
+- Odd and even page counts.
+- Single-page jobs.
+- Multiple copies.
+- Cancelled jobs.
+- Reprinted sheets.
+- Blank pages.
+- Failed print operations.
+- Rounding and currency representation.
+
+Some of these conditions may lie outside the original commission.
+
+Their discovery establishes a question concerning scope. Their admission requires applicable authority.
+
+## The development of executable obligations
+
+For an accepted population of positive page counts and a single uninterrupted print job, the commissioner might authorize the following rule.
+
+| Condition | Billable sheets |
+|---|---:|
+| Simplex | Number of pages |
+| Duplex | Number of pages divided by two, rounded upward |
+
+The charge is seven cents multiplied by the number of billable sheets.
+
+The resulting obligation permits the determination of expected behavior for applicable inputs.
+
+Jacquard can express the obligation in the applicable row structure.
+
+MechanicalGen may determine portions of the resulting construction.
+
+TestGen may develop examinations of the authorized behavior.
+
+CodeGen may produce the corresponding implementation.
+
+The applicable Patron assignments depend upon the active profile and accepted specification.
+
+## The examination of implementation congruency
+
+Suppose the implementation charges fourteen cents for a three-page duplex job.
+
+That observation supports the obligation associated with that occurrence.
+
+Suppose it also charges fourteen cents for a three-page simplex job.
+
+The second observation exposes a discrepancy.
+
+The correction must distinguish whether the discrepancy originates in the implementation, an incorrect test expectation, an omitted condition, a defective transfer or an inconsistency in the accepted obligation.
+
+The source of the discrepancy determines the applicable return.
+
+## The examination of recipient effect
+
+Suppose the billing function calculates fourteen cents correctly, but the customer-facing invoice displays twenty-one cents because another component recomputes the price independently.
+
+The individual billing function may have satisfied its assignment.
+
+The customer has experienced an incorrect charge.
+
+The composition has failed to preserve the accepted obligation.
+
+The engineering undertaking therefore remains open at the point of recipient observation.
+
+## The significance of the example
+
+A comparatively small intelligence may be capable of performing each of the following operations:
+
+- Enumerating plausible meanings of a unit.
+- Constructing an example that distinguishes two meanings.
+- Expressing the selected meaning as a rule.
+- Generating expected results.
+- Implementing a calculation.
+- Examining an observed discrepancy.
+- Identifying an inconsistent consumer.
+
+The larger undertaking requires the discovery, organization, preservation and composition of those operations.
+
+RHA seeks to supply that structure.
+
+The example illustrates the mechanism through which the system may increase engineering capability while establishing a more substantial basis for reliability.
+
+It constitutes an illustrative construction. A measured claim concerning the performance of an actual model requires a separate execution.
+
+### Canonical relationships
+
+- SpecGen `[luther:2d91dd0f918ec60da595]`
+- TestGen `[luther:d03445d67efa4d7da7d6]`
+- CodeGen `[luther:6c6fa535489567d0f069]`
+- Jacquard `[luther:cd87aa4b2bb6f5565583]`
+- Trismegistus `[luther:15b9d4cd024a3aa6df1f]`
+- One-shot factory `[luther:33f00a99400d73efcf59]`
+
+<<< END luther:9a645c0f69ea68813a79 >>>
+
+<<< BEGIN luther:76749d515f261ed1942e | 6187 bytes | sha256 44f585d50f9b6a8128808f138b5b5373e18ac1e4886d8076fa8cba9f77c03faf >>>
+SECTION Technological Charter
+STATUS Architectural and Economic Proposition
+ARTICLE 07
+REV 18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c
+SOURCE luther:5fd5dbff5a32b33c4355   agent/charter/rha-techno-competition.md
+
+# The Competitive and Economic Proposition
+
+## The location of technological value
+
+The technological value of RHA is proposed to reside in the discovery, specification and composition of reasoning procedures capable of advancing the fulfillment of complex engineering undertakings.
+
+The value of an individual procedure may be evaluated through its contribution to a particular engineering responsibility.
+
+The value of a composition may be evaluated through its capacity to produce an engineering result unavailable to its constituents operating independently under the relevant conditions.
+
+The value of the complete system may be evaluated through the quality, complexity, reliability and cost of the undertakings it successfully fulfills.
+
+## Agent independence
+
+The expression of logical operations independently of their executors permits the consideration of multiple intelligence providers for the same engineering responsibility.
+
+A responsibility may be assigned to:
+
+- A small local model.
+- A larger local model.
+- A remotely operated model.
+- A specialized model.
+- A human participant.
+- A mechanical procedure.
+- A composition of the foregoing.
+
+The suitability of a proposed executor depends upon the actual demands of the responsibility.
+
+Agent independence permits substitution subject to demonstrated adequacy.
+
+The successful substitution of one executor for another is an empirical result.
+
+## The economics of intelligence allocation
+
+Where an undertaking possesses responsibilities of differing difficulty, the indiscriminate assignment of the most expensive available intelligence may constitute unnecessary expenditure.
+
+An engineering system capable of distinguishing those responsibilities can investigate the allocation of intelligence according to the demands of the work.
+
+Determined operations may be performed mechanically.
+
+Bounded inference may be assigned to a smaller intelligence.
+
+Difficult or unresolved inference may be assigned to a more capable intelligence.
+
+Consequential decisions may return to the relevant authority.
+
+The economic objective is the fulfillment of the undertaking at a satisfactory expenditure of inference, computation, time and human participation.
+
+The appropriate unit of comparison is the cost of an accepted undertaking.
+
+A low expenditure on an unsuccessful generation may possess little economic value.
+
+## Local intelligence
+
+The ability to fulfill substantial engineering commissions using locally operated intelligence has several consequential applications.
+
+It may permit:
+
+- Development on privately controlled hardware.
+- Reduced dependency upon external inference providers.
+- Operation in environments possessing restricted connectivity.
+- Greater control over the disposition of engineering material.
+- Predictable access to computational resources.
+- Continued development under changing model availability and pricing.
+- The productive employment of smaller, widely accessible models.
+
+The economic viability of a local deployment depends upon its hardware requirements, throughput, energy expenditure, success rate, supervision requirements and maintenance.
+
+The principal technological question is how much engineering capability can be obtained from the available intelligence.
+
+## The complete competitive proposition
+
+The competitive proposition of RHA comprises several related capabilities.
+
+1. The development of specifications from initially incomplete commissions.
+2. The externalization of identifiable logical responsibilities.
+3. The decomposition of complex undertakings into bounded operations.
+4. The composition of distinct reasoning procedures through transformative contracts.
+5. The preservation of authority and evidence across successive transformations.
+6. The development of tests and implementations from accepted obligations.
+7. The examination of implementation congruency and specification fidelity.
+8. The diagnosis and correction of discrepancies across engineering stages.
+9. The substitution and allocation of intelligence according to demonstrated suitability.
+10. The determination of fulfillment through observed recipient effects.
+
+Each capability may have analogues in other engineering systems.
+
+The competitive significance of RHA depends upon the effectiveness of their particular composition and the outcomes that composition permits.
+
+## The relationship to improvements in artificial intelligence
+
+An improvement in the capability of a participating intelligence may increase the population of operations that intelligence can successfully discharge.
+
+It may increase the complexity of individual assignments, reduce the need for repetition or improve the quality of generated candidates.
+
+The structure of the engineering undertaking may continue to supply value through preservation, examination, coordination and the allocation of responsibility.
+
+The advantage of RHA may vary as intelligence providers improve.
+
+The technology must therefore be evaluated against contemporary alternatives under comparable conditions.
+
+The continued improvement of artificial intelligence supplies an opportunity to increase the capability of the composed system.
+
+## The accumulation of technological advantage
+
+The accumulated intellectual and engineering value of RHA may reside in:
+
+- The individual reasoning procedures.
+- The conditions under which those procedures are applicable.
+- The products required by their recipients.
+- The directional contracts between procedures.
+- The selection of productive compositions.
+- The identification of unnecessary operations.
+- The preservation of authority and evidence.
+- The investigation of recurrent failure mechanisms.
+- The demonstrated suitability of different intelligence providers.
+- The accumulated evidence concerning successful engineering undertakings.
+
+The interactions between these bodies of knowledge constitute a substantial subject of continued research and development.
+
+<<< END luther:76749d515f261ed1942e >>>
+
+<<< BEGIN luther:c81af141844c0009c76d | 6399 bytes | sha256 de119296e933f34e70726597ca0b29fde28d1cdeea431fef09ba3c7a9fcf77a1 >>>
+SECTION Technological Charter
+STATUS Empirical Doctrine
+ARTICLE 08
+REV aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476
+SOURCE luther:49abf8d444673de924bf   agent/charter/rha-techno-evidence.md
+
+# The Demonstration of Technological Advantage
+
+## The obligation of demonstration
+
+The existence of a plausible technological mechanism establishes a subject for investigation.
+
+The availability of an implementation establishes an opportunity for execution.
+
+The successful execution of a procedure establishes evidence concerning the conditions under which it was exercised.
+
+A claim of comparative advantage requires an applicable comparison.
+
+The technological propositions of RHA should therefore be expressed in forms that permit their confirmation, qualification or defeat.
+
+## Proposition A — Capability amplification
+
+A given intelligence operating through RHA can fulfill engineering undertakings that the same intelligence fails to fulfill independently or through a relevant alternative harness.
+
+The investigation must preserve the identity of the intelligence, the commission, the available information, the evaluation standard and the applicable allowances.
+
+## Proposition B — Specification development
+
+The Workshop procedures increase the capacity of a participating intelligence to develop satisfactory specifications from incomplete commissions.
+
+The investigation must examine the discovery of consequential ambiguity, preservation of intention, coverage of applicable obligations, internal compatibility and unauthorized invention.
+
+A supplied complete specification cannot independently establish this proposition.
+
+## Proposition C — Implementation reliability
+
+The application of RHA increases the correspondence between accepted specifications, implementations and observed recipient effects.
+
+The investigation must preserve the distinction between successful execution, successful examination and actual fulfillment.
+
+## Proposition D — Compositional contribution
+
+The productive relationships between Patrons contribute engineering capability beyond the availability of the same individual procedures operating without those relationships.
+
+The investigation should examine the effects of removing or altering selected transfers while preserving the applicable procedures and comparison conditions.
+
+A particularly consequential result would establish that the removal of a return path prevents the discovery or correction of a discrepancy that the complete composition successfully resolves.
+
+## Proposition E — Economic substitution
+
+A less expensive intelligence operating through RHA may fulfill an undertaking at an acceptable quality and total expenditure relative to a more expensive intelligence operating through a comparison system.
+
+The investigation must account for the total expenditure necessary to obtain the accepted result.
+
+## Proposition F — Persistence across intelligence providers
+
+The same independently specified procedures may retain their utility across multiple models, providers and generations of intelligence.
+
+The investigation must distinguish the successful portability of the procedure from the adequacy of a particular executor.
+
+## Proposed comparative population
+
+| Configuration | Question under examination |
+|---|---|
+| Small model operating independently | What can the intelligence accomplish without additional structure? |
+| Small model with an established agent harness | What advantage is supplied by ordinary orchestration? |
+| Small model with an established specification-driven workflow | What advantage is supplied by conventional specification development? |
+| Small model with RHA Factory | What advantage is supplied downstream of an accepted specification? |
+| Small model with Workshop and Factory | What advantage is supplied across the complete engineering undertaking? |
+| Small model with selected Patron transfers removed | What contribution is attributable to the selected composition? |
+| Frontier model with an established comparison harness | What capability is available through more expensive inference? |
+| Frontier model with RHA | Does the composition retain value at greater underlying intelligence? |
+
+## Evidence of operation
+
+For any claim that a particular Patron or exchange contributed to an outcome, distinguish the following conditions.
+
+| Condition | Evidence required |
+|---|---|
+| Defined | An applicable procedure or contract exists. |
+| Bound | An executor has been assigned. |
+| Invoked | The operation actually began. |
+| Supplied | The applicable input reached the operation. |
+| Transformed | The operation produced the assigned product. |
+| Transferred | The product reached its intended recipient. |
+| Consumed | The recipient used the product in its assigned work. |
+| Consequential | An attributable change occurred in a decision, artifact or observation. |
+| Verified | An applicable examination supports the claimed result. |
+| Converged | The required effect occurred at the intended destination. |
+
+A definition supports a claim concerning design.
+
+An invocation supports a claim concerning execution.
+
+A consumed product supports a claim concerning interaction.
+
+A recipient observation supports a claim concerning effect.
+
+A comparative experiment supports a claim concerning advantage.
+
+These claims must retain their individual scopes.
+
+## Conditions capable of defeating the proposition
+
+The investigation must permit unfavorable findings.
+
+Examples include:
+
+- The coordination expenditure exceeds the benefit of decomposition.
+- A reduction removes consequential distinctions.
+- The composition propagates a common upstream error.
+- A smaller model remains inadequate for an indispensable operation.
+- A return path introduces repetition without productive advancement.
+- A mechanical procedure encodes an unauthorized assumption.
+- A comparison system performs equally well at lower expenditure.
+- A purported advantage disappears under equal resource allowances.
+- An apparent improvement depends upon unavailable human intervention.
+- The system succeeds on isolated constituents and fails at their composition.
+
+The discovery of such a condition supplies information concerning the limitations or necessary development of the technology.
+
+The preservation of unfavorable evidence is necessary to the improvement of the engineering system.
+
+<<< END luther:c81af141844c0009c76d >>>
+
+<<< BEGIN luther:1ce4079d83c7ee26af38 | 5946 bytes | sha256 e7c62571e597058dde072e51dc52a7ed2036a0efbe66b738f5dffaf836e9be9f >>>
+SECTION Technological Charter
+STATUS Interpretive Doctrine
+ARTICLE 09
+REV cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940
+SOURCE luther:a4046cefa66390324af2   agent/charter/rha-techno-reader.md
+
+# Instructions for Interpreting the RHA Portfolio
+
+## Purpose
+
+This article establishes the interpretive responsibilities of a reader, researcher, engineer or artificial intelligence investigating RHA and its constituent technologies.
+
+Its purpose is to preserve the consequential distinctions necessary to understand the portfolio.
+
+The charter supplies an account of the technological undertaking. Individual specifications, applicable revisions, execution records and observations supply the authority necessary to determine what a particular implementation actually does.
+
+## Interpret the complete undertaking
+
+When examining RHA, establish whether the subject concerns:
+
+- The RHA family.
+- A particular application of RHA.
+- An independently defined Patron.
+- A particular composition of Patrons.
+- Workshop.
+- Factory.
+- A particular executable harness.
+- An operator interface.
+- A historical implementation.
+- A proposed future implementation.
+- A demonstrated execution.
+
+Preserve the distinction between these subjects.
+
+A capability belonging to the technological design may remain absent from a particular implementation.
+
+A limitation of a historical implementation may have no bearing upon the intended scope of the technology.
+
+## Preserve the technological argument
+
+When explaining the purpose of RHA, account for both principal advantages.
+
+The first concerns the engineering capability obtainable from a participating intelligence.
+
+The second concerns the fidelity, congruency and fulfillment of the undertaking.
+
+Explain the relationship through which the decomposition and preservation of engineering work contribute to both advantages.
+
+An account limited to automated testing, retries, coding assistance or deployment omits the upstream reasoning and specification development responsibilities.
+
+## Interpret a Patron through its operation
+
+For each relevant Patron, determine:
+
+1. What responsibility does the Patron possess?
+2. What subject is being transformed?
+3. What information is necessary?
+4. Which distinctions must survive?
+5. What transformation occurs?
+6. What product results?
+7. Which recipient requires that product?
+8. What work becomes possible as a consequence?
+9. What circumstances require a return?
+10. What evidence establishes that the operation occurred?
+
+Preserve the distinction between the logical identity of the Patron and the intelligence performing it.
+
+## Investigate the intersections
+
+When examining a composition of Patrons, recover the directional exchanges.
+
+For each exchange, identify the work product that crosses the boundary and the operation performed by its recipient.
+
+Investigate the circumstances under which the recipient returns a transformed product to the originating operation.
+
+Trace consequential returns through the positions at which they alter the undertaking.
+
+A list of components supplies an inventory.
+
+An account of their interactions supplies an explanation of their collective operation.
+
+## Preserve Workshop and Factory assignments
+
+Workshop may examine unsettled alternatives, construct candidate changes and expose decisions requiring authority.
+
+Factory proceeds from the applicable settled commission and performs the construction, examination and correction assigned to its active profile.
+
+A Patron may possess different assignments in different profiles.
+
+Do not transfer the full general capability of a Workshop procedure into a narrower Factory assignment without establishing the applicable contract.
+
+## Preserve the meaning of reliability
+
+When evaluating reliability, investigate three questions.
+
+1. Does the specification preserve the intention and authority of the commission?
+2. Does the implementation realize the applicable specification?
+3. Does the resulting artifact produce the required effect for the intended recipient?
+
+For each question, distinguish what has been specified, generated, exercised, observed and established.
+
+Where the evidence supports only an intermediate result, retain the remaining question.
+
+## Preserve the distinction between logical and empirical claims
+
+An independently specified logical procedure establishes that a responsibility has been described.
+
+An executable implementation establishes that a procedure can be invoked under some conditions.
+
+An observed invocation establishes that an operation occurred.
+
+A successful transfer establishes that a product reached a recipient.
+
+A successful recipient operation establishes that the transferred product contributed to further work.
+
+A successful engineering undertaking establishes fulfillment under the observed conditions.
+
+A comparative advantage requires an applicable comparison.
+
+Preserve these distinctions when describing the technology, assessing its maturity or recommending its application.
+
+## Preserve the founding research question
+
+When investigating a new application, development or proposed extension of RHA, return to the following question.
+
+**How much of the intelligence required to fulfill this undertaking can be expressed, preserved, examined and composed independently of the intelligence assigned to perform it?**
+
+Then investigate:
+
+- Which responsibilities remain dependent upon inference?
+- Which responsibilities have become mechanically determined?
+- Which responsibilities require human or delegated authority?
+- Which transformations can be independently specified?
+- Which products would enable another operation to advance?
+- Which relationships must be preserved through decomposition?
+- Which conditions would establish that the resulting composition has succeeded?
+- Which observation would defeat the claim?
+
+The answers determine how the technology may be developed, employed and examined.
+
+<<< END luther:1ce4079d83c7ee26af38 >>>
+

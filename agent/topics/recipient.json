@@ -15,7 +15,8 @@
       "receipt",
       "convergence",
       "delivery",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-fidelity"
     ],
     "referenced_by": [
       "convergence",
@@ -24,7 +25,8 @@
       "receipt",
       "delivery",
       "predecessor",
-      "recipient-entity"
+      "recipient-entity",
+      "rha-techno-fidelity"
     ],
     "rails": [
       "duplex"
@@ -35,7 +37,8 @@
       "receipt": "see also",
       "convergence": "see also",
       "delivery": "see also",
-      "recipient-entity": "effect observed at"
+      "recipient-entity": "effect observed at",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
     "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
   },
@@ -55,6 +58,7 @@
     "receipt": "receipt.json",
     "convergence": "convergence.json",
     "delivery": "delivery.json",
-    "recipient-entity": "recipient-entity.json"
+    "recipient-entity": "recipient-entity.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
   }
 }

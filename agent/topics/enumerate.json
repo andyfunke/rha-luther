@@ -14,14 +14,16 @@
     "related": [
       "hecate",
       "testgen",
-      "controls"
+      "controls",
+      "rha-techno-capability"
     ],
     "referenced_by": [
       "principles",
       "hecate",
       "testgen",
       "census",
-      "actor-testgen"
+      "actor-testgen",
+      "rha-techno-capability"
     ],
     "rails": [
       "tests"
@@ -32,7 +34,8 @@
     "relations": {
       "hecate": "performed by",
       "testgen": "see also",
-      "controls": "see also"
+      "controls": "see also",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
     "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
   },
@@ -51,6 +54,7 @@
   "links": {
     "hecate": "hecate.json",
     "testgen": "testgen.json",
-    "controls": "controls.json"
+    "controls": "controls.json",
+    "rha-techno-capability": "rha-techno-capability.json"
   }
 }

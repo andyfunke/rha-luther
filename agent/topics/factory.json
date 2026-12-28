@@ -16,12 +16,14 @@
       "root",
       "horus",
       "delivery",
-      "first-use"
+      "first-use",
+      "rha-techno-example"
     ],
     "referenced_by": [
       "constellation",
       "loom",
-      "first-use"
+      "first-use",
+      "rha-techno-example"
     ],
     "rails": [
       "family",
@@ -34,7 +36,8 @@
       "root": "see also",
       "horus": "see also",
       "delivery": "see also",
-      "first-use": "related subject"
+      "first-use": "related subject",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
     "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
   },
@@ -55,6 +58,7 @@
     "root": "root.json",
     "horus": "horus.json",
     "delivery": "delivery.json",
-    "first-use": "first-use.json"
+    "first-use": "first-use.json",
+    "rha-techno-example": "rha-techno-example.json"
   }
 }
