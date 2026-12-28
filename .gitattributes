@@ -3,3 +3,16 @@ agent/charter/*.md text eol=lf
 agent/research.txt text eol=lf
 agent/research/** text eol=lf
 master.html text eol=lf
+
+archive.html -text
+luther.html -text
+luther-llms.txt -text
+luther-archive.zip binary
+index.html text eol=lf
+guide.html text eol=lf
+terms.html text eol=lf
+inquiry.html text eol=lf
+library.html text eol=lf
+universe.* text eol=lf
+llms.txt text eol=lf
+RHA-*.jsonl text eol=lf

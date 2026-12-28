@@ -1,27 +1,8 @@
-# Luther | Interactive RHA compendium
-[Complete compendium on one page](https://andyfunke.github.io/rha-luther/master.html) includes the Charter, article bodies, research and reference sections in reading order with hashkeys.
-[Workshop transfers](agent/topics/transfer-register.json) carry sender, recipient, input and result. [Static operations](agent/operations.json) retain source and destination ports. [Exercises](agent/questions.json) are separate from [reference answers](agent/answers.json).
-Begin with [The RHA Technological Charter](agent/charter.txt) or its [ordered packets](agent/rails/charter/01.json). RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence. Follow the transformations, return paths and recipient effects. Then continue at [Rail index](agent/index.json) or [MechanicalGen](agent/rails/mechanical/01.json).
-Each packet contains a canonical topic, procedure, example, scope label and source references.
-Resolve next relative to the current packet. Stop at null. Follow links optionally. Deduplicate topic IDs when walking across rails. A link is a reading relationship, not an execution receipt.
-For full context use [Graph](agent/graph.json). Incoming links are referenced_by. Keep conflicting names and research status with claims. Local source labels and hashes identify context unavailable on the public web.
-[Finite experimental data](evidence/experiments.json) includes generated module text and bounded witnesses.
-
-## Research
-[Research section](research.html) · [Agent index](agent/research/index.json) · [Self-contained graph](agent/research/graph.json) · [Full text](agent/research.txt)
-Research proposals only. Resolve each full key@revision in nodes. Follow motivates from a source, motivated_by from a paper, informs to a proposed use and draws_on back. Visit each full pin once to break cycles. For complete coverage use reading_order or walk previous and next from any packet. This navigation order is separate from research relationships. Resolve packet neighbor paths relative to the current packet. A short key may return multiple revisions. Links describe research questions and proposed uses, not proven findings.
-[Jacquard experiment builder](evidence/jacquard/Jacquard.html) · [All 3,260 ordered cases](evidence/jacquard/Jacquard-all-nodes.zip) · [Planned trials](evidence/jacquard/JQ-01-plan.csv) · [Examiner pack](evidence/jacquard/JQ-01-examiner.json). Only supply spec.md to the producer during a blind trial.
-
-[Supporting operations](operations.html) · [RHA Application Schematic](https://andyfunke.github.io/rha-application-schematic/)
-- [daedalus.construct](article-op-daedalus-construct.html) · [JSON](agent/topics/op-daedalus-construct.json)
-- [archimedes.distinguish](article-op-archimedes-distinguish.html) · [JSON](agent/topics/op-archimedes-distinguish.json)
-- [legis.compile](article-op-legis-compile.html) · [JSON](agent/topics/op-legis-compile.json)
-- [horus.run_suite](article-op-horus-run-suite.html) · [JSON](agent/topics/op-horus-run-suite.json)
-- [false_battery](article-op-false-battery.html) · [JSON](agent/topics/op-false-battery.json)
-- [supergit.capture](article-op-supergit-capture.html) · [JSON](agent/topics/op-supergit-capture.json)
-- [chiron-ledgers.record](article-op-chiron-ledgers-record.html) · [JSON](agent/topics/op-chiron-ledgers-record.json)
-
-[Control and reliability research](agent/related-research.json)
-- [Governor](article-governor.html) · [JSON](agent/topics/governor.json)
-- [Control theory](article-control-theory.html) · [JSON](agent/topics/control-theory.json)
-- [Automated recovery and self-healing](article-automated-recovery.html) · [JSON](agent/topics/automated-recovery.json)
+# RHA Universe
+[Complete reading edition](https://andyfunke.github.io/rha-luther/master.html)
+The initial HTML contains the study guide, all 130 terms, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
+[Current guide](https://andyfunke.github.io/rha-luther/guide.html)
+[Term records](https://andyfunke.github.io/rha-luther/RHA-Universe.jsonl)
+[Research records](https://andyfunke.github.io/rha-luther/RHA-Research.jsonl)
+[Historical edition](https://andyfunke.github.io/rha-luther/archive.html)
+[Original site](https://andyfunke.github.io/rha-luther/luther-archive.zip)
