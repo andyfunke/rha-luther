@@ -46,70 +46,32 @@ The first three questions can have different answers. A cheaper test may improve
 | Superlativity | Judge a move relative to a starting point, a desired direction and things that must survive. Two moves can remain incomparable. | Adding 31 distinguishes another policy. Does it also fit the time budget and preserve midnight coverage? |
 | Coherence | Can one realization satisfy the duties together? A witness establishes possibility. A contradiction can rule it out. A missing premise leaves it open. | Require both a free 10-minute visit and a 150-cent charge for that same visit. Name the conflicting rules. A general executable Coherence operation remains a research goal. |
 | Convergence | The required effect has reached the named destination under the applicable conditions, with protected duties intact. State scope and revision. | An invoice of 300 establishes one value. What supports the required route, the cap and the other visits? |
-| Demerit | A specific regression measured against an earlier position. | A cap fix raises the ordinary block rate. Record who pays more and why. Missing data alone establishes no regression. |
 | Convergence horizon | The boundary within which a claim can be settled with available authority, observations and resources. | If only rounded bills for visits under 30 minutes are visible, the two policies above remain indistinguishable. |
 | Corruptibility | Research question about which distinctions a transformation can lose. Its standing as a fourth cardinal operation is open. | Compare how often prose, tables and code preserve “only once” across a handoff. |
-| Congruency | Correspondence between duties and realizations in both directions. | Find a test for each requirement, then find authority for each behavior. A correct bill plus an unauthorized surcharge message exposes the reverse gap. |
-| Fidelity | Preservation of the authorized meaning through a transformation. | Compare both products directly with R02. Shared agreement can preserve a shared error. |
 | Exoconvergence | The requested effect occurs through a route outside the one being credited. | A cached correct invoice survives disconnection of the new calculator. |
 | False Flag | A challenge to causal credit. Remove or replace the alleged cause while watching the claimed effect. | If the correct bill persists, investigate caching or another producer before crediting the new one. |
 | Harmonic / Superlative Echoance | A property that recurs across candidate arrangements, including rejected ones, and may contribute to success. | Several good repairs preserve the unit on every port. Remove that protection in a controlled comparison before claiming it caused the improvement. |
-| Inversion / opposition | Reverse a direction along one chosen axis to generate a contrasting candidate. | Always charge and never charge are opposites. Neither implements the grace rule. |
 
 ## From an idea to an obligation
 
+The shop owner decides what “free” means. The programmer can derive a bill once that decision is made. In Constellation, a Jacquard row keeps the rule, the condition that activates it and the observation that tests it together. An adverse twin changes what should happen. An invariant twin changes the input while preserving the required result.
+
 | Term | Meaning | What to inspect |
 |---|---|---|
-| Commission | The requested work, its limits and the person entitled to settle choices. | Does the shop want a quote, an invoice or actual collection? Each has a different endpoint. |
-| Authority | The source entitled to decide a particular question. | Arithmetic can derive 300 from R02 and R04. Only an authorized decision can select the policy while it is ambiguous. |
-| Obligation | One duty that can be lost or challenged independently. | Preserve both “count all eleven minutes” and “apply grace once.” |
-| Demarcation | Draw a boundary around a responsibility and its dependencies. | Who owns grace? What must cross the boundary? |
-| Decomposition | Divide the work while retaining the duties that arise between the parts. | Duration, Fee and their connection require separate attention. |
-| Contract | The meanings, allowed inputs, results and failure behavior participants rely on. | An integer may mean elapsed minutes, billable minutes or cents. |
-| Port | A concrete point at which a participant provides or requires something. | Identify the argument Fee actually reads and its unit. |
-| Producer | The participant that supplies a result. | Duration returns 31. Preserve its identity and revision. |
-| Recipient | The participant whose use or experience matters at this boundary. | Fee receives minutes. The driver receives the charge. State which claim you are checking. |
-| Join | The connection that must preserve a duty across participants. | Trace the value from Duration into Fee, including any conversion. |
-| Recipient effect | The observable consequence at the selected recipient. | Receiving 31 and charging 300 are different observations. |
-| ROOT | The commissioned whole, including obligations that no part can discharge alone. | R07 requires an assembled visit charge. A direct call to Fee bypasses that duty. |
-| Epoch | A unit that can be built, examined and repaired separately under its contracts. | A faulty connector may need repair even when both neighboring epochs pass. |
-| Recursion | Apply the relevant examination again inside a subproblem, then return its result to the waiting whole. | After correcting Duration, show which visit was rechecked and which parent decision resumed. |
-| Uberspec | The governing specification supplied for a construction job. | Identify the approved bytes and unresolved questions before attributing a rule to the owner. |
 | Jacquard row | A traceable rendering of one rule or branch with conditions, declaration, examples, witness and source. | Follow R01.2 from the overnight rule to the computed duration. One sentence may need several rows. |
 | Adverse twin | A nearby case chosen to demand a materially different observation. | Move the departure from minute 30 to 31 and expect a higher bill. |
 | Invariant twin | A changed case that must preserve a selected observation. | Shift both times by one minute without changing duration. |
-| Positive control | A known conforming case the observer must accept for the right reason. | Check that a valid 31-minute visit actually reaches Fee before trusting its 300-cent result. |
-| Census | An independently prepared list of what the result must account for. | Compare R01 through R07 with the delivered rows. An inventory made only from generated tests cannot reveal an omitted rule. |
-| Nearest missing predecessor | The immediate capability a blocked recipient lacks. | If the driver must dispute a charge, which breakdown must appear on the receipt? |
 
 ## Turning disagreement into a test
 
+An examiner needs a rival explanation for a passing example. Write the expected answer for each rival before running the test. A case is useful when its observation changes a decision, such as whether to revise Duration or the connector. Testing the same bill repeatedly cannot recover a distinction that only appears inside the program.
+
 | Term | Meaning | What could fool us? |
 |---|---|---|
-| Enumeration | List the cases implied by explicit axes and constraints. | Three durations × two rollover states gives six combinations before exclusions. Counting six says nothing about execution. |
-| Rival | A competing interpretation, implementation or explanation with a prediction. | “Buggy code” predicts little. “Subtract ten at the connector” predicts the actual Fee argument. |
-| Prediction matrix | One row per rival and one column per possible observation, filled before deciding what to measure. | Identical rows leave a blind pair. Another copy of the same column cannot help. |
-| Witness | A concrete case and observation supporting a precise claim. | An input alone lacks the observed result and its reader. Label predicted and observed witnesses separately. |
-| Counterexample | A case that defeats a stated generalization. | Minute 31 defeats “the two policies always cost the same.” |
-| Reduction | Remove work while retaining specified distinctions or duties. | Keeping only 31 separates two policies but loses the free boundary. State exactly what survived. |
-| Lowering | Translate a higher-level rule into a more directly executable form. | A test using “less than ten” loses equality. Keep a route back to the source. |
-| Oracle | The rule or independent procedure used to judge an observation. | A copy of the implementation can duplicate its mistake. |
-| Mechanical composition | Assemble parts using decisions already fixed in contracts and rules. | If units are unspecified, silently choosing a conversion makes a new decision. |
-| Fabrication jig | Shared construction machinery that gives several products the same structure. | A single wrong template can align the tests and program against the owner. |
 | Negative construction | Daedalus starts with a blocked effect and infers what the design must supply. Try the existing route, locate the nearest missing condition and test a proposed change. | A bill cannot locate the deduction. Could a trace of the Fee input and Duration return settle it without redesigning either function? |
-| Corruption | An introduced change that violates a named duty. | Prove the change matters on a reachable input before scoring detection. |
-| Lawful variation | A change that the contract permits. | Equivalent rounding arithmetic should survive. Rejecting every change gives misleadingly high detection. |
-| Frozen tests | Checks whose identity is fixed for the comparison. | Freeze prevents moving the target during repair. The original tests can still be wrong. |
 | Born red / born green | Early TestGen screening for whether a test should fail or could already pass with functionality absent. | A missing import can also make a test fail. Inspect the failure reason and challenge the finished code. |
-| Expansion | Expose a missing condition, dependency or alternative that changes the claim being tested. | Add overnight visits because the calculation changes. Explain which cases the new axis requires. |
-| Determination through reduction / Fit | Discard candidates contradicted by evidence, then group survivors by their observable behavior on the supplied inputs. | Three named programs yield two invoice behaviors over the full domain. What happens if the only input is 11? |
-| Consequential collision | Histories indistinguishable to the decision maker require incompatible answers. | B and C collide for fault localization. They agree for the task of quoting a bill. |
-| Decoder | A rule recovering an allowed answer from a reader’s available information. | Could a perfect reader succeed with this view? Settle that before comparing model accuracy. |
-| Interaction coverage | Associate each executed case with the joint factor values it actually exercised. | A midnight test and a cap test separately leave their combination unobserved. |
-| Minimum suite | The smallest selection covering a declared finite set of duties under specified constraints. | A suite can be irreducible by single deletions while a different smaller suite exists. |
 | MechanicalGen | Produce the portions already determined by the input and expose any choice still requiring judgment. | Compute a block count from a settled rule. Ask who sets the rate. |
 | ArtifactGen | Select explanatory material against explicit reader duties. | Can the reader both find the fee rule and use it on an unseen example? |
-| Artifact credit | A specific passage or combination of passages earns credit for a particular reader outcome. | If the question needs the rate and the grace rule, measure the reader with each passage separately and with both together. |
 
 ## Who does what
 
@@ -118,7 +80,6 @@ A **Patron** names a procedure with a subject, inputs, permitted actions and a r
 | Term | Assignment | Look for this result |
 |---|---|---|
 | Chiron Constellation | Entry wrapper that binds the pinned procedures and available host actions. | Which procedures were actually ready? |
-| Host | The environment that provides tools, storage and intelligence for assigned operations. | What could it execute, and which actions were unavailable? |
 | Workshop | Develop an unsettled premise with the owner before construction. | A precise owner question or a reviewable draft. Approval and permission to build are separate decisions. |
 | SpecGen | Govern movement between specification steps and route finite comparisons. | Which answer changed the draft or sent it back? |
 | Daedalus | Work backward from the required effect to the missing condition or design change. | Starting at the till, where could ten minutes disappear? |
@@ -128,25 +89,18 @@ A **Patron** names a procedure with a subject, inputs, permitted actions and a r
 | Trismegistus / Megistus | Translate and challenge work across levels of detail at designated crossings. | Can a concrete check be traced back to the governing duty? Which correction returned? |
 | Jacquard | Organize rules, dependencies and observable cases into rows. | Can another reader recover the original condition and its boundary cases? |
 | Genesis | Construction host for approved new local Python applications. | Find the feature cards, working application and delivery disposition. Distinguish the separate two-fixture recovery exercise. |
-| One-shot factory | One authorized commission can start a process containing many internal actions and repairs. | How many requests did the owner make, and how many attempts did the system need? |
 | Legis | Compile the authorized work and its dependencies into an execution order. | Which prerequisite makes the next step eligible? |
-| Rail | A prescribed order with conditions, branches and returns. | Compare the scheduled route with the recorded one. |
 | Horus / Nexus / Superrunner | Supervise dispatch, collect evidence and settle the assembled work. | Which ticket was issued and which accepted return released dependent work? |
 | Ada Lovelace / Ada / Lovelace | Examine intermediate state and consume returns against the obligations still owed. | After a detour, which exact caller resumes and what remains open? |
 | TestGen | Turn approved case sentences into executable checks, including whole-product checks. | Follow a sentence number into a frozen test and its actual result. |
 | CodeGen / Featuregen | Build a candidate feature from its admitted scope and tests. | Does the candidate expose the required ports? A feature can start when its own tests are ready. |
 | Oracle Compiler | Derive expected observations from supplied rules. | Which expectation came from an independently checked premise? |
-| Wiring | Connect actual producers and consumers when both are ready. | Observe the value crossing the live connection. |
 | Parallax | Compare the same obligation on both sides of a crossing. In TestGen, check that admitted tests still correspond to the retained sentences. | The source file changed. Did the packaged application load it? Preserve the identity of each use. |
 | Ariadne | Investigate surviving failures and assign responsibility from the available evidence. | Did the error originate in Duration, the connector, Fee or the examination itself? |
 | Chiron ledgers | Record events and measurements. | Can the recorded event be joined to the relevant ticket and artifact? |
 | Supergit | Relate revisions, identities, dependencies and replay evidence. | Which old findings still apply after a change and which must be reopened? |
 | Positive Janus | Construct plausible alternatives that would change a pending decision. | What would a deductible policy predict at 31 minutes? |
 | Negative Janus | Preserve the premises of a claim and search for a case defeating its conclusion. | Keep both unit suites green and change the connector. Does the bill still follow? |
-| Regress | Work backward one necessary step from the obstructed decision. | What must the dispute handler know before choosing a repair owner? |
-| Upward challenge | Reconstruct the parent claim from what each child actually did. | Can every component pass while an outdated version is loaded? |
-| Interpolate | Ada binds the waiting caller and operands, orders dependencies and selects an eligible next action. | Which result must return before the interrupted visit can be settled? |
-| Governor | A controller uses observations to regulate what can happen next. Ada governs continuation under the applicable rules. | Which observation changed the next action? A fixed sequence alone provides no evidence of feedback. |
 
 ## What the Patrons exchange
 
@@ -171,25 +125,14 @@ This is a [feedback control][control] question. The disputed ticket is the state
 
 ## Evidence and repair
 
+The same rule can serve several visits. A ticket identifies the particular request under examination. A receipt records what happened at one boundary. Trace it into the next decision before crediting the whole job. A failed attempt remains relevant after repair because it identifies what has to be checked again.
+
 | Term | Meaning | Audit question |
 |---|---|---|
-| Occurrence | One use of a rule or action at a particular place in a run. | Two visits use the same function. Whose bill does this return belong to? |
-| Ticket | Identity assigned to a particular request before its effect. | After interruption, did this request already take effect? |
-| Receipt | A record linking work to an outcome at a particular boundary. | Does it record dispatch, return, consumption or acceptance? Cite only the stage it records. |
-| Consumption | A recipient actually uses a supplied result. | Can you trace the input into a decision or change it and observe the predicted difference? |
-| Continuation | The suspended caller, remaining work and conditions for resuming it. | Can the repaired result find the correct waiting visit? |
 | Wright Brothers | Defer a blocked caller while independent work proceeds. | Which matching prerequisite can wake it? |
-| Self-healing / Healing | Locate a failure, correct its cause and re-examine affected behavior under the governing duties. | Did the fix change the rule, weaken the test or introduce another fault? |
 | Flash Healing / Flash Heal | Target a substantiated fault at its responsible branch and reopen affected readers. | Which evidence became invalid because of this exact change? |
-| Rollback | Restore an earlier accepted state when a change fails. | Were downstream results restored or invalidated too? |
-| Replay | Repeat a defined examination with identified inputs and conditions. | Which parts were newly executed and which outputs were supplied from an earlier run? |
 | False Battery | Independent challenge required for release of the candidate snapshot. | Does the verdict identify the exact artifact being offered? |
 | Recursive Test Battery | Separate project for controlled examinations of software and its examiners. | In a fault trial a pass may mean the examiner detected a bad product. Read the trial's scoring rule. |
-| Telemetry | Recorded measurements of execution, resources and outcomes. | Are retries, held jobs, missing token counts and human effort visible? Unknown cost is never zero. |
-| Recursive qualification | Apply the same applicable duties to each descendant that claims the same capability. | Creating a child establishes a parent action. Can the child itself deliver under examination? |
-| Tombstone | Retained identity of a failure or unresolved duty across attempts. | Did the original case pass again, or did its row disappear from the report? |
-| Masking and emergence | Two faults together can hide individual symptoms or create new ones. | Compare failure identities in the combined run with the union of the individual failures. |
-| Instruction order and observed order | Separate the general description, the compiled order for a job and its actual sequence of events. | For one feature, compare the test freeze with its Build ticket. Concurrent events in another feature cannot establish that order. |
 
 **Read a real record.** The [recovery report][recovery] describes two prepared commissions. Parking trial c05 had five initial failures and eleven failures on a partial rerun. Delivery was held. Trial c06 returned to 76 green checks on the full run and recorded 33 independent checks. Open the [compact evidence][records] and compare their identifiers, frozen tests and outcomes. The partial and full runs have different denominators. These are published fixture observations. They cannot estimate the chance of repairing an unfamiliar application.
 
@@ -226,17 +169,11 @@ These terms connect the study to adjacent investigations. Presence here carries 
 | Reaper | Diagnose a collection of failures, including multiple causes that mask one another. | Which next retest would separate a common cause from two independent faults? |
 | Quipu | Refer to a canonical subject at many positions while retaining the identity of each use. | Can two callers share one rule and still receive separate returns? |
 | Loom notation / prism | Study how to give a reader a limited view of a larger structure while preserving consequential relationships. | Can the reader still recover who applies grace and who must never apply it again? |
-| Semantic compaction | Reduce representation cost while preserving decisions a reader must make. | Did the shorter prompt increase clarification, retries or wrong bills? |
 | Bloom | Investigate reuse and expansion of previously useful distinctions. | When a policy changes, which stored cases add information and which have become misleading? |
 | ResearchGen | Proposed comparison of generated investigations with a fixed research procedure. | Does the generated design find decisive cases on unseen tasks at the same cost? |
 | CRA | Cascading Reasoning Algorithm. Expand possibilities, contract them against evidence and reopen the relevant question if a residual remains. | Can the same procedure settle an inconsistent inventory record outside software construction? |
-| Recursive Healing Search Algorithm | An engineering use of the initials RHSA for a search system. Preserve the source document’s expansion when citing it. | Is the author discussing source qualification or a particular retrieval and evaluation system? |
 | Loom | A local interface project for commissioning and inspecting Constellation work. Its name also appears in research on notation. | Which actions belong to the interface and which depend on the underlying harness? |
 | Atlas | Investigate what can be learned from a reduced representation of an existing program. | Can a student reconstruct the dependency that explains a wrong bill? |
-| Obviate | A proposed way to remove a repeated decision by changing the arrangement that forces it. | Does a single authoritative conversion eliminate repeated interpretation without increasing mistakes elsewhere? |
-| Track | A reusable representation produced once and interpreted by several readers. | Can the test generator and the reviewer read the same rule without losing caller-specific context? |
-| Incremental insertion | Place a new candidate among established comparisons while preserving incomparability. | Can we rank a faster but less reliable method without an agreed tradeoff? |
-| Superlative generation | Evaluate a generated artifact by what it enables the next participant to accomplish. | Does a longer request reduce total cost per accepted result by preventing a second repair? |
 
 ## Precedents
 

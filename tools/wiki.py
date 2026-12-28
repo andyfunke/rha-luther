@@ -7,7 +7,7 @@ def slug(x):return re.sub('[^a-z0-9]+','-',x.lower()).strip('-')
 def url(r):return 'entry-'+slug(r['term'].split(' / ')[0])+'.html'
 def a(path,text):return f'<a href="{escape(path,quote=True)}">{escape(text)}</a>'
 def bullets(items,cls=''):return '<ul class="'+cls+'">'+''.join('<li>'+s+'</li>' for s in items)+'</ul>'
-groups={'RHA and Constellation':'RHA and Constellation','Foundations':'Principles','From an idea to an obligation':'Requirements and architecture','Turning disagreement into a test':'Testing and generation','Who does what':'Patrons and operations','Evidence and repair':'Execution, evidence and repair','Six judgments':'Six judgments','Wider research vocabulary':'Related projects and research'}
+groups={'RHA and Constellation':'RHA and Constellation','Foundations':'Principles','From an idea to an obligation':'Jacquard cases','Turning disagreement into a test':'Testing and generation','Who does what':'Patrons and operations','Evidence and repair':'Execution, evidence and repair','Six judgments':'Six judgments','Wider research vocabulary':'Related projects and research'}
 nav={'Navigation':[('index.html','Main page'),('terms.html','All articles (A–Z)'),('guide.html','Study guide'),('inquiry.html','Research questions'),('library.html','Sources and archives')],
  'Topics':[('index.html#'+slug(k),v) for k,v in groups.items()],
  'Reference':[('guide.html#precedents','Related work'),('guide.html#experiments','Experiments'),('https://andyfunke.github.io/rha-application-schematic/','Application schematic'),('master.html','Full text for bots'),('archive.html','Luther archive'),('https://github.com/andyfunke/constellation','Constellation source')]}
@@ -31,7 +31,7 @@ def page(file,name,body,side='',script=False):
 def home(terms):
  text="""<h1>Recursive Healing Algorithm</h1>
 <p>The <b>Recursive Healing Algorithm</b> (<a href="entry-rha.html">RHA</a>) is a family of procedures for checking work against a requirement, locating the cause of a failure and examining the result again after a correction. The procedure is recursive because the check itself, or any part of the work it examines, may require its own investigation.</p>
-<p><a href="entry-constellation.html">Constellation</a> applies RHA to software engineering. Its named procedures, called <a href="entry-patron.html">Patrons</a>, divide responsibility for developing specifications, generating tests, constructing software and checking what reaches the <a href="entry-recipient.html">recipient</a>.</p>
+<p><a href="entry-constellation.html">Constellation</a> applies RHA to software engineering. Its named procedures, called <a href="entry-patron.html">Patrons</a>, divide responsibility for developing specifications, generating tests, constructing software and checking what reaches the recipient.</p>
 <p>For an illustrated case, see the <a href="guide.html#parking">parking fee example</a>. For comparisons with existing methods, see <a href="guide.html#precedents">prior work</a>.</p>
 <h2>Articles by subject</h2><p class="meta"><a href="terms.html">Alphabetical index</a> · <a href="guide.html">Study guide</a> · <a href="inquiry.html">Research questions</a> · <a href="master.html">Complete wiki in one document</a></p>"""
  for k,label in groups.items():
@@ -49,6 +49,20 @@ def articles(terms,papers):
  for r in terms:bykey.setdefault(key(r),[]).append(r)
  names={alias.lower():r for r in terms for alias in r['term'].split(' / ') if len(alias)>2}
  pattern=re.compile(r'(?<![\w-])(?:'+'|'.join(re.escape(n) for n in sorted(names,key=len,reverse=True))+r')(?![\w-])',re.I)
+ def load_rows(paths,n):
+  rows={}
+  for path in paths:
+   for line in path.read_text('utf8').splitlines():
+    key,*fields=line.split('|')
+    assert key not in rows and len(fields)==n and all(fields),(key,path)
+    rows[key]=fields
+  return rows
+ directory=ROOT/'tools/edition'
+ essays=load_rows(directory.glob('article-*.psv'),5)
+ contrasts=load_rows([directory/'comparisons.psv'],1)
+ assert set(contrasts)==set(essays)
+ sources=load_rows([directory/'precedents.psv'],3)
+ assert set(essays)=={url(r)[6:-5] for r in terms}
  results={}
  catalog=[]
  for r in terms:
@@ -87,35 +101,65 @@ def articles(terms,papers):
    'Chiron ledgers':'Chiron ledgers record events and measurements.',
    'Supergit':'Supergit relates revisions, identities, dependencies and replay evidence.',
   }.get(subject,lead)
+  ident=path[6:-5]
+  ref,heading,importance,method,study=essays[ident]
+  label,uri,comparison=sources[ref]
+  scope='RHA principle' if cat=='Foundations' else 'RHA procedure'
+  if cat=='Wider research vocabulary' or ident in ('corruptibility','bloom','artifactgen','mechanicalgen'):
+   scope='Related project or research direction'
+  if cat=='Six judgments':scope='RHA examination criterion'
+  if ident in ('rha','constellation','recursive-test-battery'):scope='Project overview'
+  body+='<p class="meta">'+scope+'</p>'
+  lead={
+   'superlativity':'Superlativity is the RHA principle of judging a proposed change relative to an existing position, a direction of improvement and properties that must survive.',
+   'coherence':'Coherence asks whether all the applicable duties can hold together in a single realization.',
+   'convergence':'Convergence is the RHA judgment that the required effect has reached the specified recipient under the agreed conditions.',
+   'rha':'The Recursive Healing Algorithm (RHA) is a family of procedures for identifying a discrepancy, investigating its cause and returning a correction to the level where the original obligation was made.',
+   'constellation':'Constellation is the software engineering package that coordinates RHA procedures for specification, construction, examination and repair.',
+   'canary':'Canary is an RHA research method for testing an examiner with controlled defects and permissible changes.',
+   'reaper':'Reaper is a proposed RHA diagnostic method for explaining groups of failures, including faults that mask each other.',
+   'quipu':'Quipu is an RHA convention for pointing to one canonical subject while retaining the identity of each use.',
+   'negative-construction':'Negative construction is the design procedure Daedalus uses to infer a missing requirement from an obstruction.',
+   'positive-janus':'Positive Janus generates plausible alternatives with different consequences for a decision.',
+   'negative-janus':'Negative Janus searches for a case that satisfies the premises of a claim while contradicting its conclusion.',
+   'wright-brothers':'Wright Brothers is the Constellation procedure for deferring one blocked caller while independent work continues.',
+   'flash-healing':'Flash Healing assigns a correction to the branch responsible for a demonstrated fault and reopens the affected downstream examinations.',
+   'patron':'A Patron is a named RHA procedure with a subject, inputs, permitted actions and an expected return.',
+  }.get(ident,lead)
   body+=prose(lead)
-  if t and len(t['procedure'])<700:
-   body+='<h2>Procedure</h2>'
-   if cat=='Who does what' and t['definition']!=r['meaning']:
-    definition=t['definition']
-    if definition.startswith(('Compares ','Generates ')):definition=subject+' '+definition[0].lower()+definition[1:]
-    body+=prose(definition)
-   body+=prose(t['procedure'])+ '<div class="meta">Source · '+a('archive.html#article-'+k,t['title']+' (Luther)')+'</div>'
-   if t.get('example'):body+='<h3>Example</h3>'+prose(t['example'])
-  body+='<h2>Application</h2>'+prose(r['study_note'])
-  if re.search(r'(?i)duration|fee|driver|bill|visit|grace|minute|connector',r['study_note']):
-   body+='<p>'+a('guide.html#parking','Case study: parking fees and the ten-minute grace period')+'</p>'
-  body+='<p>'+a(r['source'].replace('RHA-Universe.md','guide.html'),'Study guide — '+cat)+'</p>'
+  body+='<h2>'+escape(heading)+'</h2>'+prose(importance)
+  body+='<h2>How it works</h2>'+prose(method)
+  body+='<h2>Prior art</h2><p>'+a(uri,label)+'</p>'+prose(comparison)+prose(contrasts[ident][0])
+  body+='<h2>Proposed investigation</h2>'+prose(study)
+  body+='<p class="meta">'+a(r['source'].replace('RHA-Universe.md','guide.html'),'Study guide — '+cat)+'</p>'
   qs=[bypin[x] for x in t.get('research',{}).get('papers',[]) if x in bypin]
   if not t:
    qs=[p for p in papers if 'research--'+p['slug']==k]
-   for q in qs:body+='<h2>Proposed study</h2>'+prose(q['study_idea'])
-  if qs:body+='<h2>Research questions</h2>'+bullets([a('inquiry.html#'+p['slug'],p['question']) for p in qs])
+
+  if qs:body+='<h2>Related research questions</h2>'+bullets([a('inquiry.html#'+p['slug'],p['question']) for p in qs])
   for v in t.get('related',[])+t.get('referenced_by',[]):
    for other in bykey.get(v,[]):
     if other!=r and other not in related:related.append(other)
-  if len(related)<3:
-   related.extend(q for q in terms if q!=r and q['section']==cat and q not in related)
+  if not related:related.extend(q for q in terms if q!=r and q['section']==cat and q not in related)
   body+='<h2>See also</h2>'+bullets([a(url(q),q['term']) for q in related[:9]],'catalog')
-  body+='<h2>References</h2>'+bullets([a('archive.html#'+r['related_url'].split('#')[1],r['related_reading']+' — archived edition'),a('https://github.com/andyfunke/constellation/tree/'+r['edition'],'Constellation — reference revision '+r['edition'][:7])])
+  base='https://github.com/andyfunke/constellation/blob/'+r['edition']+'/'
+  references=[a('archive.html#'+r['related_url'].split('#')[1],r['related_reading']+' — Luther archive'),a(uri,label)]
+  if scope!='Related project or research direction' and ident!='recursive-test-battery':
+   references.append(a(base+'README.md#constellation-map','Constellation module register and pinned sources'))
+  if ident in ('workshop','specgen','daedalus','janus','archimedes','triple-hecate','positive-janus','negative-janus'):
+   references.append(a(base+'skills/chiron-constellation/references/workshop.md','Workshop procedure'))
+  if ident in ('horus','legis','ada-lovelace','testgen','codegen','trismegistus','born-red','parallax','chiron-ledgers'):
+   references.append(a(base+'skills/horus/references/legis.md','Legis dispatch contract'))
+  if ident in ('wright-brothers','ariadne','flash-healing','false-battery'):
+   references.append(a(base+'skills/chiron-constellation/references/rail-execution.md','Execution and recovery procedure'))
+  if ident=='genesis':references.append(a(base+'recovery/Genesis.md','Genesis construction host'))
+  if ident=='flash-healing':references.append(a(base+'recovery/README.md','Parking trials c05 and c06'))
+  if ident=='recursive-test-battery':references.append(a('https://github.com/andyfunke/recursive-test-battery','Test battery and trial records'))
+  if 'minute' in method or 'parking' in importance.lower():references.append(a(base+'tests/rows/parking.md','Parking rules and test rows'))
+  body+='<h2>References</h2>'+bullets(references)
   results[path]=page(path,title,body)
   catalog.append([title,path,'Article',r['meaning']])
  assert len(results)==len(terms)
  catalog.extend([p['title'],'inquiry.html#'+p['slug'],'Research',p['question']] for p in papers)
- catalog.extend([v['title'],'archive.html#article-'+k,'Archive',v['definition'][:180]] for k,v in topics.items())
  results['catalog.js']='const catalog='+json.dumps(catalog,ensure_ascii=False)+';\n'
  return results
