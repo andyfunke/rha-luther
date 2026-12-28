@@ -2,3 +2,4 @@ agent/charter.txt text eol=lf
 agent/charter/*.md text eol=lf
 agent/research.txt text eol=lf
 agent/research/** text eol=lf
+master.html text eol=lf

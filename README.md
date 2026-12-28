@@ -1,5 +1,7 @@
 # Luther — The Interactive RHA Compendium
 
+**[Read the complete compendium on one page](https://rha.software/master.html)** · [GitHub Pages edition](https://andyfunke.github.io/rha-luther/master.html) · [Generated HTML](master.html)
+
 **[Read Luther](https://andyfunke.github.io/rha-luther/)** · [Use the Luther skill](https://github.com/andyfunke/luther-skill) · [Glossary](https://andyfunke.github.io/rha-luther/glossary.html) · [Worked example](https://andyfunke.github.io/rha-luther/mechanical.html)
 
 Luther documents the Recursive Healing Algorithm (RHA), its Patrons, and the procedures that turn a specification into tests, software and evidence of what the software actually did.
@@ -50,3 +52,7 @@ Start with [llms.txt](https://andyfunke.github.io/rha-luther/llms.txt), the [rai
 ## Publishing and local use
 
 GitHub Pages uses the main branch. Each moved page has a permalink preserving its published address, including links already embedded in the skill. The JSON endpoints remain directly readable. To create a standalone copy with Python 3, run `python tools/export.py` and open `_site/index.html`. The export uses only the standard library.
+
+## Updating the master page
+
+Every patch runs `python -B tools/export.py` from this repository. Commit the regenerated `master.html` with its sources. The [update instructions](AGENTS.md) describe ordering, validation and mirror publication. GitHub Actions repeats the build on every push to main and commits a missing refresh.

@@ -24,3 +24,10 @@ for source in sources:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(content)
 print(f"Exported {len(seen)} files to {DEST}")
+
+from master import build
+
+edition = build(DEST, seen)
+for directory in (ROOT, DEST):
+    (directory / "master.html").write_bytes(edition)
+print(f"Master edition: {len(edition)} bytes")

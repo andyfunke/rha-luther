@@ -1,4 +1,5 @@
 # Luther | Interactive RHA compendium
+[Complete compendium on one page](https://andyfunke.github.io/rha-luther/master.html) includes the Charter, article bodies, research and reference sections in reading order with hashkeys.
 [Workshop transfers](agent/topics/transfer-register.json) carry sender, recipient, input and result. [Static operations](agent/operations.json) retain source and destination ports. [Exercises](agent/questions.json) are separate from [reference answers](agent/answers.json).
 Begin with [The RHA Technological Charter](agent/charter.txt) or its [ordered packets](agent/rails/charter/01.json). RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence. Follow the transformations, return paths and recipient effects. Then continue at [Rail index](agent/index.json) or [MechanicalGen](agent/rails/mechanical/01.json).
 Each packet contains a canonical topic, procedure, example, scope label and source references.
