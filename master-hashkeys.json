@@ -1,6 +1,6 @@
 {
   "document": "master.html",
-  "count": 423,
+  "count": 424,
   "entries": {
     "luther:33e1ac2368c3dd035607": {
       "pin": "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
@@ -2120,6 +2120,13 @@
       "revision": "1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c",
       "source": "research.html",
       "basis": "agent/research/graph.json"
+    },
+    "luther:b00acc24232979bdb362": {
+      "pin": "luther:b00acc24232979bdb362@d4091841a4b0d4aaabe48ebb7c95323efc748b6e48daac6031b6afd74240de28",
+      "revision": "d4091841a4b0d4aaabe48ebb7c95323efc748b6e48daac6031b6afd74240de28",
+      "mint": "ecta:v1|luther|section|why-patrons",
+      "source": "why-patrons.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
     },
     "luther:e48d9529024d88600684": {
       "pin": "luther:e48d9529024d88600684@dfc6ba2f90f8abd0329c16e7564f7f7af11a21281a0bb7727ab8f51a0321a53b",

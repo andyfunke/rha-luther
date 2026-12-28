@@ -21,7 +21,14 @@ def wrap(name,source):
             welcome=(ROOT/'tools/edition/welcome.html').read_text('utf8')
             metadata+='<style>'+ (ROOT/'tools/edition/welcome.css').read_text('utf8')+'</style>'
             body=welcome+body.replace('<h1>RHA compendium</h1>','<h2 id="compendium">RHA compendium</h2>',1)
+            heading='<h2 id="section-3">Patrons</h2>'
+            body=body.replace(heading,heading+'<p><strong><a href="why-patrons.html">Why Patrons?</a></strong> · The names and the operations they describe</p>',1)
             body=body.replace('<h2>Contents</h2>','''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p><h2 id="wiki-contents">Contents</h2>''',1)
+        if name in ('article-patron.html','article-constellation.html'):
+            body=body.replace('</h1>','</h1><p class="box"><strong><a href="why-patrons.html">Why Patrons?</a></strong> · How Chiron and the Patrons describe the system and its operations.</p>',1)
+        if name=='alphabetical.html':
+            witness='<li><a href="article-evidence.html">Witness</a>'
+            body=body.replace(witness,'<li><a href="why-patrons.html">Why Patrons?</a> — Patrons</li>'+witness,1)
         metadata+='<script defer src="examples.js"></script>'
     return page(name,title,body).replace('</head>',metadata+'</head>',1)
 
@@ -29,12 +36,20 @@ def render(site,seen,original):
     files={p.name:wrap(p.name,(site/p).read_text('utf8')) for p in seen if p.suffix=='.html' and len(p.parts)==1}
     trial,supplement=module()
     files.update(trial)
+    essay=(ROOT/'tools/edition/why-patrons.html').read_text('utf8')
+    files['why-patrons.html']=page('why-patrons.html','Why Patrons?',essay+
+        '<p><a href="master.html#why-patrons">Cite this article in the complete edition</a></p>')
+    chapter=essay.replace('<h1>','<h3>').replace('</h1>','</h3>').replace('<h2>','<h4>').replace('</h2>','</h4>')
+    chapter=re.sub(r'href="(article-[^"]+)\.html"',r'href="#\1"',chapter)
+    supplement='<section id="why-patrons">'+chapter+'</section>'+supplement
     text=original.split('<body>')[1].split('</body>')[0].replace('<main>','').replace('</main>','')
     text=text.replace('</header>','<p>Supplement · <a href="#mudlark">Mudlark trial</a> · <a href="#mudlark-atlas">Atlas receipts</a></p></header>')
+    text=text.replace('Supplement · ','Supplement · <a href="#why-patrons">Why Patrons?</a> · ',1)
     reading,files['master-hashkeys.json']=cite(text,supplement,files,site)
     files['master.html']=page('master.html','Complete RHA compendium',reading+'<p id="end-of-wiki">End of the compendium</p>')
     assert '<script' not in files['master.html']
     files['llms.txt']=(ROOT/'luther-llms.txt').read_text('utf8')+f'\n[Mudlark]({PAGES}mudlark.html) · [Atlas receipts]({PAGES}mudlark-atlas.html) · [Atlas CSV]({PAGES}mudlark-atlas.csv)\n'
+    files['llms.txt']+=f'[Why Patrons?]({PAGES}why-patrons.html) · Chiron and the operations of the Constellation\n'
     files['universe.css']=(ROOT/'tools/edition/site.css').read_text('utf8')
     files['universe.js']=(ROOT/'tools/edition/site.js').read_text('utf8').split('const search=')[0]
     examples=(site/'app.js').read_text('utf8')
@@ -45,6 +60,9 @@ def render(site,seen,original):
         if name.endswith('.html') and name not in ['master.html','research.html'] and not name.startswith('article-'):
             title=html.unescape(re.search('<title>(.*?) – RHA Wiki',s)[1])
             catalog.append([title,name,'Test' if name.startswith('mudlark') else 'Reference',title])
+    for item in catalog:
+        if item[1]=='why-patrons.html':
+            item[2:]=['Article','Why Patrons? Chiron, Centaurus, mythology and computer science names for the operations of the Constellation.']
     files['catalog.js']='const catalog=[...entries.map(([id,title,text])=>[title,"article-"+id+".html","Article",text]),...researchPapers.map(([url,title,text])=>[title,url,"Research",text]),...'+json.dumps(catalog)+'];\n'
     files['luther-chat.html']=(ROOT/'tools/edition/Luther.html').read_text('utf8')
     files['luther-chat.txt']=(ROOT/'tools/edition/Luther.md').read_text('utf8')

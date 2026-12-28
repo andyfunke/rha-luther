@@ -27,3 +27,4 @@ Research proposals only. Resolve each full key@revision in nodes. Follow motivat
 - [Automated recovery and self-healing](article-automated-recovery.html) · [JSON](agent/topics/automated-recovery.json)
 
 [Mudlark](https://andyfunke.github.io/rha-luther/mudlark.html) · [Atlas receipts](https://andyfunke.github.io/rha-luther/mudlark-atlas.html) · [Atlas CSV](https://andyfunke.github.io/rha-luther/mudlark-atlas.csv)
+[Why Patrons?](https://andyfunke.github.io/rha-luther/why-patrons.html) · Chiron and the operations of the Constellation
