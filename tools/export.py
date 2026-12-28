@@ -23,12 +23,15 @@ for source in sources:
     target = DEST / route
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(content)
+for route in seen:
+    if route.suffix in {".json", ".txt", ".html", ".js"} and re.search(
+        rb"rhapaper:|agent/research[./]|research/nodes/|researchPapers|123 proposed papers", (DEST / route).read_bytes()
+    ):
+        raise ValueError(f"Retired research collection in {route}")
 print(f"Exported {len(seen)} files to {DEST}")
 
 from master import build
 
 edition = build(DEST, seen)
-if edition != (ROOT / "archive.html").read_bytes():
-    raise ValueError("Archived Luther edition changed")
 from compendium import render
 render(DEST, seen, edition.decode("utf8"))

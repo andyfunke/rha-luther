@@ -33,16 +33,7 @@
       "expansion": "see also",
       "reduction": "see also"
     },
-    "revision": "5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31",
-    "research": {
-      "pin": "luther:4a8176888fdb9b74e816@5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31",
-      "papers": [
-        "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-cra.json"
-    }
+    "revision": "5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31"
   },
   "previous": "05.json",
   "next": "07.json",
@@ -57,6 +48,5 @@
     "principles": "../../topics/principles.json",
     "expansion": "../../topics/expansion.json",
     "reduction": "../../topics/reduction.json"
-  },
-  "research": "../../research/nodes/topic-wiki-cra.json"
+  }
 }

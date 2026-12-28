@@ -82,16 +82,7 @@
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
       "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
-    "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
-    "research": {
-      "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
-      "papers": [
-        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-megistus.json"
-    }
+    "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d"
   },
   "previous": "07.json",
   "next": null,
@@ -126,6 +117,5 @@
     "port-megistus-wire-gate": "../../topics/port-megistus-wire-gate.json",
     "rha-techno-exchange": "../../topics/rha-techno-exchange.json",
     "rha-techno-example": "../../topics/rha-techno-example.json"
-  },
-  "research": "../../research/nodes/topic-wiki-megistus.json"
+  }
 }

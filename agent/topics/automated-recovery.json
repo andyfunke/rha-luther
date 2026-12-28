@@ -58,12 +58,6 @@
       "governor": "related research",
       "control-theory": "related research"
     },
-    "related_proposals": [
-      "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
-      "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
-      "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
-      "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
-    ],
     "revision": "59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04"
   },
   "sources": {

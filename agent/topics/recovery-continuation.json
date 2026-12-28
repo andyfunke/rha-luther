@@ -47,16 +47,7 @@
       "rail": "continuation of",
       "first-use": "related subject"
     },
-    "revision": "46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a",
-    "research": {
-      "pin": "luther:f7efe003584d08bc377d@46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a",
-      "papers": [
-        "rhapaper:ddcbd1d6834b212131f1@70c875e6b4822c748fc647e01a27985a3421ebe1316a621567ee1e6fa6676539"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-recovery-continuation.json"
-    }
+    "revision": "46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a"
   },
   "sources": {
     "routing": {
@@ -84,6 +75,5 @@
     "delivery": "delivery.json",
     "rail": "rail.json",
     "first-use": "first-use.json"
-  },
-  "research": "../research/nodes/topic-wiki-recovery-continuation.json"
+  }
 }

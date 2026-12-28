@@ -59,16 +59,7 @@
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment.",
       "rha-techno-competition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence."
     },
-    "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
-    "research": {
-      "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
-      "papers": [
-        "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-mechanicalgen.json"
-    }
+    "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
   },
   "previous": null,
   "next": "02.json",
@@ -100,6 +91,5 @@
     "artifactgen": "../../topics/artifactgen.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json",
     "rha-techno-competition": "../../topics/rha-techno-competition.json"
-  },
-  "research": "../../research/nodes/topic-wiki-mechanicalgen.json"
+  }
 }

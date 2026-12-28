@@ -27,16 +27,7 @@
       "janus": "see also",
       "minimum-suite": "see also"
     },
-    "revision": "774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71",
-    "research": {
-      "pin": "luther:b3fe9f9c12266324a1b4@774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71",
-      "papers": [
-        "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-bitparallel.json"
-    }
+    "revision": "774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71"
   },
   "sources": {
     "genesis": {
@@ -53,6 +44,5 @@
   "links": {
     "janus": "janus.json",
     "minimum-suite": "minimum-suite.json"
-  },
-  "research": "../research/nodes/topic-wiki-bitparallel.json"
+  }
 }

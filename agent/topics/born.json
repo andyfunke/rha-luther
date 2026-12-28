@@ -32,16 +32,7 @@
       "testgen": "see also",
       "parallax": "see also"
     },
-    "revision": "4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
-    "research": {
-      "pin": "luther:ebd220e7d812ecd82bc5@4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
-      "papers": [
-        "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-born.json"
-    }
+    "revision": "4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931"
   },
   "sources": {
     "schedule": {
@@ -54,6 +45,5 @@
     "horus": "horus.json",
     "testgen": "testgen.json",
     "parallax": "parallax.json"
-  },
-  "research": "../research/nodes/topic-wiki-born.json"
+  }
 }

@@ -33,16 +33,7 @@
       "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
       "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
-    "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
-    "research": {
-      "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
-      "papers": [
-        "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-recursion.json"
-    }
+    "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
   },
   "sources": {
     "portfolio": {
@@ -57,6 +48,5 @@
     "continuation": "continuation.json",
     "rha-techno-charter": "rha-techno-charter.json",
     "rha-techno-continuation": "rha-techno-continuation.json"
-  },
-  "research": "../research/nodes/topic-wiki-recursion.json"
+  }
 }

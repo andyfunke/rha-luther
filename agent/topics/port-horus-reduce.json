@@ -52,16 +52,7 @@
       "rail": "declared in",
       "port-horus-deliver": "supplies a port to"
     },
-    "revision": "13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d",
-    "research": {
-      "pin": "luther:2e7abaf9ab001c038a78@13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d",
-      "papers": [
-        "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-reduce.json"
-    }
+    "revision": "13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d"
   },
   "sources": {
     "routing-data": {
@@ -79,6 +70,5 @@
     "horus": "horus.json",
     "rail": "rail.json",
     "port-horus-deliver": "port-horus-deliver.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-reduce.json"
+  }
 }

@@ -28,17 +28,7 @@
       "specgen": "see also",
       "wiring": "see also"
     },
-    "revision": "5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841",
-    "research": {
-      "pin": "luther:90af65c37605c8bd949d@5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841",
-      "papers": [
-        "rhapaper:9e6f47d999ddf37798d4@1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f",
-        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-use-bill.json"
-    }
+    "revision": "5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841"
   },
   "sources": {
     "luther": {
@@ -51,6 +41,5 @@
     "work-pair": "work-pair.json",
     "specgen": "specgen.json",
     "wiring": "wiring.json"
-  },
-  "research": "../research/nodes/topic-wiki-use-bill.json"
+  }
 }

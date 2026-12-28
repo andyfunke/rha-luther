@@ -39,16 +39,7 @@
       "controls": "see also",
       "challenge": "see also"
     },
-    "revision": "916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc",
-    "research": {
-      "pin": "luther:68f947a512f5a3a8e96e@916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc",
-      "papers": [
-        "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-wiring.json"
-    }
+    "revision": "916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc"
   },
   "previous": "07.json",
   "next": "09.json",
@@ -68,6 +59,5 @@
     "join": "../../topics/join.json",
     "controls": "../../topics/controls.json",
     "challenge": "../../topics/challenge.json"
-  },
-  "research": "../../research/nodes/topic-wiki-wiring.json"
+  }
 }

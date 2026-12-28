@@ -54,16 +54,7 @@
       "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
       "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
-    "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
-    "research": {
-      "pin": "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
-      "papers": [
-        "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-superlativity.json"
-    }
+    "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
   },
   "previous": null,
   "next": "02.json",
@@ -84,6 +75,5 @@
     "superlative-generation": "../../topics/superlative-generation.json",
     "rha-techno-charter": "../../topics/rha-techno-charter.json",
     "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
-  },
-  "research": "../../research/nodes/topic-wiki-superlativity.json"
+  }
 }

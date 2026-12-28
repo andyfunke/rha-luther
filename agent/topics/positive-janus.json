@@ -27,16 +27,7 @@
       "janus": "performed by",
       "fit": "see also"
     },
-    "revision": "c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
-    "research": {
-      "pin": "luther:7c5c0a3f846ed4335d09@c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
-      "papers": [
-        "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-positive-janus.json"
-    }
+    "revision": "c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6"
   },
   "sources": {
     "night": {
@@ -53,6 +44,5 @@
   "links": {
     "janus": "janus.json",
     "fit": "fit.json"
-  },
-  "research": "../research/nodes/topic-wiki-positive-janus.json"
+  }
 }

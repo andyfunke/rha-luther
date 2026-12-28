@@ -29,16 +29,7 @@
       "limits": "see also",
       "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
-    "revision": "7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
-    "research": {
-      "pin": "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
-      "papers": [
-        "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-independent.json"
-    }
+    "revision": "7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893"
   },
   "sources": {
     "luther": {
@@ -52,6 +43,5 @@
     "census": "census.json",
     "limits": "limits.json",
     "rha-techno-evidence": "rha-techno-evidence.json"
-  },
-  "research": "../research/nodes/topic-wiki-independent.json"
+  }
 }

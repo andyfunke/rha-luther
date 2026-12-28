@@ -315,21 +315,18 @@
     }
   ],
   "charter": "charter.txt",
+  "related_research": "related-research.json",
   "research": {
     "key": "luther:974cf965e9561b029d37",
-    "identity_sha256": "974cf965e9561b029d377233ed98f274eaa65989fad679e2527442a49c6fa76f",
     "mint": {
       "scheme": "ecta:v1",
       "namespace": "luther",
       "kind": "section",
       "slug": "research"
     },
-    "revision": "d3edd2fb212bd931fd167e38191540ab099b1f8c3fbe85250b852f9dd0d488fa",
-    "index": "research/index.json",
-    "graph": "research/graph.json",
-    "document": "research.txt",
-    "sha256": "4005b3747663fbffe89bd46a9076d17f5d42d9134d7029cf16ff268064714f5d",
-    "guide": "Research proposals only. Resolve each full key@revision in nodes. Follow motivates from a source, motivated_by from a paper, informs to a proposed use and draws_on back. Visit each full pin once to break cycles. For complete coverage use reading_order or walk previous and next from any packet. This navigation order is separate from research relationships. Resolve packet neighbor paths relative to the current packet. A short key may return multiple revisions. Links describe research questions and proposed uses, not proven findings."
-  },
-  "related_research": "related-research.json"
+    "identity_sha256": "974cf965e9561b029d377233ed98f274eaa65989fad679e2527442a49c6fa76f",
+    "revision": "e0d04689b6ec3a691326c6b1508238da6e0ca98eaa075bb567caa6f373b52c19",
+    "document": "research.html",
+    "basis": "UTF-8 research source main content"
+  }
 }

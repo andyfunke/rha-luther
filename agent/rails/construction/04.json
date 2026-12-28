@@ -33,16 +33,7 @@
       "recipient": "see also",
       "collision": "see also"
     },
-    "revision": "1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685",
-    "research": {
-      "pin": "luther:9864ccedcff5b96d6994@1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685",
-      "papers": [
-        "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-predecessor.json"
-    }
+    "revision": "1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685"
   },
   "previous": "03.json",
   "next": "05.json",
@@ -57,6 +48,5 @@
     "contract": "../../topics/contract.json",
     "recipient": "../../topics/recipient.json",
     "collision": "../../topics/collision.json"
-  },
-  "research": "../../research/nodes/topic-wiki-predecessor.json"
+  }
 }

@@ -37,16 +37,7 @@
       "upward": "see also",
       "gates": "see also"
     },
-    "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
-    "research": {
-      "pin": "luther:2aa3d2f1e04fc08ed35a@28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
-      "papers": [
-        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-reconstruction.json"
-    }
+    "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d"
   },
   "previous": "07.json",
   "next": "09.json",
@@ -65,6 +56,5 @@
   "links": {
     "upward": "../../topics/upward.json",
     "gates": "../../topics/gates.json"
-  },
-  "research": "../../research/nodes/topic-wiki-reconstruction.json"
+  }
 }

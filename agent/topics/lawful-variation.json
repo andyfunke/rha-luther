@@ -28,16 +28,7 @@
       "discriminate": "see also",
       "corruption": "see also"
     },
-    "revision": "eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78",
-    "research": {
-      "pin": "luther:e875a4e9dfea95fbb86c@eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78",
-      "papers": [
-        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-lawful-variation.json"
-    }
+    "revision": "eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78"
   },
   "sources": {
     "glossary": {
@@ -50,6 +41,5 @@
     "controls": "controls.json",
     "discriminate": "discriminate.json",
     "corruption": "corruption.json"
-  },
-  "research": "../research/nodes/topic-wiki-lawful-variation.json"
+  }
 }

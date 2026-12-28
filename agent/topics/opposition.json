@@ -26,16 +26,7 @@
       "occurrence": "see also",
       "harmonic": "see also"
     },
-    "revision": "948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9",
-    "research": {
-      "pin": "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9",
-      "papers": [
-        "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-opposition.json"
-    }
+    "revision": "948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9"
   },
   "sources": {
     "luther": {
@@ -47,6 +38,5 @@
   "links": {
     "occurrence": "occurrence.json",
     "harmonic": "harmonic.json"
-  },
-  "research": "../research/nodes/topic-wiki-opposition.json"
+  }
 }

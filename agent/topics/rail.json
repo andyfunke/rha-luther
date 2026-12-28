@@ -69,16 +69,7 @@
       "order-conflict": "related subject",
       "recovery-continuation": "related subject"
     },
-    "revision": "3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67",
-    "research": {
-      "pin": "luther:d43fb3d27b27e19d9e35@3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67",
-      "papers": [
-        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-rail.json"
-    }
+    "revision": "3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67"
   },
   "sources": {
     "wrapper": {
@@ -99,6 +90,5 @@
     "legis": "legis.json",
     "order-conflict": "order-conflict.json",
     "recovery-continuation": "recovery-continuation.json"
-  },
-  "research": "../research/nodes/topic-wiki-rail.json"
+  }
 }

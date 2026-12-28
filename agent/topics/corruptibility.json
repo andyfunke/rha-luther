@@ -33,16 +33,7 @@
       "corruption": "related subject",
       "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
-    "revision": "486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07",
-    "research": {
-      "pin": "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07",
-      "papers": [
-        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-corruptibility.json"
-    }
+    "revision": "486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07"
   },
   "sources": {
     "night": {
@@ -57,6 +48,5 @@
     "demerit": "demerit.json",
     "corruption": "corruption.json",
     "rha-techno-fidelity": "rha-techno-fidelity.json"
-  },
-  "research": "../research/nodes/topic-wiki-corruptibility.json"
+  }
 }

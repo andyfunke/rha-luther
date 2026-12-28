@@ -30,16 +30,7 @@
       "ariadne": "see also",
       "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
-    "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
-    "research": {
-      "pin": "luther:f33131875db8a8963689@54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
-      "papers": [
-        "rhapaper:d4664f823b7fd62fcb8b@b17d02a6f1c4f8476a79dbd2a36f3e7c6f94aac2cd694240f05c16b57d111319"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-boundary.json"
-    }
+    "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18"
   },
   "sources": {
     "portfolio": {
@@ -53,6 +44,5 @@
     "frozen": "frozen.json",
     "ariadne": "ariadne.json",
     "rha-techno-charter": "rha-techno-charter.json"
-  },
-  "research": "../research/nodes/topic-wiki-boundary.json"
+  }
 }

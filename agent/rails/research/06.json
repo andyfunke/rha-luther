@@ -53,17 +53,7 @@
       "atlas": "related subject",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
-    "research": {
-      "pin": "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
-      "papers": [
-        "rhapaper:b4d9dbd2d88d1a018938@7b0132097ba63d3d67e0266f40e08dbd3d73f430b4daa490d59e7a98de790d56",
-        "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-quipu.json"
-    }
+    "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
   },
   "previous": "05.json",
   "next": "07.json",
@@ -87,6 +77,5 @@
     "transfer-register": "../../topics/transfer-register.json",
     "atlas": "../../topics/atlas.json",
     "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
-  },
-  "research": "../../research/nodes/topic-wiki-quipu.json"
+  }
 }

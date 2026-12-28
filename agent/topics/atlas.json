@@ -30,16 +30,7 @@
       "correspondence": "see also",
       "quipu": "see also"
     },
-    "revision": "e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
-    "research": {
-      "pin": "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
-      "papers": [
-        "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-atlas.json"
-    }
+    "revision": "e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef"
   },
   "sources": {
     "genesis": {
@@ -52,6 +43,5 @@
     "daedalus": "daedalus.json",
     "correspondence": "correspondence.json",
     "quipu": "quipu.json"
-  },
-  "research": "../research/nodes/topic-wiki-atlas.json"
+  }
 }

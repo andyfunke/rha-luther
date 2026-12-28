@@ -48,16 +48,7 @@
       "row": "develops",
       "rha-techno-charter": "charter"
     },
-    "revision": "4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
-    "research": {
-      "pin": "luther:9a645c0f69ea68813a79@4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
-      "papers": [
-        "rhapaper:9e6f47d999ddf37798d4@1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-rha-techno-example.json"
-    }
+    "revision": "4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e"
   },
   "sources": {
     "rha-techno-example": {
@@ -83,6 +74,5 @@
   "step": 7,
   "total": 10,
   "previous": "06.json",
-  "next": "08.json",
-  "research": "../../research/nodes/topic-wiki-rha-techno-example.json"
+  "next": "08.json"
 }

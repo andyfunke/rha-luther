@@ -35,16 +35,7 @@
       "assembly": "see also",
       "notation": "see also"
     },
-    "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e",
-    "research": {
-      "pin": "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e",
-      "papers": [
-        "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-gemma-study.json"
-    }
+    "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -59,6 +50,5 @@
     "researchgen": "../../topics/researchgen.json",
     "assembly": "../../topics/assembly.json",
     "notation": "../../topics/notation.json"
-  },
-  "research": "../../research/nodes/topic-wiki-gemma-study.json"
+  }
 }

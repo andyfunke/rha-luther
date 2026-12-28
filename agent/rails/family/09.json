@@ -46,16 +46,7 @@
       "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
       "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
-    "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
-    "research": {
-      "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
-      "papers": [
-        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-workshop.json"
-    }
+    "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
   },
   "previous": "08.json",
   "next": "10.json",
@@ -74,6 +65,5 @@
     "first-use": "../../topics/first-use.json",
     "rha-techno-workshop": "../../topics/rha-techno-workshop.json",
     "rha-techno-example": "../../topics/rha-techno-example.json"
-  },
-  "research": "../../research/nodes/topic-wiki-workshop.json"
+  }
 }

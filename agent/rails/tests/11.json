@@ -35,17 +35,7 @@
       "healing": "see also",
       "controls": "see also"
     },
-    "revision": "d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1",
-    "research": {
-      "pin": "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1",
-      "papers": [
-        "rhapaper:888a15abf96ea5fc0d6f@aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615",
-        "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-frozen.json"
-    }
+    "revision": "d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1"
   },
   "previous": "10.json",
   "next": "12.json",
@@ -64,6 +54,5 @@
   "links": {
     "healing": "../../topics/healing.json",
     "controls": "../../topics/controls.json"
-  },
-  "research": "../../research/nodes/topic-wiki-frozen.json"
+  }
 }

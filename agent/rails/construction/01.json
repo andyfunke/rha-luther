@@ -41,16 +41,7 @@
       "rha": "see also",
       "work-pair": "illustrated by"
     },
-    "revision": "d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0",
-    "research": {
-      "pin": "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0",
-      "papers": [
-        "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-root-promise.json"
-    }
+    "revision": "d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0"
   },
   "previous": null,
   "next": "02.json",
@@ -68,6 +59,5 @@
     "recursive-construction": "../../topics/recursive-construction.json",
     "rha": "../../topics/rha.json",
     "work-pair": "../../topics/work-pair.json"
-  },
-  "research": "../../research/nodes/topic-wiki-root-promise.json"
+  }
 }

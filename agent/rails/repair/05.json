@@ -36,18 +36,7 @@
       "parking": "see also",
       "recovery-continuation": "related subject"
     },
-    "revision": "c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f",
-    "research": {
-      "pin": "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f",
-      "papers": [
-        "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb",
-        "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
-        "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-flash.json"
-    }
+    "revision": "c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f"
   },
   "previous": "04.json",
   "next": "06.json",
@@ -63,6 +52,5 @@
     "ariadne": "../../topics/ariadne.json",
     "parking": "../../topics/parking.json",
     "recovery-continuation": "../../topics/recovery-continuation.json"
-  },
-  "research": "../../research/nodes/topic-wiki-flash.json"
+  }
 }

@@ -129,16 +129,7 @@
       "port-horus-settle": "supplies a port to",
       "port-horus-wire": "supplies a port to"
     },
-    "revision": "15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3",
-    "research": {
-      "pin": "luther:0995c5ac9856a06bcf30@15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3",
-      "papers": [
-        "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-born.json"
-    }
+    "revision": "15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3"
   },
   "sources": {
     "routing-data": {
@@ -162,6 +153,5 @@
     "port-horus-root-join": "port-horus-root-join.json",
     "port-horus-settle": "port-horus-settle.json",
     "port-horus-wire": "port-horus-wire.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-born.json"
+  }
 }

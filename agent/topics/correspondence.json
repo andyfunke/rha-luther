@@ -28,16 +28,7 @@
       "join": "see also",
       "atlas": "related subject"
     },
-    "revision": "0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e",
-    "research": {
-      "pin": "luther:c0d57fbe4e0978e3f0b0@0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e",
-      "papers": [
-        "rhapaper:657319fd9e5e858454c0@7fa6c75d1e436a55006580cf7818157d295cb0e2b6f703cff62811b8a8e7d900"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-correspondence.json"
-    }
+    "revision": "0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e"
   },
   "sources": {
     "luther": {
@@ -50,6 +41,5 @@
     "quipu": "quipu.json",
     "join": "join.json",
     "atlas": "atlas.json"
-  },
-  "research": "../research/nodes/topic-wiki-correspondence.json"
+  }
 }

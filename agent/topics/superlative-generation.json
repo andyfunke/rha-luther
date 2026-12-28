@@ -30,16 +30,7 @@
       "semantic-compaction": "see also",
       "density": "see also"
     },
-    "revision": "711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
-    "research": {
-      "pin": "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
-      "papers": [
-        "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-superlative-generation.json"
-    }
+    "revision": "711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1"
   },
   "sources": {
     "night": {
@@ -52,6 +43,5 @@
     "superlativity": "superlativity.json",
     "semantic-compaction": "semantic-compaction.json",
     "density": "density.json"
-  },
-  "research": "../research/nodes/topic-wiki-superlative-generation.json"
+  }
 }

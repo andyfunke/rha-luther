@@ -82,16 +82,7 @@
       "port-horus-settle": "supplies a port to",
       "port-janus-compare": "supplies a port to"
     },
-    "revision": "7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4",
-    "research": {
-      "pin": "luther:67bbd20f399ceb63095b@7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4",
-      "papers": [
-        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-epoch-join.json"
-    }
+    "revision": "7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4"
   },
   "sources": {
     "routing-data": {
@@ -111,6 +102,5 @@
     "port-horus-epoch-qualify": "port-horus-epoch-qualify.json",
     "port-horus-settle": "port-horus-settle.json",
     "port-janus-compare": "port-janus-compare.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-epoch-join.json"
+  }
 }

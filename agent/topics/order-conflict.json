@@ -35,16 +35,7 @@
       "receipt": "see also",
       "source-rule": "see also"
     },
-    "revision": "bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7",
-    "research": {
-      "pin": "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7",
-      "papers": [
-        "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-order-conflict.json"
-    }
+    "revision": "bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7"
   },
   "sources": {
     "wrapper": {
@@ -68,6 +59,5 @@
     "rail": "rail.json",
     "receipt": "receipt.json",
     "source-rule": "source-rule.json"
-  },
-  "research": "../research/nodes/topic-wiki-order-conflict.json"
+  }
 }

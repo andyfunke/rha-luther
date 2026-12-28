@@ -44,16 +44,7 @@
       "lawful-variation": "related subject",
       "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
-    "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
-    "research": {
-      "pin": "luther:dc0cf937567764a9e0fb@f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
-      "papers": [
-        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-controls.json"
-    }
+    "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc"
   },
   "sources": {
     "rubric": {
@@ -72,6 +63,5 @@
     "row": "row.json",
     "lawful-variation": "lawful-variation.json",
     "rha-techno-evidence": "rha-techno-evidence.json"
-  },
-  "research": "../research/nodes/topic-wiki-controls.json"
+  }
 }

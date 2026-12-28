@@ -38,16 +38,7 @@
       "superlativity": "see also",
       "bloom": "related subject"
     },
-    "revision": "114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
-    "research": {
-      "pin": "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
-      "papers": [
-        "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-inversion.json"
-    }
+    "revision": "114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047"
   },
   "previous": "01.json",
   "next": "03.json",
@@ -64,6 +55,5 @@
     "demerit": "../../topics/demerit.json",
     "superlativity": "../../topics/superlativity.json",
     "bloom": "../../topics/bloom.json"
-  },
-  "research": "../../research/nodes/topic-wiki-inversion.json"
+  }
 }

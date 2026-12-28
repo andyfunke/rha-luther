@@ -39,16 +39,7 @@
       "join": "see also",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb",
-    "research": {
-      "pin": "luther:fcb786be3dc5a36bbcf6@868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb",
-      "papers": [
-        "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-mechanical-composition.json"
-    }
+    "revision": "868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb"
   },
   "previous": "06.json",
   "next": "08.json",
@@ -69,6 +60,5 @@
     "jig": "../../topics/jig.json",
     "join": "../../topics/join.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json"
-  },
-  "research": "../../research/nodes/topic-wiki-mechanical-composition.json"
+  }
 }

@@ -36,16 +36,7 @@
       "superlativity": "see also",
       "inversion": "see also"
     },
-    "revision": "49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96",
-    "research": {
-      "pin": "luther:82d4095cb6a670eb5a6a@49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96",
-      "papers": [
-        "rhapaper:c8e00464f5c038309f9d@85620166c5b036aee9b01cccddf1b914c5c60788b60a8ad7e6ca1968720fa9f5"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-bloom.json"
-    }
+    "revision": "49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96"
   },
   "previous": "05.json",
   "next": "07.json",
@@ -65,6 +56,5 @@
     "executable-table": "../../topics/executable-table.json",
     "superlativity": "../../topics/superlativity.json",
     "inversion": "../../topics/inversion.json"
-  },
-  "research": "../../research/nodes/topic-wiki-bloom.json"
+  }
 }

@@ -43,16 +43,7 @@
       "reduce-cases": "related subject",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95",
-    "research": {
-      "pin": "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95",
-      "papers": [
-        "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-reduction.json"
-    }
+    "revision": "c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95"
   },
   "sources": {
     "hecate": {
@@ -72,6 +63,5 @@
     "negative": "negative.json",
     "reduce-cases": "reduce-cases.json",
     "rha-techno-capability": "rha-techno-capability.json"
-  },
-  "research": "../research/nodes/topic-wiki-reduction.json"
+  }
 }

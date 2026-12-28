@@ -33,16 +33,7 @@
       "notation": "see also",
       "superlative-generation": "see also"
     },
-    "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
-    "research": {
-      "pin": "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
-      "papers": [
-        "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-semantic-compaction.json"
-    }
+    "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e"
   },
   "sources": {
     "night": {
@@ -56,6 +47,5 @@
     "assembly": "assembly.json",
     "notation": "notation.json",
     "superlative-generation": "superlative-generation.json"
-  },
-  "research": "../research/nodes/topic-wiki-semantic-compaction.json"
+  }
 }

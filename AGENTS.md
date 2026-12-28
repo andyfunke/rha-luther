@@ -2,7 +2,7 @@
 
 Every patch must run `python -B tools/export.py` from the repository root. Include the regenerated `master.html` in the same commit whenever it changes. Never edit that page by hand. The GitHub workflow validates pull requests and regenerates on every push to main. It commits only a missing master refresh and requests a Pages rebuild.
 
-Keep Charter steps in `agent/index.json`, core articles in the numbered sections of `index.html`, research papers in graph reading order, and guides and reading sequences in the order specified by `tools/master.py`. Add each new reading page once. Keep the original export, source keys, body hashes, topic revisions and paper pins intact. A live reading edition is a composition, not the archived byte stream. Resolve any missing page, duplicate anchor or key mismatch before publication.
+Keep Charter steps in `agent/index.json`, core articles in the numbered sections of `index.html`, the open research agenda in reference/research.html, and guides and reading sequences in the order specified by `tools/master.py`. Add each new reading page once. Keep the original export in Git history and preserve source keys, body hashes and topic revisions. A live reading edition is a composition, not the archived byte stream. Resolve any missing page, duplicate anchor or key mismatch before publication.
 
 Keep all reading text in the initial HTML response. Preserve a direct master link in the homepage, its copy prompt, README and llms.txt. Point each host's prompt at its own edition. Verify an early Charter chapter, a middle article and the last sequence in the served response without JavaScript.
 

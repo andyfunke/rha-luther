@@ -31,8 +31,6 @@ def build(site, routes):
     if Counter(pages) != Counter(sorted(expected)):
         raise ValueError(f"Check master order: {expected ^ set(pages)}, duplicates: "
                          f"{[p for p,n in Counter(pages).items() if n > 1]}")
-    graph = json.loads(read("agent/research/graph.json"))
-    pins = [p for p in graph["reading_order"] if p.startswith("rhapaper:")]
     catalog = json.loads(read("agent/hashkeys.json"))["pages"]
     toc, sections = [], []
     for n, (name, items) in enumerate(groups, 1):
@@ -52,17 +50,7 @@ def build(site, routes):
             pin = ""
             if page.startswith("article-"):
                 pin = f'<p><small>{key}@{topic["revision"]}</small></p>'
-            if page == "research.html":
-                body = src.split('<body id="top">')[1].split("<script")[0].replace('style="color:white"', '')
-                body = re.sub(r'<input[^>]*>|<button.*?</button>|<label.*?</label>', '', body, flags=re.S)
-                found = re.findall(r'<small id="(rhapaper:[^"]+)"', body)
-                if found != [graph["nodes"][pin]["key"] for pin in pins]:
-                    raise ValueError("Research order differs from graph")
-                it = iter(pins)
-                body = re.sub(r'</small></footer></article>', lambda m:
-                    f'<br><code>{next(it)}</code>' + m[0], body)
-            else:
-                body = re.search(r'<main[^>]*>(.*?)</main>', src, re.S)[1]
+            body = re.search(r'<main[^>]*>(.*?)</main>', src, re.S)[1]
             body = re.sub(r'<div id="calculation".*?</div>',
                           f'<p><a href="{page}#calculation">Open interactive calculation</a></p>', body, flags=re.S)
             body = re.sub(r'(<\/?h)([1-5])(?=[ >])', lambda m: m[1]+str(min(6,int(m[2])+2)), body)
@@ -70,7 +58,7 @@ def build(site, routes):
             def anchor(a):
                 if a == "top" and slug == "research":
                     return key
-                return a if a.startswith(("luther:", "rhapaper:")) else slug+"--"+a
+                return a if a.startswith("luther:") else slug+"--"+a
             body = re.sub(r' id="([^"]+)"', lambda m: f' id="{anchor(m[1])}"', body)
             body = re.sub(r'href="#([^"]+)"', lambda m: f'href="#{anchor(m[1])}"', body)
             body = re.sub(r'href="([^"#]+)\.html"', lambda m:
@@ -93,13 +81,13 @@ nav a{{display:inline-block;margin:.3em 1em .3em 0}}section{{border-top:1px soli
 table{{display:block;overflow:auto;border-collapse:collapse}}th,td{{padding:.5em;border:1px solid #bbb;vertical-align:top}}
 pre{{white-space:pre-wrap}}:target{{scroll-margin-top:1em}}:target>h3,div:target{{background:#ffedbd}}
 </style></head><body><header id="contents"><a href="index.html">Luther home</a>
-<h1>The RHA compendium</h1><p>Read the {len(charter["steps"])} Charter chapters, {core} articles and {len(pins)} research proposals in order.
+<h1>The RHA compendium</h1><p>Read the {len(charter["steps"])} Charter chapters, {core} articles and the open research agenda in order.
 Use Find to jump to a subject or hashkey. Each original page links to its interactive tools.</p>
 <nav aria-label="Sections">{' '.join(toc)}</nav></header><main>
 """ + "\n".join(sections) + "\n</main></body></html>\n"
     ids = re.findall(r' id="([^"]+)"', doc)
     missing = set(re.findall(r'href="#([^"]+)"', doc)) - set(ids)
     duplicates = [i for i,n in Counter(ids).items() if n > 1]
-    if missing or duplicates or "<script" in doc or any(pin not in doc for pin in pins):
-        raise ValueError(f"Check master links and research pins: {missing}, {duplicates}")
+    if missing or duplicates or "<script" in doc:
+        raise ValueError(f"Check master links: {missing}, {duplicates}")
     return doc.encode("utf-8")

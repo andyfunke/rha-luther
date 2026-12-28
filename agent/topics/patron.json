@@ -45,18 +45,7 @@
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
       "rha-techno-reader": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA."
     },
-    "revision": "e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
-    "research": {
-      "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
-      "papers": [
-        "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872",
-        "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7",
-        "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-patron.json"
-    }
+    "revision": "e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
   },
   "sources": {
     "night": {
@@ -82,6 +71,5 @@
     "archimedes": "archimedes.json",
     "rha-techno-exchange": "rha-techno-exchange.json",
     "rha-techno-reader": "rha-techno-reader.json"
-  },
-  "research": "../research/nodes/topic-wiki-patron.json"
+  }
 }

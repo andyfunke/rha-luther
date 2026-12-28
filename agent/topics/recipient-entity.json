@@ -33,16 +33,7 @@
       "join": "see also",
       "decoder": "related subject"
     },
-    "revision": "b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc",
-    "research": {
-      "pin": "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc",
-      "papers": [
-        "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-recipient-entity.json"
-    }
+    "revision": "b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc"
   },
   "sources": {
     "glossary": {
@@ -56,6 +47,5 @@
     "contract": "contract.json",
     "join": "join.json",
     "decoder": "decoder.json"
-  },
-  "research": "../research/nodes/topic-wiki-recipient-entity.json"
+  }
 }

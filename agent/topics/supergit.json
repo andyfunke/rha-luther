@@ -38,17 +38,7 @@
       "quipu": "see also",
       "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
-    "revision": "6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
-    "research": {
-      "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
-      "papers": [
-        "rhapaper:888a15abf96ea5fc0d6f@aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615",
-        "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-supergit.json"
-    }
+    "revision": "6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
   },
   "sources": {
     "supergit": {
@@ -67,6 +57,5 @@
     "receipt": "receipt.json",
     "quipu": "quipu.json",
     "rha-techno-continuation": "rha-techno-continuation.json"
-  },
-  "research": "../research/nodes/topic-wiki-supergit.json"
+  }
 }

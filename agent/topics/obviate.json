@@ -30,16 +30,7 @@
       "jig": "see also",
       "quipu": "see also"
     },
-    "revision": "07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee",
-    "research": {
-      "pin": "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee",
-      "papers": [
-        "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-obviate.json"
-    }
+    "revision": "07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee"
   },
   "sources": {
     "night": {
@@ -52,6 +43,5 @@
     "ada": "ada.json",
     "jig": "jig.json",
     "quipu": "quipu.json"
-  },
-  "research": "../research/nodes/topic-wiki-obviate.json"
+  }
 }

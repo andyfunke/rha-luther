@@ -36,17 +36,7 @@
       "mechanical-composition": "see also",
       "corruptibility": "see also"
     },
-    "revision": "d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9",
-    "research": {
-      "pin": "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9",
-      "papers": [
-        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0",
-        "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-jig.json"
-    }
+    "revision": "d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9"
   },
   "previous": "06.json",
   "next": "08.json",
@@ -61,6 +51,5 @@
     "obviate": "../../topics/obviate.json",
     "mechanical-composition": "../../topics/mechanical-composition.json",
     "corruptibility": "../../topics/corruptibility.json"
-  },
-  "research": "../../research/nodes/topic-wiki-jig.json"
+  }
 }

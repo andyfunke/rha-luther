@@ -77,16 +77,7 @@
       "researchgen": "proposed for",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
-    "research": {
-      "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
-      "papers": [
-        "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-archimedes.json"
-    }
+    "revision": "d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b"
   },
   "previous": "04.json",
   "next": "06.json",
@@ -123,6 +114,5 @@
     "artifactgen": "../../topics/artifactgen.json",
     "researchgen": "../../topics/researchgen.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json"
-  },
-  "research": "../../research/nodes/topic-wiki-archimedes.json"
+  }
 }

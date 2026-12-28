@@ -30,17 +30,7 @@
       "reduction": "see also",
       "daedalus": "see also"
     },
-    "revision": "7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
-    "research": {
-      "pin": "luther:4e50400561b0ef7708b5@7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
-      "papers": [
-        "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120",
-        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-dispatch-board.json"
-    }
+    "revision": "7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6"
   },
   "sources": {
     "negative": {
@@ -58,6 +48,5 @@
     "collision": "collision.json",
     "reduction": "reduction.json",
     "daedalus": "daedalus.json"
-  },
-  "research": "../research/nodes/topic-wiki-dispatch-board.json"
+  }
 }

@@ -37,16 +37,7 @@
       "admission": "see also",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb",
-    "research": {
-      "pin": "luther:e4bed4bfe6600f302493@aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb",
-      "papers": [
-        "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-expansion.json"
-    }
+    "revision": "aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb"
   },
   "previous": "05.json",
   "next": "07.json",
@@ -61,6 +52,5 @@
     "hecate": "../../topics/hecate.json",
     "admission": "../../topics/admission.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json"
-  },
-  "research": "../../research/nodes/topic-wiki-expansion.json"
+  }
 }

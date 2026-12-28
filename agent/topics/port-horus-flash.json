@@ -66,16 +66,7 @@
       "port-horus-reopen": "supplies a port to",
       "port-horus-settle": "supplies a port to"
     },
-    "revision": "2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e",
-    "research": {
-      "pin": "luther:e889cd91454cfb493e76@2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e",
-      "papers": [
-        "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-flash.json"
-    }
+    "revision": "2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e"
   },
   "sources": {
     "routing-data": {
@@ -94,6 +85,5 @@
     "rail": "rail.json",
     "port-horus-reopen": "port-horus-reopen.json",
     "port-horus-settle": "port-horus-settle.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-flash.json"
+  }
 }

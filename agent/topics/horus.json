@@ -112,16 +112,7 @@
       "port-horus-wire": "assigned operation",
       "port-horus-intervene": "assigned operation"
     },
-    "revision": "34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
-    "research": {
-      "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
-      "papers": [
-        "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-horus.json"
-    }
+    "revision": "34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861"
   },
   "sources": {
     "horus": {
@@ -167,6 +158,5 @@
     "port-horus-swarm-collect": "port-horus-swarm-collect.json",
     "port-horus-wire": "port-horus-wire.json",
     "port-horus-intervene": "port-horus-intervene.json"
-  },
-  "research": "../research/nodes/topic-wiki-horus.json"
+  }
 }

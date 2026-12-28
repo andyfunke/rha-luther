@@ -34,16 +34,7 @@
       "parallax": "see also",
       "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
-    "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
-    "research": {
-      "pin": "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
-      "papers": [
-        "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-horizon.json"
-    }
+    "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
   },
   "sources": {
     "night": {
@@ -62,6 +53,5 @@
     "ada": "ada.json",
     "parallax": "parallax.json",
     "rha-techno-continuation": "rha-techno-continuation.json"
-  },
-  "research": "../research/nodes/topic-wiki-horizon.json"
+  }
 }

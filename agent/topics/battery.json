@@ -34,16 +34,7 @@
       "assay": "see also",
       "corruption": "related subject"
     },
-    "revision": "4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8",
-    "research": {
-      "pin": "luther:b6fa5eb2c445c8808740@4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8",
-      "papers": [
-        "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-battery.json"
-    }
+    "revision": "4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8"
   },
   "sources": {
     "battery": {
@@ -63,6 +54,5 @@
     "paired": "paired.json",
     "assay": "assay.json",
     "corruption": "corruption.json"
-  },
-  "research": "../research/nodes/topic-wiki-battery.json"
+  }
 }

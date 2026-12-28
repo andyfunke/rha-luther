@@ -76,16 +76,7 @@
       "port-horus-settle": "supplies a port to",
       "port-horus-born": "supplies a port to"
     },
-    "revision": "ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
-    "research": {
-      "pin": "luther:2cf048635872fb7e5bbc@ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
-      "papers": [
-        "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-hecate-enumerate.json"
-    }
+    "revision": "ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830"
   },
   "sources": {
     "routing-data": {
@@ -105,6 +96,5 @@
     "port-megistus-testgen": "port-megistus-testgen.json",
     "port-horus-settle": "port-horus-settle.json",
     "port-horus-born": "port-horus-born.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-hecate-enumerate.json"
+  }
 }

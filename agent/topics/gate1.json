@@ -27,17 +27,7 @@
       "gates": "see also",
       "reduction": "see also"
     },
-    "revision": "d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4",
-    "research": {
-      "pin": "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4",
-      "papers": [
-        "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db",
-        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-gate1.json"
-    }
+    "revision": "d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4"
   },
   "sources": {
     "hecate": {
@@ -54,6 +44,5 @@
   "links": {
     "gates": "gates.json",
     "reduction": "reduction.json"
-  },
-  "research": "../research/nodes/topic-wiki-gate1.json"
+  }
 }

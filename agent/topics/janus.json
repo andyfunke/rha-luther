@@ -112,16 +112,7 @@
       "port-janus-compare": "assigned operation",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
-    "research": {
-      "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
-      "papers": [
-        "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-janus.json"
-    }
+    "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
   },
   "sources": {
     "janus": {
@@ -157,6 +148,5 @@
     "daedalus": "daedalus.json",
     "port-janus-compare": "port-janus-compare.json",
     "rha-techno-exchange": "rha-techno-exchange.json"
-  },
-  "research": "../research/nodes/topic-wiki-janus.json"
+  }
 }

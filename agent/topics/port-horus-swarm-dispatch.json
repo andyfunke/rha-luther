@@ -80,16 +80,7 @@
       "port-horus-settle": "supplies a port to",
       "port-hecate-enumerate": "supplies a port to"
     },
-    "revision": "2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
-    "research": {
-      "pin": "luther:269c070651e5f5e68be0@2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
-      "papers": [
-        "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-swarm-dispatch.json"
-    }
+    "revision": "2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f"
   },
   "sources": {
     "routing-data": {
@@ -109,6 +100,5 @@
     "port-horus-swarm-collect": "port-horus-swarm-collect.json",
     "port-horus-settle": "port-horus-settle.json",
     "port-hecate-enumerate": "port-hecate-enumerate.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-swarm-dispatch.json"
+  }
 }

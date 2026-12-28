@@ -41,16 +41,7 @@
       "counterexample": "see also",
       "challenge": "see also"
     },
-    "revision": "82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993",
-    "research": {
-      "pin": "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993",
-      "papers": [
-        "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-negative-janus.json"
-    }
+    "revision": "82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -70,6 +61,5 @@
     "janus": "../../topics/janus.json",
     "counterexample": "../../topics/counterexample.json",
     "challenge": "../../topics/challenge.json"
-  },
-  "research": "../../research/nodes/topic-wiki-negative-janus.json"
+  }
 }

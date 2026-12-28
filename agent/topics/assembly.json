@@ -35,16 +35,7 @@
       "gemma-study": "related subject",
       "semantic-compaction": "related subject"
     },
-    "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2",
-    "research": {
-      "pin": "luther:4791c52859c8e3439a4f@7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2",
-      "papers": [
-        "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-assembly.json"
-    }
+    "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2"
   },
   "sources": {
     "night": {
@@ -59,6 +50,5 @@
     "coherence": "coherence.json",
     "gemma-study": "gemma-study.json",
     "semantic-compaction": "semantic-compaction.json"
-  },
-  "research": "../research/nodes/topic-wiki-assembly.json"
+  }
 }

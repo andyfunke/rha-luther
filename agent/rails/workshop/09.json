@@ -33,16 +33,7 @@
       "interpolate": "see also",
       "horizon": "see also"
     },
-    "revision": "39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f",
-    "research": {
-      "pin": "luther:c7ab70304271c5f924da@39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f",
-      "papers": [
-        "rhapaper:7df2effaba95a401296f@27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-use-stage.json"
-    }
+    "revision": "39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f"
   },
   "previous": "08.json",
   "next": null,
@@ -57,6 +48,5 @@
     "ada": "../../topics/ada.json",
     "interpolate": "../../topics/interpolate.json",
     "horizon": "../../topics/horizon.json"
-  },
-  "research": "../../research/nodes/topic-wiki-use-stage.json"
+  }
 }

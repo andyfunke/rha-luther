@@ -24,16 +24,7 @@
       "false-flag": "see also",
       "receipt": "see also"
     },
-    "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
-    "research": {
-      "pin": "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
-      "papers": [
-        "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-exo.json"
-    }
+    "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
   },
   "sources": {
     "night": {
@@ -45,6 +36,5 @@
   "links": {
     "false-flag": "false-flag.json",
     "receipt": "receipt.json"
-  },
-  "research": "../research/nodes/topic-wiki-exo.json"
+  }
 }

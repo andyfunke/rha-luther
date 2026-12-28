@@ -57,7 +57,7 @@ GitHub Pages uses the main branch. Each moved page has a permalink preserving it
 
 [Trial](https://andyfunke.github.io/rha-luther/mudlark.html) · [Atlas receipts](https://andyfunke.github.io/rha-luther/mudlark-atlas.html)
 
-Edit the compendium in luther.html and the original source folders. The export validates the original reading edition against archive.html before applying the wiki interface and appending Mudlark. Root article HTML is generated. The previous RHA Universe project is preserved on the branch backup/universe-before-restore.
+Edit the compendium in luther.html and the original source folders. The export validates reading order, citation keys and links before applying the wiki interface and appending Mudlark. Root article HTML is generated. The previous RHA Universe project is preserved on the branch backup/universe-before-restore.
 
 ## Updating the master page
 

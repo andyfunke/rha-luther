@@ -31,16 +31,7 @@
       "exo": "see also",
       "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
-    "revision": "1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2",
-    "research": {
-      "pin": "luther:c2598d2fb9416a1cfa03@1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2",
-      "papers": [
-        "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-false-flag.json"
-    }
+    "revision": "1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2"
   },
   "sources": {
     "night": {
@@ -54,6 +45,5 @@
     "negative-janus": "negative-janus.json",
     "exo": "exo.json",
     "rha-techno-fidelity": "rha-techno-fidelity.json"
-  },
-  "research": "../research/nodes/topic-wiki-false-flag.json"
+  }
 }

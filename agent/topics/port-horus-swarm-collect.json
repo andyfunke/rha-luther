@@ -81,16 +81,7 @@
       "port-horus-settle": "supplies a port to",
       "port-janus-compare": "supplies a port to"
     },
-    "revision": "7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b",
-    "research": {
-      "pin": "luther:8685ec7f2ee6c8fc0e36@7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b",
-      "papers": [
-        "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-swarm-collect.json"
-    }
+    "revision": "7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b"
   },
   "sources": {
     "routing-data": {
@@ -110,6 +101,5 @@
     "port-megistus-wire-gate": "port-megistus-wire-gate.json",
     "port-horus-settle": "port-horus-settle.json",
     "port-janus-compare": "port-janus-compare.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-swarm-collect.json"
+  }
 }

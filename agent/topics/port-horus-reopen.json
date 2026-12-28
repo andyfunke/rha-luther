@@ -39,16 +39,7 @@
       "horus": "assigned to",
       "rail": "declared in"
     },
-    "revision": "33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6",
-    "research": {
-      "pin": "luther:192280b6d18707476ac4@33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6",
-      "papers": [
-        "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-port-horus-reopen.json"
-    }
+    "revision": "33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6"
   },
   "sources": {
     "routing-data": {
@@ -65,6 +56,5 @@
   "links": {
     "horus": "horus.json",
     "rail": "rail.json"
-  },
-  "research": "../research/nodes/topic-wiki-port-horus-reopen.json"
+  }
 }

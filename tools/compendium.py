@@ -12,24 +12,21 @@ origins={'pages':PAGES,'cloud':'https://rha.software/','static':'https://rha-lut
 def wrap(name,source):
     title=html.unescape(re.search('<title>(.*?)</title>',source)[1].split(' — Luther')[0])
     metadata=''.join(re.findall(r'<meta name="luther-[^>]+>|<link rel="alternate"[^>]+>',source))
-    if name=='research.html':
-        body=source.split('<body id="top">')[1].split('</body>')[0]
-        body='<div id="top" class="papers">'+body.replace('<aside>','<div class="paperfilter">').replace('</aside>','</div>')+'</div>'
-    else:
-        body=source.split('<main>')[1].split('</main>')[0]
-        if name=='index.html':
-            welcome=(ROOT/'tools/edition/welcome.html').read_text('utf8')
-            metadata+='<style>'+ (ROOT/'tools/edition/welcome.css').read_text('utf8')+'</style>'
-            body=welcome+body.replace('<h1>RHA compendium</h1>','<h2 id="compendium">RHA compendium</h2>',1)
-            heading='<h2 id="section-3">Patrons</h2>'
-            body=body.replace(heading,heading+'<p><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
-            body=body.replace('<h2>Contents</h2>','''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p><h2 id="wiki-contents">Contents</h2>''',1)
-        if name in ('article-patron.html','article-constellation.html'):
-            body=body.replace('</h1>','</h1><p class="box"><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
-        if name=='alphabetical.html':
-            witness='<li><a href="article-evidence.html">Witness</a>'
-            body=body.replace(witness,'<li><a href="patron-rail.html">Where the Patrons fire</a> — Interactive rail</li><li><a href="why-patrons.html">Why Patrons?</a> — Patrons</li>'+witness,1)
-        metadata+='<script defer src="examples.js"></script>'
+    body=source.split('<main>')[1].split('</main>')[0]
+    if name=='index.html':
+        welcome=(ROOT/'tools/edition/welcome.html').read_text('utf8')
+        metadata+='<style>'+ (ROOT/'tools/edition/welcome.css').read_text('utf8')+'</style>'
+        welcome+='<p class="box"><a href="research.html"><strong>Open research</strong></a> · Which parts of RHA are necessary? What can Atlas reveal about a program?</p>'
+        body=welcome+body.replace('<h1>RHA compendium</h1>','<h2 id="compendium">RHA compendium</h2>',1)
+        heading='<h2 id="section-3">Patrons</h2>'
+        body=body.replace(heading,heading+'<p><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
+        body=body.replace('<h2>Contents</h2>','''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p><h2 id="wiki-contents">Contents</h2>''',1)
+    if name in ('article-patron.html','article-constellation.html'):
+        body=body.replace('</h1>','</h1><p class="box"><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
+    if name=='alphabetical.html':
+        witness='<li><a href="article-evidence.html">Witness</a>'
+        body=body.replace(witness,'<li><a href="patron-rail.html">Where the Patrons fire</a> — Interactive rail</li><li><a href="why-patrons.html">Why Patrons?</a> — Patrons</li>'+witness,1)
+    metadata+='<script defer src="examples.js"></script>'
     return page(name,title,body).replace('</head>',metadata+'</head>',1)
 
 def rail_chapter(source):
@@ -76,7 +73,7 @@ def render(site,seen,original):
     examples=(site/'app.js').read_text('utf8')
     files['examples.js']=examples.split('function search')[0]+examples[examples.index('const example='):]
     # Keep the portable reader out of the compendium article catalog.
-    catalog=[]
+    catalog=[['Open research','research.html','Research','Superlativity, Coherence, Convergence, the five invariants, Atlas, healing, rail epochs, Jacquard, MechanicalGen, intelligences and integration']]
     for name,s in sorted(files.items()):
         if name.endswith('.html') and name not in ['master.html','research.html'] and not name.startswith('article-'):
             title=html.unescape(re.search('<title>(.*?) – RHA Wiki',s)[1])
@@ -86,7 +83,7 @@ def render(site,seen,original):
             item[2:]=['Interactive','Patron rail flowchart · Chiron, Workshop, TestGen, Build, Wiring, Examination, Healing and Delivery.']
         if item[1]=='why-patrons.html':
             item[2:]=['Article','Why Patrons? Chiron, Centaurus, mythology and computer science names for the operations of the Constellation.']
-    files['catalog.js']='const catalog=[...entries.map(([id,title,text])=>[title,"article-"+id+".html","Article",text]),...researchPapers.map(([url,title,text])=>[title,url,"Research",text]),...'+json.dumps(catalog)+'];\n'
+    files['catalog.js']='const catalog=[...entries.map(([id,title,text])=>[title,"article-"+id+".html","Article",text]),...'+json.dumps(catalog)+'];\n'
     files['luther-chat.html']=(ROOT/'tools/edition/Luther.html').read_text('utf8')
     files['luther-chat.txt']=(ROOT/'tools/edition/Luther.md').read_text('utf8')
     assert html.unescape(files['luther-chat.html'].split('id="source" spellcheck="false">')[1].split('</textarea>')[0])==files['luther-chat.txt']
@@ -100,9 +97,7 @@ def render(site,seen,original):
     for name,s in files.items():
         for dest in [ROOT,site]:
             (dest/name).write_bytes(s.encode('utf8'))
-    for name in ['archive.html','luther.html','luther-llms.txt','luther-archive.zip']:
-        shutil.copyfile(ROOT/name,site/name)
-    print('Verified original master and rendered',len(files),'wiki files')
+    print('Rendered',len(files),'wiki files')
     return files
 
 def mirror(site,dest,host):
@@ -110,14 +105,14 @@ def mirror(site,dest,host):
     paths=[]
     for src in site.iterdir():
         if not src.is_file() or (src.suffix not in ['.html','.css','.js','.txt','.csv'] and src.name!='master-hashkeys.json'):continue
-        if src.name in ['archive.html','luther.html','luther-llms.txt','style.css','search.js','app.js']:continue
+        if src.name == 'style.css':continue
         if host=='static' and src.suffix=='.csv':continue
         s=src.read_text('utf8').replace(PAGES+'master.html',origin+'master.html')
         if host=='static':
             for path in ['mudlark-atlas.csv','evidence/jacquard/JQ-01-plan.csv']:
                 s=s.replace('href="'+path+'"','href="'+PAGES+path+'"').replace(origin+path,PAGES+path)
             if src.suffix=='.html':
-                for asset in ['catalog.js','examples.js','universe.css','universe.js']:
+                for asset in ['search.js','catalog.js','examples.js','universe.css','universe.js']:
                     key=hashlib.sha256((site/asset).read_bytes()).hexdigest()[:12]
                     s=s.replace('="'+asset+'"','="'+asset+'?v='+key+'"')
         out=dest/src.name

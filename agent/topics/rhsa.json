@@ -30,16 +30,7 @@
       "rha": "see also",
       "rra": "see also"
     },
-    "revision": "25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
-    "research": {
-      "pin": "luther:8eaffe0a9a8b178c607a@25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
-      "papers": [
-        "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-rhsa.json"
-    }
+    "revision": "25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76"
   },
   "sources": {
     "portfolio": {
@@ -52,6 +43,5 @@
     "search": "search.json",
     "rha": "rha.json",
     "rra": "rra.json"
-  },
-  "research": "../research/nodes/topic-wiki-rhsa.json"
+  }
 }

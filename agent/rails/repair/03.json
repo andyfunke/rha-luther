@@ -54,16 +54,7 @@
       "recovery-continuation": "related subject",
       "port-ariadne-audit": "assigned operation"
     },
-    "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
-    "research": {
-      "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
-      "papers": [
-        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-ariadne.json"
-    }
+    "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
   },
   "previous": "02.json",
   "next": "04.json",
@@ -85,6 +76,5 @@
     "rollback": "../../topics/rollback.json",
     "recovery-continuation": "../../topics/recovery-continuation.json",
     "port-ariadne-audit": "../../topics/port-ariadne-audit.json"
-  },
-  "research": "../../research/nodes/topic-wiki-ariadne.json"
+  }
 }

@@ -28,16 +28,7 @@
       "parking": "see also",
       "healing": "see also"
     },
-    "revision": "d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
-    "research": {
-      "pin": "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
-      "papers": [
-        "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-use-fix.json"
-    }
+    "revision": "d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51"
   },
   "sources": {
     "luther": {
@@ -50,6 +41,5 @@
     "ariadne": "ariadne.json",
     "parking": "parking.json",
     "healing": "healing.json"
-  },
-  "research": "../research/nodes/topic-wiki-use-fix.json"
+  }
 }

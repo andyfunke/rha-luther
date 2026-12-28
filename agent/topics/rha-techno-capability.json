@@ -45,17 +45,7 @@
       "archimedes": "develops",
       "rha-techno-charter": "charter"
     },
-    "revision": "bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
-    "research": {
-      "pin": "luther:ef36fea59e8cf71901a4@bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
-      "papers": [
-        "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558",
-        "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c"
-      ],
-      "index": "research/index.json",
-      "paths_relative_to": "agent/",
-      "packet": "research/nodes/topic-wiki-rha-techno-capability.json"
-    }
+    "revision": "bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798"
   },
   "sources": {
     "rha-techno-capability": {
@@ -73,6 +63,5 @@
     "fit": "fit.json",
     "archimedes": "archimedes.json",
     "rha-techno-charter": "rha-techno-charter.json"
-  },
-  "research": "../research/nodes/topic-wiki-rha-techno-capability.json"
+  }
 }

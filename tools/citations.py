@@ -19,7 +19,7 @@ def cite(text, supplement, files, site):
     records = {}
 
     def add(key, revision, **fields):
-        if key in records or not re.fullmatch(r'(luther|rhapaper):[a-f0-9]{20}', key):
+        if key in records or not re.fullmatch(r'luther:[a-f0-9]{20}', key):
             raise ValueError('Duplicate or invalid identity ' + key)
         if not re.fullmatch('[a-f0-9]{64}', revision):
             raise ValueError('Invalid revision ' + key)
@@ -49,16 +49,6 @@ def cite(text, supplement, files, site):
     text, count = re.subn(r'<section id="([^"]+)"><div id="([^"]+)">.*?</div>', original, text)
     if count != 230:
         raise ValueError(f'Check the original reading order ({count} pages)')
-    graph = read('agent/research/graph.json')
-    for pin in graph['reading_order']:
-        if not pin.startswith('rhapaper:'):
-            continue
-        key, rev = pin.split('@')
-        old = f'<code>{pin}</code>'
-        if text.count(old) != 1 or graph['nodes'][pin]['key'] != key:
-            raise ValueError('Missing research pin ' + pin)
-        text = text.replace(old, add(key, rev, source='research.html', basis='agent/research/graph.json'))
-
     # Hash source pages before the one-page link rewrites or host-specific asset changes.
     for slug in re.findall(r'<section id="(why-patrons|patron-rail|mudlark[^"]*)">', supplement):
         page = slug + '.html'
@@ -84,7 +74,7 @@ def cite(text, supplement, files, site):
     guide = f'''<div class="box" id="how-to-cite"><b>How to cite this edition</b>
 <p>Use the linked <code>key@revision</code> beside the passage you read. The key names the subject.
 The revision identifies the source version. Copy the link to return to that version on this page.
-For a trial claim, cite the step and its ticket. Research proposals describe questions awaiting investigation.</p>
+For a trial claim, cite the step and its ticket. See <a href="#research">Open research</a> for the current agenda.</p>
 <p><a href="master-hashkeys.json">One-page citation register</a> ·
 <a href="agent/hashkeys.json">Original source keys</a> ·
 <a href="#end-of-wiki">End marker</a></p></div>'''
