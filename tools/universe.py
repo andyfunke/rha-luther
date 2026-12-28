@@ -1,7 +1,7 @@
 """Generate the RHA reading edition. All chapter and corpus text is in the initial HTML."""
 from pathlib import Path
 from html import escape
-import re, json, sys
+import re, json, sys, hashlib
 from collections import Counter
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
@@ -131,6 +131,12 @@ The initial HTML contains the study guide, all 130 terms, 123 research proposals
  for f in ['RHA-Universe.jsonl','RHA-Research.jsonl']:
   files[f]=read(f).replace(PAGES+'master.html#',origin+'archive.html#').replace('RHA-Universe.md#',origin+'guide.html#')
  if host=='static':
+  # Static.app caches scripts and styles separately from HTML for one hour.
+  for asset in ('universe.js','universe.css','catalog.js'):
+   revision=hashlib.sha256(files[asset].encode()).hexdigest()[:12]
+   for path in list(files):
+    if path.endswith('.html'):
+     files[path]=files[path].replace('"'+asset+'"','"'+asset+'?v='+revision+'"')
   # Static.app filters the .jsonl suffix. Keep newline-delimited records intact.
   files={name.replace('.jsonl','.jsonl.txt'):value.replace('.jsonl','.jsonl.txt') for name,value in files.items()}
  if host!='pages':
