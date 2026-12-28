@@ -157,6 +157,9 @@ The initial HTML contains the study guide, all 130 terms, 123 research proposals
 '''}
  for f in ['RHA-Universe.jsonl','RHA-Research.jsonl']:
   files[f]=read(f).replace(PAGES+'master.html#',origin+'archive.html#').replace('RHA-Universe.md#',origin+'guide.html#')
+ if host=='static':
+  # Static.app filters the .jsonl suffix. Keep newline-delimited records intact.
+  files={name.replace('.jsonl','.jsonl.txt'):value.replace('.jsonl','.jsonl.txt') for name,value in files.items()}
  if host!='pages':
   xml=(dest/'sitemap.xml').read_text('utf8')
   for name in ['guide','terms','inquiry','library','archive','master']:
