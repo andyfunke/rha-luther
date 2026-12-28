@@ -157,6 +157,10 @@ The initial HTML contains the study guide, all 59 full articles with prior art a
    for path in list(files):
     if path.endswith('.html'):
      files[path]=files[path].replace('"'+asset+'"','"'+asset+'?v='+revision+'"')
+  # Static.app disallows CSV, so link to the identical Pages download.
+  files.pop('mudlark-atlas.csv')
+  for path in files:
+   files[path]=files[path].replace('href="mudlark-atlas.csv"', 'href="'+PAGES+'mudlark-atlas.csv"').replace(origin+'mudlark-atlas.csv',PAGES+'mudlark-atlas.csv')
   # Static.app filters the .jsonl suffix. Keep newline-delimited records intact.
   files={name.replace('.jsonl','.jsonl.txt'):value.replace('.jsonl','.jsonl.txt') for name,value in files.items()}
  if host!='pages':
