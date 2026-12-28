@@ -1,0 +1,48 @@
+{
+  "Workshop": {
+    "steps": 12,
+    "bound_pairs": 24,
+    "exchanges": 74,
+    "by_mode": {
+      "library": 14,
+      "rule": 12,
+      "script": 24,
+      "worker": 24
+    },
+    "contract_rows": {
+      "PASS": 286,
+      "HOLD": 115
+    },
+    "holds": {
+      "no check exists": 25,
+      "passed by rule": 42,
+      "Parallax HOLD": 24,
+      "no allowance is declared": 24
+    },
+    "interrupted": [],
+    "last_line_sha256": "1d53ed544023bebe8758fc5f3654435f315d8443c5a1adb2fa4817c9ecd235a8"
+  },
+  "Genesis": {
+    "steps": 53,
+    "bound_pairs": 58,
+    "exchanges": 417,
+    "by_mode": {
+      "library": 100,
+      "rule": 144,
+      "script": 142,
+      "worker": 31
+    },
+    "contract_rows": {
+      "PASS": 1149,
+      "HOLD": 900
+    },
+    "holds": {
+      "passed by rule": 683,
+      "Parallax HOLD": 106,
+      "no allowance is declared": 58,
+      "instruction identity verified; prose compliance unobserved": 53
+    },
+    "interrupted": [],
+    "last_line_sha256": "0e20316e9f549a735b83d1676cc4219b9bc6832c2f983eee79a131856af9264c"
+  }
+}

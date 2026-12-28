@@ -6,6 +6,12 @@ The public edition includes the guide, 59 RHA articles and their glossary entrie
 
 Edit the current material under tools/edition and run python -B tools/export.py. Commit the generated root files with their sources. The exporter rebuilds the historical compendium against the original index and checks it byte for byte before rendering the new edition. Keep legacy article routes stable. The archive ZIP contains the complete previous site.
 
+## Test modules
+
+[Mudlark trial](https://andyfunke.github.io/rha-luther/mudlark.html) · [Atlas receipts](https://andyfunke.github.io/rha-luther/mudlark-atlas.html) · [491 exchange rows](https://andyfunke.github.io/rha-luther/mudlark-atlas.csv)
+
+The ordinary exporter reads reviewed historical data under tools/mudlark. To reproduce the data import, run `python -B tools/import_mudlark.py PATH_TO_COMPONENTS_ZIP` with the original pinned trial archive. The importer validates the supplied records without executing the bundled software.
+
 ## Historical README
 
 # Luther — The Interactive RHA Compendium

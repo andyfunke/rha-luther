@@ -9,6 +9,7 @@ def a(path,text):return f'<a href="{escape(path,quote=True)}">{escape(text)}</a>
 def bullets(items,cls=''):return '<ul class="'+cls+'">'+''.join('<li>'+s+'</li>' for s in items)+'</ul>'
 groups={'RHA and Constellation':'RHA and Constellation','Foundations':'Principles','From an idea to an obligation':'Jacquard cases','Turning disagreement into a test':'Testing and generation','Who does what':'Patrons and operations','Evidence and repair':'Execution, evidence and repair','Six judgments':'Six judgments','Wider research vocabulary':'Related projects and research'}
 nav={'Navigation':[('index.html','Main page'),('terms.html','All articles (A–Z)'),('guide.html','Study guide'),('inquiry.html','Research questions'),('library.html','Sources and archives')],
+ 'Tests':[('mudlark.html','Mudlark trial'),('mudlark-atlas.html','Atlas receipts')],
  'Topics':[('index.html#'+slug(k),v) for k,v in groups.items()],
  'Reference':[('guide.html#precedents','Related work'),('guide.html#experiments','Experiments'),('https://andyfunke.github.io/rha-application-schematic/','Application schematic'),('master.html','Full text for bots'),('archive.html','Luther archive'),('https://github.com/andyfunke/constellation','Constellation source')]}
 def page(file,name,body,side='',script=False):
@@ -33,6 +34,7 @@ def home(terms):
 <p>The <b>Recursive Healing Algorithm</b> (<a href="entry-rha.html">RHA</a>) is a family of procedures for checking work against a requirement, locating the cause of a failure and examining the result again after a correction. The procedure is recursive because the check itself, or any part of the work it examines, may require its own investigation.</p>
 <p><a href="entry-constellation.html">Constellation</a> applies RHA to software engineering. Its named procedures, called <a href="entry-patron.html">Patrons</a>, divide responsibility for developing specifications, generating tests, constructing software and checking what reaches the recipient.</p>
 <p>For an illustrated case, see the <a href="guide.html#parking">parking fee example</a>. For comparisons with existing methods, see <a href="guide.html#precedents">prior work</a>.</p>
+<h2>Tests and case studies</h2><p><a href="mudlark.html">Mudlark</a> examines how a signed priority passed through specification, construction, a failed examination and two repairs. <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a> · <a href="mudlark-workshop.html">Workshop</a> · <a href="mudlark-genesis.html">Genesis</a></p>
 <h2>Articles by subject</h2><p class="meta"><a href="terms.html">Alphabetical index</a> · <a href="guide.html">Study guide</a> · <a href="inquiry.html">Research questions</a> · <a href="master.html">Complete wiki in one document</a></p>"""
  for k,label in groups.items():
   entries=sorted([r for r in terms if r['section']==k],key=lambda r:r['term'].lower())
@@ -141,6 +143,8 @@ def articles(terms,papers):
    for other in bykey.get(v,[]):
     if other!=r and other not in related:related.append(other)
   if not related:related.extend(q for q in terms if q!=r and q['section']==cat and q not in related)
+  if ident in ('atlas','genesis','workshop','ada-lovelace','flash-healing','false-battery','g3-discrimination','chiron-ledgers'):
+   body+='<h2>Recorded trial</h2><p>'+a('mudlark.html','Mudlark · signed priority and independent examination')+' · '+a('mudlark-atlas.html','Atlas receipts')+'</p>'
   body+='<h2>See also</h2>'+bullets([a(url(q),q['term']) for q in related[:9]],'catalog')
   base='https://github.com/andyfunke/constellation/blob/'+r['edition']+'/'
   references=[a('archive.html#'+r['related_url'].split('#')[1],r['related_reading']+' — Luther archive'),a(uri,label)]
@@ -161,5 +165,6 @@ def articles(terms,papers):
   catalog.append([title,path,'Article',r['meaning']])
  assert len(results)==len(terms)
  catalog.extend([p['title'],'inquiry.html#'+p['slug'],'Research',p['question']] for p in papers)
+ catalog.extend([['Mudlark trial','mudlark.html','Test','planting scheduler priority examiner repair'],['Mudlark Atlas receipts','mudlark-atlas.html','Evidence','exchange register tickets CSV'],['Mudlark Workshop receipts','mudlark-workshop.html','Evidence','specification Ada'],['Mudlark Genesis receipts','mudlark-genesis.html','Evidence','construction Flash Healing']])
  results['catalog.js']='const catalog='+json.dumps(catalog,ensure_ascii=False)+';\n'
  return results

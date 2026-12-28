@@ -1,0 +1,29 @@
+--- a/Mudlark/README.md
++++ b/Mudlark/README.md
+@@ -4,7 +4,7 @@
+ 
+ Use the dropdown at left. The Register shows stock sources, boats, crews, plots and tides. IDs, species, origin and skill codes and funder names are exact and case-sensitive. Use simple identifiers. Enter a batch, plot, dated tide windows, crew and boat. Shifts repeat daily. Enter closed to remove access on a date. Use a code like basic for a common qualification.
+ 
+-Add dated requests with positive whole plants and round-trip minutes, one named funder and an integer priority from 0 up. Plan by date and earliest departure. Larger priorities go first, then ascending request ID. Each takes the earliest possible slot in a single window, breaking ties by batch, crew and boat IDs. No splitting or global optimization. Trips shows missed reasons. Stock reflects all dates.
++Add dated requests with positive whole plants and round-trip minutes, one named funder and a signed integer priority (for example -1, 0 or 5). Plan by date and earliest departure. Larger priorities go first, then ascending request ID. Each takes the earliest possible slot in a single window, breaking ties by batch, crew and boat IDs. No splitting or global optimization. Trips shows missed reasons. Stock reflects all dates.
+ 
+ Check conditions and local time yourself. Confirm departure only when the actual boat is leaving as planned. After a tide change or down boat review Trips and replan pending dates with a fresh earliest start. A boat and crew still out cannot depart again. Record the original request ID with its unique slip once. Only a balanced tally releases the crew and boat. Correct using the same slip number, all replacement counts and a reason. See History for every accepted version. A correction reducing committed stock is refused.
+ 
+--- a/Planning/planning.py
++++ b/Planning/planning.py
+@@ -108,9 +108,13 @@
+     for name,v in fields.items():
+         require(type(v) in (str,int), 'Invalid '+name)
+         v=str(v).strip()
++        if name=='priority':
++            require(re.fullmatch('[+-]?[0-9]+',v), 'Enter an integer priority')
++            f[name]=int(v)
++            continue
+         require(v and v.isprintable() and v[0] not in '=+@-', 'Check '+name)
+-        if name in ('units','minutes','capacity','depth','draft','priority'):
+-            require(re.fullmatch('[0-9]+',v) and (int(v)>0 or name=='priority'), 'Enter a whole number for '+name)
++        if name in ('units','minutes','capacity','depth','draft'):
++            require(re.fullmatch('[0-9]+',v) and int(v)>0, 'Enter a whole number for '+name)
+             v=int(v)
+         f[name]=v
+     if 'date' in f:

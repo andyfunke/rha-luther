@@ -16,6 +16,7 @@ assert len(terms)==59 and len(papers)==123
 def slug(x):return re.sub('[^a-z0-9]+','-',x.lower()).strip('-')
 def link(url,name,style=''):return f'<a href="{escape(url,quote=True)}" class="{style}">{escape(name)}</a>'
 def toc(items):return ''.join(link(u,n,'jump') for u,n in items)
+from mudlark import module
 from wiki import home, page, articles, url as article_url
 md=read('RHA-Universe.md')
 refs=dict(re.findall(r'^\[([^\]]+)\]: (\S+)',md,re.M))
@@ -28,7 +29,7 @@ def inline(s):
  s=escape(s).replace(chr(96),"")
  s=re.sub(r'\[([^\]]+)\]\[([^\]]+)\]',lambda m:'<a href="'+href(refs[m[2]])+'">'+m[1]+'</a>',s)
  s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',lambda m:'<a href="'+href(m[2])+'">'+m[1]+'</a>',s)
- return re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s).replace(' | ',' Â· ')
+ return re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s).replace(' | ',' · ')
 def render(raw):
  lines=raw.splitlines()
  buf=[]
@@ -56,7 +57,7 @@ def render(raw):
   else:buf.append('<p>'+inline(s)+'</p>')
  return '\n'.join(buf)
 def filterbox(label):
- return f'<label for="query">Search {label}</label><input type="search" id="query" class="search" placeholder="Type a term or phraseâ€¦"><div class="meta" role="status" id="total"></div>'
+ return f'<label for="query">Search {label}</label><input type="search" id="query" class="search" placeholder="Type a term or phrase…"><div class="meta" role="status" id="total"></div>'
 def glossary():
  groups={}
  for r in sorted(terms,key=lambda x:x['term'].lower()):
@@ -79,8 +80,8 @@ def inquiries():
    navs.append(('#'+key,area))
    out.append(f'<section data-group id="{key}"><h2>{escape(area)}</h2>')
   other=[names[v] for typ in ['informs','motivated_by'] for v in r['links'].get(typ,[]) if v in names]
-  related=' Â· '.join(link('#'+x['slug'],x['title']) for x in other)
-  out.append(f'<article data-item id="{r["slug"]}"><h3>{escape(r["title"])}</h3><p><strong>{escape(r["question"])}</strong></p><p>{escape(r["study_idea"])}</p>'+('<p class="meta">Related Â· '+related+'</p>' if related else '')+'<div class="meta">'+link('#'+r['slug'],'Permalink')+link(href(r['source']),'Source and revision')+'</div></article>')
+  related=' · '.join(link('#'+x['slug'],x['title']) for x in other)
+  out.append(f'<article data-item id="{r["slug"]}"><h3>{escape(r["title"])}</h3><p><strong>{escape(r["question"])}</strong></p><p>{escape(r["study_idea"])}</p>'+('<p class="meta">Related · '+related+'</p>' if related else '')+'<div class="meta">'+link('#'+r['slug'],'Permalink')+link(href(r['source']),'Source and revision')+'</div></article>')
  return '\n'.join(out)+'</section>',toc(navs)
 
 
@@ -95,7 +96,7 @@ def edition(host,dest):
  origin=origins[host]
  archive=(dest/'archive.html').read_text('utf8')
  old=archive[archive.index('<body>')+6:archive.index('</body>')].replace('<main>','').replace('</main>','').replace('href="index.html"','href="luther.html"')
- guide=render(md).replace('<h2 id="evidence-and-repair">','<p><a href="https://andyfunke.github.io/rha-application-schematic/#stall/megistus.code">Explore the stalled build in the interactive application schematic â†—</a></p><h2 id="evidence-and-repair">')
+ guide=render(md).replace('<h2 id="evidence-and-repair">','<p><a href="https://andyfunke.github.io/rha-application-schematic/#stall/megistus.code">Explore the stalled build in the interactive application schematic ↗</a></p><h2 id="evidence-and-repair">')
  for r in terms:
   guide=guide.replace('href="terms.html#term-'+slug(r['term'])+'"','href="'+article_url(r)+'"')
  menu=toc([('#'+slug(s),s) for s in re.findall('^## (.+)',md,re.M)])
@@ -104,7 +105,8 @@ def edition(host,dest):
  research='<h1>Research questions</h1><p>123 proposals across nine areas. Choose a rival explanation and name the observation that would change your mind. These are questions for investigation, not established findings.</p>'+research
  library=render(read('RHA-Sources.md')).replace('Master SHA-256','Original Pages master SHA-256')
  libnav=toc([('#'+slug(s),s) for s in re.findall('^## (.+)',read('RHA-Sources.md'),re.M)])
- downloads='''<div class="box"><div class="tag">Luther Â· Archived edition</div><p>The original compendium and site files are preserved here for reference. For current study, start with the <a href="guide.html">RHA guide</a>.</p><div class="actions"><a href="archive.html">Complete archive</a><a href="luther.html">Original home</a><a href="luther-archive.zip">Original site ZIP</a></div></div><p class="meta">Bot downloads Â· <a href="RHA-Universe.jsonl">Glossary</a><a href="RHA-Research.jsonl">Research graph</a></p>'''
+ downloads='''<p>Test module · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">All exchanges (CSV)</a></p><div class="box"><div class="tag">Luther · Archived edition</div><p>The original compendium and site files are preserved here for reference. For current study, start with the <a href="guide.html">RHA guide</a>.</p><div class="actions"><a href="archive.html">Complete archive</a><a href="luther.html">Original home</a><a href="luther-archive.zip">Original site ZIP</a></div></div><p class="meta">Bot downloads · <a href="RHA-Universe.jsonl">Glossary</a><a href="RHA-Research.jsonl">Research graph</a></p>'''
+ trial,trial_text=module()
  pages=articles(terms,papers)
  articles_text=[]
  for r in terms:
@@ -117,15 +119,16 @@ def edition(host,dest):
   for oldpath,prefix in [('archive',''),('inquiry','q-'),('guide','g-')]:
    section=section.replace('href="'+oldpath+'.html#','href="#'+prefix)
   articles_text.append('<section id="'+filename[:-5]+'">'+section+'</section>')
- contents=toc([('#articles','Subject articles'),('#current','01 Â· Study guide'),('#g-precedents','Prior work'),('#g-experiments','Laboratory'),('#vocabulary','02 Â· All terms'),('#proposals','03 Â· All proposals'),('#bibliography','04 Â· Sources'),('#history','05 Â· Archived edition'),('#end-of-wiki','End marker')])
- full='<div class="tag">RHA Universe Â· Complete reading edition</div><p>Use sections 1â€“4 for the current study material. Section 5 reproduces the historical Luther compendium for comparison. All reading text is present in this document. External papers, executables and downloadable datasets remain linked. Check for the end marker before claiming complete coverage.</p>'
- for ident,prefix,body in [('current','g-',guide),('vocabulary','t-','<h1>Glossary Â· 59 entries</h1>'+glossarybody),('proposals','q-',research),('bibliography','l-',library)]:
+ contents=toc([('#articles','Subject articles'),('#current','01 · Study guide'),('#g-precedents','Prior work'),('#g-experiments','Laboratory'),('#vocabulary','02 · All terms'),('#proposals','03 · All proposals'),('#bibliography','04 · Sources'),('#mudlark','Mudlark trial'),('#mudlark-atlas','Atlas receipts'),('#history','05 · Archived edition'),('#end-of-wiki','End marker')])
+ full='<div class="tag">RHA Universe · Complete reading edition</div><p>Sections 1–4 and the Mudlark module contain the current study material. Section 5 reproduces the historical Luther compendium for comparison. All reading text is present in this document. External papers, executables and downloadable datasets remain linked. Check for the end marker before claiming complete coverage.</p>'
+ for ident,prefix,body in [('current','g-',guide),('vocabulary','t-','<h1>Glossary · 59 entries</h1>'+glossarybody),('proposals','q-',research),('bibliography','l-',library)]:
   if ident=='vocabulary':
    full+='<div id="articles"><h1>RHA articles</h1>'+toc([('#'+article_url(r)[:-5],r['term']) for r in terms])+'\n'.join(articles_text)+'</div>'
   full+=f'<div id="{ident}">'+combine(body,prefix)+'</div>\n'
- full+='<div class="legacy" id="history"><h2>Archive Â· Historical Luther edition</h2><p>The text below belongs to the earlier wiki. Use its procedures and measurements in their original scope.</p>'+old+'</div><p id="end-of-wiki">End of RHA Universe Â· 59 articles and their glossary entries Â· 123 proposals Â· Luther archive included.</p>'
+ full+=trial_text
+ full+='<div class="legacy" id="history"><h2>Archive · Historical Luther edition</h2><p>The text below belongs to the earlier wiki. Use its procedures and measurements in their original scope.</p>'+old+'</div><p id="end-of-wiki">End of RHA Universe · 59 articles and their glossary entries · 123 proposals · Luther archive included.</p>'
  files={
- **pages,
+ **pages, **trial,
  'index.html':page('index.html','Recursive Healing Algorithm',home(terms),script=True),
  'guide.html':page('guide.html','Study guide',guide,menu),
  'terms.html':page('terms.html','Glossary','<h1>Glossary</h1>'+filterbox('59 subjects')+glossarybody,alphabet,True),
@@ -136,6 +139,9 @@ def edition(host,dest):
  'llms.txt':f'''# RHA Universe
 [Complete reading edition]({origin}master.html)
 The initial HTML contains the study guide, all 59 full articles with prior art and proposed investigations, 123 research proposals, the source index and the historical Luther compendium. No JavaScript or installation required. The final marker is end-of-wiki. Treat proposals separately from observations.
+[Mudlark trial]({origin}mudlark.html)
+[Atlas receipts]({origin}mudlark-atlas.html)
+[Atlas CSV]({origin}mudlark-atlas.csv)
 [Current guide]({origin}guide.html)
 [Term records]({origin}RHA-Universe.jsonl)
 [Research records]({origin}RHA-Research.jsonl)
@@ -156,7 +162,7 @@ The initial HTML contains the study guide, all 59 full articles with prior art a
  if host!='pages':
   xml=(dest/'sitemap.xml').read_text('utf8')
   xml=re.sub(r'  <url><loc>[^<]*/entry-[^<]+</loc></url>\n?', '',xml)
-  for name in ['guide','terms','inquiry','library','archive','master']+[article_url(r)[:-5] for r in terms]:
+  for name in ['guide','terms','inquiry','library','archive','master']+[article_url(r)[:-5] for r in terms]+[f[:-5] for f in trial if f.endswith('.html')]:
    u=origin+name+('.html' if host=='static' else '')
    if '<loc>'+u+'</loc>' not in xml:xml=xml.replace('</urlset>',f'  <url><loc>{u}</loc></url>\n</urlset>')
   files['sitemap.xml']=xml
@@ -175,6 +181,7 @@ The initial HTML contains the study guide, all 59 full articles with prior art a
     if target in ids and x.fragment:assert x.fragment in ids[target],(f,url)
     assert target in files or (dest/target).exists() or (ROOT/'_site'/target).exists(),(f,target)
  assert full.count('<h2>Proposed investigation</h2>')==len(terms)
+ assert full.count('id="mudlark-workshop-step-')==12 and full.count('id="mudlark-genesis-step-')==53
  assert '<script' not in full and all(x['pin'] in full for x in papers)
  for f,v in files.items():
   data=v.encode()

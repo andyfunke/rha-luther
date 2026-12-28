@@ -1,0 +1,80 @@
+Priority and cross-date competition exit 0 []
+{
+ "EarlyID": {
+  "id": "EarlyID",
+  "date": "2028-03-11",
+  "units": 6,
+  "minutes": 45,
+  "priority": -8,
+  "funder": "Dune",
+  "plot": "East",
+  "species": "Rush",
+  "status": "planned",
+  "reason": "",
+  "batch": "Delta",
+  "crew": "Bay",
+  "boat": "Skiff",
+  "start": "08:45",
+  "end": "09:30"
+ },
+ "Urgent": {
+  "id": "Urgent",
+  "date": "2028-03-11",
+  "units": 9,
+  "minutes": 45,
+  "priority": -1,
+  "funder": "Reed",
+  "plot": "East",
+  "species": "Rush",
+  "status": "planned",
+  "reason": "",
+  "batch": "Delta",
+  "crew": "Bay",
+  "boat": "Skiff",
+  "start": "08:00",
+  "end": "08:45"
+ },
+ "Next": {
+  "id": "Next",
+  "date": "2028-03-12",
+  "units": 9,
+  "minutes": 45,
+  "priority": 0,
+  "funder": "Dune",
+  "plot": "East",
+  "species": "Rush",
+  "status": "pending",
+  "reason": "Insufficient stock in one batch \u2022 Delta has 8"
+ }
+}
+Reject fractional priority exit 1 ['ValueError: Invalid priority']
+Depart one trip exit 0 []
+Boat goes down exit 0 []
+Stale dispatch exit 1 ['ValueError: Only current planned requests can depart']
+Duplicate dispatch exit 1 ['ValueError: Only current planned requests can depart']
+Unbalanced slip exit 1 ['ValueError: Counts must add to 9']
+Return three exit 0 []
+Restore boat and reserve all seventeen exit 0 []
+Correction against committed units exit 1 ['ValueError: Returned units already committed. Prior tally retained.']
+Funder Reed exit 0 []
+Funder,Date,Request,Plot,Batch,Species,Origin,Slip,Revision,Planted
+Reed,2028-03-11,Urgent,East,Delta,Rush,Coast,T90,1,5
+TOTAL,,,,,,,,,5
+Shorten tomorrow and replan exit 0 []
+Correction after release exit 0 []
+Next crew departs exit 0 []
+Slip number collision exit 1 ['ValueError: Use Tally once per unique paper slip']
+Close next trip exit 0 []
+Funder Reed exit 0 []
+Funder,Date,Request,Plot,Batch,Species,Origin,Slip,Revision,Planted
+Reed,2028-03-11,Urgent,East,Delta,Rush,Coast,T90,2,7
+TOTAL,,,,,,,,,7
+Funder Reed exit 0 []
+Funder,Date,Request,Plot,Batch,Species,Origin,Slip,Revision,Planted
+Reed,2028-03-11,Urgent,East,Delta,Rush,Coast,T90,2,7
+TOTAL,,,,,,,,,7
+Funder Dune exit 0 []
+Funder,Date,Request,Plot,Batch,Species,Origin,Slip,Revision,Planted
+Dune,2028-03-12,Next,East,Delta,Rush,Coast,T91,1,6
+TOTAL,,,,,,,,,6
+PASS two dates, two funders, reopening each time

@@ -16,3 +16,4 @@ library.html text eol=lf
 universe.* text eol=lf
 llms.txt text eol=lf
 RHA-*.jsonl text eol=lf
+tools/mudlark/repair.diff whitespace=-blank-at-eol
