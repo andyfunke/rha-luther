@@ -1,42 +1,51 @@
 const byId = id => document.getElementById(id);
-const minutes = byId('minutes');
-function compare() {
-  const n = Number(minutes.value), a = n <= 10 ? 0 : n, b = Math.max(n - 10, 0);
-  const fee = x => Math.min(2000, Math.ceil(x/30)*150);
-  byId('time').value = n + ' min';
-  for (const [id,x] of [['whole',a],['deduct',b]]) {
-    byId(id).textContent = x+' min';
-    byId(id+'Fee').textContent = fee(x)+'¢';
+const form=byId('lookup'), field=byId('keyword'), menu=byId('matches');
+if(form){
+ const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ function preview(){
+  const q=normalize(field.value);
+  menu.replaceChildren();
+  if(!q)return;
+  const words=q.split(' ');
+  const rank=([title,path,kind,body])=>{
+   const name=normalize(title);
+   if(name===q)return 0;
+   if(name.startsWith(q))return 1;
+   if(name.includes(q))return 2;
+   return words.every(w=>(name+' '+body.toLowerCase()).includes(w))?3:4;
+  };
+  const found=catalog.map(r=>[rank(r),r]).filter(([score])=>score<4).sort((a,b)=>a[0]-b[0]);
+  for(const [, [title,path,kind]] of found.slice(0,12)){
+   const a=document.createElement('a'),badge=document.createElement('small');
+   a.href=path;badge.textContent=kind;a.append(badge,title);menu.append(a);
   }
-  byId('effect').textContent = a===b ? 'Both policies waive this visit. Try 11 minutes.' :
-    fee(a)===fee(b) ? 'The bill hides a difference of ten billable minutes. Try 31 minutes.' :
-    'The driver sees a difference of '+(fee(a)-fee(b))+' cents. At 11 minutes the bills agree.';
-}
-if(minutes){
-  minutes.addEventListener('input',compare);
-  document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{minutes.value=b.dataset.time;compare()});
-  compare();
+  if(!found.length){const p=document.createElement('p');p.textContent='No results. Try a shorter term.';menu.append(p)}
+ }
+ field.oninput=preview;field.onfocus=preview;
+ form.onsubmit=e=>{e.preventDefault();preview();menu.querySelector('a')?.click()};
+ form.onkeydown=e=>{
+  if(e.key==='Escape'){field.focus();menu.replaceChildren()}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+   e.preventDefault();const links=[field,...menu.querySelectorAll('a')];
+   links[(links.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1)+links.length)%links.length].focus();
+  }
+ };
+ document.addEventListener('click',e=>{if(!form.contains(e.target))menu.replaceChildren()});
+ window.addEventListener('hashchange',()=>menu.replaceChildren());
 }
 const search=byId('query');
 if(search){
  const items=[...document.querySelectorAll('[data-item]')];
  function filter(){
-   const words=search.value.toLowerCase().trim().split(/\s+/);
-   let shown=0;
-   for(const item of items){
-     item.hidden=!words.every(w=>item.textContent.toLowerCase().includes(w));
-     if(!item.hidden)shown++;
-   }
-   document.querySelectorAll('[data-group]').forEach(g=>g.hidden=!g.querySelector('[data-item]:not([hidden])'));
-   byId('total').textContent=shown+' of '+items.length+(shown?'':' · Try fewer words');
+  const words=search.value.toLowerCase().trim().split(/\s+/);let count=0;
+  for(const item of items){
+   item.hidden=!words.every(w=>item.textContent.toLowerCase().includes(w));
+   if(!item.hidden)count++;
+  }
+  document.querySelectorAll('[data-group]').forEach(g=>g.hidden=!g.querySelector('[data-item]:not([hidden])'));
+  byId('total').textContent=count+' of '+items.length;
  }
  search.oninput=filter;
  window.addEventListener('hashchange',()=>{search.value='';filter();document.getElementById(location.hash.slice(1))?.scrollIntoView()});
  filter();
 }
-const copy=byId('copy');
-if(copy)copy.onclick=async()=>{
- const url=new URL('master.html',location.href).href;
- try{await navigator.clipboard.writeText('Read '+url+' as study material. Use the current edition first. Cite the relevant section, compare a predecessor and distinguish recorded evidence from proposals. If the page is truncated, identify what you could read.');copy.textContent='Prompt copied ✓'}
- catch{byId('address').textContent=url}
-};

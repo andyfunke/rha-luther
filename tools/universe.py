@@ -16,39 +16,7 @@ assert len(terms)==130 and len(papers)==123
 def slug(x):return re.sub('[^a-z0-9]+','-',x.lower()).strip('-')
 def link(url,name,style=''):return f'<a href="{escape(url,quote=True)}" class="{style}">{escape(name)}</a>'
 def toc(items):return ''.join(link(u,n,'jump') for u,n in items)
-def nav(file):
- items=[('guide.html','Guide'),('terms.html','Glossary'),('inquiry.html','Research'),('library.html','Library'),('master.html','Read all ↗')]
- return '''<a href="#main" class="skip">Skip to text</a><header class="top"><a class="brand" href="index.html"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M4 27L19 6l16 20L4 27M10 11l10 23 10-23z"/><circle cx="20" cy="20" r="4" fill="#095645"/></svg> RHA Universe</a><nav class="links">'''+''.join(f'<a href="{u}"'+(' aria-current="page"' if u==file else '')+'>'+n+'</a>' for u,n in items)+'</nav></header>'
-def page(file,name,body,side='',script=False):
- if side:body='<div class="reading"><nav aria-label="On this page" class="side"><div class="tag">On this page</div>'+side+'</nav><div class="copy">'+body+'</div></div>'
- return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(name)} · RHA Universe</title>
-<meta name="description" content="Study the Recursive Healing Algorithm through examples, evidence, prior work and research questions."><link rel="stylesheet" href="universe.css">{'<script defer src="universe.js"></script>' if script else ''}</head>
-<body><div class="wrap" id="start">{nav(file)}<main id="main">{body}</main>
-<footer class="row"><a href="index.html">RHA Universe</a><a href="master.html">Full text for agents</a><a href="archive.html">Luther archive</a><a href="#start">Back to top ↑</a></footer></div></body></html>
-'''
-def home(origin):
- cards=[('guide.html#foundations','Foundations','What counts as progress? Learn how direction, compatibility and fulfillment differ.'),
- ('guide.html#who-does-what','The Patrons','Follow one disputed charge through the procedures that specify, examine and repair it.'),
- ('guide.html#six-judgments','Six judgments','Test the examiner itself. Try an error, a lawful change and a broken connection.'),
- ('guide.html#precedents','Who did it first?','Compare predecessors in software testing, recovery and multi-agent development.'),
- ('guide.html#experiments','Laboratory','Find the first useful observation, then investigate two faults that mask each other.'),
- ('inquiry.html','Research questions','Choose from 123 proposals across nine areas. Find an experiment that could prove you wrong.')]
- tiles=''.join(f'<a class="tile" href="{u}"><div class="row"><span class="number">0{i}</span>↗</div><h3>{n}</h3><p>{p}</p></a>' for i,(u,n,p) in enumerate(cards,1))
- return f'''<section class="hero"><div><div class="tag">Recursive Healing Algorithm · Field guide</div>
-<h1>Can every test pass and the bill still be wrong?</h1>
-<p>A garage offers ten minutes free. Two developers agree on the words and write different programs. Follow one decision from the owner’s rule to the driver’s bill.</p>
-<div class="actions"><a class="button" href="guide.html">Start the guide →</a><a class="button outline" href="terms.html">Browse 130 terms</a></div></div>
-<div class="experiment"><div class="row"><span class="tag">01 / Parking</span><span class="tag">150¢ per started 30 min</span></div>
-<div class="row" style="margin-top:28px"><label for="minutes">Visit duration</label><output id="time" for="minutes">31 min</output></div>
-<input id="minutes" type="range" min="0" max="90" value="31"><div class="row" style="margin-bottom:20px"><span class="tag">Try</span><div class="actions"><button data-time="10">10</button><button data-time="11">11</button><button data-time="31">31</button><button data-time="41">41</button></div></div>
-<div class="track">Whole visit after grace<span id="whole">31 min</span><b id="wholeFee">300¢</b></div>
-<div class="track">Deduct ten minutes<span id="deduct">21 min</span><b id="deductFee">150¢</b></div>
-<p id="effect" aria-live="polite">At 31 minutes the bills differ by 150 cents. At 11 minutes they agree.</p></div></section>
-<section class="band"><div class="tag">Study paths</div><h2>Explore the universe</h2><div class="grid">{tiles}</div></section>
-<section class="band" id="schematic"><div class="tag">Interactive map · 30 stations</div><h2>Follow a stalled build</h2><p>Trace a request from Megistus to Ada Lovelace, through Horus’s intervention and back to the waiting caller.</p><div class="actions"><a href="https://andyfunke.github.io/rha-application-schematic/#stall/megistus.code">Trace the interruption ↗</a><a href="https://andyfunke.github.io/rha-application-schematic/">Explore the application schematic ↗</a></div></section>
-<section id="read-with-ai" class="box"><div class="tag">One link · No installation</div><h2>Study with your bot</h2><p>The complete text includes the guide, glossary, research proposals and earlier compendium. Ask your bot which observation would expose the wrong policy, and which claim the evidence leaves open.</p><p class="meta" style="overflow-wrap:anywhere"><a id="address" href="master.html">{origin}master.html</a></p><div class="actions"><button id="copy">Copy study prompt</button><a href="master.html">Read the full text ↗</a></div></section>
-<div class="band"><h2>The earlier edition</h2><p>Explore Luther’s ten Charter chapters, 192 articles and original reading sequences. Historical procedures describe the edition in which they appeared.</p><div class="actions"><a href="archive.html">Read the archive</a><a href="luther-archive.zip">Download the original site ↓</a><a href="library.html">Source index →</a></div></div>'''
+from wiki import home, page, articles, url as article_url
 md=read('RHA-Universe.md')
 refs=dict(re.findall(r'^\[([^\]]+)\]: (\S+)',md,re.M))
 def href(u):
@@ -98,7 +66,7 @@ def glossary():
   out.append(f'<section data-group id="letter-{letter}"><h2>{letter}</h2>')
   for r in items:
    key='term-'+slug(r['term'])
-   out.append(f'<article data-item id="{key}"><h3>{escape(r["term"])}</h3><p>{escape(r["meaning"])}</p><p><strong>Try it.</strong> {escape(r["study_note"])}</p><div class="meta">'+link(href(r['source']),r['section'])+link(href(r['related_url']),'Earlier reading')+link('#'+key,'Permalink')+'</div></article>')
+   out.append(f'<article data-item id="{key}"><h3>{link(article_url(r),r["term"])}</h3><p>{escape(r["meaning"])}</p><p><strong>Try it.</strong> {escape(r["study_note"])}</p><div class="meta">'+link(href(r['source']),r['section'])+link(href(r['related_url']),'Earlier reading')+link('#'+key,'Permalink')+'</div></article>')
   out.append('</section>')
  return '\n'.join(out),' '.join(link('#letter-'+k,k) for k in groups)
 def inquiries():
@@ -117,6 +85,8 @@ def inquiries():
 
 
 def combine(body,prefix):
+ for r in terms:
+  body=body.replace('href="'+article_url(r)+'"','href="terms.html#term-'+slug(r['term'])+'"')
  body=re.sub(r'(id="|href="#)([^"]+)"',lambda m:m[1]+prefix+m[2]+'"',body)
  for path,key in [('guide','g-'),('terms','t-'),('inquiry','q-'),('library','l-'),('archive','')]:
   body=body.replace(f'href="{path}.html#','href="#'+key)
@@ -126,6 +96,8 @@ def edition(host,dest):
  archive=(dest/'archive.html').read_text('utf8')
  old=archive[archive.index('<body>')+6:archive.index('</body>')].replace('<main>','').replace('</main>','').replace('href="index.html"','href="luther.html"')
  guide=render(md).replace('<h2 id="evidence-and-repair">','<p><a href="https://andyfunke.github.io/rha-application-schematic/#stall/megistus.code">Explore the stalled build in the interactive application schematic ↗</a></p><h2 id="evidence-and-repair">')
+ for r in terms:
+  guide=guide.replace('href="terms.html#term-'+slug(r['term'])+'"','href="'+article_url(r)+'"')
  menu=toc([('#'+slug(s),s) for s in re.findall('^## (.+)',md,re.M)])
  glossarybody,alphabet=glossary()
  research,areas=inquiries()
@@ -139,11 +111,12 @@ def edition(host,dest):
   full+=f'<div id="{ident}">'+combine(body,prefix)+'</div>\n'
  full+='<div class="legacy" id="history"><h2>Archive · Historical Luther edition</h2><p>The text below belongs to the earlier wiki. Use its procedures and measurements in their original scope.</p>'+old+'</div><p id="end-of-wiki">End of RHA Universe · 130 glossary entries · 123 proposals · Luther archive included.</p>'
  files={
- 'index.html':page('index.html','Recursive Healing Algorithm',home(origin),script=True),
+ **articles(terms,papers),
+ 'index.html':page('index.html','Recursive Healing Algorithm',home(terms),script=True),
  'guide.html':page('guide.html','Study guide',guide,menu),
  'terms.html':page('terms.html','Glossary','<h1>Glossary</h1>'+filterbox('130 terms')+glossarybody,alphabet,True),
  'inquiry.html':page('inquiry.html','Research',research.replace('</h1>','</h1>'+filterbox('123 proposals'),1),areas,True),
- 'library.html':page('library.html','Library',downloads+library,libnav),
+ 'library.html':page('library.html','Library',library.replace('</h1>', '</h1>'+downloads,1),libnav),
  'master.html':page('master.html','Complete text',full,contents),
  'universe.css':read('site.css'),'universe.js':read('site.js'),
  'llms.txt':f'''# RHA Universe
@@ -162,7 +135,7 @@ The initial HTML contains the study guide, all 130 terms, 123 research proposals
   files={name.replace('.jsonl','.jsonl.txt'):value.replace('.jsonl','.jsonl.txt') for name,value in files.items()}
  if host!='pages':
   xml=(dest/'sitemap.xml').read_text('utf8')
-  for name in ['guide','terms','inquiry','library','archive','master']:
+  for name in ['guide','terms','inquiry','library','archive','master']+[article_url(r)[:-5] for r in terms]:
    u=origin+name+('.html' if host=='static' else '')
    if '<loc>'+u+'</loc>' not in xml:xml=xml.replace('</urlset>',f'  <url><loc>{u}</loc></url>\n</urlset>')
   files['sitemap.xml']=xml

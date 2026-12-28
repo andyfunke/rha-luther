@@ -1,0 +1,121 @@
+"""Navigation, article pages and search data for the public wiki."""
+from html import escape
+from pathlib import Path
+import json,re
+ROOT=Path(__file__).resolve().parents[1]
+def slug(x):return re.sub('[^a-z0-9]+','-',x.lower()).strip('-')
+def url(r):return 'entry-'+slug(r['term'].split(' / ')[0])+'.html'
+def a(path,text):return f'<a href="{escape(path,quote=True)}">{escape(text)}</a>'
+def bullets(items,cls=''):return '<ul class="'+cls+'">'+''.join('<li>'+s+'</li>' for s in items)+'</ul>'
+groups={'RHA and Constellation':'RHA and Constellation','Foundations':'Principles','From an idea to an obligation':'Requirements and architecture','Turning disagreement into a test':'Testing and generation','Who does what':'Patrons and operations','Evidence and repair':'Execution, evidence and repair','Six judgments':'Six judgments','Wider research vocabulary':'Related projects and research'}
+nav={'Navigation':[('index.html','Main page'),('terms.html','All articles (A–Z)'),('guide.html','Study guide'),('inquiry.html','Research questions'),('library.html','Sources and archives')],
+ 'Topics':[('index.html#'+slug(k),v) for k,v in groups.items()],
+ 'Reference':[('guide.html#precedents','Related work'),('guide.html#experiments','Experiments'),('https://andyfunke.github.io/rha-application-schematic/','Application schematic'),('master.html','Full text for bots'),('archive.html','Luther archive'),('https://github.com/andyfunke/constellation','Constellation source')]}
+def page(file,name,body,side='',script=False):
+ sidebar=''.join('<h2>'+n+'</h2>'+''.join(a(u,l) for u,l in items) for n,items in nav.items()).replace('href="'+file+'"','aria-current="page" href="'+file+'"')
+ master=file=='master.html'
+ scripts='' if master else '<script defer src="catalog.js"></script><script defer src="universe.js"></script>'
+ search='<a href="terms.html">Alphabetical index</a>' if master else '<form id="lookup" role="search" action="terms.html"><input type="search" aria-label="Search the RHA wiki" placeholder="Search the RHA wiki" autocomplete="off" id="keyword"><button>Search</button><div id="matches" aria-live="polite"></div></form>'
+ if side:
+  if file=='terms.html':body='<div class="alphabet">'+side+'</div>'+body
+  else:
+   text='<nav class="contents" aria-label="Contents"><b>Contents</b><ol>'+''.join('<li>'+x+'</li>' for x in re.findall('<a .*?</a>',side))+'</ol></nav>'
+   body=body.replace('</h1>','</h1>'+text,1) if not master else text+body
+ return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{escape(name)} – RHA Wiki</title>
+<link rel="stylesheet" href="universe.css">{scripts}</head><body id="start"><a href="#main" class="skip">Skip to article</a>
+<header class="mast"><div class="bar"><a class="brand" href="index.html">RHA <b>Wiki</b></a><div class="searchbar">{search}<a href="master.html">Full text for bots</a></div><nav class="mobile"><a href="index.html">Main page</a><a href="terms.html">A–Z</a><a href="inquiry.html">Research</a><a href="master.html">Full text</a><a href="library.html">Sources</a></nav></div></header>
+<div class="layout"><aside>{sidebar}</aside><main id="main"><div class="copy">{body}</div>
+<footer class="site"><a href="index.html">Main page</a><a href="library.html">Source index</a><a href="archive.html">Luther archive</a><a href="#start">Back to top</a></footer></main></div></body></html>
+'''
+def home(terms):
+ text="""<h1>Recursive Healing Algorithm</h1>
+<p>The <b>Recursive Healing Algorithm</b> (<a href="entry-rha.html">RHA</a>) is a family of procedures for checking work against a requirement, locating the cause of a failure and examining the result again after a correction. The procedure is recursive because the check itself, or any part of the work it examines, may require its own investigation.</p>
+<p><a href="entry-constellation.html">Constellation</a> applies RHA to software engineering. Its named procedures, called <a href="entry-patron.html">Patrons</a>, divide responsibility for developing specifications, generating tests, constructing software and checking what reaches the <a href="entry-recipient.html">recipient</a>.</p>
+<p>For an illustrated case, see the <a href="guide.html#parking">parking fee example</a>. For comparisons with existing methods, see <a href="guide.html#precedents">prior work</a>.</p>
+<h2>Articles by subject</h2><p class="meta"><a href="terms.html">Alphabetical index</a> · <a href="guide.html">Study guide</a> · <a href="inquiry.html">Research questions</a> · <a href="master.html">Complete wiki in one document</a></p>"""
+ for k,label in groups.items():
+  entries=sorted([r for r in terms if r['section']==k],key=lambda r:r['term'].lower())
+  assert entries,k
+  text+='<h3 id="'+slug(k)+'">'+label+'</h3>'+bullets([a(url(r),r['term']) for r in entries],'catalog')
+ return text+'''<h2 id="read-with-ai">Reference material</h2>
+<p>The <a href="master.html">single-page edition</a> includes the guide, definitions, proposals and historical articles in the initial HTML response. The <a href="library.html">source index</a> lists references and machine-readable data.</p>
+<p id="schematic">See also the <a href="https://andyfunke.github.io/rha-application-schematic/">application schematic</a> and the <a href="archive.html">original Luther compendium</a>.</p>'''
+def articles(terms,papers):
+ topics={p.stem:json.loads(p.read_text('utf8'))['topic'] for p in (ROOT/'agent/topics').glob('*.json')}
+ bypin={p['pin']:p for p in papers}
+ def key(r):return r['related_url'].split('#')[-1].removeprefix('article-')
+ bykey={}
+ for r in terms:bykey.setdefault(key(r),[]).append(r)
+ names={alias.lower():r for r in terms for alias in r['term'].split(' / ') if len(alias)>2}
+ pattern=re.compile(r'(?<![\w-])(?:'+'|'.join(re.escape(n) for n in sorted(names,key=len,reverse=True))+r')(?![\w-])',re.I)
+ results={}
+ catalog=[]
+ for r in terms:
+  k=key(r);t=topics.get(k,{})
+  cat=r['section'];title=r['term'];path=url(r)
+  related=[]
+  def mention(m):
+   other=names[m[0].lower()]
+   if other==r or other in related:return m[0]
+   related.append(other)
+   return a(url(other),m[0])
+  def prose(x):return '<p>'+pattern.sub(mention,escape(x))+'</p>'
+  body='<div class="crumb">'+a('index.html','Main page')+' › '+a('index.html#'+slug(cat),groups[cat])+'</div><h1>'+escape(title)+'</h1>'
+  lead=r['meaning']
+  subject=title.split(' / ')[0]
+  lead={
+   'Host':'A host is the environment that provides tools, storage and intelligence for assigned operations.',
+   'Workshop':'Workshop develops an unsettled premise with the owner before construction.',
+   'SpecGen':'SpecGen governs specification steps and routes finite comparisons.',
+   'Daedalus':'Daedalus works backward from a required effect to identify a missing condition or design change.',
+   'Janus':'Janus challenges a choice with a material rival and an observation that can distinguish the two.',
+   'Triple Hecate':'Triple Hecate expands obligations and examines what must survive reduction. In construction TestGen it writes case sentences for features and ROOT.',
+   'Archimedes':'Archimedes mechanically compares finite predictions or tracks coverage by witnesses.',
+   'Trismegistus':'Trismegistus translates work between levels of detail and challenges the result at designated crossings.',
+   'Jacquard':'Jacquard organizes rules, dependencies and observable cases into rows.',
+   'Genesis':'Genesis is the construction host for approved new local Python applications.',
+   'Legis':'Legis compiles authorized work and its dependencies into an execution order.',
+   'Horus':'Horus supervises dispatch, collects evidence and settles the assembled work.',
+   'Ada Lovelace':'Ada Lovelace examines intermediate state and checks returns against outstanding obligations.',
+   'TestGen':'TestGen turns approved case sentences into executable checks, including whole-product checks.',
+   'CodeGen':'CodeGen builds a candidate feature from its admitted scope and tests.',
+   'Oracle Compiler':'The Oracle Compiler derives expected observations from supplied rules.',
+   'Wiring':'Wiring connects producers and consumers when both are ready.',
+   'Parallax':'Parallax compares the same obligation on both sides of a crossing. In TestGen it checks that admitted tests correspond to retained sentences.',
+   'Ariadne':'Ariadne investigates surviving failures and assigns responsibility from available evidence.',
+   'Chiron ledgers':'Chiron ledgers record events and measurements.',
+   'Supergit':'Supergit relates revisions, identities, dependencies and replay evidence.',
+  }.get(subject,lead)
+  body+=prose(lead)
+  if t and len(t['procedure'])<700:
+   body+='<h2>Procedure</h2>'
+   if cat=='Who does what' and t['definition']!=r['meaning']:
+    definition=t['definition']
+    if definition.startswith(('Compares ','Generates ')):definition=subject+' '+definition[0].lower()+definition[1:]
+    body+=prose(definition)
+   body+=prose(t['procedure'])+ '<div class="meta">Source · '+a('archive.html#article-'+k,t['title']+' (Luther)')+'</div>'
+   if t.get('example'):body+='<h3>Example</h3>'+prose(t['example'])
+  body+='<h2>Application</h2>'+prose(r['study_note'])
+  if re.search(r'(?i)duration|fee|driver|bill|visit|grace|minute|connector',r['study_note']):
+   body+='<p>'+a('guide.html#parking','Case study: parking fees and the ten-minute grace period')+'</p>'
+  body+='<p>'+a(r['source'].replace('RHA-Universe.md','guide.html'),'Study guide — '+cat)+'</p>'
+  qs=[bypin[x] for x in t.get('research',{}).get('papers',[]) if x in bypin]
+  if not t:
+   qs=[p for p in papers if 'research--'+p['slug']==k]
+   for q in qs:body+='<h2>Proposed study</h2>'+prose(q['study_idea'])
+  if qs:body+='<h2>Research questions</h2>'+bullets([a('inquiry.html#'+p['slug'],p['question']) for p in qs])
+  for v in t.get('related',[])+t.get('referenced_by',[]):
+   for other in bykey.get(v,[]):
+    if other!=r and other not in related:related.append(other)
+  if len(related)<3:
+   related.extend(q for q in terms if q!=r and q['section']==cat and q not in related)
+  body+='<h2>See also</h2>'+bullets([a(url(q),q['term']) for q in related[:9]],'catalog')
+  body+='<h2>References</h2>'+bullets([a('archive.html#'+r['related_url'].split('#')[1],r['related_reading']+' — archived edition'),a('https://github.com/andyfunke/constellation/tree/'+r['edition'],'Constellation — reference revision '+r['edition'][:7])])
+  results[path]=page(path,title,body)
+  catalog.append([title,path,'Article',r['meaning']])
+ assert len(results)==len(terms)
+ catalog.extend([p['title'],'inquiry.html#'+p['slug'],'Research',p['question']] for p in papers)
+ catalog.extend([v['title'],'archive.html#article-'+k,'Archive',v['definition'][:180]] for k,v in topics.items())
+ results['catalog.js']='const catalog='+json.dumps(catalog,ensure_ascii=False)+';\n'
+ return results
