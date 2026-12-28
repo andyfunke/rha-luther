@@ -1,0 +1,3135 @@
+{
+  "document": "master.html",
+  "count": 423,
+  "entries": {
+    "luther:33e1ac2368c3dd035607": {
+      "pin": "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+      "revision": "ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+      "source": "article-rha-techno-charter.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ef36fea59e8cf71901a4": {
+      "pin": "luther:ef36fea59e8cf71901a4@bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
+      "revision": "bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798",
+      "source": "article-rha-techno-capability.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0eeb8a0fbf6e527bbab6": {
+      "pin": "luther:0eeb8a0fbf6e527bbab6@93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+      "revision": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+      "source": "article-rha-techno-workshop.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ede704d0225666b1201a": {
+      "pin": "luther:ede704d0225666b1201a@e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+      "revision": "e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+      "source": "article-rha-techno-exchange.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:492b4da06d41d2e94bdf": {
+      "pin": "luther:492b4da06d41d2e94bdf@b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+      "revision": "b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+      "source": "article-rha-techno-continuation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:050a6dfbd7cb7ee48464": {
+      "pin": "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+      "revision": "3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+      "source": "article-rha-techno-fidelity.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9a645c0f69ea68813a79": {
+      "pin": "luther:9a645c0f69ea68813a79@4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
+      "revision": "4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e",
+      "source": "article-rha-techno-example.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:76749d515f261ed1942e": {
+      "pin": "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+      "revision": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+      "source": "article-rha-techno-competition.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c81af141844c0009c76d": {
+      "pin": "luther:c81af141844c0009c76d@aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+      "revision": "aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+      "source": "article-rha-techno-evidence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1ce4079d83c7ee26af38": {
+      "pin": "luther:1ce4079d83c7ee26af38@cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940",
+      "revision": "cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940",
+      "source": "article-rha-techno-reader.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:39602d818b9949c2d05a": {
+      "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+      "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+      "source": "article-rha.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9c48ba9e0ad521661009": {
+      "pin": "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008",
+      "revision": "ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008",
+      "source": "article-rra.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:8eaffe0a9a8b178c607a": {
+      "pin": "luther:8eaffe0a9a8b178c607a@25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
+      "revision": "25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
+      "source": "article-rhsa.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:57c57b29eb5f60f37d7e": {
+      "pin": "luther:57c57b29eb5f60f37d7e@d5170d243c98a0e97f08eccf5b818988875dbcaa4b18ef75d5a97cfc30566b88",
+      "revision": "d5170d243c98a0e97f08eccf5b818988875dbcaa4b18ef75d5a97cfc30566b88",
+      "source": "article-search.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4a8176888fdb9b74e816": {
+      "pin": "luther:4a8176888fdb9b74e816@5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31",
+      "revision": "5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31",
+      "source": "article-cra.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1fc2aa73c7b4514379a6": {
+      "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+      "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+      "source": "article-constellation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:af0267a2ce80e6f59377": {
+      "pin": "luther:af0267a2ce80e6f59377@83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78",
+      "revision": "83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78",
+      "source": "article-loom.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e81bbae572e7c2d27964": {
+      "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
+      "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
+      "source": "article-workshop.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:33f00a99400d73efcf59": {
+      "pin": "luther:33f00a99400d73efcf59@b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4",
+      "revision": "b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4",
+      "source": "article-factory.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a8f11f765db443a96385": {
+      "pin": "luther:a8f11f765db443a96385@f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6",
+      "revision": "f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6",
+      "source": "article-principles.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:776a63b9882fd7ac117e": {
+      "pin": "luther:776a63b9882fd7ac117e@803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+      "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+      "source": "article-decompose.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7bb3daffbece6faf7bbb": {
+      "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+      "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+      "source": "article-recursion.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f33131875db8a8963689": {
+      "pin": "luther:f33131875db8a8963689@54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
+      "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
+      "source": "article-boundary.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7eb24222e520bd7a8e01": {
+      "pin": "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
+      "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
+      "source": "article-superlativity.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ce7418581d14ba2f9fdf": {
+      "pin": "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+      "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+      "source": "article-coherence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ed2b1ed459b9a72b13c1": {
+      "pin": "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+      "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+      "source": "article-convergence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ad0d7f7e0b1ae70a7ee4": {
+      "pin": "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
+      "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
+      "source": "article-horizon.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:80b28fa4168202f85408": {
+      "pin": "luther:80b28fa4168202f85408@e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded",
+      "revision": "e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded",
+      "source": "article-demerit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b4577f4768cfae1ba20b": {
+      "pin": "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07",
+      "revision": "486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07",
+      "source": "article-corruptibility.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:97e51d9adf02cb994839": {
+      "pin": "luther:97e51d9adf02cb994839@de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc",
+      "revision": "de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc",
+      "source": "article-harmonic.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f9d1d84faa966c770f19": {
+      "pin": "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "source": "article-exo.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c2598d2fb9416a1cfa03": {
+      "pin": "luther:c2598d2fb9416a1cfa03@1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2",
+      "revision": "1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2",
+      "source": "article-false-flag.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:bdd389af190c012e9492": {
+      "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
+      "revision": "e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
+      "source": "article-patron.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:737829f35054a6255a99": {
+      "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+      "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+      "source": "article-hecate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:15b9d4cd024a3aa6df1f": {
+      "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+      "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+      "source": "article-megistus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cd87aa4b2bb6f5565583": {
+      "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+      "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+      "source": "article-jacquard.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1be906cf2063de603952": {
+      "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+      "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+      "source": "article-ada.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cdeb7680cd849490e225": {
+      "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+      "revision": "34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+      "source": "article-horus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:8d5f0291cf8976c025b6": {
+      "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+      "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+      "source": "article-janus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c6fde3950f4b7c0af212": {
+      "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
+      "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
+      "source": "article-ariadne.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c057cb781df32d151b51": {
+      "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+      "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+      "source": "article-daedalus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:96319f355f8fa0166438": {
+      "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+      "revision": "d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+      "source": "article-archimedes.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:32ccfcefbf0538613cd0": {
+      "pin": "luther:32ccfcefbf0538613cd0@822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+      "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+      "source": "article-enumerate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e4bed4bfe6600f302493": {
+      "pin": "luther:e4bed4bfe6600f302493@aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb",
+      "revision": "aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb",
+      "source": "article-expansion.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b54d61a6820dbc5d311e": {
+      "pin": "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95",
+      "revision": "c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95",
+      "source": "article-reduction.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:413135cc96c3a3137bb9": {
+      "pin": "luther:413135cc96c3a3137bb9@7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5",
+      "revision": "7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5",
+      "source": "article-admission.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:72bea4a069387edca3cf": {
+      "pin": "luther:72bea4a069387edca3cf@a4833f0a4af89e55331e24a386cb98e7b88954b7b3c11db9dfc3c60a6c9dac91",
+      "revision": "a4833f0a4af89e55331e24a386cb98e7b88954b7b3c11db9dfc3c60a6c9dac91",
+      "source": "article-interpolate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ebf8ac1a259240f28bf2": {
+      "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+      "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+      "source": "article-parallax.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:51233fe5c01dd727ceb4": {
+      "pin": "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee",
+      "revision": "07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee",
+      "source": "article-obviate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7c5c0a3f846ed4335d09": {
+      "pin": "luther:7c5c0a3f846ed4335d09@c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
+      "revision": "c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
+      "source": "article-positive-janus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7911a9e176d7f1666af7": {
+      "pin": "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993",
+      "revision": "82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993",
+      "source": "article-negative-janus.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a5eb9ffcfb8a7d976611": {
+      "pin": "luther:a5eb9ffcfb8a7d976611@43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e",
+      "revision": "43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e",
+      "source": "article-negative.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:da0cff36743e76fb9fa8": {
+      "pin": "luther:da0cff36743e76fb9fa8@1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab",
+      "revision": "1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab",
+      "source": "article-regress.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:bbfdb0929d24804538dc": {
+      "pin": "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b",
+      "revision": "14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b",
+      "source": "article-challenge.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:371360a624b11187e973": {
+      "pin": "luther:371360a624b11187e973@33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc",
+      "revision": "33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc",
+      "source": "article-trace.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0cfc64677fcd9a5f918e": {
+      "pin": "luther:0cfc64677fcd9a5f918e@d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614",
+      "revision": "d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614",
+      "source": "article-lower.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:60c3b8e2c3e5f68a877f": {
+      "pin": "luther:60c3b8e2c3e5f68a877f@8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194",
+      "revision": "8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194",
+      "source": "article-upward.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e165111ffcb19607a06a": {
+      "pin": "luther:e165111ffcb19607a06a@91ce1f6e3fb36b33ce9ec35a52ee380be33d74db9028d566034b06c4a5e0bcda",
+      "revision": "91ce1f6e3fb36b33ce9ec35a52ee380be33d74db9028d566034b06c4a5e0bcda",
+      "source": "article-dispatch.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ebd220e7d812ecd82bc5": {
+      "pin": "luther:ebd220e7d812ecd82bc5@4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
+      "revision": "4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
+      "source": "article-born.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:086c279915f0513a1019": {
+      "pin": "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79",
+      "revision": "bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79",
+      "source": "article-narrator.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:85bce5ae1266cb7f6bc0": {
+      "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+      "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+      "source": "article-mechanicalgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1f2f54bd7ee0b9fd7c54": {
+      "pin": "luther:1f2f54bd7ee0b9fd7c54@af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165",
+      "revision": "af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165",
+      "source": "article-fit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:fcb786be3dc5a36bbcf6": {
+      "pin": "luther:fcb786be3dc5a36bbcf6@868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb",
+      "revision": "868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb",
+      "source": "article-mechanical-composition.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:d43fb3d27b27e19d9e35": {
+      "pin": "luther:d43fb3d27b27e19d9e35@3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67",
+      "revision": "3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67",
+      "source": "article-rail.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2d91dd0f918ec60da595": {
+      "pin": "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+      "revision": "c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+      "source": "article-specgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:d03445d67efa4d7da7d6": {
+      "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+      "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+      "source": "article-testgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6c6fa535489567d0f069": {
+      "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+      "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+      "source": "article-codegen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:28dfd87caff4b409eb5b": {
+      "pin": "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+      "revision": "8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+      "source": "article-oracle.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f0221973ca2b738b358f": {
+      "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+      "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+      "source": "article-legis.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ca046d285597fa83fbb6": {
+      "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+      "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+      "source": "article-healing.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:fb989824cccb5667245e": {
+      "pin": "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f",
+      "revision": "c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f",
+      "source": "article-flash.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a2e2bcd80ef2b43ed199": {
+      "pin": "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1",
+      "revision": "6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1",
+      "source": "article-rollback.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:059f2c6477ca48798e43": {
+      "pin": "luther:059f2c6477ca48798e43@e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75",
+      "revision": "e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75",
+      "source": "article-continuation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:58fd30b69754bc8e21bf": {
+      "pin": "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b",
+      "revision": "184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b",
+      "source": "article-evidence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e081b04e8e666f9dadaf": {
+      "pin": "luther:e081b04e8e666f9dadaf@4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164",
+      "revision": "4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164",
+      "source": "article-rubric-row.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6b72323226d0e1c8082d": {
+      "pin": "luther:6b72323226d0e1c8082d@6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4",
+      "revision": "6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4",
+      "source": "article-row.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2e94c2f3b3777afe98bb": {
+      "pin": "luther:2e94c2f3b3777afe98bb@ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e",
+      "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e",
+      "source": "article-obligation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:708913c22e16a75b335b": {
+      "pin": "luther:708913c22e16a75b335b@2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241",
+      "revision": "2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241",
+      "source": "article-contract.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:aa94f0528e75c09a2cdf": {
+      "pin": "luther:aa94f0528e75c09a2cdf@a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2",
+      "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2",
+      "source": "article-join.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:34d72de046b22fb799e6": {
+      "pin": "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8",
+      "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8",
+      "source": "article-recipient.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:3a24dc3a8c01b7daf5e6": {
+      "pin": "luther:3a24dc3a8c01b7daf5e6@05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c",
+      "revision": "05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c",
+      "source": "article-root.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2d58909ee48f8a251400": {
+      "pin": "luther:2d58909ee48f8a251400@90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+      "revision": "90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+      "source": "article-epoch.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e70b876226c24a71e85f": {
+      "pin": "luther:e70b876226c24a71e85f@0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71",
+      "revision": "0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71",
+      "source": "article-receipt.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e9f163bbdcd152c986a1": {
+      "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
+      "revision": "6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
+      "source": "article-supergit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:52a18539bf0a974c7208": {
+      "pin": "luther:52a18539bf0a974c7208@1a859f8b7f85285f4d8292a1274db806f8fae58b97feb667a222a85bf2c5ab53",
+      "revision": "1a859f8b7f85285f4d8292a1274db806f8fae58b97feb667a222a85bf2c5ab53",
+      "source": "article-ledger.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c629abe025d70c7f4e2b": {
+      "pin": "luther:c629abe025d70c7f4e2b@833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f",
+      "revision": "833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f",
+      "source": "article-telemetry.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0f721fc5e7ede49a5dea": {
+      "pin": "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1",
+      "revision": "d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1",
+      "source": "article-frozen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:424454b36103390fcb4e": {
+      "pin": "luther:424454b36103390fcb4e@8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a",
+      "revision": "8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a",
+      "source": "article-delivery.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e313ee22c8aafc86d418": {
+      "pin": "luther:e313ee22c8aafc86d418@629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048",
+      "revision": "629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048",
+      "source": "article-gates.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:059d007a07706aaa8114": {
+      "pin": "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4",
+      "revision": "d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4",
+      "source": "article-gate1.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2b53578161c007fbcf42": {
+      "pin": "luther:2b53578161c007fbcf42@ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782",
+      "revision": "ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782",
+      "source": "article-gate2.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6ce15b290687b5c57a0e": {
+      "pin": "luther:6ce15b290687b5c57a0e@282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464",
+      "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464",
+      "source": "article-discriminate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:276545d7ec0a0ea4a9ed": {
+      "pin": "luther:276545d7ec0a0ea4a9ed@94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+      "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+      "source": "article-gate4.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2aa3d2f1e04fc08ed35a": {
+      "pin": "luther:2aa3d2f1e04fc08ed35a@28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
+      "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
+      "source": "article-reconstruction.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:36d0efdc4e553d85ed12": {
+      "pin": "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677",
+      "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677",
+      "source": "article-gate6.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:dc0cf937567764a9e0fb": {
+      "pin": "luther:dc0cf937567764a9e0fb@f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
+      "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
+      "source": "article-controls.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:00dd9323102df47ac400": {
+      "pin": "luther:00dd9323102df47ac400@c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a",
+      "revision": "c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a",
+      "source": "article-counterexample.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b5e004870a5d8deb8279": {
+      "pin": "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+      "revision": "77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+      "source": "article-collision.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6dd1b225efb16b079b99": {
+      "pin": "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938",
+      "revision": "61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938",
+      "source": "article-minimum-suite.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9a027b2df34e8f05c793": {
+      "pin": "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4",
+      "revision": "3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4",
+      "source": "article-open.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ef398aecbf33a7323160": {
+      "pin": "luther:ef398aecbf33a7323160@c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4",
+      "revision": "c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4",
+      "source": "article-tombstone.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b6fa5eb2c445c8808740": {
+      "pin": "luther:b6fa5eb2c445c8808740@4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8",
+      "revision": "4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8",
+      "source": "article-battery.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6db8f47d165760895075": {
+      "pin": "luther:6db8f47d165760895075@0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+      "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+      "source": "article-assay.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:68f947a512f5a3a8e96e": {
+      "pin": "luther:68f947a512f5a3a8e96e@916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc",
+      "revision": "916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc",
+      "source": "article-wiring.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4e50400561b0ef7708b5": {
+      "pin": "luther:4e50400561b0ef7708b5@7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
+      "revision": "7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
+      "source": "article-dispatch-board.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4dcf4d4e74c3f6c69b64": {
+      "pin": "luther:4dcf4d4e74c3f6c69b64@a9663f0e8c0f3c47e53b318e68cef7f30a523f4b306f6066a0da3e51ddf9bb98",
+      "revision": "a9663f0e8c0f3c47e53b318e68cef7f30a523f4b306f6066a0da3e51ddf9bb98",
+      "source": "article-paired.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:da8b1d0f695b3c21e2b7": {
+      "pin": "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa",
+      "revision": "e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa",
+      "source": "article-parking.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4684d13d5b82c4fd6670": {
+      "pin": "luther:4684d13d5b82c4fd6670@9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+      "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+      "source": "article-intake.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:3ddec6bc86af3507d3ca": {
+      "pin": "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
+      "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
+      "source": "article-quipu.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:efd137e1d395dc182671": {
+      "pin": "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1",
+      "revision": "445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1",
+      "source": "article-notation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4791c52859c8e3439a4f": {
+      "pin": "luther:4791c52859c8e3439a4f@7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2",
+      "revision": "7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2",
+      "source": "article-assembly.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e0fd95fc98c471c27ccb": {
+      "pin": "luther:e0fd95fc98c471c27ccb@3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5",
+      "revision": "3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5",
+      "source": "article-density.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cacb550f84419e0006e1": {
+      "pin": "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9",
+      "revision": "d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9",
+      "source": "article-jig.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b3fe9f9c12266324a1b4": {
+      "pin": "luther:b3fe9f9c12266324a1b4@774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71",
+      "revision": "774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71",
+      "source": "article-bitparallel.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4bd22834a3888b26fda6": {
+      "pin": "luther:4bd22834a3888b26fda6@3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6",
+      "revision": "3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6",
+      "source": "article-track.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:25bc98a5403ab807a910": {
+      "pin": "luther:25bc98a5403ab807a910@404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2",
+      "revision": "404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2",
+      "source": "article-insertion.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2a3dc0e7b15e04817992": {
+      "pin": "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0",
+      "revision": "d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0",
+      "source": "article-root-promise.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:bb0ba6e31bbfdc88a33a": {
+      "pin": "luther:bb0ba6e31bbfdc88a33a@e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+      "revision": "e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+      "source": "article-census.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a0ed09271f6e75791bb4": {
+      "pin": "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
+      "revision": "7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
+      "source": "article-independent.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:74a61be33a64e2a82b8b": {
+      "pin": "luther:74a61be33a64e2a82b8b@0580fdd35716c5fe69176b4876c535fc5d52dd277997e51e2c57e53d1d9c0b04",
+      "revision": "0580fdd35716c5fe69176b4876c535fc5d52dd277997e51e2c57e53d1d9c0b04",
+      "source": "article-linked.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a9aba74d96b412989f17": {
+      "pin": "luther:a9aba74d96b412989f17@36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+      "revision": "36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+      "source": "article-occurrence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a14c6c2bef8dbd40bcdb": {
+      "pin": "luther:a14c6c2bef8dbd40bcdb@c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620",
+      "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620",
+      "source": "article-recovery-test.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cbc9c9a53e46d18939ec": {
+      "pin": "luther:cbc9c9a53e46d18939ec@4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c",
+      "revision": "4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c",
+      "source": "article-recursive-construction.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9864ccedcff5b96d6994": {
+      "pin": "luther:9864ccedcff5b96d6994@1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685",
+      "revision": "1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685",
+      "source": "article-predecessor.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:47048cd27b15bbf619f2": {
+      "pin": "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+      "revision": "072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+      "source": "article-self-generation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ab801062445df517ef84": {
+      "pin": "luther:ab801062445df517ef84@1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e",
+      "revision": "1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e",
+      "source": "article-limits.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:8020b914860880c4a0f3": {
+      "pin": "luther:8020b914860880c4a0f3@4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e",
+      "revision": "4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e",
+      "source": "article-sufficiency.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c0d57fbe4e0978e3f0b0": {
+      "pin": "luther:c0d57fbe4e0978e3f0b0@0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e",
+      "revision": "0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e",
+      "source": "article-correspondence.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:091bd4018f86f364f94e": {
+      "pin": "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
+      "revision": "114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
+      "source": "article-inversion.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:81d21297422a3321e44c": {
+      "pin": "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9",
+      "revision": "948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9",
+      "source": "article-opposition.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1d78f920f9842a92366c": {
+      "pin": "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70",
+      "revision": "b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70",
+      "source": "article-preserve.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cd529a3947d509040070": {
+      "pin": "luther:cd529a3947d509040070@1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6",
+      "revision": "1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6",
+      "source": "article-authority.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:dd323671ccd1889aa297": {
+      "pin": "luther:dd323671ccd1889aa297@cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8",
+      "revision": "cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8",
+      "source": "article-reverse-check.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7a3a7dd426d9f2dd0fe7": {
+      "pin": "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46",
+      "revision": "78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46",
+      "source": "article-actor-testgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f000b0c90571fdb7f573": {
+      "pin": "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80",
+      "revision": "987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80",
+      "source": "article-mechanical-testgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:5a77d9bc27199be1cb99": {
+      "pin": "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+      "revision": "ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+      "source": "article-work-pair.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:90af65c37605c8bd949d": {
+      "pin": "luther:90af65c37605c8bd949d@5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841",
+      "revision": "5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841",
+      "source": "article-use-bill.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4a385cc2970eec321c7b": {
+      "pin": "luther:4a385cc2970eec321c7b@757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f",
+      "revision": "757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f",
+      "source": "article-use-guide.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2a34164f231b4cec1284": {
+      "pin": "luther:2a34164f231b4cec1284@4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+      "revision": "4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+      "source": "article-use-stock.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:dc8612db47f9dbed5a5a": {
+      "pin": "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
+      "revision": "d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
+      "source": "article-use-fix.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c7ab70304271c5f924da": {
+      "pin": "luther:c7ab70304271c5f924da@39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f",
+      "revision": "39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f",
+      "source": "article-use-stage.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:d6050e2e896c56100bbe": {
+      "pin": "luther:d6050e2e896c56100bbe@7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642",
+      "revision": "7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642",
+      "source": "article-artifactgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:fcfcdfac87bfc6abd388": {
+      "pin": "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+      "revision": "73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+      "source": "article-decoder.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:427ac8e5bb02974bf44f": {
+      "pin": "luther:427ac8e5bb02974bf44f@1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+      "revision": "1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+      "source": "article-interactions.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4232a0d525b42e242c1a": {
+      "pin": "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa",
+      "revision": "d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa",
+      "source": "article-reduce-cases.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:72cae5c4d109208f6567": {
+      "pin": "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072",
+      "revision": "c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072",
+      "source": "article-artifact-credit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:6b1d387651f3f32693c7": {
+      "pin": "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe",
+      "revision": "09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe",
+      "source": "article-transfer-register.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f09bda75396563b59861": {
+      "pin": "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d",
+      "revision": "8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d",
+      "source": "article-researchgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:5b7fe7604ac376a39be8": {
+      "pin": "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e",
+      "revision": "da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e",
+      "source": "article-gemma-study.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0e62e75acbb16241ba2e": {
+      "pin": "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc",
+      "revision": "b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc",
+      "source": "article-recipient-entity.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:5e7f6d5a11b1ea386071": {
+      "pin": "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+      "revision": "13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+      "source": "article-corruption.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e875a4e9dfea95fbb86c": {
+      "pin": "luther:e875a4e9dfea95fbb86c@eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78",
+      "revision": "eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78",
+      "source": "article-lawful-variation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c28bb63abf1be8c3fafd": {
+      "pin": "luther:c28bb63abf1be8c3fafd@ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483",
+      "revision": "ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483",
+      "source": "article-source-rule.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c4711a308dafe24b8f8f": {
+      "pin": "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7",
+      "revision": "bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7",
+      "source": "article-order-conflict.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f7efe003584d08bc377d": {
+      "pin": "luther:f7efe003584d08bc377d@46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a",
+      "revision": "46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a",
+      "source": "article-recovery-continuation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e6f39b7213093755c8dd": {
+      "pin": "luther:e6f39b7213093755c8dd@9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d",
+      "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d",
+      "source": "article-first-use.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4416e6b59af2d991e346": {
+      "pin": "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
+      "revision": "e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
+      "source": "article-atlas.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:7ff1432cecbc5f55c844": {
+      "pin": "luther:7ff1432cecbc5f55c844@b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+      "revision": "b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+      "source": "article-executable-table.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:82d4095cb6a670eb5a6a": {
+      "pin": "luther:82d4095cb6a670eb5a6a@49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96",
+      "revision": "49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96",
+      "source": "article-bloom.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e192d114ee3f3ad0107b": {
+      "pin": "luther:e192d114ee3f3ad0107b@bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98",
+      "revision": "bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98",
+      "source": "article-async.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:ecc70f0258c7eb2828cc": {
+      "pin": "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
+      "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
+      "source": "article-semantic-compaction.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4428e7d49e9c6e6823a7": {
+      "pin": "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
+      "revision": "711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
+      "source": "article-superlative-generation.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:1b2b97f6408c5e636921": {
+      "pin": "luther:1b2b97f6408c5e636921@1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+      "revision": "1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+      "source": "article-port-chiron-install.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b00413c2d93cd3f2ad1e": {
+      "pin": "luther:b00413c2d93cd3f2ad1e@9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+      "revision": "9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+      "source": "article-port-horus-admit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:39c23f7c3635c210c3c6": {
+      "pin": "luther:39c23f7c3635c210c3c6@bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0",
+      "revision": "bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0",
+      "source": "article-port-horus-epochs.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2cf048635872fb7e5bbc": {
+      "pin": "luther:2cf048635872fb7e5bbc@ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
+      "revision": "ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
+      "source": "article-port-hecate-enumerate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c6a36fee18c9a2045b7e": {
+      "pin": "luther:c6a36fee18c9a2045b7e@bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b",
+      "revision": "bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b",
+      "source": "article-port-megistus-testgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0995c5ac9856a06bcf30": {
+      "pin": "luther:0995c5ac9856a06bcf30@15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3",
+      "revision": "15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3",
+      "source": "article-port-horus-born.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:36ab12091143512f3e4c": {
+      "pin": "luther:36ab12091143512f3e4c@a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05",
+      "revision": "a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05",
+      "source": "article-port-megistus-plan.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2970f65cd7c28e13304f": {
+      "pin": "luther:2970f65cd7c28e13304f@c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f",
+      "revision": "c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f",
+      "source": "article-port-megistus-code.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:67bbd20f399ceb63095b": {
+      "pin": "luther:67bbd20f399ceb63095b@7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4",
+      "revision": "7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4",
+      "source": "article-port-horus-epoch-join.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:63a7c1b6d149f151e43d": {
+      "pin": "luther:63a7c1b6d149f151e43d@90c684585106fd370291c33ee1ae52001684b7ab5fb9c9117962f88192cc81a4",
+      "revision": "90c684585106fd370291c33ee1ae52001684b7ab5fb9c9117962f88192cc81a4",
+      "source": "article-port-horus-epoch-qualify.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b335bcbbf77790dfaef8": {
+      "pin": "luther:b335bcbbf77790dfaef8@a4f35f5c519ac4de2db135bfc5e16dd2789bf98946b2df0f110d79678fe80b03",
+      "revision": "a4f35f5c519ac4de2db135bfc5e16dd2789bf98946b2df0f110d79678fe80b03",
+      "source": "article-port-ada-checkpoint.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f0923289f63f0a724bcc": {
+      "pin": "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e",
+      "revision": "25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e",
+      "source": "article-port-janus-compare.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:bb62e08fa89656b154b8": {
+      "pin": "luther:bb62e08fa89656b154b8@991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+      "revision": "991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+      "source": "article-port-ariadne-audit.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e889cd91454cfb493e76": {
+      "pin": "luther:e889cd91454cfb493e76@2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e",
+      "revision": "2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e",
+      "source": "article-port-horus-flash.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:192280b6d18707476ac4": {
+      "pin": "luther:192280b6d18707476ac4@33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6",
+      "revision": "33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6",
+      "source": "article-port-horus-reopen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9d08f74ccba5631e7856": {
+      "pin": "luther:9d08f74ccba5631e7856@62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+      "revision": "62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+      "source": "article-port-horus-defer.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a27ce7f06a394c6df88f": {
+      "pin": "luther:a27ce7f06a394c6df88f@112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a",
+      "revision": "112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a",
+      "source": "article-port-horus-resume.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:4c008135cf9ef1c850b1": {
+      "pin": "luther:4c008135cf9ef1c850b1@a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+      "revision": "a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+      "source": "article-port-horus-root-join.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2e7abaf9ab001c038a78": {
+      "pin": "luther:2e7abaf9ab001c038a78@13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d",
+      "revision": "13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d",
+      "source": "article-port-horus-reduce.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:f45edf72e0f2373d3399": {
+      "pin": "luther:f45edf72e0f2373d3399@97849666b06775e6f755c5229ef657c418fa69f5367b57d1511505788a9a425a",
+      "revision": "97849666b06775e6f755c5229ef657c418fa69f5367b57d1511505788a9a425a",
+      "source": "article-port-horus-deliver.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:22926dc9e5267fab8ad8": {
+      "pin": "luther:22926dc9e5267fab8ad8@5a7eb7ed5f9b85159967d7fa85a9fcebbc814773891c1467282c894ece980235",
+      "revision": "5a7eb7ed5f9b85159967d7fa85a9fcebbc814773891c1467282c894ece980235",
+      "source": "article-port-horus-reproduce.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:216187c0c2afc1e62b44": {
+      "pin": "luther:216187c0c2afc1e62b44@7d2686db16c067158c7eb3a698aa046b76e00b89ce02cca20b7e82f0eb752957",
+      "revision": "7d2686db16c067158c7eb3a698aa046b76e00b89ce02cca20b7e82f0eb752957",
+      "source": "article-port-horus-settle.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:0ee80c5420b53062539c": {
+      "pin": "luther:0ee80c5420b53062539c@56e2aaa7a9e57af4a62b3bcdde8587c020ef3d038ac82a36dccaeb1506aa94f3",
+      "revision": "56e2aaa7a9e57af4a62b3bcdde8587c020ef3d038ac82a36dccaeb1506aa94f3",
+      "source": "article-port-horus-partial.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:70e2df30eb4dd3a9a761": {
+      "pin": "luther:70e2df30eb4dd3a9a761@4b0980c227638faf9349315432b2df83af90b2cff1a04790c9313df8e226a59d",
+      "revision": "4b0980c227638faf9349315432b2df83af90b2cff1a04790c9313df8e226a59d",
+      "source": "article-port-horus-port-contract.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:9e3ac3eb349d4a42cb2f": {
+      "pin": "luther:9e3ac3eb349d4a42cb2f@3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+      "revision": "3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+      "source": "article-port-megistus-root-integration-testgen.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:269c070651e5f5e68be0": {
+      "pin": "luther:269c070651e5f5e68be0@2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
+      "revision": "2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
+      "source": "article-port-horus-swarm-dispatch.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:8685ec7f2ee6c8fc0e36": {
+      "pin": "luther:8685ec7f2ee6c8fc0e36@7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b",
+      "revision": "7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b",
+      "source": "article-port-horus-swarm-collect.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:56bf3862f6b3155a8c65": {
+      "pin": "luther:56bf3862f6b3155a8c65@eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d",
+      "revision": "eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d",
+      "source": "article-port-horus-wire.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:db72391b028e856b9fa9": {
+      "pin": "luther:db72391b028e856b9fa9@711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9",
+      "revision": "711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9",
+      "source": "article-port-megistus-wire-gate.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:5a582dee5ce04f0234d5": {
+      "pin": "luther:5a582dee5ce04f0234d5@6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7",
+      "revision": "6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7",
+      "source": "article-port-horus-intervene.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:2dbeb5ad9fb3630297a5": {
+      "pin": "luther:2dbeb5ad9fb3630297a5@230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989",
+      "revision": "230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989",
+      "source": "article-op-daedalus-construct.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:d679992c452149332865": {
+      "pin": "luther:d679992c452149332865@955561a8edd2568b3de51301b50efe104e00440231a4db2c340e8f2f4b38813b",
+      "revision": "955561a8edd2568b3de51301b50efe104e00440231a4db2c340e8f2f4b38813b",
+      "source": "article-op-archimedes-distinguish.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b9b4d15b2cf32258c7e4": {
+      "pin": "luther:b9b4d15b2cf32258c7e4@2f8a9be6ed50906e3fe6b6b2b01e1641596ccbb7eeaaf70b4e4d2c4260c134b9",
+      "revision": "2f8a9be6ed50906e3fe6b6b2b01e1641596ccbb7eeaaf70b4e4d2c4260c134b9",
+      "source": "article-op-legis-compile.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:e821a9ab6ae5a719af56": {
+      "pin": "luther:e821a9ab6ae5a719af56@b156be0990852b288be19d09941b49c68da7118c24548e61b0a22684e730ac46",
+      "revision": "b156be0990852b288be19d09941b49c68da7118c24548e61b0a22684e730ac46",
+      "source": "article-op-horus-run-suite.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:26162896f537b91dbe32": {
+      "pin": "luther:26162896f537b91dbe32@1fcb14fede151479aeb291313acf6864fef347645d73f0e0e3e3730f9f5f870c",
+      "revision": "1fcb14fede151479aeb291313acf6864fef347645d73f0e0e3e3730f9f5f870c",
+      "source": "article-op-false-battery.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:c5f0f4ca23cafbbcf646": {
+      "pin": "luther:c5f0f4ca23cafbbcf646@3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5",
+      "revision": "3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5",
+      "source": "article-op-supergit-capture.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:a61d9f7af9935bbcdfca": {
+      "pin": "luther:a61d9f7af9935bbcdfca@39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1",
+      "revision": "39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1",
+      "source": "article-op-chiron-ledgers-record.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:be92a6e2e364a6848a88": {
+      "pin": "luther:be92a6e2e364a6848a88@fbf7da6b291756d177a8da5e7cc1a54c00a09861df8ec32f96b2e4afac915f7b",
+      "revision": "fbf7da6b291756d177a8da5e7cc1a54c00a09861df8ec32f96b2e4afac915f7b",
+      "source": "article-governor.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:fe544de2cf997e5f17b5": {
+      "pin": "luther:fe544de2cf997e5f17b5@1b5e65a35e1e1dd15e45bb6da6e9fb071865450b9c77c4a70f80f3449b8d1177",
+      "revision": "1b5e65a35e1e1dd15e45bb6da6e9fb071865450b9c77c4a70f80f3449b8d1177",
+      "source": "article-control-theory.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:cdb3f1dd28ced645254f": {
+      "pin": "luther:cdb3f1dd28ced645254f@59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04",
+      "revision": "59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04",
+      "source": "article-automated-recovery.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:974cf965e9561b029d37": {
+      "pin": "luther:974cf965e9561b029d37@d3edd2fb212bd931fd167e38191540ab099b1f8c3fbe85250b852f9dd0d488fa",
+      "revision": "d3edd2fb212bd931fd167e38191540ab099b1f8c3fbe85250b852f9dd0d488fa",
+      "source": "research.html",
+      "basis": "agent/hashkeys.json revision"
+    },
+    "luther:b6f6d64e11d0f092d260": {
+      "pin": "luther:b6f6d64e11d0f092d260@8b5dd0459738c3c40af29db3e419e6b137029104b7a8dd640381a015135a927f",
+      "revision": "8b5dd0459738c3c40af29db3e419e6b137029104b7a8dd640381a015135a927f",
+      "source": "mechanical.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:d8824f2d8415f9f03f4c": {
+      "pin": "luther:d8824f2d8415f9f03f4c@b186ebf176682517d5261972cdedf12c394c89993bcdefb728893ff7712c002f",
+      "revision": "b186ebf176682517d5261972cdedf12c394c89993bcdefb728893ff7712c002f",
+      "source": "operations.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:e4983b7260ff6efb098d": {
+      "pin": "luther:e4983b7260ff6efb098d@897b06dce37d54fbed8ae965f9994efffa086483e974bc2fcf459aaeb52d0ae4",
+      "revision": "897b06dce37d54fbed8ae965f9994efffa086483e974bc2fcf459aaeb52d0ae4",
+      "source": "specimens.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:4618d6cd6bf14a99bfe8": {
+      "pin": "luther:4618d6cd6bf14a99bfe8@0527d59492ed8b28cf776e16075ffcbbc31767a4b46eb4762cc2ff9c22ad7f7e",
+      "revision": "0527d59492ed8b28cf776e16075ffcbbc31767a4b46eb4762cc2ff9c22ad7f7e",
+      "source": "examination.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:72ebe2681cfe7982ba4b": {
+      "pin": "luther:72ebe2681cfe7982ba4b@d8db93483a06bde16301f21263730b73cf7d1f50c4e886b060906339d6289b3b",
+      "revision": "d8db93483a06bde16301f21263730b73cf7d1f50c4e886b060906339d6289b3b",
+      "source": "cases.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:7076fbc17a3077037538": {
+      "pin": "luther:7076fbc17a3077037538@012c9128ccb7e6e1650064f3c412a6f95dfb662a2356091e44a2246e2e4ff057",
+      "revision": "012c9128ccb7e6e1650064f3c412a6f95dfb662a2356091e44a2246e2e4ff057",
+      "source": "glossary.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:78276794b87f34d6ddc8": {
+      "pin": "luther:78276794b87f34d6ddc8@054c6a7bdaad4214a76b1ab8e8cff614c62262f319a2ffd114023beaee07b25f",
+      "revision": "054c6a7bdaad4214a76b1ab8e8cff614c62262f319a2ffd114023beaee07b25f",
+      "source": "alphabetical.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:d6780811dd6e5246afc7": {
+      "pin": "luther:d6780811dd6e5246afc7@1ad5c6a93a2c32fd60980207ff7840757fc43acc655c6324fb76b3f36055ae92",
+      "revision": "1ad5c6a93a2c32fd60980207ff7840757fc43acc655c6324fb76b3f36055ae92",
+      "source": "sources.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:2eff9249203bcbd7c406": {
+      "pin": "luther:2eff9249203bcbd7c406@299a1dee194738cb1ec5ee8bc1d413105256a7684c1368282bf826f2502fdca3",
+      "revision": "299a1dee194738cb1ec5ee8bc1d413105256a7684c1368282bf826f2502fdca3",
+      "source": "agent.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:412dbf987eba927d99a2": {
+      "pin": "luther:412dbf987eba927d99a2@47f0741063b69ff0ad60035b9ab0c642a8e340bb8c8d8b1fdac46820f2edbf11",
+      "revision": "47f0741063b69ff0ad60035b9ab0c642a8e340bb8c8d8b1fdac46820f2edbf11",
+      "source": "rails.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:b3d228faa2e07baa060b": {
+      "pin": "luther:b3d228faa2e07baa060b@b61889c88bf60c6e4031103efa8543a0cb433935812692c0c55a5fd019a636bd",
+      "revision": "b61889c88bf60c6e4031103efa8543a0cb433935812692c0c55a5fd019a636bd",
+      "mint": "ecta:v1|luther|section|rail-charter",
+      "source": "rail-charter.html",
+      "basis": "exported Charter reading sequence before wiki styling"
+    },
+    "luther:cf50579376baafc581d0": {
+      "pin": "luther:cf50579376baafc581d0@b478a69e8b25eba342c6f727463894013390d02c3b34bddf8f9e3a355a9c91e9",
+      "revision": "b478a69e8b25eba342c6f727463894013390d02c3b34bddf8f9e3a355a9c91e9",
+      "source": "rail-mechanical.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:57adb0a84d29a40e5b08": {
+      "pin": "luther:57adb0a84d29a40e5b08@d46bea7f0a00e48484cad762d9885cfbb5def8d43595bca317e092d09c0ba905",
+      "revision": "d46bea7f0a00e48484cad762d9885cfbb5def8d43595bca317e092d09c0ba905",
+      "source": "rail-tests.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:86ae25e381a809bdf339": {
+      "pin": "luther:86ae25e381a809bdf339@6d7900fc943cdf14da6b9e5e1775344b31799285ebad53eaa7a5f212901f651c",
+      "revision": "6d7900fc943cdf14da6b9e5e1775344b31799285ebad53eaa7a5f212901f651c",
+      "source": "rail-design.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:e6bd3748fe0fd41b31c9": {
+      "pin": "luther:e6bd3748fe0fd41b31c9@aab0451c089454d765fbc5ab7a349915e9052170bde0b7d28a898b59587d1fcb",
+      "revision": "aab0451c089454d765fbc5ab7a349915e9052170bde0b7d28a898b59587d1fcb",
+      "source": "rail-repair.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:1b991f7d54df2f67d5f5": {
+      "pin": "luther:1b991f7d54df2f67d5f5@3091a88c73cf3a096646c0f9948699f16b43ae6c4ec329f6543535c58785b751",
+      "revision": "3091a88c73cf3a096646c0f9948699f16b43ae6c4ec329f6543535c58785b751",
+      "source": "rail-family.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:fc3342079a41dc421367": {
+      "pin": "luther:fc3342079a41dc421367@8fcfd942074f503ae17fd55481788473fd2104787cdf7ef4168e20a9840eb476",
+      "revision": "8fcfd942074f503ae17fd55481788473fd2104787cdf7ef4168e20a9840eb476",
+      "source": "rail-gates.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:615bcecc1a2366fbc114": {
+      "pin": "luther:615bcecc1a2366fbc114@ac5e3d6f9111ccf0ce2fc76f0da3181ebf9f797d88ad817715f33c4d077e86f0",
+      "revision": "ac5e3d6f9111ccf0ce2fc76f0da3181ebf9f797d88ad817715f33c4d077e86f0",
+      "source": "rail-research.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:2c647d9547eca468a68f": {
+      "pin": "luther:2c647d9547eca468a68f@deb8718e3caa59d2d6982acb8f61b01c957d358397dc46ca92e1637540447998",
+      "revision": "deb8718e3caa59d2d6982acb8f61b01c957d358397dc46ca92e1637540447998",
+      "source": "rail-construction.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:9df377f827919fafd199": {
+      "pin": "luther:9df377f827919fafd199@01f39e9d9df8a96bb90e6d52f800d7005701b1b658f938236bb62dc4020dc142",
+      "revision": "01f39e9d9df8a96bb90e6d52f800d7005701b1b658f938236bb62dc4020dc142",
+      "source": "rail-workshop.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:385e412de673da52dbd1": {
+      "pin": "luther:385e412de673da52dbd1@be789a544f5b761e5d25651f2ae72cf21d93500410bdeb442d2cbee592a57c8a",
+      "revision": "be789a544f5b761e5d25651f2ae72cf21d93500410bdeb442d2cbee592a57c8a",
+      "source": "rail-direction.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:9bcca867bddb7c3eeb5b": {
+      "pin": "luther:9bcca867bddb7c3eeb5b@e042d9dc3dbc4055ed9cf01d4d404ec07f4ed4d5992b17eb001df96d17b3e1ea",
+      "revision": "e042d9dc3dbc4055ed9cf01d4d404ec07f4ed4d5992b17eb001df96d17b3e1ea",
+      "source": "rail-artifacts.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:8cf0804069c1b376833e": {
+      "pin": "luther:8cf0804069c1b376833e@94cd7682cbc8fc8e7119876181607548e4a26d83183501e8fcfa91f2d934cdb6",
+      "revision": "94cd7682cbc8fc8e7119876181607548e4a26d83183501e8fcfa91f2d934cdb6",
+      "source": "rail-inquiry.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:6b8ba6cb223ee66c47f6": {
+      "pin": "luther:6b8ba6cb223ee66c47f6@3632c2c71b5c4e2efdb162484c3db05acbadcadf1b0a751add512214051cb040",
+      "revision": "3632c2c71b5c4e2efdb162484c3db05acbadcadf1b0a751add512214051cb040",
+      "source": "rail-operator.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:183e8ee7eccc0072942c": {
+      "pin": "luther:183e8ee7eccc0072942c@dfc3a44f267d1b9a2ac44641f24ce6607e4b45997691599e08a94cbd51639971",
+      "revision": "dfc3a44f267d1b9a2ac44641f24ce6607e4b45997691599e08a94cbd51639971",
+      "source": "rail-directional.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:359eeb938c8f1887da99": {
+      "pin": "luther:359eeb938c8f1887da99@f6c03ed9678e0aa8d33a2b5349a3a57fa75bb54bafd22eebfc3e8407bbaa81d6",
+      "revision": "f6c03ed9678e0aa8d33a2b5349a3a57fa75bb54bafd22eebfc3e8407bbaa81d6",
+      "source": "rail-representation.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "luther:68fc7fb889170d34f2d2": {
+      "pin": "luther:68fc7fb889170d34f2d2@dd1317f761b14fd7504890f875635e049e686baa32ca06c1fe21e8538a078cce",
+      "revision": "dd1317f761b14fd7504890f875635e049e686baa32ca06c1fe21e8538a078cce",
+      "source": "rail-duplex.html",
+      "basis": "agent/hashkeys.json body_sha256"
+    },
+    "rhapaper:0b6d80fd260ffd2453d8": {
+      "pin": "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9",
+      "revision": "3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:2433f87190ffa3750281": {
+      "pin": "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3",
+      "revision": "061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:08da890288b7e44e6177": {
+      "pin": "rhapaper:08da890288b7e44e6177@e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e",
+      "revision": "e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:5d53d5aeead1cf639edc": {
+      "pin": "rhapaper:5d53d5aeead1cf639edc@b122a2f4fc9d3bb65be4026a90c6bbf652f37a5cc57ba9b8034c496b2090a2b0",
+      "revision": "b122a2f4fc9d3bb65be4026a90c6bbf652f37a5cc57ba9b8034c496b2090a2b0",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:371751ec0ebba09ebe92": {
+      "pin": "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd",
+      "revision": "6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:03e044e367d0ec0662b8": {
+      "pin": "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6",
+      "revision": "ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:2948ad197772e0c842fa": {
+      "pin": "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b",
+      "revision": "b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b2d07ebdd79e63c89505": {
+      "pin": "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837",
+      "revision": "ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:2e09ae19b3ac75010271": {
+      "pin": "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288",
+      "revision": "a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:790ac757d80a4c97c69f": {
+      "pin": "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678",
+      "revision": "14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:183036a5691fff7d6285": {
+      "pin": "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+      "revision": "f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1983d8ab1f963e4f7f0a": {
+      "pin": "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0",
+      "revision": "98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:825f36331d42c31fdcfd": {
+      "pin": "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c",
+      "revision": "e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:657319fd9e5e858454c0": {
+      "pin": "rhapaper:657319fd9e5e858454c0@7fa6c75d1e436a55006580cf7818157d295cb0e2b6f703cff62811b8a8e7d900",
+      "revision": "7fa6c75d1e436a55006580cf7818157d295cb0e2b6f703cff62811b8a8e7d900",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:a0cf53351dc144ec0785": {
+      "pin": "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+      "revision": "2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:eab5e8fb4216da0a5cc1": {
+      "pin": "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5",
+      "revision": "683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8b96dd14ca089f6eb379": {
+      "pin": "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae",
+      "revision": "3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1f81f12d8910b4641278": {
+      "pin": "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72",
+      "revision": "5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e5390f97d7932a3769c0": {
+      "pin": "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd",
+      "revision": "a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:d922ad327349592be2a8": {
+      "pin": "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880",
+      "revision": "cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b4a9b31a7f5a308b004a": {
+      "pin": "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e",
+      "revision": "4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:bffb519b09dc131e8663": {
+      "pin": "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037",
+      "revision": "60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e2a33f75ce98c60eae7b": {
+      "pin": "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7",
+      "revision": "799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e7916f914d4ba2ced766": {
+      "pin": "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+      "revision": "bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e61d0c6f713abdd5e6a0": {
+      "pin": "rhapaper:e61d0c6f713abdd5e6a0@bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4",
+      "revision": "bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:9ff0c309d6607d81fd4c": {
+      "pin": "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291",
+      "revision": "b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:74e31710b7afd752ef5d": {
+      "pin": "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f",
+      "revision": "66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f004cd1c0cb5bc356a71": {
+      "pin": "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c",
+      "revision": "8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b4d9dbd2d88d1a018938": {
+      "pin": "rhapaper:b4d9dbd2d88d1a018938@7b0132097ba63d3d67e0266f40e08dbd3d73f430b4daa490d59e7a98de790d56",
+      "revision": "7b0132097ba63d3d67e0266f40e08dbd3d73f430b4daa490d59e7a98de790d56",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e11f3690913435073c05": {
+      "pin": "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc",
+      "revision": "32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:755e4b9ab51f160ba775": {
+      "pin": "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9",
+      "revision": "33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:d4664f823b7fd62fcb8b": {
+      "pin": "rhapaper:d4664f823b7fd62fcb8b@b17d02a6f1c4f8476a79dbd2a36f3e7c6f94aac2cd694240f05c16b57d111319",
+      "revision": "b17d02a6f1c4f8476a79dbd2a36f3e7c6f94aac2cd694240f05c16b57d111319",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:007f64202705c166d321": {
+      "pin": "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d",
+      "revision": "29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:2eb7c1a4e3004e20dd76": {
+      "pin": "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912",
+      "revision": "e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c94f60b5d9e2e55190fc": {
+      "pin": "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c",
+      "revision": "13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:6917a0607f488b26e1c8": {
+      "pin": "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de",
+      "revision": "3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1c89019d65be63a7d937": {
+      "pin": "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db",
+      "revision": "185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:14472b784421c36f4071": {
+      "pin": "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1",
+      "revision": "0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:5fcb2bb27d65a1597e1c": {
+      "pin": "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f",
+      "revision": "8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:65144fbe72668fb722e4": {
+      "pin": "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6",
+      "revision": "71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:de3a8c9090615d1eecfc": {
+      "pin": "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9",
+      "revision": "b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b5156bede63998ddbca7": {
+      "pin": "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900",
+      "revision": "1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:d33082d1724050d82ede": {
+      "pin": "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e",
+      "revision": "54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:df88d3adde7a53d70dc6": {
+      "pin": "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87",
+      "revision": "faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8c1ddddcf559a9947d3c": {
+      "pin": "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067",
+      "revision": "70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:0a747d3548aca6ea32e9": {
+      "pin": "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e",
+      "revision": "be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:723cdfafd8432e9cd01f": {
+      "pin": "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93",
+      "revision": "9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c29563a50302fb112519": {
+      "pin": "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+      "revision": "6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:56160c5a95ca3997d7d2": {
+      "pin": "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+      "revision": "4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f12b21ff71635591e9b4": {
+      "pin": "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+      "revision": "474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:27bbeae27a687ba9cb7a": {
+      "pin": "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098",
+      "revision": "1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:5276d4349d195223b8bd": {
+      "pin": "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872",
+      "revision": "4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:0f3f7495a7309e706956": {
+      "pin": "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18",
+      "revision": "1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c8d16b5ce980d0854011": {
+      "pin": "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea",
+      "revision": "1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c77a52515d51b24214ed": {
+      "pin": "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37",
+      "revision": "f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:26e0f899593c8792d002": {
+      "pin": "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0",
+      "revision": "b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:594eb9968e308b848f44": {
+      "pin": "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69",
+      "revision": "d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:afade98736e39080d330": {
+      "pin": "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4",
+      "revision": "d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:4656dce49c7a0008a23b": {
+      "pin": "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7",
+      "revision": "ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:a947564aaf4e9aef3e12": {
+      "pin": "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5",
+      "revision": "88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:4780cae48aa31b0f029e": {
+      "pin": "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886",
+      "revision": "286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:5020be42af86b1b14209": {
+      "pin": "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d",
+      "revision": "9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b5cb6a3e9c151939e6ac": {
+      "pin": "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376",
+      "revision": "6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:9e6f47d999ddf37798d4": {
+      "pin": "rhapaper:9e6f47d999ddf37798d4@1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f",
+      "revision": "1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:ee15c30f00692272b4f1": {
+      "pin": "rhapaper:ee15c30f00692272b4f1@58fe41d5e12be3eb0456bd857197ea88ad9d64687b9edc0a46d2d63455c33d9e",
+      "revision": "58fe41d5e12be3eb0456bd857197ea88ad9d64687b9edc0a46d2d63455c33d9e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:9840a7bdeffb2ae7624a": {
+      "pin": "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f",
+      "revision": "1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:237dcbdf5841b5243bf6": {
+      "pin": "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb",
+      "revision": "08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:76cbacd145e343be52a6": {
+      "pin": "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b",
+      "revision": "cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f0d5b117e60bf6833b56": {
+      "pin": "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+      "revision": "82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:a9e804a2b870961d2500": {
+      "pin": "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970",
+      "revision": "0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:57c01db9652439ba475b": {
+      "pin": "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d",
+      "revision": "cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:94969e45057f49b0a336": {
+      "pin": "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6",
+      "revision": "96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:5f79dbca44ccf47b4fd8": {
+      "pin": "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759",
+      "revision": "7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:293a092267302bc1ae21": {
+      "pin": "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56",
+      "revision": "b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8a7fc9dd9f5ea94d2f4f": {
+      "pin": "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507",
+      "revision": "d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e6aeb1dd40dd2fe27290": {
+      "pin": "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9",
+      "revision": "b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:ed0794aca8bf9c9408fa": {
+      "pin": "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4",
+      "revision": "03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:ddcbd1d6834b212131f1": {
+      "pin": "rhapaper:ddcbd1d6834b212131f1@70c875e6b4822c748fc647e01a27985a3421ebe1316a621567ee1e6fa6676539",
+      "revision": "70c875e6b4822c748fc647e01a27985a3421ebe1316a621567ee1e6fa6676539",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:e3e98f06e31d51df2447": {
+      "pin": "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67",
+      "revision": "949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8230d4eb5b0268c798ef": {
+      "pin": "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb",
+      "revision": "3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1581773af767f7d65533": {
+      "pin": "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e",
+      "revision": "c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c3bc59c9850b1069cb77": {
+      "pin": "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e",
+      "revision": "f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f665c967fe511377cb9c": {
+      "pin": "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+      "revision": "013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:7273ca59dc1386b40843": {
+      "pin": "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
+      "revision": "eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:9954671a3f4299c2f3a1": {
+      "pin": "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+      "revision": "d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f3032fdd3b1b38738d18": {
+      "pin": "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
+      "revision": "4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:97f9917409071a7f3880": {
+      "pin": "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988",
+      "revision": "641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:d982daa9ec2fc6024b50": {
+      "pin": "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8",
+      "revision": "3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:ef7dab6e3dcfbd784b3c": {
+      "pin": "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102",
+      "revision": "319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c036113ee0c3e1db6e9d": {
+      "pin": "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120",
+      "revision": "a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:77904e165930dd389df1": {
+      "pin": "rhapaper:77904e165930dd389df1@15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13",
+      "revision": "15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1555cb80cee8c05ed32a": {
+      "pin": "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54",
+      "revision": "1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:7d30389ef4c3414be0ba": {
+      "pin": "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a",
+      "revision": "2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:888a15abf96ea5fc0d6f": {
+      "pin": "rhapaper:888a15abf96ea5fc0d6f@aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615",
+      "revision": "aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:50305850f035c97831fe": {
+      "pin": "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff",
+      "revision": "c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:72b0cd95cf96c5e55467": {
+      "pin": "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e",
+      "revision": "35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:f34828deec2b213b0605": {
+      "pin": "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce",
+      "revision": "66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1c85f46c2318a7b40931": {
+      "pin": "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5",
+      "revision": "c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c037e756df2fcd722d18": {
+      "pin": "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42",
+      "revision": "74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:19ef5d5badb8969769c2": {
+      "pin": "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4",
+      "revision": "6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b3e1dab89754aa788b72": {
+      "pin": "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb",
+      "revision": "e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b58c04e2759b38e0f20f": {
+      "pin": "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d",
+      "revision": "03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:a38cd98c98c0148dcbeb": {
+      "pin": "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e",
+      "revision": "5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b98b97eec40bb84ddc9d": {
+      "pin": "rhapaper:b98b97eec40bb84ddc9d@6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a",
+      "revision": "6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:0fe06590ac0807ac9544": {
+      "pin": "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891",
+      "revision": "64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:c8e00464f5c038309f9d": {
+      "pin": "rhapaper:c8e00464f5c038309f9d@85620166c5b036aee9b01cccddf1b914c5c60788b60a8ad7e6ca1968720fa9f5",
+      "revision": "85620166c5b036aee9b01cccddf1b914c5c60788b60a8ad7e6ca1968720fa9f5",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:d57c7cb72059a5bbc944": {
+      "pin": "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c",
+      "revision": "d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8d2d991720a1d5da525d": {
+      "pin": "rhapaper:8d2d991720a1d5da525d@f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d",
+      "revision": "f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:238319d49bf2cc691172": {
+      "pin": "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c",
+      "revision": "91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:8c848552b6870d43f53e": {
+      "pin": "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94",
+      "revision": "a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:6507bbe90935fd6fe2ec": {
+      "pin": "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559",
+      "revision": "cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:24d2669e9288e7247566": {
+      "pin": "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f",
+      "revision": "2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:6c9009669c2574e63478": {
+      "pin": "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca",
+      "revision": "14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:6efbb107e07bd394ed4c": {
+      "pin": "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18",
+      "revision": "b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:3a981b213befc4423b7d": {
+      "pin": "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43",
+      "revision": "f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b4f709915da26f1228d1": {
+      "pin": "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2",
+      "revision": "0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:7df2effaba95a401296f": {
+      "pin": "rhapaper:7df2effaba95a401296f@27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8",
+      "revision": "27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:1378591d5bac7cfa8dbb": {
+      "pin": "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412",
+      "revision": "57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:aad9bce990e0ed59cf3f": {
+      "pin": "rhapaper:aad9bce990e0ed59cf3f@8353338bf46ff6594aee3a3ad7e6bf6cd4c786756b9da1e8160486cd0182f799",
+      "revision": "8353338bf46ff6594aee3a3ad7e6bf6cd4c786756b9da1e8160486cd0182f799",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:4c4816ec7c03d19856f0": {
+      "pin": "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d",
+      "revision": "7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:0890d28a06fc8eb7c405": {
+      "pin": "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75",
+      "revision": "27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:b27a28397d3c59b50ed6": {
+      "pin": "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558",
+      "revision": "fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "rhapaper:88aa4c6fbf818e605017": {
+      "pin": "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c",
+      "revision": "1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c",
+      "source": "research.html",
+      "basis": "agent/research/graph.json"
+    },
+    "luther:e48d9529024d88600684": {
+      "pin": "luther:e48d9529024d88600684@dfc6ba2f90f8abd0329c16e7564f7f7af11a21281a0bb7727ab8f51a0321a53b",
+      "revision": "dfc6ba2f90f8abd0329c16e7564f7f7af11a21281a0bb7727ab8f51a0321a53b",
+      "mint": "ecta:v1|luther|section|mudlark",
+      "source": "mudlark.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:db65de5f05172965f883": {
+      "pin": "luther:db65de5f05172965f883@6e4d3a1253567aa51af4e932edf48af41d8aab663c6cc65407b9ccf7ec9a1024",
+      "revision": "6e4d3a1253567aa51af4e932edf48af41d8aab663c6cc65407b9ccf7ec9a1024",
+      "mint": "ecta:v1|luther|section|mudlark-atlas",
+      "source": "mudlark-atlas.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:b46d442de725663dfb26": {
+      "pin": "luther:b46d442de725663dfb26@46065434eef74e01c604332ccd6032056d1c9c3165c96ef9349ee2611f7b19b0",
+      "revision": "46065434eef74e01c604332ccd6032056d1c9c3165c96ef9349ee2611f7b19b0",
+      "mint": "ecta:v1|luther|section|mudlark-checks",
+      "source": "mudlark-checks.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:853a143e18e4ce61e429": {
+      "pin": "luther:853a143e18e4ce61e429@e12c9bc2b9daa71e49ce86a21aadfe6c37886b5de5388d8040460111e6d7e05c",
+      "revision": "e12c9bc2b9daa71e49ce86a21aadfe6c37886b5de5388d8040460111e6d7e05c",
+      "mint": "ecta:v1|luther|section|mudlark-workshop",
+      "source": "mudlark-workshop.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:9bbc1bfd35b293cfd262": {
+      "pin": "luther:9bbc1bfd35b293cfd262@95b4605d6ccfa85995630fd8cedecc92daae1fc49f01b39483767fa86b3be1c4",
+      "revision": "95b4605d6ccfa85995630fd8cedecc92daae1fc49f01b39483767fa86b3be1c4",
+      "mint": "ecta:v1|luther|section|mudlark-genesis",
+      "source": "mudlark-genesis.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:69b48c8e59b6e3c80663": {
+      "pin": "luther:69b48c8e59b6e3c80663@638ed57e9080b906529310b86fb072c6fe2406c89a234bc74d620dae36308902",
+      "revision": "638ed57e9080b906529310b86fb072c6fe2406c89a234bc74d620dae36308902",
+      "mint": "ecta:v1|luther|receipt|mudlark-9228125eeed64187948a6a91d5e42106",
+      "source": "mudlark-workshop-step-1",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W01",
+        "daedalus.construct",
+        "ROOT",
+        "9228125eeed64187948a6a91d5e42106",
+        "9ea3a77a4bd3888fec39177c56d58128122c052b424e6110920c1ce027827503",
+        "15e9c1f1cdc5d53244aee28d8a9db71a8bb44d732539fc6b1e475a3a9c6677da"
+      ]
+    },
+    "luther:36adeb4ee2685c1878c1": {
+      "pin": "luther:36adeb4ee2685c1878c1@5124d2a02a2a6d0e63c8d2f16edca012bf85bf4d1bab75d2e68aad09ac4bc9c0",
+      "revision": "5124d2a02a2a6d0e63c8d2f16edca012bf85bf4d1bab75d2e68aad09ac4bc9c0",
+      "mint": "ecta:v1|luther|receipt|mudlark-b68129b7a43a4395b21d49fa632c950b",
+      "source": "mudlark-workshop-step-2",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W02",
+        "janus.compare",
+        "ROOT",
+        "b68129b7a43a4395b21d49fa632c950b",
+        "7c4785c211e7214df02bbbe6bccb5b85acaa10a9c15619446318a09f2c63fd06",
+        "c02bedbaeaaac5cd6dbff4d6cdefbf0e49b508292c1e583d604fc6ed58cd78b4"
+      ]
+    },
+    "luther:7d6eaffb16f4b12bada5": {
+      "pin": "luther:7d6eaffb16f4b12bada5@96e5de1ad7779b747c4fdfdb4a01db2352a453b1ba794222d12098d674944938",
+      "revision": "96e5de1ad7779b747c4fdfdb4a01db2352a453b1ba794222d12098d674944938",
+      "mint": "ecta:v1|luther|receipt|mudlark-64892bc0919d473a9f8a7ea08d211761",
+      "source": "mudlark-workshop-step-3",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W03",
+        "hecate.sentences",
+        "ROOT",
+        "64892bc0919d473a9f8a7ea08d211761",
+        "a60ba63e0c6d828602961afd0d6ee3aacfb0275cbc0a8e8344b913ac121be077",
+        "e5c093be4ae3b056e65491d0a07f1735216215ccebc7cf99468767f9227e253d"
+      ]
+    },
+    "luther:da480c0a582606ada1f0": {
+      "pin": "luther:da480c0a582606ada1f0@76743e35ff5703eeaa4fdcac4a68b0930277f6bda59bf4fec5a9b9d12da808aa",
+      "revision": "76743e35ff5703eeaa4fdcac4a68b0930277f6bda59bf4fec5a9b9d12da808aa",
+      "mint": "ecta:v1|luther|receipt|mudlark-7d0906c962b643899a7008c3f441288c",
+      "source": "mudlark-workshop-step-4",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W04",
+        "megistus.rules",
+        "ROOT",
+        "7d0906c962b643899a7008c3f441288c",
+        "fde8cb1b83c37499556004504c18373ecb003dca9336520233ab25190d9fc4e0",
+        "ab702872305806fafb5dd6e453a38472f1ace643373c25b71259467ea0eaa81a"
+      ]
+    },
+    "luther:89fcfadeb399529df5eb": {
+      "pin": "luther:89fcfadeb399529df5eb@5ee9ccc0a30965728ff2288c018ba69beabc51d6021a14a32a772535be45bdde",
+      "revision": "5ee9ccc0a30965728ff2288c018ba69beabc51d6021a14a32a772535be45bdde",
+      "mint": "ecta:v1|luther|receipt|mudlark-2c3c1fdb8cfe456e8226867644f994a3",
+      "source": "mudlark-workshop-step-5",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W05",
+        "megistus.cases",
+        "ROOT",
+        "2c3c1fdb8cfe456e8226867644f994a3",
+        "cc5475dc29be0460cef35ccd89cf069a0ff9faf943b769293694106f6c2627c0",
+        "621c49eb47298d00bbaa9bf908ad5a815294f2b0a3dbe8305eb13c2bf7357d22"
+      ]
+    },
+    "luther:9c7438b1875a43e5665e": {
+      "pin": "luther:9c7438b1875a43e5665e@3afc196953669716b5e8916cf29c4f98dc0ca88ef4c04830277b42d1e3133cb8",
+      "revision": "3afc196953669716b5e8916cf29c4f98dc0ca88ef4c04830277b42d1e3133cb8",
+      "mint": "ecta:v1|luther|receipt|mudlark-06cd4c91177147fe80997e769de3810a",
+      "source": "mudlark-workshop-step-6",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W06",
+        "janus.compare",
+        "ROOT",
+        "06cd4c91177147fe80997e769de3810a",
+        "696f1e42062622df8f2a98a4006a3693d940a68c8ab876cc40b4efe87df4f14b",
+        "340de085414d91585157e90bbee94eb6d9feed40f04de8686b6da42286ef7c5e"
+      ]
+    },
+    "luther:8006f9fdc35cf9d18578": {
+      "pin": "luther:8006f9fdc35cf9d18578@286955db0c5580ac64757e127aa34acda630ea0902933daefca3a9a7b18eab13",
+      "revision": "286955db0c5580ac64757e127aa34acda630ea0902933daefca3a9a7b18eab13",
+      "mint": "ecta:v1|luther|receipt|mudlark-ebfaf88bf7884216aebab212a4a633a9",
+      "source": "mudlark-workshop-step-7",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W07",
+        "daedalus.construct",
+        "ROOT",
+        "ebfaf88bf7884216aebab212a4a633a9",
+        "01cfd1f8584c6cb49f62f7d60d456ddb70a15c5b795eb50344c13a761d0cce5e",
+        "68d713020b1282e05df4ee942aff9483ffca0c1cb7e025284334fae19638b70f"
+      ]
+    },
+    "luther:6788d9032def3ec9c0e6": {
+      "pin": "luther:6788d9032def3ec9c0e6@368ff4d8e10d77c6363be4b344576c15435ab41ce80aeac02dc68e368495c158",
+      "revision": "368ff4d8e10d77c6363be4b344576c15435ab41ce80aeac02dc68e368495c158",
+      "mint": "ecta:v1|luther|receipt|mudlark-97c635a9e579402480545f26a0588a25",
+      "source": "mudlark-workshop-step-8",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W08",
+        "janus.compare",
+        "ROOT",
+        "97c635a9e579402480545f26a0588a25",
+        "f8df7057397e35bd6642f2860acd98a7c3dcd7ffd18561ace750241a7ad3b766",
+        "53ae72548d13c3c4171f7557486ad06289259d0e8c30e2d8664fdd6c407bd308"
+      ]
+    },
+    "luther:636961a7b2db60b557fe": {
+      "pin": "luther:636961a7b2db60b557fe@3323fb7045542078f72742e40b78f34e7e20eed8f8dbe15c27c76911facad165",
+      "revision": "3323fb7045542078f72742e40b78f34e7e20eed8f8dbe15c27c76911facad165",
+      "mint": "ecta:v1|luther|receipt|mudlark-af281f4bebf24ef6a2d5cf6e82d05a3a",
+      "source": "mudlark-workshop-step-9",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W09",
+        "hecate.sentences",
+        "ROOT",
+        "af281f4bebf24ef6a2d5cf6e82d05a3a",
+        "123df83bf0fc1f2490d94208d8c69b92da46bf6d5f1cdf78df9ecd2ef755d83a",
+        "b25dee91bda8243178933538d0b1c555b9cbe1f31195a2ed866c7e94d9c654c2"
+      ]
+    },
+    "luther:31bbee446d368633ea97": {
+      "pin": "luther:31bbee446d368633ea97@4e560263926d597c5ae80fe7a5f67f192d31158dcc8c266d4f1bc58b4573c7e4",
+      "revision": "4e560263926d597c5ae80fe7a5f67f192d31158dcc8c266d4f1bc58b4573c7e4",
+      "mint": "ecta:v1|luther|receipt|mudlark-332ac6d9942b4dbc999aac37bc207b59",
+      "source": "mudlark-workshop-step-10",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W10",
+        "megistus.rules",
+        "ROOT",
+        "332ac6d9942b4dbc999aac37bc207b59",
+        "b6807265399ea94bd160f89f0012a7a79e76ffebb2b643a8178f2965b8d5d820",
+        "abc9e86e781a6abcbf4f7d8d9b0abe4d6a75ba29cd0133075f1a0057f6e75f71"
+      ]
+    },
+    "luther:f46b077d5a35e443c2ca": {
+      "pin": "luther:f46b077d5a35e443c2ca@9f1e571f0a90424be65c548ff2e326c68bb0732a343d1aec6947fe14c4e648f5",
+      "revision": "9f1e571f0a90424be65c548ff2e326c68bb0732a343d1aec6947fe14c4e648f5",
+      "mint": "ecta:v1|luther|receipt|mudlark-cb8cc5ec08f8495a891d58ab86fe917b",
+      "source": "mudlark-workshop-step-11",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W11",
+        "megistus.cases",
+        "ROOT",
+        "cb8cc5ec08f8495a891d58ab86fe917b",
+        "5ff8823b55cc3ddcdfb251a6dc96c1d56f02899958de419b504649b069fc0020",
+        "3341aca387f629cf238f058160499e8fea5a18ad7d062cff2d691e6b73d11e41"
+      ]
+    },
+    "luther:c60f627d58f304a8de9d": {
+      "pin": "luther:c60f627d58f304a8de9d@c00e152e32f03a7359ba7b6c291e64963add0b4dc5aecc1b9db1542bb8815e43",
+      "revision": "c00e152e32f03a7359ba7b6c291e64963add0b4dc5aecc1b9db1542bb8815e43",
+      "mint": "ecta:v1|luther|receipt|mudlark-b9fc82323bda4fb68bd57af9f164c69e",
+      "source": "mudlark-workshop-step-12",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "W12",
+        "janus.compare",
+        "ROOT",
+        "b9fc82323bda4fb68bd57af9f164c69e",
+        "228f26b15fdb87632e04f3137e6b8d95554b346fbe128d4660cdb4291efe5fbf",
+        "36149ef5d42c6e349083dd0ac6aa6d44674e0ed2b19ae4786d9406c770837ee8"
+      ]
+    },
+    "luther:b0c9beb3d5eb48826310": {
+      "pin": "luther:b0c9beb3d5eb48826310@0c173f913caf3ff8b103303ef3be8674c158def15143ba84aa21dd62a856e1b2",
+      "revision": "0c173f913caf3ff8b103303ef3be8674c158def15143ba84aa21dd62a856e1b2",
+      "mint": "ecta:v1|luther|receipt|mudlark-918fd4a58bca4bbc84a108dacbf63e93",
+      "source": "mudlark-genesis-step-1",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G01",
+        "chiron.install",
+        "ROOT",
+        "918fd4a58bca4bbc84a108dacbf63e93",
+        "696e1134937b3fcb9e55df930c514247938f443d10a0887d9b42ab79bcb6d697",
+        "e9c68ded37696520ded0c0231f173ddb89518706a271311049cbb210edf13c74"
+      ]
+    },
+    "luther:9316d6017ca6efc6e18e": {
+      "pin": "luther:9316d6017ca6efc6e18e@e3dcd5719dfad43c4f6700c4f19c04e42fe4ea9b85dd5831c734d786a8c80b96",
+      "revision": "e3dcd5719dfad43c4f6700c4f19c04e42fe4ea9b85dd5831c734d786a8c80b96",
+      "mint": "ecta:v1|luther|receipt|mudlark-8ce8b3ff26854ab286de4de39b3afd15",
+      "source": "mudlark-genesis-step-2",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G02",
+        "horus.admit",
+        "ROOT",
+        "8ce8b3ff26854ab286de4de39b3afd15",
+        "258cafbee95872efce70b713edb0392a335e95031ff5ed73658e24db226a28f8",
+        "4269fded3ae769ef6a620191ca97b12abf29b4426b0bbed4f7ed74e2cee4193a"
+      ]
+    },
+    "luther:4f0b4f45c7a4c2322092": {
+      "pin": "luther:4f0b4f45c7a4c2322092@b1b273404d8ef7af92a61f0d83b790d6c5d2c629df0ebadc01d8afaede424add",
+      "revision": "b1b273404d8ef7af92a61f0d83b790d6c5d2c629df0ebadc01d8afaede424add",
+      "mint": "ecta:v1|luther|receipt|mudlark-e069d55b8fef473bbff5f9c588a26471",
+      "source": "mudlark-genesis-step-3",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G03",
+        "horus.port_contract",
+        "ROOT",
+        "e069d55b8fef473bbff5f9c588a26471",
+        "b301a539368ae75aa16cc03d118f02f99aa6e4d38707674d3763b7018d04396e",
+        "cba37ff7509da8c64bb3f3245c022619b2486cfdc3e9be7ca3be85936c8f9f13"
+      ]
+    },
+    "luther:b84f4606bbfe213b6822": {
+      "pin": "luther:b84f4606bbfe213b6822@5a975efad1eff05ea1dc9f94320c5e9f3b503b81b94774af64ff130014a61fb2",
+      "revision": "5a975efad1eff05ea1dc9f94320c5e9f3b503b81b94774af64ff130014a61fb2",
+      "mint": "ecta:v1|luther|receipt|mudlark-1ea1ab44cfc040eea97e541d45a7fafc",
+      "source": "mudlark-genesis-step-4",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G04",
+        "horus.epochs",
+        "ROOT",
+        "1ea1ab44cfc040eea97e541d45a7fafc",
+        "5f67cf756d98382e8f94dbd2b4b0f3336a576b05854aafa8c665cfa58b6578d6",
+        "db2a05769d66b58d9f99616f8b79c362e90b9a250be0e7d04fb7bc8066c6c8e2"
+      ]
+    },
+    "luther:f9318dffe09d76798bdf": {
+      "pin": "luther:f9318dffe09d76798bdf@10a5a81d0174ff9ad8ce34d98c06597f89a5d4e53810a5d92f2e1f978ba5a690",
+      "revision": "10a5a81d0174ff9ad8ce34d98c06597f89a5d4e53810a5d92f2e1f978ba5a690",
+      "mint": "ecta:v1|luther|receipt|mudlark-7fa422015dc94f9cb0472d0760dad1f3",
+      "source": "mudlark-genesis-step-5",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G05",
+        "horus.settle",
+        "CUT",
+        "7fa422015dc94f9cb0472d0760dad1f3",
+        "c10481a8ee79422e13de99f30514a0751f8a6a94649f2dc0461484c619500ed9",
+        "965a7a389f786e1a30c5981a4e20a87ea9b0fe329301dc8feb7539bb1cbd8d58"
+      ]
+    },
+    "luther:16a5210562cda1762a64": {
+      "pin": "luther:16a5210562cda1762a64@3d08e7f140694dcc49c68eaaa3cbeb5ea9c87a4ffb0d97fad7823b3d9be74286",
+      "revision": "3d08e7f140694dcc49c68eaaa3cbeb5ea9c87a4ffb0d97fad7823b3d9be74286",
+      "mint": "ecta:v1|luther|receipt|mudlark-7456365629df44508df493f35b64c9eb",
+      "source": "mudlark-genesis-step-6",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G06",
+        "horus.swarm_dispatch",
+        "card:Planning",
+        "7456365629df44508df493f35b64c9eb",
+        "331d28ffb79e8fb0d6cc91b866dfd75cacb3110b5b1b2ab4838bef09d268593f",
+        "760337b1eec3e4173a48509e29d6807ad49bb1a77db3f5522006982164b11371"
+      ]
+    },
+    "luther:a74541d6c25908de7f72": {
+      "pin": "luther:a74541d6c25908de7f72@9a3609461c38f4abd3bfb33369a93ae9356884f9c3995abd6c902600b0da6ff2",
+      "revision": "9a3609461c38f4abd3bfb33369a93ae9356884f9c3995abd6c902600b0da6ff2",
+      "mint": "ecta:v1|luther|receipt|mudlark-3c2e6b34c7284bb9b850cad32c2e967f",
+      "source": "mudlark-genesis-step-7",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G07",
+        "hecate.enumerate",
+        "ROOT",
+        "3c2e6b34c7284bb9b850cad32c2e967f",
+        "5d28c2abaa3df39deb80ec30a7b0dc76dc24842c8afdfc40c4154d10639fc8dc",
+        "ac1fc4ff173e2c3561c5af866633f812b84e5046074a6cd5c8830368722be751"
+      ]
+    },
+    "luther:2507c391e20339ddf9fd": {
+      "pin": "luther:2507c391e20339ddf9fd@bb4291786a5c6bd42be909fd2ae6b8ce7f46211bac98a0e6cfa1333f75878bc9",
+      "revision": "bb4291786a5c6bd42be909fd2ae6b8ce7f46211bac98a0e6cfa1333f75878bc9",
+      "mint": "ecta:v1|luther|receipt|mudlark-c4747799973d41b5ab6f1636752a93fc",
+      "source": "mudlark-genesis-step-8",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G08",
+        "horus.swarm_dispatch",
+        "card:Tallies",
+        "c4747799973d41b5ab6f1636752a93fc",
+        "bed33376bb9c1972e0ce68dee3683e0f74e15c75fb2cc4936648837c7bfdb992",
+        "3cd450669814b29c91bbf561967c332e9c5f789698a5b1fa828bc8190ba3d9eb"
+      ]
+    },
+    "luther:bcc7b14bce6ba0c30d3d": {
+      "pin": "luther:bcc7b14bce6ba0c30d3d@afbef193ededb54b40ad730284fa4b76b53578d4f414b42040a15e71ff1d7f90",
+      "revision": "afbef193ededb54b40ad730284fa4b76b53578d4f414b42040a15e71ff1d7f90",
+      "mint": "ecta:v1|luther|receipt|mudlark-3d18a60b38ef4c11b5c4e7e6b849c9f7",
+      "source": "mudlark-genesis-step-9",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G09",
+        "horus.swarm_dispatch",
+        "card:Mudlark",
+        "3d18a60b38ef4c11b5c4e7e6b849c9f7",
+        "d508beb62604e8520df2e30a72d6b06866cbe0682b4b6cb53c07cec6841deda1",
+        "25ebd80780e014cb9e03a379f014d19392d6ae27d4b7b20e4406270231dba39b"
+      ]
+    },
+    "luther:f464d40c720830f42d61": {
+      "pin": "luther:f464d40c720830f42d61@df8f205d970c95463e18744103c4b0d882675cfc6020e57336397108e0f892ca",
+      "revision": "df8f205d970c95463e18744103c4b0d882675cfc6020e57336397108e0f892ca",
+      "mint": "ecta:v1|luther|receipt|mudlark-67e4ffe955df471fb107f53905555795",
+      "source": "mudlark-genesis-step-10",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G10",
+        "hecate.enumerate",
+        "card:Planning",
+        "67e4ffe955df471fb107f53905555795",
+        "36fa4d1c8d116b1fe13b7e2847a2fa189a987219d40a70d98a770ea533af43b6",
+        "64d60d6fc8cd3bd39d3d05476d2a8bf2a389cb892ba6df6e98f819ec7c5c712f"
+      ]
+    },
+    "luther:a25a4dd354eef05b525e": {
+      "pin": "luther:a25a4dd354eef05b525e@86dd86c579bb91783a5ccaaaad48e8157e48313a84d10466cd53c4d9edc77c34",
+      "revision": "86dd86c579bb91783a5ccaaaad48e8157e48313a84d10466cd53c4d9edc77c34",
+      "mint": "ecta:v1|luther|receipt|mudlark-14af3f4c6f054fee9350f11baf406758",
+      "source": "mudlark-genesis-step-11",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G11",
+        "megistus.root_integration_testgen",
+        "ROOT",
+        "14af3f4c6f054fee9350f11baf406758",
+        "1dc1e0c7394e9f5d46fb70ccca4e37f7e7daab506f0efde775bc05ff41ab77f0",
+        "45628d386bbb7ca97d83b320133dfaaf48f70c92d9d179d3ed3290354ad5f791"
+      ]
+    },
+    "luther:46ddd678f232d6f1d03c": {
+      "pin": "luther:46ddd678f232d6f1d03c@a14a7dc324a888db2d93398d82b9200ca9b382a02f798e2050fda44c02993044",
+      "revision": "a14a7dc324a888db2d93398d82b9200ca9b382a02f798e2050fda44c02993044",
+      "mint": "ecta:v1|luther|receipt|mudlark-6f92c56c1aa0412898be1f2888203eb2",
+      "source": "mudlark-genesis-step-12",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G12",
+        "hecate.enumerate",
+        "card:Mudlark",
+        "6f92c56c1aa0412898be1f2888203eb2",
+        "c0e33db4c5d0583945a1c67e0b06265da2442e146bad070c5906a08e520055ec",
+        "093533e5b50b8e3f54752c048c5c47f9f7cb0a0bae4fabc6b5d4f238ff500208"
+      ]
+    },
+    "luther:052b081808fe3057ca84": {
+      "pin": "luther:052b081808fe3057ca84@2a4c107619dd08a64e4c5478815d300a3dac2507e485e00147ba54e5ad55bf93",
+      "revision": "2a4c107619dd08a64e4c5478815d300a3dac2507e485e00147ba54e5ad55bf93",
+      "mint": "ecta:v1|luther|receipt|mudlark-e2aebdcea3354efabf4d51437c502e94",
+      "source": "mudlark-genesis-step-13",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G13",
+        "hecate.enumerate",
+        "card:Tallies",
+        "e2aebdcea3354efabf4d51437c502e94",
+        "ab4a85222cef4109d4c78839a419c850ed1af79bd2d58bc18dedda981a075786",
+        "08fbe6f1f2fecda95326809d108deddbfaed28546f410562700682424bee20c3"
+      ]
+    },
+    "luther:cb6786f35e3f3cd51aaa": {
+      "pin": "luther:cb6786f35e3f3cd51aaa@bc477960b653ddf435e18361bcce18d53ded6488287522704d3a9d752c64710e",
+      "revision": "bc477960b653ddf435e18361bcce18d53ded6488287522704d3a9d752c64710e",
+      "mint": "ecta:v1|luther|receipt|mudlark-762ab8f7f65046ba9c52dece1f9281ef",
+      "source": "mudlark-genesis-step-14",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G14",
+        "megistus.testgen",
+        "card:Planning",
+        "762ab8f7f65046ba9c52dece1f9281ef",
+        "bcb06dfab6c1bdb45f74ccd07537ff783cfe34f5d149ca438b4edaae441d7b6b",
+        "5e8e6411b514c57851bba6d28024266c44a42401451f6481d341c3383a0d2b5f"
+      ]
+    },
+    "luther:c3100cbf5d0f9132d2f7": {
+      "pin": "luther:c3100cbf5d0f9132d2f7@9425490fa9cfae947f234c54eb8604e6588c5f6ae651cb2d1b30e86d218002ab",
+      "revision": "9425490fa9cfae947f234c54eb8604e6588c5f6ae651cb2d1b30e86d218002ab",
+      "mint": "ecta:v1|luther|receipt|mudlark-72ad757233a2474d92212f96c12ad5c0",
+      "source": "mudlark-genesis-step-15",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G15",
+        "megistus.testgen",
+        "card:Tallies",
+        "72ad757233a2474d92212f96c12ad5c0",
+        "ef4a832a48653b703cba77b1381ec72c085c04cfca2cdd5474408cd7a420d82b",
+        "0444e9e8e763ae72a832f9060359b1620e27f1c508e0d18b48f1b2ed043f201e"
+      ]
+    },
+    "luther:f9625ee9b93dcdd4c72c": {
+      "pin": "luther:f9625ee9b93dcdd4c72c@bdcba3e5516108fcebbcd0233b4bf32a83c136220bb2234ecc1092819807e9fe",
+      "revision": "bdcba3e5516108fcebbcd0233b4bf32a83c136220bb2234ecc1092819807e9fe",
+      "mint": "ecta:v1|luther|receipt|mudlark-9c0bf72c361947b7980591b4dd6eb537",
+      "source": "mudlark-genesis-step-16",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G16",
+        "horus.swarm_dispatch",
+        "card:Planning",
+        "9c0bf72c361947b7980591b4dd6eb537",
+        "b3bc2686c795152012c2b33cef27dcd3e7b1c7c9fc6744c94884dc0d701f8b60",
+        "6d73d22907764cc83a66e0af920dd27da9c1bd1bbc065045e496f49524bc2fef"
+      ]
+    },
+    "luther:216071ca4ffeed3c950a": {
+      "pin": "luther:216071ca4ffeed3c950a@0ad8825bbff9e54d83eafa7bd969339ee079e8966130887ae77bf10b8c3d6a62",
+      "revision": "0ad8825bbff9e54d83eafa7bd969339ee079e8966130887ae77bf10b8c3d6a62",
+      "mint": "ecta:v1|luther|receipt|mudlark-fb66b7afa5d245a58f79e9fa1f5fdd03",
+      "source": "mudlark-genesis-step-17",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G17",
+        "megistus.testgen",
+        "card:Mudlark",
+        "fb66b7afa5d245a58f79e9fa1f5fdd03",
+        "fed2c61e75c92f85ec1adfd6ae4675fa14181dafc5f8604674dbeaebdc16f9ff",
+        "f14fa18302fe74165fb9ef1afcba833ef4e651f339362d5bdc3d33580975bcaf"
+      ]
+    },
+    "luther:236c78766f49219d99e0": {
+      "pin": "luther:236c78766f49219d99e0@e341f1ba597a3631e86cfdc67d3e1770985c971a2519bdc4aed6a54ca5047c71",
+      "revision": "e341f1ba597a3631e86cfdc67d3e1770985c971a2519bdc4aed6a54ca5047c71",
+      "mint": "ecta:v1|luther|receipt|mudlark-01160f33cfd34485a3b0e2b2605231af",
+      "source": "mudlark-genesis-step-18",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G18",
+        "horus.swarm_dispatch",
+        "card:Tallies",
+        "01160f33cfd34485a3b0e2b2605231af",
+        "c0f599b5e2f3fe2e36007daf2526e522c45ec6e90a2ec78cd80e78ba1d93918a",
+        "800f5bd3d53b982ef4faa19425877e8c08c64a3597dcc429a2990a9da29ca4f6"
+      ]
+    },
+    "luther:1f85d65d22190dcd007a": {
+      "pin": "luther:1f85d65d22190dcd007a@087b90bd75093f818629af89258df60add16048cf3d535de55c28744f6c7689f",
+      "revision": "087b90bd75093f818629af89258df60add16048cf3d535de55c28744f6c7689f",
+      "mint": "ecta:v1|luther|receipt|mudlark-c1dcbfb0c50a4a26a3cd018684bd296c",
+      "source": "mudlark-genesis-step-19",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G19",
+        "megistus.lower_plan",
+        "card:Planning",
+        "c1dcbfb0c50a4a26a3cd018684bd296c",
+        "425c23433ecb4c50be8809d2230dcc0471292199eb697d98ce45bd9248cecb4b",
+        "04e0080182b83feb638a6b9e5d2645e7757aab7526350b280d84e4f55c560a47"
+      ]
+    },
+    "luther:25971031e91fa9601878": {
+      "pin": "luther:25971031e91fa9601878@9bed32bcf8b65f78b019f2e343968db3530a42fec3dd618612e80f080da55f93",
+      "revision": "9bed32bcf8b65f78b019f2e343968db3530a42fec3dd618612e80f080da55f93",
+      "mint": "ecta:v1|luther|receipt|mudlark-5da212e6d4b64db4b3b8b772657564b8",
+      "source": "mudlark-genesis-step-20",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G20",
+        "horus.swarm_dispatch",
+        "card:Mudlark",
+        "5da212e6d4b64db4b3b8b772657564b8",
+        "01a59860ea03d992ab64f17ae3109357073d763c0aa2eef1fa18e05d1d5cb45e",
+        "18c196c08f95fd66d0444e86edb877896dac4bff3a15b3451773333aff99b0d4"
+      ]
+    },
+    "luther:a0324f9956f658c7a68d": {
+      "pin": "luther:a0324f9956f658c7a68d@b7283e984310423513a7a2263d3beeed03a3a31f68fd2c96089ae47b719fb77e",
+      "revision": "b7283e984310423513a7a2263d3beeed03a3a31f68fd2c96089ae47b719fb77e",
+      "mint": "ecta:v1|luther|receipt|mudlark-9f362f2494004eec9718b916ffec5ddb",
+      "source": "mudlark-genesis-step-21",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G21",
+        "megistus.lower_code",
+        "card:Planning",
+        "9f362f2494004eec9718b916ffec5ddb",
+        "f957359f06042b0f2f093422b16399705a1f611b0dab33899abcdca0aa2e21fe",
+        "d8a45abd631080482a999d4d5afeb48c703236e21a353b4b40b229cd0d922155"
+      ]
+    },
+    "luther:5b77daae2e71da4aa36c": {
+      "pin": "luther:5b77daae2e71da4aa36c@771fd882da48c17a9f0f1d47be9d8ae708f59e9cb3f36788402208b0ab9a8324",
+      "revision": "771fd882da48c17a9f0f1d47be9d8ae708f59e9cb3f36788402208b0ab9a8324",
+      "mint": "ecta:v1|luther|receipt|mudlark-35de9ce42e664d4891245bcc24c2b91b",
+      "source": "mudlark-genesis-step-22",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G22",
+        "megistus.lower_plan",
+        "card:Tallies",
+        "35de9ce42e664d4891245bcc24c2b91b",
+        "e18c1c116e5b30c68daaf264f176091a8f9242aac340e2dc18a15d3eb43d4f85",
+        "215a627fa50faf0fa0820a2b3021a0e4fe4a25bca4dba8dbdcb7ea41d93258a6"
+      ]
+    },
+    "luther:399cb99d2f5f621e5b71": {
+      "pin": "luther:399cb99d2f5f621e5b71@636431ba1f5b6a6c845db3d07e6daa396287aee0026a925085a2f06fd039c851",
+      "revision": "636431ba1f5b6a6c845db3d07e6daa396287aee0026a925085a2f06fd039c851",
+      "mint": "ecta:v1|luther|receipt|mudlark-b1ce875245114676a4ac89d2bc991149",
+      "source": "mudlark-genesis-step-23",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G23",
+        "horus.epoch_join",
+        "card:Planning",
+        "b1ce875245114676a4ac89d2bc991149",
+        "42dfa5e08a977396f34a5baeae3f551c3c8a22db73b7b5cfbfe0fdc8fcf257fb",
+        "1aa40c2a322087e1cb100fb26487e0280aae8468c011ae1961edb5154bedada6"
+      ]
+    },
+    "luther:162525c27e3461cee933": {
+      "pin": "luther:162525c27e3461cee933@99205a6b8f0843e8eaf884b98e5994cdbed010c12fc9a77c742c4f479b90c4d5",
+      "revision": "99205a6b8f0843e8eaf884b98e5994cdbed010c12fc9a77c742c4f479b90c4d5",
+      "mint": "ecta:v1|luther|receipt|mudlark-98296edeb24b4d0897aad583732942d2",
+      "source": "mudlark-genesis-step-24",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G24",
+        "horus.epoch_qualify",
+        "card:Planning",
+        "98296edeb24b4d0897aad583732942d2",
+        "9aadec0f23e8135e3ef2c52a81c731513ba63002d9e7cd8dccc55584894492fa",
+        "28ba79cbd8943603a2c58b68c2a9086235fb1c2d02a16af9e46b9d4d3e58db8e"
+      ]
+    },
+    "luther:bbc229421c9b6d083115": {
+      "pin": "luther:bbc229421c9b6d083115@ada49384c120837fc8745c4c47363dde4752c9ff443e26734631a50fbc8724c8",
+      "revision": "ada49384c120837fc8745c4c47363dde4752c9ff443e26734631a50fbc8724c8",
+      "mint": "ecta:v1|luther|receipt|mudlark-2ac820ddad444a77b47070bb1f0f2a83",
+      "source": "mudlark-genesis-step-25",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G25",
+        "megistus.lower_code",
+        "card:Tallies",
+        "2ac820ddad444a77b47070bb1f0f2a83",
+        "f5dbf2d333f6bb5f12c41197f51d7696d32fa9f1f5107598edbe3902a16b4817",
+        "40a83d049fa303f547d5a12e77be28605b4c16ed3b02e25b6e489295242bf266"
+      ]
+    },
+    "luther:379dcbb2e0de102fe0d3": {
+      "pin": "luther:379dcbb2e0de102fe0d3@4b15e0e22a53ddb0e3b512b7853e327384320d775eef49575360f25dfc2cc51f",
+      "revision": "4b15e0e22a53ddb0e3b512b7853e327384320d775eef49575360f25dfc2cc51f",
+      "mint": "ecta:v1|luther|receipt|mudlark-ef845e07e3e843978934440edfa6e5da",
+      "source": "mudlark-genesis-step-26",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G26",
+        "megistus.lower_plan",
+        "card:Mudlark",
+        "ef845e07e3e843978934440edfa6e5da",
+        "db8ced33b96f2309ee21c7e4f4ee4ea7e5248860cb81217fd7a2bcb7a5c329e7",
+        "de13770ea0a13728f5e6ce891250f5314e3ddbdb59c01bbeff043b73e42763a8"
+      ]
+    },
+    "luther:f2e9b68427d943b70def": {
+      "pin": "luther:f2e9b68427d943b70def@955d7572b98109b607dde86bfe82be1813ab743ceeee0a46e30b482da4b4bdf5",
+      "revision": "955d7572b98109b607dde86bfe82be1813ab743ceeee0a46e30b482da4b4bdf5",
+      "mint": "ecta:v1|luther|receipt|mudlark-ca5cecbb95ff45c3a65d20c945366908",
+      "source": "mudlark-genesis-step-27",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G27",
+        "horus.epoch_join",
+        "card:Tallies",
+        "ca5cecbb95ff45c3a65d20c945366908",
+        "5ceee0bf792441081eda64f47ce3791430dd958b91add703c84c39295a3aac97",
+        "e4f8dd3b472f22771ab34bedf3b3e0e6844338cda30d0e31ffaca3381a59805e"
+      ]
+    },
+    "luther:4ba78259dcfe662ccc02": {
+      "pin": "luther:4ba78259dcfe662ccc02@9872cb38cbf6ead946355c518b68af3dc32cbd37326c8f4e8b6d6f2149734e9e",
+      "revision": "9872cb38cbf6ead946355c518b68af3dc32cbd37326c8f4e8b6d6f2149734e9e",
+      "mint": "ecta:v1|luther|receipt|mudlark-24d394c7d22449c0afb3337797560f23",
+      "source": "mudlark-genesis-step-28",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G28",
+        "horus.epoch_qualify",
+        "card:Tallies",
+        "24d394c7d22449c0afb3337797560f23",
+        "1653efadb9dfce4b170f5da1321ed6279ec1962108f59ea5cb5d5939a1b8d953",
+        "4e066d73fc23c2f734a2a7b69b1177c78ff9f4f3d8db9f674c875b7bda1a59e6"
+      ]
+    },
+    "luther:de8cc83b6805e4b64bfa": {
+      "pin": "luther:de8cc83b6805e4b64bfa@a2f450c5bd9d556d85d962d0411fcb0ad3844df2043af47709355da7a4c1eb8f",
+      "revision": "a2f450c5bd9d556d85d962d0411fcb0ad3844df2043af47709355da7a4c1eb8f",
+      "mint": "ecta:v1|luther|receipt|mudlark-9990b37030c64152b39a082fa856e6c7",
+      "source": "mudlark-genesis-step-29",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G29",
+        "megistus.lower_code",
+        "card:Mudlark",
+        "9990b37030c64152b39a082fa856e6c7",
+        "0350f6734fe3477800b19c2daa636b338597d02d2e4d735cb3e63bd17c0c70bf",
+        "80a098a31e8e098b5ad5ad283a9d8f241f6b0da2b868488e02cab27fc87a4e51"
+      ]
+    },
+    "luther:80c5c8f55fc1e0da490c": {
+      "pin": "luther:80c5c8f55fc1e0da490c@beb32f821194e06a23f555a05ab3855fd802cc0273094338b202aac4ead58cfc",
+      "revision": "beb32f821194e06a23f555a05ab3855fd802cc0273094338b202aac4ead58cfc",
+      "mint": "ecta:v1|luther|receipt|mudlark-0065ca4f717f43b3a6aba9cb0a97a151",
+      "source": "mudlark-genesis-step-30",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G30",
+        "horus.wire",
+        "edge:Planning:Tallies",
+        "0065ca4f717f43b3a6aba9cb0a97a151",
+        "1ce053d5dab0a84f98a1c0c96c28eb6cc644bb2fafc07161f167f77222387c5b",
+        "f0313d7271d1934952e84d8bac2e5ffa30b85a705e2773e81f2d91ccfc74a712"
+      ]
+    },
+    "luther:9139990facd51639debf": {
+      "pin": "luther:9139990facd51639debf@fcb754c2de7592e85574ab011aad88a1c5e530942672794dbc59e1bd9ab7fb80",
+      "revision": "fcb754c2de7592e85574ab011aad88a1c5e530942672794dbc59e1bd9ab7fb80",
+      "mint": "ecta:v1|luther|receipt|mudlark-c98cfb8c6b944023b4ca327743091396",
+      "source": "mudlark-genesis-step-31",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G31",
+        "horus.epoch_join",
+        "card:Mudlark",
+        "c98cfb8c6b944023b4ca327743091396",
+        "d1dac02b3679a7bd1ec0de70290f324facbd678d45f30fb0288a68008869f7e2",
+        "5dab3fb0ac108596153e00e7c6e268929de40919ba112987d811c086268b4a1b"
+      ]
+    },
+    "luther:b07e3dee0eecd8ccd558": {
+      "pin": "luther:b07e3dee0eecd8ccd558@5eb3bc5ca229c661d0ad4f248a1e4f81cd1fdc909dfb3e1e40d2dcee8c1910b9",
+      "revision": "5eb3bc5ca229c661d0ad4f248a1e4f81cd1fdc909dfb3e1e40d2dcee8c1910b9",
+      "mint": "ecta:v1|luther|receipt|mudlark-374b97406ea64611bd3e8ecad50a22a6",
+      "source": "mudlark-genesis-step-32",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G32",
+        "horus.epoch_qualify",
+        "card:Mudlark",
+        "374b97406ea64611bd3e8ecad50a22a6",
+        "5c1ee620daf4f0351f0675934d44540e2a01c998b0f6f008434f4a094ba82a94",
+        "fd21a589040f8f50ee7fc64390772d83979798ffe941a78e90fb252aabbdef8f"
+      ]
+    },
+    "luther:f4c0284953439b210cbc": {
+      "pin": "luther:f4c0284953439b210cbc@d1f0d2501b344fde378da7c94f40a805306cf61c9155ce622fb63239aa719ef2",
+      "revision": "d1f0d2501b344fde378da7c94f40a805306cf61c9155ce622fb63239aa719ef2",
+      "mint": "ecta:v1|luther|receipt|mudlark-24db3a226fa04a7e868e0ed09e142333",
+      "source": "mudlark-genesis-step-33",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G33",
+        "horus.settle",
+        "CUT",
+        "24db3a226fa04a7e868e0ed09e142333",
+        "01f69b72d567979cd18c4a8ff2a625f861a76a573921338cf1be965a7fa8eadd",
+        "0aa0232c4f3080b91321617f27c1ea38a84e174176331df556cf43488926cf2c"
+      ]
+    },
+    "luther:9a026399bed79bc89f0c": {
+      "pin": "luther:9a026399bed79bc89f0c@1c11da5d247f9195cd3f427f86a7dfd5ebbf587ee70ce4374e2ebec9e2545b05",
+      "revision": "1c11da5d247f9195cd3f427f86a7dfd5ebbf587ee70ce4374e2ebec9e2545b05",
+      "mint": "ecta:v1|luther|receipt|mudlark-7b08bc0817cc44eca520035c026b0c87",
+      "source": "mudlark-genesis-step-34",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G34",
+        "horus.wire",
+        "edge:Tallies:Mudlark",
+        "7b08bc0817cc44eca520035c026b0c87",
+        "9bd2f84f2cfb97c223ad4f4af53dc556be05df4a1d610c93ad2b601070090e11",
+        "9cd937d5e6cf0fa70765fc742fa58be01dffd7d4d374aff7ea2e8e3ce3fc2b1e"
+      ]
+    },
+    "luther:b359d56f9d9d1b20475e": {
+      "pin": "luther:b359d56f9d9d1b20475e@b3a6cc4dff735fcb191fdb170bd6d257d5091bcfd40e5248a3aefe845638a997",
+      "revision": "b3a6cc4dff735fcb191fdb170bd6d257d5091bcfd40e5248a3aefe845638a997",
+      "mint": "ecta:v1|luther|receipt|mudlark-c127881380ef49eab948524734c1f076",
+      "source": "mudlark-genesis-step-35",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G35",
+        "horus.wire",
+        "edge:Planning:Mudlark",
+        "c127881380ef49eab948524734c1f076",
+        "e3c2826d8d8934455756a5c5403e8d7f870dad3f8deca53f913092a02dd91fa1",
+        "b0ab65f7327f983a53606b3a990c8e54383e9428e5e8b41e90bf63ec8632184b"
+      ]
+    },
+    "luther:323078b047f5fc98228c": {
+      "pin": "luther:323078b047f5fc98228c@25f4be104a211649e517a7fa498a24f16dc6b6727f2712989e3e99902e5082cb",
+      "revision": "25f4be104a211649e517a7fa498a24f16dc6b6727f2712989e3e99902e5082cb",
+      "mint": "ecta:v1|luther|receipt|mudlark-ddbff01039fb49488bcdc15a48570d25",
+      "source": "mudlark-genesis-step-36",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G36",
+        "horus.settle",
+        "CUT",
+        "ddbff01039fb49488bcdc15a48570d25",
+        "50b7da00df1b7f4551df6691ac714c9c9c14972c4940276074464a762157a44e",
+        "cba12acc4c9201e94e4214681fe885c4429910a58622a14a89504e3a7e157632"
+      ]
+    },
+    "luther:b13576900f5a63082bda": {
+      "pin": "luther:b13576900f5a63082bda@a6822c3e43360f2d8f8cf496f62d606eb97040e7869f5f2e3f4fce192c39fcfc",
+      "revision": "a6822c3e43360f2d8f8cf496f62d606eb97040e7869f5f2e3f4fce192c39fcfc",
+      "mint": "ecta:v1|luther|receipt|mudlark-fbab6ceb5f274e8ebf2f455878d4cf4e",
+      "source": "mudlark-genesis-step-37",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G37",
+        "horus.swarm_collect",
+        "ROOT",
+        "fbab6ceb5f274e8ebf2f455878d4cf4e",
+        "8039489c03c37b6e017e5e6c32d9e2dc8a218380aefc4f2f8fe31b82976be324",
+        "4f7377add8c01921ff7b6b50ecd4f6967f133cbc77c0e1ce18da9b6088dbebc8"
+      ]
+    },
+    "luther:aa7655425e12498dffc3": {
+      "pin": "luther:aa7655425e12498dffc3@08e50fb77a1afc775e0a9234150c76e5ac08b27494ab72ca5522093ed972fcb5",
+      "revision": "08e50fb77a1afc775e0a9234150c76e5ac08b27494ab72ca5522093ed972fcb5",
+      "mint": "ecta:v1|luther|receipt|mudlark-65268ccdf117423f81c91aa53c7942da",
+      "source": "mudlark-genesis-step-38",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G38",
+        "horus.settle",
+        "CUT",
+        "65268ccdf117423f81c91aa53c7942da",
+        "39362dbca018b4413c55ed0ecce637de734fb1fccc187b2dc0ac1e596b794162",
+        "707250fe8d1357fdc391c4a12ef52a50e63215de435fc4ddff6c26bd686ffdbc"
+      ]
+    },
+    "luther:8433e36a17460839ad42": {
+      "pin": "luther:8433e36a17460839ad42@196e7d5c3bc7a0dd3b081e0ef8cc4edfb5eb659a35cdd65926cf9c861455000a",
+      "revision": "196e7d5c3bc7a0dd3b081e0ef8cc4edfb5eb659a35cdd65926cf9c861455000a",
+      "mint": "ecta:v1|luther|receipt|mudlark-e9858bc946474be1a650d882dfd7b724",
+      "source": "mudlark-genesis-step-39",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G39",
+        "horus.run_suite",
+        "ROOT",
+        "e9858bc946474be1a650d882dfd7b724",
+        "0e972fc17491b8898874c9d1eb4c67ff46ca1e50b414df6d21161d87421185dd",
+        "7c069ef7f29f868b4a04e00d7d171655cdb3229aabc8a0f22419fb61b652877c"
+      ]
+    },
+    "luther:e32508402b4e69dd1724": {
+      "pin": "luther:e32508402b4e69dd1724@05a84b74dc6b4778c9abcd863235c75da54748f2e588b5f0dff7954f7b05d353",
+      "revision": "05a84b74dc6b4778c9abcd863235c75da54748f2e588b5f0dff7954f7b05d353",
+      "mint": "ecta:v1|luther|receipt|mudlark-1df6a59e3c8b44d0b5a509b4f7aa5ef5",
+      "source": "mudlark-genesis-step-40",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G40",
+        "megistus.gates",
+        "ROOT",
+        "1df6a59e3c8b44d0b5a509b4f7aa5ef5",
+        "ea9c9bebfa719e9f88f2649894a6c5fdb231d33711b2dc11e7969ac41be156e9",
+        "4a00a0af180e5dddbff7f27762debc57a6a3835a855de52375a0597751dc576e"
+      ]
+    },
+    "luther:cd209fc8d424c2ce3e2d": {
+      "pin": "luther:cd209fc8d424c2ce3e2d@c9628ecce4c4c28e14dd3011d8718ed9286d1e1d730317928556ca8e9519f291",
+      "revision": "c9628ecce4c4c28e14dd3011d8718ed9286d1e1d730317928556ca8e9519f291",
+      "mint": "ecta:v1|luther|receipt|mudlark-af26a70f96b34b9ba634ace969ec1543",
+      "source": "mudlark-genesis-step-41",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G41",
+        "examiner.independent",
+        "ROOT",
+        "af26a70f96b34b9ba634ace969ec1543",
+        "1a6f58c1528bea461bede671116bb552f624ac3cff9ab7603bdad6d8d6a0c178",
+        "b016b5482f18ef00382b5bf88f165c5d3051027d03127a17fa00504e8410837f"
+      ]
+    },
+    "luther:f6806ff0680670e4c223": {
+      "pin": "luther:f6806ff0680670e4c223@03bf0802345ebd64b38329c9a32b0553a55bf153790ebf41b0f718d48d94ed71",
+      "revision": "03bf0802345ebd64b38329c9a32b0553a55bf153790ebf41b0f718d48d94ed71",
+      "mint": "ecta:v1|luther|receipt|mudlark-df7dfeeae10d46afb134e2aa6cda57ef",
+      "source": "mudlark-genesis-step-42",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G42",
+        "horus.run_suite",
+        "ROOT",
+        "df7dfeeae10d46afb134e2aa6cda57ef",
+        "597a6c848e0a288eb365457cbf2ac4657e26cccb65d9d4c02a0e55be2ef56709",
+        "dfe557541748fa580257429f6c2cf7ea625cec3a4764ec560100ee7d182e046b"
+      ]
+    },
+    "luther:7d15517ce6b7d5176e56": {
+      "pin": "luther:7d15517ce6b7d5176e56@8c3cbabac5b2dff68048d13f36e061155b8d69d17f41f3266721e20f40020d9b",
+      "revision": "8c3cbabac5b2dff68048d13f36e061155b8d69d17f41f3266721e20f40020d9b",
+      "mint": "ecta:v1|luther|receipt|mudlark-ea82f88728ee482f85b641d96a6064b3",
+      "source": "mudlark-genesis-step-43",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G43",
+        "horus.flash",
+        "card:Planning",
+        "ea82f88728ee482f85b641d96a6064b3",
+        "27a9c9e6d7d61e4af7b9e2aee8e41fda0450a6128c6eb93a8f60503859921af1",
+        "e1434e9f5e07771d020d6d4266f525c749177797ce932bf6750619898f3b71f1"
+      ]
+    },
+    "luther:f82be3517fa91db706d1": {
+      "pin": "luther:f82be3517fa91db706d1@2246213e54d4e762c1ed4d3d5510da0dbcc36f83f58826bee0783e7809dd566a",
+      "revision": "2246213e54d4e762c1ed4d3d5510da0dbcc36f83f58826bee0783e7809dd566a",
+      "mint": "ecta:v1|luther|receipt|mudlark-a33526b262f149389c4298c818d934b2",
+      "source": "mudlark-genesis-step-44",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G44",
+        "horus.run_suite",
+        "ROOT",
+        "a33526b262f149389c4298c818d934b2",
+        "dafcf46fc329f52640d4197721d26921279e35f80062b511f0da2a1c4d94cb90",
+        "c0aab00863ef1daec0c0bff7ec944c3f9a0251de6a96768cfb7697cd610f390f"
+      ]
+    },
+    "luther:d73f927523ae903f59b3": {
+      "pin": "luther:d73f927523ae903f59b3@beb4ba6f53380adfa992419178a5845b2d526707c998c66b7e7438c19d63a963",
+      "revision": "beb4ba6f53380adfa992419178a5845b2d526707c998c66b7e7438c19d63a963",
+      "mint": "ecta:v1|luther|receipt|mudlark-116ad1d0145a44578dcfa78100e97587",
+      "source": "mudlark-genesis-step-45",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G45",
+        "horus.flash",
+        "card:Mudlark",
+        "116ad1d0145a44578dcfa78100e97587",
+        "0c2f7eff091a997f6a996dae9b0aaae27084d8a214d67622b678a3a2e712603e",
+        "d0fb5a678a37f6830a7b489f603938a584f40620bd34db4c9cef71494ea5374d"
+      ]
+    },
+    "luther:a13e22f9e69483af803c": {
+      "pin": "luther:a13e22f9e69483af803c@3cc2a222ad9d5710a3fb9835444647e12a29b59bccabe3af9490bf8f769bf18f",
+      "revision": "3cc2a222ad9d5710a3fb9835444647e12a29b59bccabe3af9490bf8f769bf18f",
+      "mint": "ecta:v1|luther|receipt|mudlark-3cfc9529075c46daa8cad66b1600093d",
+      "source": "mudlark-genesis-step-46",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G46",
+        "horus.run_suite",
+        "ROOT",
+        "3cfc9529075c46daa8cad66b1600093d",
+        "80e5b66f4216da745ab12b2692f5d5d2b9e23ce76f04b1342a8117658091a5ce",
+        "2d92ac222d473cab8f5b88c07715e313b4deb855b4640b65443e36628de0c9db"
+      ]
+    },
+    "luther:80f79dc307829296f0e7": {
+      "pin": "luther:80f79dc307829296f0e7@d670162b3b4360cd642c5f027d0303bc36e46b81e6ebc8f6d992c099f68cc9bd",
+      "revision": "d670162b3b4360cd642c5f027d0303bc36e46b81e6ebc8f6d992c099f68cc9bd",
+      "mint": "ecta:v1|luther|receipt|mudlark-97b3b389e11f4612a56c39d64eaf4366",
+      "source": "mudlark-genesis-step-47",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G47",
+        "megistus.gates",
+        "ROOT",
+        "97b3b389e11f4612a56c39d64eaf4366",
+        "721844a167da6d9725cce4ce3681b684946f3b8269f8d21cde8c6500243a7110",
+        "03d2afdc879d1902394de5612f3e90455451598d6b26e375e87d3f67b5ab3aa6"
+      ]
+    },
+    "luther:aabb8b3d56e521836a53": {
+      "pin": "luther:aabb8b3d56e521836a53@6f5b7adc1747a3097c848f2dd1468b2284f5ae3f847bffd5819e9d060d6d600b",
+      "revision": "6f5b7adc1747a3097c848f2dd1468b2284f5ae3f847bffd5819e9d060d6d600b",
+      "mint": "ecta:v1|luther|receipt|mudlark-54425ee7bd30475cacb8cc2e180f8c86",
+      "source": "mudlark-genesis-step-48",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G48",
+        "examiner.independent",
+        "ROOT",
+        "54425ee7bd30475cacb8cc2e180f8c86",
+        "e5394035bf18c378ae1d6bb190a0b854e19be15bd451512dc50723c19a8b8883",
+        "5734154f108ce4480892d79031175241c747a7b04ea6a89ebca1d0f5c19cd67a"
+      ]
+    },
+    "luther:690e90711f90d03d6a60": {
+      "pin": "luther:690e90711f90d03d6a60@b25cae315dce9ac9f3254f6572ad1df34865fa0a3ecfe99ed663f28b4682db54",
+      "revision": "b25cae315dce9ac9f3254f6572ad1df34865fa0a3ecfe99ed663f28b4682db54",
+      "mint": "ecta:v1|luther|receipt|mudlark-6bb5d0468c634ebca2a333270046f5d4",
+      "source": "mudlark-genesis-step-49",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G49",
+        "horus.root_join",
+        "ROOT",
+        "6bb5d0468c634ebca2a333270046f5d4",
+        "4922c7050941234d51d6b72505c375df3413571f2b637db92acf2c6bbc71dc1f",
+        "464b9e701be41d52be72cdfb0e5de09a8ffa97f1a1e4cf4877b1d35cf17e274a"
+      ]
+    },
+    "luther:b2b72f442234fb0a8ecb": {
+      "pin": "luther:b2b72f442234fb0a8ecb@61d014aa46df1e8fd0e2742eb23bcbfa191a765e8de85a471a2657f7b0d09aa7",
+      "revision": "61d014aa46df1e8fd0e2742eb23bcbfa191a765e8de85a471a2657f7b0d09aa7",
+      "mint": "ecta:v1|luther|receipt|mudlark-d581d0fe90e84284859fbe9c60c9f427",
+      "source": "mudlark-genesis-step-50",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G50",
+        "horus.settle",
+        "CUT",
+        "d581d0fe90e84284859fbe9c60c9f427",
+        "5f7c50b62a2be2e97aaf1de79cf9c0e828a67c804be33ac134c3829f9cbd2d0b",
+        "c025a4348af95d6f07346928cb473156c01db432996f9f88fd411a6966f9f03c"
+      ]
+    },
+    "luther:755239af7d2cdd4c23d1": {
+      "pin": "luther:755239af7d2cdd4c23d1@a86876abf6d5528617ba686acb60c3f913dffb2f3e74c69e7ff7cabe871a8afc",
+      "revision": "a86876abf6d5528617ba686acb60c3f913dffb2f3e74c69e7ff7cabe871a8afc",
+      "mint": "ecta:v1|luther|receipt|mudlark-23f9387cee3f4444b3425c2c647ac98f",
+      "source": "mudlark-genesis-step-51",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G51",
+        "horus.reduce",
+        "ROOT",
+        "23f9387cee3f4444b3425c2c647ac98f",
+        "4e60d9956a6c6f72196daa4d0f035873f8c97471b788aa072e2f7c220b3f20d4",
+        "f1c1c4d324e32495c52b636d54c4584b7978b8cbfed7bcdd839ecc89bd7f1a75"
+      ]
+    },
+    "luther:8412a09c22170af5b9fb": {
+      "pin": "luther:8412a09c22170af5b9fb@1919e5b5e7b402a407bd1821a81c18416d809ba8e8929de0b132471961a00b46",
+      "revision": "1919e5b5e7b402a407bd1821a81c18416d809ba8e8929de0b132471961a00b46",
+      "mint": "ecta:v1|luther|receipt|mudlark-d1555e3be8ce42b3a59893826155e488",
+      "source": "mudlark-genesis-step-52",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G52",
+        "horus.settle",
+        "CUT",
+        "d1555e3be8ce42b3a59893826155e488",
+        "3f00f6885107de43c691e1f948e7b11fa0a4dc601299542e326c842499548bab",
+        "7d3e0764edec747997b041aa0f96f6e7ba204686a942b6b2e4f9fa62f988bec7"
+      ]
+    },
+    "luther:d702e4ec94c71d613564": {
+      "pin": "luther:d702e4ec94c71d613564@f3381395a22cc1a463b8c1288f82542085773040cf27546fb6164e640f10f74e",
+      "revision": "f3381395a22cc1a463b8c1288f82542085773040cf27546fb6164e640f10f74e",
+      "mint": "ecta:v1|luther|receipt|mudlark-d468e11ca9b14fa4945eb35e7056a9fb",
+      "source": "mudlark-genesis-step-53",
+      "basis": "compact UTF-8 JSON of packet in recorded order",
+      "packet": [
+        "G53",
+        "horus.deliver",
+        "DELIVER",
+        "d468e11ca9b14fa4945eb35e7056a9fb",
+        "4c4ec9f4dd01cac1fe2912fcb85280d63c413947e92fb125686a46a72d45b8a2",
+        "a76148be6605885d6f18599f4a1b83cb99e73913a660d48bcf2f0a8b345f698a"
+      ]
+    }
+  }
+}

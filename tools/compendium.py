@@ -4,6 +4,7 @@ from collections import Counter
 import re, json, html, hashlib, shutil
 from wiki import ROOT, page
 from mudlark import module
+from citations import cite
 
 PAGES='https://andyfunke.github.io/rha-luther/'
 origins={'pages':PAGES,'cloud':'https://rha.software/','static':'https://rha-luther.staticdomains.app/'}
@@ -17,9 +18,10 @@ def wrap(name,source):
     else:
         body=source.split('<main>')[1].split('</main>')[0]
         if name=='index.html':
-            intro=source.split('</header>')[1].split('<div role="search">')[0]
-            i=body.index('<h2')
-            body=body[:i]+'''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p>'''+body[i:]+intro
+            welcome=(ROOT/'tools/edition/welcome.html').read_text('utf8')
+            metadata+='<style>'+ (ROOT/'tools/edition/welcome.css').read_text('utf8')+'</style>'
+            body=welcome+body.replace('<h1>RHA compendium</h1>','<h2 id="compendium">RHA compendium</h2>',1)
+            body=body.replace('<h2>Contents</h2>','''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p><h2 id="wiki-contents">Contents</h2>''',1)
         metadata+='<script defer src="examples.js"></script>'
     return page(name,title,body).replace('</head>',metadata+'</head>',1)
 
@@ -29,19 +31,24 @@ def render(site,seen,original):
     files.update(trial)
     text=original.split('<body>')[1].split('</body>')[0].replace('<main>','').replace('</main>','')
     text=text.replace('</header>','<p>Supplement · <a href="#mudlark">Mudlark trial</a> · <a href="#mudlark-atlas">Atlas receipts</a></p></header>')
-    files['master.html']=page('master.html','Complete RHA compendium',text+supplement+'<p id="end-of-wiki">End of the compendium</p>')
+    reading,files['master-hashkeys.json']=cite(text,supplement,files,site)
+    files['master.html']=page('master.html','Complete RHA compendium',reading+'<p id="end-of-wiki">End of the compendium</p>')
     assert '<script' not in files['master.html']
     files['llms.txt']=(ROOT/'luther-llms.txt').read_text('utf8')+f'\n[Mudlark]({PAGES}mudlark.html) · [Atlas receipts]({PAGES}mudlark-atlas.html) · [Atlas CSV]({PAGES}mudlark-atlas.csv)\n'
     files['universe.css']=(ROOT/'tools/edition/site.css').read_text('utf8')
     files['universe.js']=(ROOT/'tools/edition/site.js').read_text('utf8').split('const search=')[0]
     examples=(site/'app.js').read_text('utf8')
     files['examples.js']=examples.split('function search')[0]+examples[examples.index('const example='):]
+    # Keep the portable reader out of the compendium article catalog.
     catalog=[]
     for name,s in sorted(files.items()):
         if name.endswith('.html') and name not in ['master.html','research.html'] and not name.startswith('article-'):
             title=html.unescape(re.search('<title>(.*?) – RHA Wiki',s)[1])
             catalog.append([title,name,'Test' if name.startswith('mudlark') else 'Reference',title])
     files['catalog.js']='const catalog=[...entries.map(([id,title,text])=>[title,"article-"+id+".html","Article",text]),...researchPapers.map(([url,title,text])=>[title,url,"Research",text]),...'+json.dumps(catalog)+'];\n'
+    files['luther-chat.html']=(ROOT/'tools/edition/Luther.html').read_text('utf8')
+    files['luther-chat.txt']=(ROOT/'tools/edition/Luther.md').read_text('utf8')
+    assert html.unescape(files['luther-chat.html'].split('id="source" spellcheck="false">')[1].split('</textarea>')[0])==files['luther-chat.txt']
     for name,target in json.loads((ROOT/'tools/bookmarks.json').read_text('utf8')).items():
         assert target.split('#')[0] in files,target
         files[name]=f'<!doctype html><html lang="en"><meta charset="utf-8"><title>RHA Wiki</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={target}"><a href="{target}">Continue to the compendium</a></html>'
@@ -61,7 +68,7 @@ def mirror(site,dest,host):
     origin=origins[host]
     paths=[]
     for src in site.iterdir():
-        if not src.is_file() or src.suffix not in ['.html','.css','.js','.txt','.csv']:continue
+        if not src.is_file() or (src.suffix not in ['.html','.css','.js','.txt','.csv'] and src.name!='master-hashkeys.json'):continue
         if src.name in ['archive.html','luther.html','luther-llms.txt','style.css','search.js','app.js']:continue
         if host=='static' and src.suffix=='.csv':continue
         s=src.read_text('utf8').replace(PAGES+'master.html',origin+'master.html')
