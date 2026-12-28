@@ -1391,8 +1391,8 @@
       "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
     },
     "luther:d14b7bfd7157ca7d752c": {
-      "pin": "luther:d14b7bfd7157ca7d752c@c78d152042ac60f421173f636cf500b437f4239412125bb3d10d292e9aae79f9",
-      "revision": "c78d152042ac60f421173f636cf500b437f4239412125bb3d10d292e9aae79f9",
+      "pin": "luther:d14b7bfd7157ca7d752c@ecf46ace06e137b6125b51348a7133f30e64cb8616da473ccb5c2e123d9a2d75",
+      "revision": "ecf46ace06e137b6125b51348a7133f30e64cb8616da473ccb5c2e123d9a2d75",
       "mint": "ecta:v1|luther|section|patron-rail",
       "source": "patron-rail.html",
       "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
