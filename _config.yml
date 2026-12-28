@@ -3,3 +3,7 @@ exclude:
   - tools
   - _site
   - AGENTS.md
+  - articles
+  - guides
+  - reference
+  - reading-sequences

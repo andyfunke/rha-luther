@@ -53,3 +53,16 @@ footer.site{margin-top:40px;border-top:1px solid #a2a9b1;padding-top:12px}footer
 @media(max-width:870px){.layout,.bar{grid-template-columns:155px minmax(0,1fr);gap:17px}.brand{font-size:21px}.searchbar>a{display:none}}
 @media(max-width:700px){body{background:white}.layout,.bar{display:block;padding:0}aside{display:none}main{border:0;padding:15px 16px}.bar{padding:10px 16px}.searchbar{margin-top:9px}.mobile{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:9px}h1{font-size:28px}h2{font-size:23px}.catalog{columns:2 140px;padding-left:18px;column-gap:24px}.tabs{font-size:13px}.terms,.terms tbody,.terms td,.terms tr{display:block}.terms td{border:0;padding:5px 10px}.terms thead{display:none}.terms tr{border:1px solid #c8ccd1;margin:10px 0}.terms td:first-child{font-weight:bold}.legacy table{max-width:100%}}
 @media print{header.mast,aside,footer.site,.tabs,form,.search,.skip{display:none}.layout{display:block}main{border:none;padding:0}a{color:inherit}}
+
+.copy table{display:block;overflow:auto;max-width:100%;border-collapse:collapse}
+.copy input,.copy button,.copy select{width:auto;max-width:100%;margin:2px 4px 2px 0}
+.copy summary{cursor:pointer;font-weight:bold}
+.copy iframe,.copy img{max-width:100%}
+.papers .paperfilter{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px;background:#324866;color:white;margin:1em 0}
+.paperfilter input{flex:1 1 210px}
+.papers nav,.copy>ol:first-of-type{columns:2 240px;column-gap:26px}
+.papers nav a{display:block;break-inside:avoid}
+.papers article{padding:12px 0}
+.copy>header nav a{display:inline-block;margin:3px 14px 3px 0}
+.copy section:target{border-left:3px solid #36c;padding-left:12px}
+.copy>section>div:first-child{font-size:14px}

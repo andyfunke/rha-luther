@@ -30,8 +30,5 @@ from master import build
 edition = build(DEST, seen)
 if edition != (ROOT / "archive.html").read_bytes():
     raise ValueError("Archived Luther edition changed")
-from universe import edition as render
-import shutil
-for name in ["archive.html", "luther.html", "luther-llms.txt", "luther-archive.zip", *render("pages", ROOT)]:
-    shutil.copyfile(ROOT / name, DEST / name)
-print("Built RHA Universe and verified Luther archive")
+from compendium import render
+render(DEST, seen, edition.decode("utf8"))

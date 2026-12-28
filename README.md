@@ -1,19 +1,3 @@
-# RHA Wiki
-
-[Open the study guide](https://andyfunke.github.io/rha-luther/) · [Complete text for bots](https://andyfunke.github.io/rha-luther/master.html) · [Luther archive](https://andyfunke.github.io/rha-luther/archive.html)
-
-The public edition includes the guide, 59 RHA articles and their glossary entries, 123 research proposals, sources and the historical compendium in one HTML response. Search the article index from any subject page. Each RHA subject has a stable entry page and links to related readings. The final marker is end-of-wiki.
-
-Edit the current material under tools/edition and run python -B tools/export.py. Commit the generated root files with their sources. The exporter rebuilds the historical compendium against the original index and checks it byte for byte before rendering the new edition. Keep legacy article routes stable. The archive ZIP contains the complete previous site.
-
-## Test modules
-
-[Mudlark trial](https://andyfunke.github.io/rha-luther/mudlark.html) · [Atlas receipts](https://andyfunke.github.io/rha-luther/mudlark-atlas.html) · [491 exchange rows](https://andyfunke.github.io/rha-luther/mudlark-atlas.csv)
-
-The ordinary exporter reads reviewed historical data under tools/mudlark. To reproduce the data import, run `python -B tools/import_mudlark.py PATH_TO_COMPONENTS_ZIP` with the original pinned trial archive. The importer validates the supplied records without executing the bundled software.
-
-## Historical README
-
 # Luther — The Interactive RHA Compendium
 
 **[Read the complete compendium on one page](https://rha.software/master.html)** · [GitHub Pages edition](https://andyfunke.github.io/rha-luther/master.html) · [Generated HTML](master.html)
@@ -68,6 +52,12 @@ Start with [llms.txt](https://andyfunke.github.io/rha-luther/llms.txt), the [rai
 ## Publishing and local use
 
 GitHub Pages uses the main branch. Each moved page has a permalink preserving its published address, including links already embedded in the skill. The JSON endpoints remain directly readable. To create a standalone copy with Python 3, run `python tools/export.py` and open `_site/index.html`. The export uses only the standard library.
+
+## Wiki edition
+
+[Trial](https://andyfunke.github.io/rha-luther/mudlark.html) · [Atlas receipts](https://andyfunke.github.io/rha-luther/mudlark-atlas.html)
+
+Edit the compendium in luther.html and the original source folders. The export validates the original reading edition against archive.html before applying the wiki interface and appending Mudlark. Root article HTML is generated. The previous RHA Universe project is preserved on the branch backup/universe-before-restore.
 
 ## Updating the master page
 

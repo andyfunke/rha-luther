@@ -33,19 +33,3 @@ if(form){
  document.addEventListener('click',e=>{if(!form.contains(e.target))menu.replaceChildren()});
  window.addEventListener('hashchange',()=>menu.replaceChildren());
 }
-const search=byId('query');
-if(search){
- const items=[...document.querySelectorAll('[data-item]')];
- function filter(){
-  const words=search.value.toLowerCase().trim().split(/\s+/);let count=0;
-  for(const item of items){
-   item.hidden=!words.every(w=>item.textContent.toLowerCase().includes(w));
-   if(!item.hidden)count++;
-  }
-  document.querySelectorAll('[data-group]').forEach(g=>g.hidden=!g.querySelector('[data-item]:not([hidden])'));
-  byId('total').textContent=count+' of '+items.length;
- }
- search.oninput=filter;
- window.addEventListener('hashchange',()=>{search.value='';filter();document.getElementById(location.hash.slice(1))?.scrollIntoView()});
- filter();
-}
