@@ -31,13 +31,12 @@ def wrap(name,source):
 
 def rail_chapter(source):
     # Keep the non-script reader in the same occurrence order as the inspector.
-    data=source.split('const items=',1)[1]
-    items=json.loads(data.split(',stages=',1)[0])
-    stages=json.loads(data.split(',stages=',1)[1].split(',ports=',1)[0])
+    rail=json.loads(source.split('const rail=',1)[1].splitlines()[0])
+    items,stages=rail['items'],rail['stages']
     assert sorted(i for stage in stages for i in stage['ids']) == list(range(len(items)))
     parts=['<section id="patron-rail"><h3>Where the Patrons fire</h3>',
-           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation 50ea1d2, code-first procedure.</p>',
-           '<p>Keep first occurrences in order. A filters the values, B renders them and ROOT checks the displayed result. Healing runs on failure. Ada governs continuation throughout. This example illustrates the procedure without claiming a recorded execution.</p>']
+           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation 003278b, code-first procedure.</p>',
+           '<p>Each feature has an independent suite. ROOT checks the complete product. Ada governs continuation throughout. The interactive Example view follows a two-feature commission.</p>']
     for stage in stages:
         parts.append('<h4>'+html.escape(stage['name'])+'</h4>')
         for i in stage['ids']:
