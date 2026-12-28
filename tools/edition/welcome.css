@@ -1,23 +1,14 @@
-.copy .entire,.copy .entire:visited{display:flex;justify-content:space-between;gap:4px 16px;align-items:center;flex-wrap:wrap;background:#153a65;color:white;border-radius:5px;padding:12px 18px;margin:0 0 20px}
-.entire strong{font-size:19px}.entire span{font-size:14px;color:#e0ecff}
-.copy .entire:hover{background:#214e81}
-#read-with-ai .trust{border:1px solid #c8d1df;border-radius:6px;overflow:hidden}
-.trust article{padding:16px clamp(14px,2vw,26px);background:#fbfcfe}
-.trust article+article{border-top:1px solid #c8d1df}
-.trust h3{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 8px}
-.trust h3 span{font:bold 15px/28px Arial;color:white;background:#2856a3;border-radius:50%;width:28px;text-align:center}
-.trust h3 em{font:14px Arial;color:#54595d}
-.trust h4{font-size:17px;margin:20px 0 6px}
-.trust p{margin:6px 0 10px}
-.trust blockquote{background:white;border:1px solid #d5dce6;border-left:3px solid #4979b2;margin:10px 0;padding:12px 15px;overflow-wrap:anywhere}
-.trust .actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:15px}
-.trust .get,.trust button{display:inline-block;padding:9px 12px;font:bold 15px/1.35 Arial;border:1px solid #89939e;border-radius:4px;margin:0}
-.trust .get,.trust .primary{color:white;background:#2856a3;border-color:#2856a3}
-.trust .get:hover,.trust .primary:hover{background:#163d80}
-.trust button[hidden]{display:none}
-.trust .uses{list-style:none;margin:0 0 10px;padding:0}
-.trust .uses li{display:grid;grid-template-columns:11em 1fr;gap:10px;margin:0;border-top:1px solid #dce2e9;padding:7px 0}
+.copy .entire{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 16px;border-bottom:1px solid #a2a9b1;padding-bottom:8px;margin:0 0 16px}
+.entire strong{font:24px Georgia,serif}
+.entire span,.trust h2 em{font:14px Arial,sans-serif;color:#54595d}
+.trust h2{font:bold 19px/1.4 Arial,sans-serif;border:0;margin:1.1em 0 .3em;padding:0}
+.trust h3{font-size:17px;margin:1em 0 .4em}
+.trust p{margin:.4em 0 .7em}
+.trust blockquote{background:transparent;border-left:2px solid #a2a9b1;margin:.7em 0 .7em 1em;padding:0 0 0 1em}
+.trust .actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.trust button{border:0;background:none;color:#2856a3;font:15px/1.55 Arial,sans-serif;padding:0;margin:0;cursor:pointer}
+.trust button:hover,.trust button:focus{text-decoration:underline}
+.trust .uses li{margin:.4em 0}
 .trust summary{color:#2856a3}
 .trust details[open] summary{margin-bottom:10px}
 .trust #copy-status{color:#195a43}
-@media(max-width:650px){.trust .uses li{grid-template-columns:1fr;gap:2px}.trust .actions{gap:8px}.trust h3{font-size:17px}.trust .get,.trust button{font-size:14px}}
