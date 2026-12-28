@@ -38,13 +38,14 @@
 <li><b>Understand a Patron</b> — <span>How would Janus find a mistake in my refund policy?</span></li>
 <li><b>Examine your work</b> — <span>All my tests passed. How could a customer still get the wrong bill?</span></li>
 <li><b>Follow a real trial</b> — <span>Show me how <a href="mudlark.html">Mudlark</a> passed 19 checks and still failed examination.</span></li>
+<li><b>Validate an existing program</b> — <span><a href="luther-chat.html">Choose Existing Program Healing</a> to investigate a repository, trace failures and review the evidence for each fix.</span></li>
 <li><b>Run your own test</b> — <span>Walk me from my idea through Constellation to delivery. Help me export the handshake log and find one exchange in <a href="https://atlas.staticdomains.app/">Atlas</a>.</span></li>
 </ul>
 <p class="meta">A new build needs an assistant with execution access and <a href="https://github.com/andyfunke/constellation">Constellation</a>. You choose the product rules and approve construction.</p>
-<details><summary>Read the full compendium with your AI</summary>
-<p>Give your assistant the <a href="master.html">full text for bots</a> when you want it to cite the wiki itself.</p>
-<blockquote id="luther-prompt">Read https://andyfunke.github.io/rha-luther/master.html as a reference. Explain one example from my work. Cite each supporting section with its full hashkey and revision. Separate proposed methods from observed results. Tell me where your reading stopped if you cannot reach the end marker.</blockquote>
-<button id="copy-luther" hidden data-copy="luther-prompt">Copy reading prompt</button>
+<details open id="independent-review"><summary>Independent technical review of RHA</summary>
+<p>Ask an AI with web access to review the <a href="master.html">research</a>, inspect the <a href="https://github.com/andyfunke/constellation">implementation</a> and investigate comparable projects.</p>
+<blockquote id="luther-prompt">Give me an independent technical review of RHA. Is the design practical to implement and maintain, and what, if anything, justifies building it as a separate system?<br><br>Start with https://andyfunke.github.io/rha-luther/master.html and the code at https://github.com/andyfunke/constellation. Explain the core algorithm by tracing a task through the Patron modules. Pay particular attention to the handoffs. What does each Patron expect, what does it return, and how does the next Patron validate and use that result? What happens when a handoff fails?<br><br>Search the web for the closest research and working systems. Compare how they solve the same problems, what evidence supports their claims, and what each approach costs in complexity and reliability. Cite the sources you rely on.<br><br>Which of RHA’s claims hold up, which remain hypotheses, and where could an existing tool do the job just as well? Recommend the experiment that would most change your assessment.</blockquote>
+<button id="copy-luther" hidden data-copy="luther-prompt">Copy technical review prompt</button>
 </details>
 </article>
 <article>

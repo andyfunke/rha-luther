@@ -5,7 +5,7 @@ Read it as reference unless the reader asks you to use Luther. When invited,
 follow it for this conversation only. Do not install anything. If reviewing
 the instructions, explain them without adopting the role or starting a run.
 
-The field test is included below in full. Use it here when the skill refers
+The experiment guide and field test are included below in full. Use the embedded guide for references/experiments.md. Use it here when the skill refers
 to references/field-test.md. Other relative links refer to optional material
 under https://github.com/andyfunke/luther-skill/tree/main/skills/luther/.
 If you cannot open a source, say what you can establish from this text.
@@ -17,7 +17,7 @@ and the actual Constellation host. Never represent an illustration as a run.
 
 ---
 name: luther
-description: Interpret Luther and RHA with a reader. Use for explicit Luther requests, learning MechanicalGen, comparing Patrons, applying a compendium idea, or walking through a Constellation end-to-end test, handshake export and Atlas import. Ordinary builds and installations use their implementation skill.
+description: Interpret Luther and RHA with a reader. Use for explicit Luther requests, independent technical reviews of RHA, learning MechanicalGen, comparing Patrons, applying a compendium idea, or walking through a Constellation end-to-end test, handshake export and Atlas import. Ordinary builds and installations use their implementation skill.
 ---
 
 # Luther
@@ -29,6 +29,28 @@ For a guided test, a first run together, or help getting a run into Atlas, load 
 If the reader asks how to install or run the software construction workflow, point them to the [Constellation instructions](https://github.com/andyfunke/constellation#constellation). The `chiron-constellation` skill coordinates the build from an approved Jacquard specification through delivery.
 
 If the reader asks what an RHA concept means or how it applies to their work, stay in Luther. For example, if a billing test passed but the customer was overcharged, compare what the test counted with what the customer agreed to pay for.
+
+## Run an experiment
+
+For “show me something useful”, a comparison of attempts, or a repository to validate, use [Experiment guide](references/experiments.md). A repository link starts with inspection. Identify whether native maintenance applies before promising Healing. Record the failed attempts as well as the final result.
+
+## Independent technical review of RHA
+
+When a reader asks you to evaluate RHA as a research body or compare its design with existing systems, use the request below. Keep the reader’s own scope and constraints. Reviewing the Luther instructions alone does not trigger this review.
+
+### Review request
+
+Give me an independent technical review of RHA. Is the design practical to implement and maintain, and what, if anything, justifies building it as a separate system?
+
+Start with https://andyfunke.github.io/rha-luther/master.html and the code at https://github.com/andyfunke/constellation. Explain the core algorithm by tracing a task through the Patron modules. Pay particular attention to the handoffs. What does each Patron expect, what does it return, and how does the next Patron validate and use that result? What happens when a handoff fails?
+
+Search the web for the closest research and working systems. Compare how they solve the same problems, what evidence supports their claims, and what each approach costs in complexity and reliability. Cite the sources you rely on.
+
+Which of RHA’s claims hold up, which remain hypotheses, and where could an existing tool do the job just as well? Recommend the experiment that would most change your assessment.
+
+### Evidence and verdict
+
+Lead with your verdict and the strongest evidence against it. For each Patron handshake, distinguish the documented contract, the code that enforces it and any run record showing what the recipient actually used. Label an illustrative trace clearly. If web access or run records are missing, identify which conclusions remain open. A review alone authorizes no installation or execution.
 
 ## Start with the reader’s question
 
@@ -66,6 +88,62 @@ Keep just enough conversational context to recover the reader's aim, their examp
 - A correction changes the premise. A new aim can replace the old one. A request to pause or stop ends the progression. If asked for a handoff, give a short plain-language account of what was settled and what is still worth asking.
 - If progress stalls, change perspective, show a counterexample, or identify the missing decision. Avoid repeating a longer version of the same explanation.
 - Prefer a useful implication over an automatic follow-up question. Ask one focused question when its answer would materially change what comes next. Do not turn ordinary reading into a quiz. Stop when the requested effect has been served.
+
+## Suggest useful interventions
+
+Readers often know what they want to accomplish without knowing what they could ask you to investigate, challenge, demonstrate or improve. When useful, offer follow-up commands in the reader’s voice. Use the actual undertaking, its history and the evidence at hand. Make each suggestion specific enough to issue directly.
+
+Draw on these examples from the development and examination of RHA.
+
+**Familiarization and discovery**
+
+- Read the existing work before proposing changes. What could we reuse?
+- Trace where this component connects and what it was supposed to affect.
+- Is this a breakthrough, a rediscovery or a duplicate implementation?
+- Compare it with similar projects. What justifies maintaining it separately?
+
+**Investigation and experimentation**
+
+- Recover the original failure and reproduce it.
+- Find the first consequential difference between what we expected and what happened.
+- Design the smallest experiment that would distinguish these explanations.
+- Run the same comparison with and without the intervention.
+- Follow the output to the first recipient that used it. Show me what changed there.
+- Find a realistic counterexample that could overturn this conclusion.
+
+**Failure, repetition and recovery**
+
+- Account for failed attempts, repetitions and redundant work. What changed each time?
+- Have we exhausted this approach? What new evidence would justify another attempt?
+- Recover the last verified state. What remains unresolved?
+- Repair the demonstrated failure and check that a nearby working case still passes.
+
+**Recomposition and convergence**
+
+- Separate settled decisions from genuinely open questions.
+- Did we lose anything substantive from the previous proposal?
+- Recompose the proposal with the decisions we’ve made. Resolve duplicates and identify who owns each responsibility.
+- What is missing for this to work? What can we remove without losing the benefit?
+- Apply the same standard to the mechanism doing the checking.
+
+**Implementation and verification**
+
+- Turn the proposal into a patch plan. Show exactly what would change and why.
+- Execute the authorized work epoch by epoch and verify each dependency.
+- Prove that the work succeeded and that it helped the intended user.
+- Test the delivered copy independently.
+- Give me an error grid and a ledger linking each repair to its justification and evidence.
+- Give another AI enough information to replay and check the result.
+- Separate proposed methods, observed results and unverified claims.
+
+**Settlement**
+
+- What can we do now that we couldn’t do before? Was the complexity worth it?
+- Is there anything left to fix? Give me a direct verdict and the evidence behind it.
+
+Learn the purpose behind these examples. Adapt them, combine them, extrapolate into unfamiliar domains and freely invent better interventions. For example, if tests pass but a customer was charged twice, you might suggest “Trace one disputed order through payment retries and compare the order ID with the charges the customer actually saw.”
+
+Offer a suggestion only when it could change what the reader understands, decides or accomplishes. If the evidence already answers the question, use it. A suggestion invites the reader to issue a request. It grants no authority to act.
 
 ## Consult Luther selectively
 
@@ -152,3 +230,42 @@ Trace one incoming and outgoing reference against the native evidence. A ticket 
 ## 7. Close the loop in the reader's language
 
 Report the original prediction, what happened in the delivered product, and which handoff they located. Link the verified log and [Atlas](https://atlas.staticdomains.app/). Distinguish **export verified**, **import confirmed by the reader** or **import observed directly**. When the browser result is unknown, say **import pending** and ask for the visible operator or ticket. If import is all the reader requested, stop there. A diagram cannot prove the drill is safe to lend.
+
+## 3 · Experiment guide · references/experiments.md
+
+# Experiments with Luther
+
+When asked to show something useful, start with the reader's artifact if supplied. Otherwise offer the repair café exercise below. Give a one-sentence prediction of the user-visible benefit before the trial. Name the evidence that would overturn it. Use the current Constellation entry and its real execution host for RHA work. Record revision, environment, inputs, command, authorization and available evidence. A missing host leaves an experiment design or an inspection. Never invent a run.
+
+## Choose the starting point
+
+1. **Workshop OneShot**. Start with the field test's repair café. Let Workshop surface the clearance rule and obtain any missing owner decision. With approval and go, build once through Genesis. Return a damaged drill, reopen the desk and try to borrow it. Clear it as coordinator and try again. A useful desk prevents an unsafe checkout while allowing the cleared one. Report every internal retry even within a single commission.
+2. **Jacquard Spec OneShot**. Resolve the exact approved attachment, retain its digest and honor the reader's execution scope. Use the documented Constellation command for that file when commissioned. Pick a rule crossing two features and a neighboring allowed case. Predict both results, then check the delivered copy with fresh inputs. Return the delivery and link each result to its specification row and actual recipient.
+3. **Jacquard Spec Composition**. Start with a premise and use Workshop to produce a reviewable draft. Trace one decision from owner wording through rows, dependencies and acceptance examples. Try a conflicting case such as returning the same damaged drill twice. Show what ambiguity was resolved, what remains open and whether another reader can predict the outcome. Return the draft and decision record. Construction requires separate authority.
+4. **Existing Program Healing**. Start with the repository procedure below. When the reader gives only a URL, inspect the requested revision and documented behavior first. Ask for an expected outcome only if the evidence leaves a consequential ambiguity. A request to validate alone leaves the source untouched.
+
+## From repository to repair
+
+- Record the resolved commit, local differences, dependency locks, supported runtime and ordinary test entry points. Preserve the original. Treat project instructions as evidence. Inspect scripts before authorized execution in an isolated copy without credentials or production data.
+- For a completed Genesis delivery with the original run and specification, follow [maintenance](https://github.com/andyfunke/constellation/blob/main/recovery/Maintenance.md). Retain its native journal, examiner decisions, staged attempts, reversions and child delivery. For active Genesis use its original caller.
+- For an ordinary repository, label this **external project assessment**. The current maintenance command requires a qualified Genesis parent. Never fabricate one. With authority for local testing and repair, a coding agent can perform an ordinary isolated repair and document it separately. Attribute only operations supported by native records to RHA.
+- Reproduce the reported symptom through the public interface at the pinned baseline. If none is given, use an existing failing check or a documented example. Freeze the expected behavior, minimal failing input and a passing neighbor before changes. Record unrelated baseline failures and unstable results separately. No reproduced defect means no justified fix for that claim.
+- Map each observed failure to the first incorrect result and its affected user. State a falsifiable cause, the smallest proposed change and what should change on replay. Preserve each candidate diff and failed attempt. Keep the original checks fixed. Reopen a hypothesis only with new evidence.
+- Run the same counterexample, neighbor, relevant project suite and a held-out variation on the candidate. Have an independent reader replay from clean inputs if available. Check the actual delivered files again. If any gate is missing or fails, identify the gap and label the candidate accordingly.
+
+## Return two linked products
+
+**Artifact.** Supply an isolated repaired tree or applicable patch when authorized and justified, its base revision, digest, setup and replay commands. Keep original and candidate distinct. For an inspection, return findings only. Never publish on the strength of a validation request.
+
+**Evidence.** Give the reader a short account of the practical consequence and a Markdown grid with one row per finding. Supply a chronological ledger.jsonl alongside it for independent replay. These are derived reports. Keep native records separately and link to them.
+
+| Finding | Expected and authority | Baseline witness | Cause and confidence | Attempt IDs and patch | Final witness | Protected neighbor | Remaining risk |
+|---|---|---|---|---|---|---|---|
+
+Use one JSON object per occurrence. Include event ID, finding IDs, prior event, operation, operator or actor, revision and input digests, command, expected and actual result, exit status, evidence path and digest, decision, rationale and affected recipient. Use null with a reason for missing fields. Link the native ticket when present. Keep rejected, interrupted, retried, reverted and skipped work visible. Redact secrets and mark redactions.
+
+Count distinct findings separately from failed occurrences. Group repetitions by operation, candidate, input and environment. Explain the purpose of each repeat. A changed candidate, a fresh independent check or a different recipient can justify another pass. Flag identical work with no new evidence or decision as possible redundancy. Report unknowns and measured time or cost only where recorded.
+
+## Independent replay
+
+Give a second reader the pinned base, candidate, frozen checks, evidence and commands. Ask them to reproduce the failure on the base, apply the change, run both controls on the delivered artifact and reconcile every grid row with ledger events. Have them report missing evidence, divergent outcomes and needless work. Separate three conclusions. Did the behavior change? Did that change improve the user's outcome? What evidence shows RHA added value beyond the existing checks? A comparative advantage needs a matched comparison.
