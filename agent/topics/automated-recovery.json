@@ -1,0 +1,130 @@
+{
+  "topic": {
+    "id": "automated-recovery",
+    "title": "Automated recovery and self-healing",
+    "section": "Control and reliability",
+    "status": "Related research",
+    "definition": "Automated recovery uses a detected condition to restore a specified property. That property might be a correct value, a legitimate state, an available service or a repaired program.",
+    "procedure": "What did the system restore? The term self-healing covers several different claims. To compare them, name the fault, what survives it, what the mechanism changes and who checks the result. These historical examples illustrate distinct techniques. They do not establish direct descent for RHA. 1950 · Correct a damaged word Redundant check positions can identify a single erroneous bit under the stated error model. A system can correct some damage without knowing what caused it. In RHA, detecting a bad receipt alone does not supply the missing truth. R. W. Hamming, Error Detecting and Error Correcting Codes . 1970s · Restore a legitimate state Dijkstra asks whether local moves can bring a distributed system from an arbitrary initial state to a legitimate regime. A comparable RHA claim would need explicit assumptions about scheduling and faults, a route back into the allowed states and a reason subsequent steps stay there. E. W. Dijkstra, Self-stabilization in spite of distributed control, EWD 391 . 1975 · Try an alternate implementation A recovery block tests a result and can restore the checkpoint before trying an alternate. A weak acceptance test can let the wrong answer through. Compare the frozen checks and rollback decision in Healing. Brian Randell, System Structure for Software Fault Tolerance . 1985 · Survive a process failure Process pairs and transactions can preserve service across transient failures. For a lost RHA worker, first establish whether its external effect already happened. Starting another worker cannot undo a duplicate send. Jim Gray, Why Do Computers Stop and What Can Be Done About It? . 1995 · Prevent failure before exhaustion Periodic rejuvenation renews a long-running service during quiet periods. It trades planned interruption against failure risk. A quiet worker may still hold an active lease, so silence alone cannot justify replacement. Huang and colleagues, Software rejuvenation . 2003 · Organize self-management The authors place self-healing alongside configuration, optimization and protection. Their framework prompts a question for RHA. Which observations let the system diagnose a fault, choose an action and verify its effect? Kephart and Chess, The Vision of Autonomic Computing . 2004 · Restart a small component Separate persistent state from the component being restarted. RHA similarly limits disruption by reopening affected readers. Restarting an unchanged component can clear transient state while leaving a deterministic code fault in place. Candea and colleagues, Microreboot . 2009 · Search for a program repair Program variants compete against tests. A patch can satisfy the tests yet violate an untested requirement. In RHA, examine the real recipient and the previously passing neighbors as well as the original failure. Weimer and colleagues, Automatically Finding Patches Using Genetic Programming . OTP 21 · Bound repeated restarts A supervision strategy determines which children restart together. A limit on restart intensity escalates persistent trouble. Compare the decision to preserve a blocked caller while independent siblings proceed. Erlang/OTP supervisor manual . 2024 · Preserve the spacecraft NASA reported that fault protection apparently shut off a transmitter. A locally protective action can disrupt communication with the intended recipient. Record survival of the subsystem and restoration of the mission effect separately. NASA, After Pause, Voyager 1 Communicating With Mission Team . Apply the distinction to Constellation Horus runs the affected checks after a candidate repair. A kept change must improve a failure without regressing previously passing work. Ariadne examines surviving faults. Reopen the affected readers and check the integrated result. A named hold preserves the remaining obligation. See the Horus dispatch contract . A retry also needs an informative change. In Workshop, repeating the same comparison after a blind pair supplies no new distinction. The Workshop repeated-comparison check identifies the earlier ticket.",
+    "example": "A receipt printer stops responding. Restarting it restores availability. Replaying the job risks a duplicate. Correcting the tax calculation repairs the program. Verifying one correct receipt at the intended destination tests the full obligation. These are four separate observations.",
+    "sources": [
+      "hamming1950",
+      "dijkstra391",
+      "randell1975",
+      "gray1985",
+      "rejuvenation1995",
+      "autonomic2003",
+      "microreboot2004",
+      "repair2009",
+      "erlang-otp21",
+      "voyager2024",
+      "legis-feedback",
+      "workshop-feedback"
+    ],
+    "related": [
+      "healing",
+      "flash",
+      "rollback",
+      "recovery-continuation",
+      "port-horus-intervene",
+      "governor",
+      "control-theory"
+    ],
+    "referenced_by": [
+      "healing",
+      "flash",
+      "rollback",
+      "recovery-continuation",
+      "port-horus-intervene",
+      "governor",
+      "control-theory"
+    ],
+    "rails": [],
+    "ports": {},
+    "outputs": [],
+    "key": "luther:cdb3f1dd28ced645254f",
+    "aliases": [
+      "self-healing",
+      "automated reliability",
+      "fault tolerance",
+      "self-stabilization"
+    ],
+    "relations": {
+      "healing": "related research",
+      "flash": "related research",
+      "rollback": "related research",
+      "recovery-continuation": "related research",
+      "port-horus-intervene": "related research",
+      "governor": "related research",
+      "control-theory": "related research"
+    },
+    "related_proposals": [
+      "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+      "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
+      "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+      "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
+    ],
+    "revision": "59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04"
+  },
+  "sources": {
+    "hamming1950": {
+      "title": "R. W. Hamming, Error Detecting and Error Correcting Codes",
+      "url": "https://zoo.cs.yale.edu/classes/cs323/doc/Hamming.pdf"
+    },
+    "dijkstra391": {
+      "title": "E. W. Dijkstra, Self-stabilization in spite of distributed control, EWD 391",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD391.html"
+    },
+    "randell1975": {
+      "title": "Brian Randell, System Structure for Software Fault Tolerance",
+      "url": "https://www.inf.pucrs.br/~zorzo/cs/system-structure-for-software.pdf"
+    },
+    "gray1985": {
+      "title": "Jim Gray, Why Do Computers Stop and What Can Be Done About It?",
+      "url": "https://courses.cs.duke.edu/spring11/cps210/papers/Gray_computers_stop.pdf"
+    },
+    "rejuvenation1995": {
+      "title": "Huang and colleagues, Software rejuvenation",
+      "url": "https://scixplorer.org/abs/1995ftcs.confR..18H/abstract"
+    },
+    "autonomic2003": {
+      "title": "Kephart and Chess, The Vision of Autonomic Computing",
+      "url": "https://www.cs.tufts.edu/comp/250SA/papers/kephart2003.pdf"
+    },
+    "microreboot2004": {
+      "title": "Candea and colleagues, Microreboot",
+      "url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/candea/candea_html/index.html"
+    },
+    "repair2009": {
+      "title": "Weimer and colleagues, Automatically Finding Patches Using Genetic Programming",
+      "url": "https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf"
+    },
+    "erlang-otp21": {
+      "title": "Erlang/OTP supervisor manual",
+      "url": "https://www.erlang.org/docs/21/man/supervisor.html"
+    },
+    "voyager2024": {
+      "title": "NASA, After Pause, Voyager 1 Communicating With Mission Team",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/10/28/after-pause-nasas-voyager-1-communicating-with-mission-team/"
+    },
+    "legis-feedback": {
+      "title": "Horus dispatch contract",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "workshop-feedback": {
+      "title": "Workshop repeated-comparison check",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/chiron-constellation/scripts/workshop_ada.py#L9-L17",
+      "sha256": "eddd93c0435c751f74d9ab77b42dff1a08d1e24e9e9f436469132cfc9c7a8c8d"
+    }
+  },
+  "links": {
+    "healing": "healing.json",
+    "flash": "flash.json",
+    "rollback": "rollback.json",
+    "recovery-continuation": "recovery-continuation.json",
+    "port-horus-intervene": "port-horus-intervene.json",
+    "governor": "governor.json",
+    "control-theory": "control-theory.json"
+  }
+}

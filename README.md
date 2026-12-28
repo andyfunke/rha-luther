@@ -29,7 +29,7 @@ You can pursue a side question, ask for a different example or stop once you can
 
 | Directory | Contents |
 |---|---|
-| [Articles](articles) | 189 canonical subjects, organized by subject family |
+| [Articles](articles) | 192 canonical subjects, organized by subject family |
 | [Foundations](articles/foundations) | RHA family and governing principles |
 | [Patrons](articles/patrons) | Profiles, operations and exchanges |
 | [Construction](articles/construction) | Specification, contracts, TestGen, CodeGen and ArtifactGen |

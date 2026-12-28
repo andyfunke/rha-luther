@@ -352,5 +352,20 @@
     "definition": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA.",
     "topic": "rha-techno-reader",
     "line": 1
+  },
+  {
+    "name": "Governor",
+    "definition": "A governor uses observations of a running system to regulate what the system does next. In Constellation, Ada Lovelace governs which continuation may proceed for a particular caller.",
+    "topic": "governor"
+  },
+  {
+    "name": "Control theory",
+    "definition": "Control theory studies how a system behaves when a controller chooses actions from observations to meet an objective under disturbances and uncertainty.",
+    "topic": "control-theory"
+  },
+  {
+    "name": "Automated recovery and self-healing",
+    "definition": "Automated recovery uses a detected condition to restore a specified property. That property might be a correct value, a legitimate state, an available service or a repaired program.",
+    "topic": "automated-recovery"
   }
 ]

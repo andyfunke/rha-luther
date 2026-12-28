@@ -20,3 +20,8 @@ Research proposals only. Resolve each full key@revision in nodes. Follow motivat
 - [false_battery](article-op-false-battery.html) · [JSON](agent/topics/op-false-battery.json)
 - [supergit.capture](article-op-supergit-capture.html) · [JSON](agent/topics/op-supergit-capture.json)
 - [chiron-ledgers.record](article-op-chiron-ledgers-record.html) · [JSON](agent/topics/op-chiron-ledgers-record.json)
+
+[Control and reliability research](agent/related-research.json)
+- [Governor](article-governor.html) · [JSON](agent/topics/governor.json)
+- [Control theory](article-control-theory.html) · [JSON](agent/topics/control-theory.json)
+- [Automated recovery and self-healing](article-automated-recovery.html) · [JSON](agent/topics/automated-recovery.json)

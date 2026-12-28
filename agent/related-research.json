@@ -1,0 +1,193 @@
+{
+  "scope": "Historical literature and control-theoretic interpretation. The linked Luther papers remain proposals.",
+  "articles": {
+    "governor": {
+      "title": "Governor",
+      "topic": "topics/governor.json",
+      "key": "luther:be92a6e2e364a6848a88",
+      "revision": "fbf7da6b291756d177a8da5e7cc1a54c00a09861df8ec32f96b2e4afac915f7b",
+      "proposals": [
+        "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "related": [
+        "ada",
+        "port-ada-checkpoint",
+        "horus",
+        "continuation",
+        "control-theory",
+        "automated-recovery"
+      ],
+      "sources": [
+        "maxwell1868",
+        "legis-feedback",
+        "host-checkpoint"
+      ]
+    },
+    "control-theory": {
+      "title": "Control theory",
+      "topic": "topics/control-theory.json",
+      "key": "luther:fe544de2cf997e5f17b5",
+      "revision": "1b5e65a35e1e1dd15e45bb6da6e9fb071865450b9c77c4a70f80f3449b8d1177",
+      "proposals": [
+        "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+        "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "related": [
+        "governor",
+        "ada",
+        "parallax",
+        "port-ada-checkpoint",
+        "convergence",
+        "automated-recovery"
+      ],
+      "sources": [
+        "ramadge-wonham",
+        "astrom-murray",
+        "legis-feedback"
+      ]
+    },
+    "automated-recovery": {
+      "title": "Automated recovery and self-healing",
+      "topic": "topics/automated-recovery.json",
+      "key": "luther:cdb3f1dd28ced645254f",
+      "revision": "59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04",
+      "proposals": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+        "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
+        "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+        "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
+      ],
+      "related": [
+        "healing",
+        "flash",
+        "rollback",
+        "recovery-continuation",
+        "port-horus-intervene",
+        "governor",
+        "control-theory"
+      ],
+      "sources": [
+        "hamming1950",
+        "dijkstra391",
+        "randell1975",
+        "gray1985",
+        "rejuvenation1995",
+        "autonomic2003",
+        "microreboot2004",
+        "repair2009",
+        "erlang-otp21",
+        "voyager2024",
+        "legis-feedback",
+        "workshop-feedback"
+      ]
+    }
+  },
+  "from_topics": {
+    "ada": [
+      "governor",
+      "control-theory"
+    ],
+    "port-ada-checkpoint": [
+      "governor",
+      "control-theory"
+    ],
+    "horus": [
+      "governor"
+    ],
+    "continuation": [
+      "governor"
+    ],
+    "parallax": [
+      "control-theory"
+    ],
+    "convergence": [
+      "control-theory"
+    ],
+    "healing": [
+      "automated-recovery"
+    ],
+    "flash": [
+      "automated-recovery"
+    ],
+    "rollback": [
+      "automated-recovery"
+    ],
+    "recovery-continuation": [
+      "automated-recovery"
+    ],
+    "port-horus-intervene": [
+      "automated-recovery"
+    ]
+  },
+  "sources": {
+    "maxwell1868": {
+      "title": "James Clerk Maxwell, On Governors (1868)",
+      "url": "https://en.wikisource.org/wiki/On_Governors"
+    },
+    "astrom-murray": {
+      "title": "Åström and Murray, Feedback Systems, chapter 1",
+      "url": "https://www.cds.caltech.edu/~murray/books/AM08/pdf/am08-intro_28Sep12.pdf"
+    },
+    "ramadge-wonham": {
+      "title": "Ramadge and Wonham, Supervisory Control of a Class of Discrete Event Processes (1987)",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/0325013"
+    },
+    "host-checkpoint": {
+      "title": "Horus host, review decisions",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/scripts/legis_host.py#L1659-L1681",
+      "sha256": "3dce2d052552b69921d9f9cdbd6f12ed84da5bd63ee0dabdf6bf1e36d8f788b1"
+    },
+    "legis-feedback": {
+      "title": "Horus dispatch contract",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "workshop-feedback": {
+      "title": "Workshop repeated-comparison check",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/chiron-constellation/scripts/workshop_ada.py#L9-L17",
+      "sha256": "eddd93c0435c751f74d9ab77b42dff1a08d1e24e9e9f436469132cfc9c7a8c8d"
+    },
+    "hamming1950": {
+      "title": "R. W. Hamming, Error Detecting and Error Correcting Codes",
+      "url": "https://zoo.cs.yale.edu/classes/cs323/doc/Hamming.pdf"
+    },
+    "dijkstra391": {
+      "title": "E. W. Dijkstra, Self-stabilization in spite of distributed control, EWD 391",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD391.html"
+    },
+    "randell1975": {
+      "title": "Brian Randell, System Structure for Software Fault Tolerance",
+      "url": "https://www.inf.pucrs.br/~zorzo/cs/system-structure-for-software.pdf"
+    },
+    "gray1985": {
+      "title": "Jim Gray, Why Do Computers Stop and What Can Be Done About It?",
+      "url": "https://courses.cs.duke.edu/spring11/cps210/papers/Gray_computers_stop.pdf"
+    },
+    "rejuvenation1995": {
+      "title": "Huang and colleagues, Software rejuvenation",
+      "url": "https://scixplorer.org/abs/1995ftcs.confR..18H/abstract"
+    },
+    "autonomic2003": {
+      "title": "Kephart and Chess, The Vision of Autonomic Computing",
+      "url": "https://www.cs.tufts.edu/comp/250SA/papers/kephart2003.pdf"
+    },
+    "microreboot2004": {
+      "title": "Candea and colleagues, Microreboot",
+      "url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/candea/candea_html/index.html"
+    },
+    "repair2009": {
+      "title": "Weimer and colleagues, Automatically Finding Patches Using Genetic Programming",
+      "url": "https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf"
+    },
+    "erlang-otp21": {
+      "title": "Erlang/OTP supervisor manual",
+      "url": "https://www.erlang.org/docs/21/man/supervisor.html"
+    },
+    "voyager2024": {
+      "title": "NASA, After Pause, Voyager 1 Communicating With Mission Team",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/10/28/after-pause-nasas-voyager-1-communicating-with-mission-team/"
+    }
+  }
+}

@@ -11673,6 +11673,176 @@
         "op-supergit-capture": "related operation or subject"
       },
       "revision": "39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1"
+    },
+    "governor": {
+      "id": "governor",
+      "title": "Governor",
+      "section": "Control and reliability",
+      "status": "Related research",
+      "definition": "A governor uses observations of a running system to regulate what the system does next. In Constellation, Ada Lovelace governs which continuation may proceed for a particular caller.",
+      "procedure": "What does Ada regulate? A mechanical governor responds to departures from an intended speed. Maxwell showed why the size and timing of the correction matter. A correction can damp a disturbance or cause a growing oscillation. See James Clerk Maxwell, On Governors (1868) . Ada regulates permission to advance. A worker can finish while the caller still lacks the evidence needed to proceed. Ada can withhold that transition even as independent work continues. Horus owns dispatch, tickets and settlement. One pass through the governor Bind. Identify the exact caller, instruction, authority, revision and return address. Order. Check prerequisites, active leases and remaining allowance against the immediate and longer-term predictions. Select. Choose an eligible continuation. Horus issues the ticket and dispatches the work. Review. Compare the return and actual consumption evidence on that ticket with the expected effect. Accept, request a justified repeat, route a fault or hold. Job admission is a separate decision. Some decisions follow a host rule. A receipt for a rule decision does not establish a separate model invocation. See the Horus dispatch contract and Horus host, review decisions .",
+      "example": "The printer has acknowledged receiving a template. The requirement is a receipt showing the correct fee. The acknowledgment establishes transfer. The printed value is still unknown. Keep the dependent claim open until the reader supplies the observation. A second print could duplicate an effect that already happened.",
+      "sources": [
+        "maxwell1868",
+        "legis-feedback",
+        "host-checkpoint"
+      ],
+      "related": [
+        "ada",
+        "port-ada-checkpoint",
+        "horus",
+        "continuation",
+        "control-theory",
+        "automated-recovery"
+      ],
+      "referenced_by": [
+        "ada",
+        "port-ada-checkpoint",
+        "horus",
+        "continuation",
+        "control-theory",
+        "automated-recovery"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:be92a6e2e364a6848a88",
+      "aliases": [
+        "governer",
+        "feedback governor"
+      ],
+      "relations": {
+        "ada": "related research",
+        "port-ada-checkpoint": "related research",
+        "horus": "related research",
+        "continuation": "related research",
+        "control-theory": "related research",
+        "automated-recovery": "related research"
+      },
+      "related_proposals": [
+        "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "revision": "fbf7da6b291756d177a8da5e7cc1a54c00a09861df8ec32f96b2e4afac915f7b"
+    },
+    "control-theory": {
+      "id": "control-theory",
+      "title": "Control theory",
+      "section": "Control and reliability",
+      "status": "Related research",
+      "definition": "Control theory studies how a system behaves when a controller chooses actions from observations to meet an objective under disturbances and uncertainty.",
+      "procedure": "Read Constellation as a feedback loop The approved specification defines the required effect. Legis supplies the ordered work. Horus dispatches a selected action. The recipient produces an observation. Ada reviews that evidence and constrains the next action. The loop closes when the observation changes what may happen next. Controlled process The evolving artifact, active work, pending handoffs and actual recipients. Reference The effect required by the approved rule at the named recipient. Observation Current test results, reader receipts, revisions and contrary evidence. Parallax compares predictions with observations where bound. Control decision Ada permits or withholds a continuation. Horus carries out the authorized dispatch. Disturbance A changed input, late return, failed worker or broken handoff. Why discrete events matter A worker can fail without permission. The supervisor can control whether a dependent job starts. This distinction between events that can and cannot be disabled makes supervisory control of discrete-event systems a useful model. See Ramadge and Wonham, Supervisory Control of a Class of Discrete Event Processes (1987) and Åström and Murray, Feedback Systems, chapter 1 . Three questions to test separately Safety. Can a stale receipt ever release the wrong revision? Progress. When a missing prerequisite arrives, does the saved caller resume under fair scheduling and available capacity? Stability. Does repeated correction settle the disturbance, or do repairs alternate between two failures? A hold may preserve safety while leaving the requested effect unmet. The analogy supplies questions to investigate. It establishes neither a stability proof nor a guarantee of convergence.",
+      "example": "Give two runs the same completed worker ticket. Supply a matching recipient receipt in one and a stale receipt in the other. Keep all other prerequisites satisfied. Compare the next dispatch and the eventual recipient effect. If both runs advance the same dependent claim, the observation failed to govern that decision.",
+      "sources": [
+        "ramadge-wonham",
+        "astrom-murray",
+        "legis-feedback"
+      ],
+      "related": [
+        "governor",
+        "ada",
+        "parallax",
+        "port-ada-checkpoint",
+        "convergence",
+        "automated-recovery"
+      ],
+      "referenced_by": [
+        "governor",
+        "ada",
+        "parallax",
+        "port-ada-checkpoint",
+        "convergence",
+        "automated-recovery"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:fe544de2cf997e5f17b5",
+      "aliases": [
+        "feedback control",
+        "discrete-event supervisory control"
+      ],
+      "relations": {
+        "governor": "related research",
+        "ada": "related research",
+        "parallax": "related research",
+        "port-ada-checkpoint": "related research",
+        "convergence": "related research",
+        "automated-recovery": "related research"
+      },
+      "related_proposals": [
+        "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00",
+        "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "revision": "1b5e65a35e1e1dd15e45bb6da6e9fb071865450b9c77c4a70f80f3449b8d1177"
+    },
+    "automated-recovery": {
+      "id": "automated-recovery",
+      "title": "Automated recovery and self-healing",
+      "section": "Control and reliability",
+      "status": "Related research",
+      "definition": "Automated recovery uses a detected condition to restore a specified property. That property might be a correct value, a legitimate state, an available service or a repaired program.",
+      "procedure": "What did the system restore? The term self-healing covers several different claims. To compare them, name the fault, what survives it, what the mechanism changes and who checks the result. These historical examples illustrate distinct techniques. They do not establish direct descent for RHA. 1950 · Correct a damaged word Redundant check positions can identify a single erroneous bit under the stated error model. A system can correct some damage without knowing what caused it. In RHA, detecting a bad receipt alone does not supply the missing truth. R. W. Hamming, Error Detecting and Error Correcting Codes . 1970s · Restore a legitimate state Dijkstra asks whether local moves can bring a distributed system from an arbitrary initial state to a legitimate regime. A comparable RHA claim would need explicit assumptions about scheduling and faults, a route back into the allowed states and a reason subsequent steps stay there. E. W. Dijkstra, Self-stabilization in spite of distributed control, EWD 391 . 1975 · Try an alternate implementation A recovery block tests a result and can restore the checkpoint before trying an alternate. A weak acceptance test can let the wrong answer through. Compare the frozen checks and rollback decision in Healing. Brian Randell, System Structure for Software Fault Tolerance . 1985 · Survive a process failure Process pairs and transactions can preserve service across transient failures. For a lost RHA worker, first establish whether its external effect already happened. Starting another worker cannot undo a duplicate send. Jim Gray, Why Do Computers Stop and What Can Be Done About It? . 1995 · Prevent failure before exhaustion Periodic rejuvenation renews a long-running service during quiet periods. It trades planned interruption against failure risk. A quiet worker may still hold an active lease, so silence alone cannot justify replacement. Huang and colleagues, Software rejuvenation . 2003 · Organize self-management The authors place self-healing alongside configuration, optimization and protection. Their framework prompts a question for RHA. Which observations let the system diagnose a fault, choose an action and verify its effect? Kephart and Chess, The Vision of Autonomic Computing . 2004 · Restart a small component Separate persistent state from the component being restarted. RHA similarly limits disruption by reopening affected readers. Restarting an unchanged component can clear transient state while leaving a deterministic code fault in place. Candea and colleagues, Microreboot . 2009 · Search for a program repair Program variants compete against tests. A patch can satisfy the tests yet violate an untested requirement. In RHA, examine the real recipient and the previously passing neighbors as well as the original failure. Weimer and colleagues, Automatically Finding Patches Using Genetic Programming . OTP 21 · Bound repeated restarts A supervision strategy determines which children restart together. A limit on restart intensity escalates persistent trouble. Compare the decision to preserve a blocked caller while independent siblings proceed. Erlang/OTP supervisor manual . 2024 · Preserve the spacecraft NASA reported that fault protection apparently shut off a transmitter. A locally protective action can disrupt communication with the intended recipient. Record survival of the subsystem and restoration of the mission effect separately. NASA, After Pause, Voyager 1 Communicating With Mission Team . Apply the distinction to Constellation Horus runs the affected checks after a candidate repair. A kept change must improve a failure without regressing previously passing work. Ariadne examines surviving faults. Reopen the affected readers and check the integrated result. A named hold preserves the remaining obligation. See the Horus dispatch contract . A retry also needs an informative change. In Workshop, repeating the same comparison after a blind pair supplies no new distinction. The Workshop repeated-comparison check identifies the earlier ticket.",
+      "example": "A receipt printer stops responding. Restarting it restores availability. Replaying the job risks a duplicate. Correcting the tax calculation repairs the program. Verifying one correct receipt at the intended destination tests the full obligation. These are four separate observations.",
+      "sources": [
+        "hamming1950",
+        "dijkstra391",
+        "randell1975",
+        "gray1985",
+        "rejuvenation1995",
+        "autonomic2003",
+        "microreboot2004",
+        "repair2009",
+        "erlang-otp21",
+        "voyager2024",
+        "legis-feedback",
+        "workshop-feedback"
+      ],
+      "related": [
+        "healing",
+        "flash",
+        "rollback",
+        "recovery-continuation",
+        "port-horus-intervene",
+        "governor",
+        "control-theory"
+      ],
+      "referenced_by": [
+        "healing",
+        "flash",
+        "rollback",
+        "recovery-continuation",
+        "port-horus-intervene",
+        "governor",
+        "control-theory"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:cdb3f1dd28ced645254f",
+      "aliases": [
+        "self-healing",
+        "automated reliability",
+        "fault tolerance",
+        "self-stabilization"
+      ],
+      "relations": {
+        "healing": "related research",
+        "flash": "related research",
+        "rollback": "related research",
+        "recovery-continuation": "related research",
+        "port-horus-intervene": "related research",
+        "governor": "related research",
+        "control-theory": "related research"
+      },
+      "related_proposals": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+        "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71",
+        "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+        "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
+      ],
+      "revision": "59a5317fe9e4e98e0270b9bb78cec22ceee432ecd0bae635abb15263e3af1d04"
     }
   },
   "sources": {
@@ -11990,6 +12160,73 @@
       "title": "Constellation / pantheon-rail.json",
       "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/pantheon-rail.json",
       "sha256": "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
+    },
+    "maxwell1868": {
+      "title": "James Clerk Maxwell, On Governors (1868)",
+      "url": "https://en.wikisource.org/wiki/On_Governors"
+    },
+    "astrom-murray": {
+      "title": "Åström and Murray, Feedback Systems, chapter 1",
+      "url": "https://www.cds.caltech.edu/~murray/books/AM08/pdf/am08-intro_28Sep12.pdf"
+    },
+    "ramadge-wonham": {
+      "title": "Ramadge and Wonham, Supervisory Control of a Class of Discrete Event Processes (1987)",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/0325013"
+    },
+    "host-checkpoint": {
+      "title": "Horus host, review decisions",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/scripts/legis_host.py#L1659-L1681",
+      "sha256": "3dce2d052552b69921d9f9cdbd6f12ed84da5bd63ee0dabdf6bf1e36d8f788b1"
+    },
+    "legis-feedback": {
+      "title": "Horus dispatch contract",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "workshop-feedback": {
+      "title": "Workshop repeated-comparison check",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/chiron-constellation/scripts/workshop_ada.py#L9-L17",
+      "sha256": "eddd93c0435c751f74d9ab77b42dff1a08d1e24e9e9f436469132cfc9c7a8c8d"
+    },
+    "hamming1950": {
+      "title": "R. W. Hamming, Error Detecting and Error Correcting Codes",
+      "url": "https://zoo.cs.yale.edu/classes/cs323/doc/Hamming.pdf"
+    },
+    "dijkstra391": {
+      "title": "E. W. Dijkstra, Self-stabilization in spite of distributed control, EWD 391",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD391.html"
+    },
+    "randell1975": {
+      "title": "Brian Randell, System Structure for Software Fault Tolerance",
+      "url": "https://www.inf.pucrs.br/~zorzo/cs/system-structure-for-software.pdf"
+    },
+    "gray1985": {
+      "title": "Jim Gray, Why Do Computers Stop and What Can Be Done About It?",
+      "url": "https://courses.cs.duke.edu/spring11/cps210/papers/Gray_computers_stop.pdf"
+    },
+    "rejuvenation1995": {
+      "title": "Huang and colleagues, Software rejuvenation",
+      "url": "https://scixplorer.org/abs/1995ftcs.confR..18H/abstract"
+    },
+    "autonomic2003": {
+      "title": "Kephart and Chess, The Vision of Autonomic Computing",
+      "url": "https://www.cs.tufts.edu/comp/250SA/papers/kephart2003.pdf"
+    },
+    "microreboot2004": {
+      "title": "Candea and colleagues, Microreboot",
+      "url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/candea/candea_html/index.html"
+    },
+    "repair2009": {
+      "title": "Weimer and colleagues, Automatically Finding Patches Using Genetic Programming",
+      "url": "https://www.cs.cmu.edu/~clegoues/docs/legoues-icse09.pdf"
+    },
+    "erlang-otp21": {
+      "title": "Erlang/OTP supervisor manual",
+      "url": "https://www.erlang.org/docs/21/man/supervisor.html"
+    },
+    "voyager2024": {
+      "title": "NASA, After Pause, Voyager 1 Communicating With Mission Team",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/10/28/after-pause-nasas-voyager-1-communicating-with-mission-team/"
     }
   },
   "research": {
@@ -23209,6 +23446,46 @@
       ],
       "luther:33e1ac2368c3dd035607": [
         "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6"
+      ]
+    }
+  },
+  "related_research": {
+    "index": "related-research.json",
+    "from_topics": {
+      "ada": [
+        "governor",
+        "control-theory"
+      ],
+      "port-ada-checkpoint": [
+        "governor",
+        "control-theory"
+      ],
+      "horus": [
+        "governor"
+      ],
+      "continuation": [
+        "governor"
+      ],
+      "parallax": [
+        "control-theory"
+      ],
+      "convergence": [
+        "control-theory"
+      ],
+      "healing": [
+        "automated-recovery"
+      ],
+      "flash": [
+        "automated-recovery"
+      ],
+      "rollback": [
+        "automated-recovery"
+      ],
+      "recovery-continuation": [
+        "automated-recovery"
+      ],
+      "port-horus-intervene": [
+        "automated-recovery"
       ]
     }
   }
