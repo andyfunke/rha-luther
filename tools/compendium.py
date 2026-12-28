@@ -22,15 +22,34 @@ def wrap(name,source):
             metadata+='<style>'+ (ROOT/'tools/edition/welcome.css').read_text('utf8')+'</style>'
             body=welcome+body.replace('<h1>RHA compendium</h1>','<h2 id="compendium">RHA compendium</h2>',1)
             heading='<h2 id="section-3">Patrons</h2>'
-            body=body.replace(heading,heading+'<p><strong><a href="why-patrons.html">Why Patrons?</a></strong> · The names and the operations they describe</p>',1)
+            body=body.replace(heading,heading+'<p><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
             body=body.replace('<h2>Contents</h2>','''<p class="box"><b>Test module</b> · <a href="mudlark.html">Mudlark</a> · <a href="mudlark-atlas.html">Atlas receipts</a> · <a href="mudlark-atlas.csv">Exchange CSV</a></p><h2 id="wiki-contents">Contents</h2>''',1)
         if name in ('article-patron.html','article-constellation.html'):
-            body=body.replace('</h1>','</h1><p class="box"><strong><a href="why-patrons.html">Why Patrons?</a></strong> · How Chiron and the Patrons describe the system and its operations.</p>',1)
+            body=body.replace('</h1>','</h1><p class="box"><strong><a href="why-patrons.html">Why Patrons?</a> · <a href="patron-rail.html">Where the Patrons fire</a></strong> · Interactive rail</p>',1)
         if name=='alphabetical.html':
             witness='<li><a href="article-evidence.html">Witness</a>'
-            body=body.replace(witness,'<li><a href="why-patrons.html">Why Patrons?</a> — Patrons</li>'+witness,1)
+            body=body.replace(witness,'<li><a href="patron-rail.html">Where the Patrons fire</a> — Interactive rail</li><li><a href="why-patrons.html">Why Patrons?</a> — Patrons</li>'+witness,1)
         metadata+='<script defer src="examples.js"></script>'
     return page(name,title,body).replace('</head>',metadata+'</head>',1)
+
+def rail_chapter(source):
+    # Keep the non-script reader in the same occurrence order as the inspector.
+    data=source.split('const items=',1)[1]
+    items=json.loads(data.split(',stages=',1)[0])
+    stages=json.loads(data.split(',stages=',1)[1].split(',ports=',1)[0])
+    assert sorted(i for stage in stages for i in stage['ids']) == list(range(len(items)))
+    parts=['<section id="patron-rail"><h3>Where the Patrons fire</h3>',
+           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation 50ea1d2, code-first procedure.</p>',
+           '<p>Keep first occurrences in order. A filters the values, B renders them and ROOT checks the displayed result. Healing runs on failure. Ada governs continuation throughout. This example illustrates the procedure without claiming a recorded execution.</p>']
+    for stage in stages:
+        parts.append('<h4>'+html.escape(stage['name'])+'</h4>')
+        for i in stage['ids']:
+            a={k:html.escape(v) for k,v in items[i].items() if isinstance(v,str)}
+            lane=a['lane']+' · ' if a['lane'] else ''
+            parts.append(f'<p><b>{lane}{a["actor"]} · {a["title"]}</b> · <code>{a["op"]}</code><br>'
+                         f'{a["from"]} → {a["input"]} → {a["step"]} → {a["output"]} → {a["to"]}<br>'
+                         f'<code>{a["rule"]}</code><br>{a["fail"]}</p>')
+    return ''.join(parts)+'</section>'
 
 def render(site,seen,original):
     files={p.name:wrap(p.name,(site/p).read_text('utf8')) for p in seen if p.suffix=='.html' and len(p.parts)==1}
@@ -41,15 +60,17 @@ def render(site,seen,original):
         '<p><a href="master.html#why-patrons">Cite this article in the complete edition</a></p>')
     chapter=essay.replace('<h1>','<h3>').replace('</h1>','</h3>').replace('<h2>','<h4>').replace('</h2>','</h4>')
     chapter=re.sub(r'href="(article-[^"]+)\.html"',r'href="#\1"',chapter)
-    supplement='<section id="why-patrons">'+chapter+'</section>'+supplement
+    files['patron-rail.html']=(ROOT/'tools/edition/patron-rail.html').read_text('utf8')
+    supplement='<section id="why-patrons">'+chapter+'</section>'+rail_chapter(files['patron-rail.html'])+supplement
     text=original.split('<body>')[1].split('</body>')[0].replace('<main>','').replace('</main>','')
     text=text.replace('</header>','<p>Supplement · <a href="#mudlark">Mudlark trial</a> · <a href="#mudlark-atlas">Atlas receipts</a></p></header>')
-    text=text.replace('Supplement · ','Supplement · <a href="#why-patrons">Why Patrons?</a> · ',1)
+    text=text.replace('Supplement · ','Supplement · <a href="#why-patrons">Why Patrons?</a> · <a href="#patron-rail">Where the Patrons fire</a> · ',1)
     reading,files['master-hashkeys.json']=cite(text,supplement,files,site)
     files['master.html']=page('master.html','Complete RHA compendium',reading+'<p id="end-of-wiki">End of the compendium</p>')
     assert '<script' not in files['master.html']
     files['llms.txt']=(ROOT/'luther-llms.txt').read_text('utf8')+f'\n[Mudlark]({PAGES}mudlark.html) · [Atlas receipts]({PAGES}mudlark-atlas.html) · [Atlas CSV]({PAGES}mudlark-atlas.csv)\n'
     files['llms.txt']+=f'[Why Patrons?]({PAGES}why-patrons.html) · Chiron and the operations of the Constellation\n'
+    files['llms.txt']+=f'[Where the Patrons fire]({PAGES}patron-rail.html) · Interactive rail and operation contracts\n'
     files['universe.css']=(ROOT/'tools/edition/site.css').read_text('utf8')
     files['universe.js']=(ROOT/'tools/edition/site.js').read_text('utf8').split('const search=')[0]
     examples=(site/'app.js').read_text('utf8')
@@ -61,6 +82,8 @@ def render(site,seen,original):
             title=html.unescape(re.search('<title>(.*?) – RHA Wiki',s)[1])
             catalog.append([title,name,'Test' if name.startswith('mudlark') else 'Reference',title])
     for item in catalog:
+        if item[1]=='patron-rail.html':
+            item[2:]=['Interactive','Patron rail flowchart · Chiron, Workshop, TestGen, Build, Wiring, Examination, Healing and Delivery.']
         if item[1]=='why-patrons.html':
             item[2:]=['Article','Why Patrons? Chiron, Centaurus, mythology and computer science names for the operations of the Constellation.']
     files['catalog.js']='const catalog=[...entries.map(([id,title,text])=>[title,"article-"+id+".html","Article",text]),...researchPapers.map(([url,title,text])=>[title,url,"Research",text]),...'+json.dumps(catalog)+'];\n'

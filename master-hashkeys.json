@@ -1,6 +1,6 @@
 {
   "document": "master.html",
-  "count": 424,
+  "count": 425,
   "entries": {
     "luther:33e1ac2368c3dd035607": {
       "pin": "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
@@ -2122,10 +2122,17 @@
       "basis": "agent/research/graph.json"
     },
     "luther:b00acc24232979bdb362": {
-      "pin": "luther:b00acc24232979bdb362@d4091841a4b0d4aaabe48ebb7c95323efc748b6e48daac6031b6afd74240de28",
-      "revision": "d4091841a4b0d4aaabe48ebb7c95323efc748b6e48daac6031b6afd74240de28",
+      "pin": "luther:b00acc24232979bdb362@2e2a09cf34a380c8be7a19fff314797bdfa5485664cb60dd802685940e514ae4",
+      "revision": "2e2a09cf34a380c8be7a19fff314797bdfa5485664cb60dd802685940e514ae4",
       "mint": "ecta:v1|luther|section|why-patrons",
       "source": "why-patrons.html",
+      "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
+    },
+    "luther:d14b7bfd7157ca7d752c": {
+      "pin": "luther:d14b7bfd7157ca7d752c@c78d152042ac60f421173f636cf500b437f4239412125bb3d10d292e9aae79f9",
+      "revision": "c78d152042ac60f421173f636cf500b437f4239412125bb3d10d292e9aae79f9",
+      "mint": "ecta:v1|luther|section|patron-rail",
+      "source": "patron-rail.html",
       "basis": "UTF-8 standalone Pages HTML before mirror substitutions"
     },
     "luther:e48d9529024d88600684": {

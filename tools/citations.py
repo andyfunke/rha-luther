@@ -60,7 +60,7 @@ def cite(text, supplement, files, site):
         text = text.replace(old, add(key, rev, source='research.html', basis='agent/research/graph.json'))
 
     # Hash source pages before the one-page link rewrites or host-specific asset changes.
-    for slug in re.findall(r'<section id="(why-patrons|mudlark[^"]*)">', supplement):
+    for slug in re.findall(r'<section id="(why-patrons|patron-rail|mudlark[^"]*)">', supplement):
         page = slug + '.html'
         link = new_identity('section', slug, sha(files[page].encode()), source=page,
                             basis='UTF-8 standalone Pages HTML before mirror substitutions')
