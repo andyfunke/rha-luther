@@ -2,74 +2,57 @@
 
 ## The composition of engineering intelligence
 
-The Recursive Healing Algorithm (RHA) is a family of procedures for producing, examining, correcting, and fulfilling complex undertakings.
+The Recursive Healing Algorithm (RHA) is a family of procedures that produce, examine, correct, and fulfill complex undertakings.
 
-Applied to software engineering, it rests on the claim that a substantial portion of the reasoning required to develop software has an identifiable logical structure. That structure can be expressed, examined, preserved, and composed independently of the particular intelligence performing the reasoning.
+In software engineering it rests on a specific claim: a large class of the reasoning acts required to develop software has a stable logical form. That form can be stated, stored, and composed independently of whichever intelligence (human, artificial, or mechanical) is executing it at any moment.
 
-RHA’s technological task is to discover those structures, develop procedures that perform them, establish the relationships that make their products useful to one another, and compose them to fulfill engineering commissions.
+RHA’s task is to isolate those forms, implement them as procedures, define the relations that let their outputs become inputs to one another, and thereby complete engineering commissions that no single participating intelligence could organize alone.
 
-The intelligence performing the work may be human, artificial, mechanical, or any combination of the three.
+The procedures keep their identity when the intelligence assigned to them changes. The intelligence that remains inside the loop is responsible only for the residual judgments that the procedures have not yet externalized.
 
-The procedures retain their identities when the intelligence assigned to them changes.
+This division produces two linked advantages.
 
-This arrangement is intended to produce two principal advantages.
+### Capability
 
-### Advancement of engineering capability
+An intelligence that can execute individual operations may still be unable to discover the full set of operations, order them, preserve intermediate results, and drive the whole to completion. By externalizing discovery, ordering, persistence, and continuation, RHA raises the complexity ceiling of the work that a given intelligence can finish. Small local models can therefore perform commissions that would otherwise demand larger models, continuous human direction, or repeated high-cost inference.
 
-An intelligence that can perform the individual operations required for an undertaking may still lack the capacity to discover, organize, preserve, and execute the complete undertaking on its own.
+### Reliability
 
-By supplying the procedures, structure, persistence, and continuation needed to compose those operations, RHA increases the complexity of the engineering work that a given intelligence can successfully undertake.
+Once an undertaking is decomposed into addressable procedures and their relations are preserved, every constituent becomes examinable. RHA can test whether the specification matches the commission, whether the implementation matches the specification, and whether the delivered artifact produces the effects its recipients require. Any mismatch is returned to the procedure responsible for the failed relation, which then corrects and re-examines it.
 
-In practice, this can allow small, locally operated models to perform engineering work that would otherwise require a more capable intelligence, greater human supervision, or a larger expenditure of inference.
+### Why the two advantages are the same advantage
 
-### Advancement of engineering reliability
+Decomposition makes the work both smaller and inspectable.
+Demarcation assigns both the work and the responsibility for its result.
+Persistence lets reasoning continue across separate inference steps and lets earlier decisions be re-opened.
+Enumeration creates a definite population against which completeness can be measured.
+Recursion applies the same method to whatever remains unresolved.
+Convergence supplies the terminal condition that also serves as the criterion of success.
 
-Explicit decomposition and preservation of an engineering undertaking make its constituents and their relationships available for examination.
+The same structures that let a limited intelligence finish a large undertaking also let the system detect and repair where that undertaking has gone wrong.
 
-RHA determines whether the specification faithfully expresses the commission, whether the implementation is congruent with the specification, and whether the resulting artifact produces the intended effects for its recipients.
+## Reconstructed foundational syllogism
 
-Discrepancies discovered in this process become inputs to subsequent operations that identify, correct, and reexamine their causes.
+1. An engineering commission is a finite collection of interdependent reasoning acts.
+2. A substantial subset of those acts is structure-preserving: their logical form can be written down independently of any particular agent.
+3. Structure-preserving acts can be implemented as procedures that any agent meeting a stated capability threshold can execute.
+4. Procedures can be sequenced, persisted, and made the input of other procedures, forming an explicit composition graph.
+5. The acts that cannot yet be externalized remain inside the participating intelligence, but are now bounded by the composition graph.
+6. Examination of the graph reveals where any product fails to satisfy the relation that should hold between it and its predecessor.
+7. Failure of a relation can be returned to the procedure that owns that relation, which then repairs and re-examines it.
+8. Therefore the composed system can both complete and verify undertakings whose internal organization exceeds the unaided capacity of any single intelligence that participates in it.
 
-### Unity of the two advantages
+**The capability and reliability of the composed system can therefore exceed those of its participating intelligences operating alone.**
 
-The decomposition that makes an undertaking tractable also makes it examinable.
-
-The demarcation that permits the assignment of work also permits the determination of responsibility.
-
-The preservation that allows reasoning to continue across separate acts of inference also allows the investigation of earlier decisions.
-
-The enumeration that establishes a population of work also establishes a population against which claims of completeness can be examined.
-
-The recursion that permits the treatment of residual problems also permits the correction of discovered discrepancies.
-
-The convergence that terminates an undertaking also provides the standard against which its fulfillment is evaluated.
-
-These relationships establish the common technological foundation of capability and reliability within RHA.
-
-## The foundational syllogism
-
-1. Complex engineering undertakings require numerous interdependent acts of reasoning.
-2. Many of these acts possess logical structures that can be independently specified.
-3. Independently specified logical operations can be assigned to suitable intelligences.
-4. The products of those operations can be preserved and composed through explicit relationships.
-5. The ability to perform an individual operation does not imply the ability to organize the complete undertaking independently.
-6. A system capable of organizing and preserving the operations can assume responsibilities that would otherwise reside within the participating intelligence.
-7. A system capable of examining the relationships between those operations can establish where the undertaking has departed from its obligations.
-8. A system capable of returning discovered discrepancies to the appropriate operation can undertake their correction.
-
-**Consequently, the engineering capability and reliability of a composed system may exceed those of its participating intelligence operating independently.**
-
-The magnitude, applicability, and economic value of that advantage are empirical questions.
+How large the advantage is, for which classes of work, and at what cost, are empirical questions.
 
 ## Scope
 
-The software engineering application of RHA extends from the development of the commission and its specification through the construction, examination, delivery, and observation of the resulting artifact.
+RHA applied to software covers the path from commission and specification through construction, examination, delivery, and observation of the artifact.
 
-Specification development is itself an engineering undertaking.
-
-The reliability of the implementation is inseparable from the reliability of the specification under which it was produced.
-
-The reliability of the specification is inseparable from the preservation of the intention and authority from which it was derived.
+Specification itself is an engineering undertaking.
+The reliability of any implementation is limited by the reliability of the specification that produced it.
+The reliability of the specification is limited by the preservation of the intention and authority from which it was derived.
 
 ### Canonical relationships
 
