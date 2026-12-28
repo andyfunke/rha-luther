@@ -121,7 +121,16 @@
       "port-hecate-enumerate": "assigned operation",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
+    "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+    "research": {
+      "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+      "papers": [
+        "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-hecate.json"
+    }
   },
   "previous": "02.json",
   "next": "04.json",
@@ -158,5 +167,6 @@
     "daedalus": "../../topics/daedalus.json",
     "port-hecate-enumerate": "../../topics/port-hecate-enumerate.json",
     "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-hecate.json"
 }

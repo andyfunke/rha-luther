@@ -28,7 +28,16 @@
       "ariadne": "performed by",
       "receipt": "see also"
     },
-    "revision": "33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc"
+    "revision": "33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc",
+    "research": {
+      "pin": "luther:371360a624b11187e973@33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc",
+      "papers": [
+        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-trace.json"
+    }
   },
   "sources": {
     "night": {
@@ -45,5 +54,6 @@
   "links": {
     "ariadne": "ariadne.json",
     "receipt": "receipt.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-trace.json"
 }

@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f",
+  "node": {
+    "key": "rhapaper:74e31710b7afd752ef5d",
+    "revision": "66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f",
+    "type": "paper",
+    "title": "The lexical versus multipropositional experiment",
+    "slug": "gemma",
+    "html": "research.html#gemma",
+    "packet": "nodes/paper-gemma.json",
+    "links": {
+      "informs": [
+        "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5"
+      ],
+      "motivated_by": [
+        "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e",
+        "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      ]
+    },
+    "identity_sha256": "74e31710b7afd752ef5d804b6b16a5e7822198438f11bcb17be5eada156a6e7a",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "gemma"
+    },
+    "payload": {
+      "slug": "gemma",
+      "title": "The lexical versus multipropositional experiment",
+      "question": "Did extra facts, explicit relations or the grammar make the difference?",
+      "challenge": "Reproduce the failed comparison with matched facts and independent scoring. Treat recalled percentages as leads only.",
+      "refs": [
+        "gemma-study",
+        "@3"
+      ],
+      "use": "expression",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-compaction.json",
+  "next": "paper-generate.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5": "paper-expression.json",
+    "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e": "topic-wiki-gemma-study.json",
+    "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598": "receipt-source-3.json"
+  }
+}

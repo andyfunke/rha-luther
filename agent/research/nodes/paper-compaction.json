@@ -1,0 +1,55 @@
+{
+  "pin": "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291",
+  "node": {
+    "key": "rhapaper:9ff0c309d6607d81fd4c",
+    "revision": "b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291",
+    "type": "paper",
+    "title": "Semantic compaction",
+    "slug": "compaction",
+    "html": "research.html#compaction",
+    "packet": "nodes/paper-compaction.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+        "rhapaper:e61d0c6f713abdd5e6a0@bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4"
+      ],
+      "informs": [
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "motivated_by": [
+        "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
+        "luther:4a385cc2970eec321c7b@757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f"
+      ]
+    },
+    "identity_sha256": "9ff0c309d6607d81fd4c52344d93162fe1e2e36a032d4aa0ff76bda979d9b057",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "compaction"
+    },
+    "payload": {
+      "slug": "compaction",
+      "title": "Semantic compaction",
+      "question": "Can a longer instruction lower total work?",
+      "challenge": "Include retrieval, prefill, clarification, rework and reader errors when comparing encodings of the same facts.",
+      "refs": [
+        "semantic-compaction",
+        "use-guide"
+      ],
+      "use": "economics",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-density.json",
+  "next": "paper-gemma.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": "paper-projection.json",
+    "rhapaper:e61d0c6f713abdd5e6a0@bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4": "paper-density.json",
+    "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75": "paper-economics.json",
+    "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e": "topic-wiki-semantic-compaction.json",
+    "luther:4a385cc2970eec321c7b@757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f": "topic-wiki-use-guide.json"
+  }
+}

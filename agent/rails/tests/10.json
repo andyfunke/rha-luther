@@ -43,7 +43,17 @@
       "receipt": "see also",
       "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
-    "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+    "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+    "research": {
+      "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+      "papers": [
+        "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+        "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-parallax.json"
+    }
   },
   "previous": "09.json",
   "next": "11.json",
@@ -69,5 +79,6 @@
     "born": "../../topics/born.json",
     "receipt": "../../topics/receipt.json",
     "rha-techno-continuation": "../../topics/rha-techno-continuation.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-parallax.json"
 }

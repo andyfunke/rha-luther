@@ -31,7 +31,17 @@
       "battery": "see also",
       "lawful-variation": "see also"
     },
-    "revision": "13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479"
+    "revision": "13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+    "research": {
+      "pin": "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+      "papers": [
+        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-corruption.json"
+    }
   },
   "sources": {
     "glossary": {
@@ -45,5 +55,6 @@
     "corruptibility": "corruptibility.json",
     "battery": "battery.json",
     "lawful-variation": "lawful-variation.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-corruption.json"
 }

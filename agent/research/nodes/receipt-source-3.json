@@ -1,0 +1,36 @@
+{
+  "pin": "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598",
+  "node": {
+    "key": "rhamap:dbc49fdeafc9a3af0209",
+    "revision": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598",
+    "type": "receipt",
+    "title": "Patron night research",
+    "slug": "@3",
+    "html": "research.html#source-3",
+    "packet": "nodes/receipt-source-3.json",
+    "links": {
+      "motivates": [
+        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0",
+        "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7",
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+        "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f",
+        "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+        "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098"
+      ]
+    },
+    "availability": "Citation and reverse index only. Revision is the original byte digest."
+  },
+  "previous": "topic-wiki-corruption.json",
+  "next": "topic-wiki-jig.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24": "paper-risk.json",
+    "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0": "paper-hardening.json",
+    "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7": "paper-track.json",
+    "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": "paper-projection.json",
+    "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f": "paper-gemma.json",
+    "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113": "paper-obviate.json",
+    "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098": "paper-umbra.json"
+  }
+}

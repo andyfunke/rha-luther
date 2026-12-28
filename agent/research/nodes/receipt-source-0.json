@@ -1,0 +1,40 @@
+{
+  "pin": "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5",
+  "node": {
+    "key": "rhamap:5c47dd9991abf643dff1",
+    "revision": "e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5",
+    "type": "receipt",
+    "title": "Research register",
+    "slug": "@0",
+    "html": "research.html#source-0",
+    "packet": "nodes/receipt-source-0.json",
+    "links": {
+      "motivates": [
+        "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7",
+        "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5",
+        "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d",
+        "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4",
+        "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e",
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+        "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
+        "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988",
+        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
+      ]
+    },
+    "availability": "Citation and reverse index only. Revision is the original byte digest."
+  },
+  "previous": "topic-wiki-transfer-register.json",
+  "next": "topic-wiki-workshop.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7": "paper-discovery.json",
+    "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5": "paper-expression.json",
+    "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d": "paper-growth.json",
+    "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4": "paper-oracle.json",
+    "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e": "paper-reaper.json",
+    "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18": "paper-recovery.json",
+    "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e": "paper-loss.json",
+    "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988": "paper-silence.json",
+    "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8": "paper-canary.json"
+  }
+}

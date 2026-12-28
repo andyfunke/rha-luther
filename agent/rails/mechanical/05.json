@@ -68,7 +68,16 @@
       "mechanical-testgen": "also names",
       "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
-    "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
+    "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+    "research": {
+      "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+      "papers": [
+        "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-testgen.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -106,5 +115,6 @@
     "actor-testgen": "../../topics/actor-testgen.json",
     "mechanical-testgen": "../../topics/mechanical-testgen.json",
     "rha-techno-example": "../../topics/rha-techno-example.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-testgen.json"
 }

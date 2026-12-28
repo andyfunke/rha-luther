@@ -1,0 +1,24 @@
+{
+  "pin": "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+  "node": {
+    "key": "luther:5a77d9bc27199be1cb99",
+    "revision": "ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+    "type": "topic",
+    "title": "Division of work between Hecate and Megistus",
+    "slug": "work-pair",
+    "html": "article-work-pair.html",
+    "packet": "nodes/topic-wiki-work-pair.json",
+    "links": {
+      "motivates": [
+        "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9"
+      ]
+    }
+  },
+  "previous": "topic-wiki-challenge.json",
+  "next": "topic-wiki-actor-testgen.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9": "paper-pair.json"
+  },
+  "topic": "../../topics/work-pair.json"
+}

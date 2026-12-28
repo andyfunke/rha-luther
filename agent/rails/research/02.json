@@ -41,7 +41,18 @@
       "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
       "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
-    "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
+    "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+    "research": {
+      "pin": "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+      "papers": [
+        "rhapaper:5d53d5aeead1cf639edc@b122a2f4fc9d3bb65be4026a90c6bbf652f37a5cc57ba9b8034c496b2090a2b0",
+        "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd",
+        "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-coherence.json"
+    }
   },
   "previous": "01.json",
   "next": "03.json",
@@ -63,5 +74,6 @@
     "join": "../../topics/join.json",
     "rha-techno-charter": "../../topics/rha-techno-charter.json",
     "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-coherence.json"
 }

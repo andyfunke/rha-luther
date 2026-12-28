@@ -1,0 +1,24 @@
+{
+  "pin": "luther:c81af141844c0009c76d@aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+  "node": {
+    "key": "luther:c81af141844c0009c76d",
+    "revision": "aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476",
+    "type": "topic",
+    "title": "The Demonstration of Technological Advantage",
+    "slug": "rha-techno-evidence",
+    "html": "article-rha-techno-evidence.html",
+    "packet": "nodes/topic-wiki-rha-techno-evidence.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rha-techno-capability.json",
+  "next": "topic-wiki-rha-techno-charter.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558": "paper-amplification.json"
+  },
+  "topic": "../../topics/rha-techno-evidence.json"
+}

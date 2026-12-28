@@ -1,0 +1,24 @@
+{
+  "pin": "luther:059f2c6477ca48798e43@e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75",
+  "node": {
+    "key": "luther:059f2c6477ca48798e43",
+    "revision": "e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75",
+    "type": "topic",
+    "title": "Continuation",
+    "slug": "continuation",
+    "html": "article-continuation.html",
+    "packet": "nodes/topic-wiki-continuation.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-epoch-qualify.json",
+  "next": "topic-wiki-rha-techno-continuation.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": "paper-continue.json"
+  },
+  "topic": "../../topics/continuation.json"
+}

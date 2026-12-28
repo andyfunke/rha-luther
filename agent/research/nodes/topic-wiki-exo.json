@@ -1,0 +1,24 @@
+{
+  "pin": "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+  "node": {
+    "key": "luther:f9d1d84faa966c770f19",
+    "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+    "type": "topic",
+    "title": "Exoconvergence",
+    "slug": "exo",
+    "html": "article-exo.html",
+    "packet": "nodes/topic-wiki-exo.json",
+    "links": {
+      "motivates": [
+        "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288"
+      ]
+    }
+  },
+  "previous": "topic-wiki-open.json",
+  "next": "topic-wiki-false-flag.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288": "paper-external.json"
+  },
+  "topic": "../../topics/exo.json"
+}

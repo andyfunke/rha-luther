@@ -1,0 +1,24 @@
+{
+  "pin": "luther:9d08f74ccba5631e7856@62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+  "node": {
+    "key": "luther:9d08f74ccba5631e7856",
+    "revision": "62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+    "type": "topic",
+    "title": "horus.defer",
+    "slug": "port-horus-defer",
+    "html": "article-port-horus-defer.html",
+    "packet": "nodes/topic-wiki-port-horus-defer.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rha-techno-continuation.json",
+  "next": "topic-wiki-port-horus-resume.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": "paper-continue.json"
+  },
+  "topic": "../../topics/port-horus-defer.json"
+}

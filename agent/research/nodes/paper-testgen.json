@@ -1,0 +1,61 @@
+{
+  "pin": "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b",
+  "node": {
+    "key": "rhapaper:76cbacd145e343be52a6",
+    "revision": "cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b",
+    "type": "paper",
+    "title": "Mechanical TestGen",
+    "slug": "testgen",
+    "html": "research.html#testgen",
+    "packet": "nodes/paper-testgen.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880",
+        "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56"
+      ],
+      "informs": [
+        "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d"
+      ],
+      "motivated_by": [
+        "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80",
+        "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+        "luther:c6a36fee18c9a2045b7e@bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b",
+        "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495"
+      ]
+    },
+    "identity_sha256": "76cbacd145e343be52a68905f0e678f64adcfb08f58f3a7aba60abb91b63c0f2",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "testgen"
+    },
+    "payload": {
+      "slug": "testgen",
+      "title": "Mechanical TestGen",
+      "question": "What behavior can a structured row make independently examinable?",
+      "challenge": "Trace each emitted check to its obligation and each declared fault to the case that distinguishes it. Inspect survivors.",
+      "refs": [
+        "mechanical-testgen",
+        "testgen",
+        "port-megistus-testgen",
+        "@1"
+      ],
+      "use": "survivors",
+      "group": "What can a specification manufacture?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-mechanical.json",
+  "next": "paper-codegen.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880": "paper-cases.json",
+    "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56": "paper-born.json",
+    "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d": "paper-survivors.json",
+    "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80": "topic-wiki-mechanical-testgen.json",
+    "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e": "topic-wiki-testgen.json",
+    "luther:c6a36fee18c9a2045b7e@bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b": "topic-wiki-port-megistus-testgen.json",
+    "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495": "receipt-source-1.json"
+  }
+}

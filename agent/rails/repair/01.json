@@ -38,7 +38,16 @@
       "rollback": "see also",
       "frozen": "see also"
     },
-    "revision": "e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa"
+    "revision": "e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa",
+    "research": {
+      "pin": "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa",
+      "papers": [
+        "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-parking.json"
+    }
   },
   "previous": null,
   "next": "02.json",
@@ -58,5 +67,6 @@
     "healing": "../../topics/healing.json",
     "rollback": "../../topics/rollback.json",
     "frozen": "../../topics/frozen.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-parking.json"
 }

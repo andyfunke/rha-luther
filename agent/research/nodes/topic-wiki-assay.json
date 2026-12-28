@@ -1,0 +1,24 @@
+{
+  "pin": "luther:6db8f47d165760895075@0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+  "node": {
+    "key": "luther:6db8f47d165760895075",
+    "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+    "type": "topic",
+    "title": "Mechanical generation trial",
+    "slug": "assay",
+    "html": "article-assay.html",
+    "packet": "nodes/topic-wiki-assay.json",
+    "links": {
+      "motivates": [
+        "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102"
+      ]
+    }
+  },
+  "previous": "topic-wiki-battery.json",
+  "next": "topic-wiki-dispatch-board.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102": "paper-battery.json"
+  },
+  "topic": "../../topics/assay.json"
+}

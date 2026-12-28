@@ -52,7 +52,16 @@
       "port-chiron-install": "assigned operation",
       "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
     },
-    "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+    "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+    "research": {
+      "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+      "papers": [
+        "rhapaper:7df2effaba95a401296f@27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-constellation.json"
+    }
   },
   "previous": "06.json",
   "next": "08.json",
@@ -74,5 +83,6 @@
     "first-use": "../../topics/first-use.json",
     "port-chiron-install": "../../topics/port-chiron-install.json",
     "rha-techno-charter": "../../topics/rha-techno-charter.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-constellation.json"
 }

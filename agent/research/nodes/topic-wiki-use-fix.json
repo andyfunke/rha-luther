@@ -1,0 +1,24 @@
+{
+  "pin": "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
+  "node": {
+    "key": "luther:dc8612db47f9dbed5a5a",
+    "revision": "d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51",
+    "type": "topic",
+    "title": "Repair a parking charge",
+    "slug": "use-fix",
+    "html": "article-use-fix.html",
+    "packet": "nodes/topic-wiki-use-fix.json",
+    "links": {
+      "motivates": [
+        "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-root-promise.json",
+  "next": "topic-wiki-rhsa.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c": "paper-rha.json"
+  },
+  "topic": "../../topics/use-fix.json"
+}

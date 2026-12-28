@@ -67,7 +67,16 @@
       "port-horus-flash": "supplies a port to",
       "port-janus-compare": "supplies a port to"
     },
-    "revision": "991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4"
+    "revision": "991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+    "research": {
+      "pin": "luther:bb62e08fa89656b154b8@991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+      "papers": [
+        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-ariadne-audit.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -86,5 +95,6 @@
     "rail": "rail.json",
     "port-horus-flash": "port-horus-flash.json",
     "port-janus-compare": "port-janus-compare.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-ariadne-audit.json"
 }

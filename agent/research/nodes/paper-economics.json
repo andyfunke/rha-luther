@@ -1,0 +1,62 @@
+{
+  "pin": "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75",
+  "node": {
+    "key": "rhapaper:0890d28a06fc8eb7c405",
+    "revision": "27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75",
+    "type": "paper",
+    "title": "The cost of an accepted undertaking",
+    "slug": "economics",
+    "html": "research.html#economics",
+    "packet": "nodes/paper-economics.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291",
+        "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c",
+        "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+        "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a",
+        "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e",
+        "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d"
+      ],
+      "informs": [
+        "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558"
+      ],
+      "motivated_by": [
+        "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+      ]
+    },
+    "identity_sha256": "0890d28a06fc8eb7c405c21f4575ac5f0139441306cca4a7f42a4b311bc70962",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "economics"
+    },
+    "payload": {
+      "slug": "economics",
+      "title": "The cost of an accepted undertaking",
+      "question": "When does a locally operated model actually substitute for a more expensive one?",
+      "challenge": "Include hardware, failed runs, human review and repair. Compare at matched quality and allowance.",
+      "refs": [
+        "rha-techno-competition"
+      ],
+      "use": "amplification",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-allocation.json",
+  "next": "paper-amplification.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291": "paper-compaction.json",
+    "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c": "paper-generate.json",
+    "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113": "paper-obviate.json",
+    "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18": "paper-recovery.json",
+    "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a": "paper-telemetry.json",
+    "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e": "paper-schedule.json",
+    "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d": "paper-allocation.json",
+    "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558": "paper-amplification.json",
+    "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c": "topic-wiki-rha-techno-competition.json"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "pin": "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+  "node": {
+    "key": "rhapaper:e7916f914d4ba2ced766",
+    "revision": "bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a",
+    "type": "paper",
+    "title": "Prisms and sufficient views",
+    "slug": "projection",
+    "html": "research.html#projection",
+    "packet": "nodes/paper-projection.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+        "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e",
+        "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7",
+        "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43"
+      ],
+      "informs": [
+        "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291"
+      ],
+      "motivated_by": [
+        "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1",
+        "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+        "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      ]
+    },
+    "identity_sha256": "e7916f914d4ba2ced766c393cc6921dc4ff7553c3508ec632401e8120e7a949a",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "projection"
+    },
+    "payload": {
+      "slug": "projection",
+      "title": "Prisms and sufficient views",
+      "question": "What can be omitted for this recipient while preserving the decisions it owns?",
+      "challenge": "Keep one reader correct while starving a second. Compare the original records with their dispatched views.",
+      "refs": [
+        "notation",
+        "decoder",
+        "@3"
+      ],
+      "use": "compaction",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-track.json",
+  "next": "paper-density.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc": "paper-decoder.json",
+    "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e": "paper-notation.json",
+    "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7": "paper-track.json",
+    "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43": "paper-atlas.json",
+    "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291": "paper-compaction.json",
+    "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1": "topic-wiki-notation.json",
+    "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f": "topic-wiki-decoder.json",
+    "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598": "receipt-source-3.json"
+  }
+}

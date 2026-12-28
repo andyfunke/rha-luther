@@ -71,7 +71,16 @@
       "port-horus-reduce": "supplies a port to",
       "port-horus-settle": "supplies a port to"
     },
-    "revision": "a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293"
+    "revision": "a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+    "research": {
+      "pin": "luther:4c008135cf9ef1c850b1@a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+      "papers": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-horus-root-join.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -90,5 +99,6 @@
     "rail": "rail.json",
     "port-horus-reduce": "port-horus-reduce.json",
     "port-horus-settle": "port-horus-settle.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-horus-root-join.json"
 }

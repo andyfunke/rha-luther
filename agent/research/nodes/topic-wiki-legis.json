@@ -1,0 +1,24 @@
+{
+  "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+  "node": {
+    "key": "luther:f0221973ca2b738b358f",
+    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+    "type": "topic",
+    "title": "Legis",
+    "slug": "legis",
+    "html": "article-legis.html",
+    "packet": "nodes/topic-wiki-legis.json",
+    "links": {
+      "motivates": [
+        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
+      ]
+    }
+  },
+  "previous": "topic-wiki-first-use.json",
+  "next": "topic-wiki-rail.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42": "paper-legis.json"
+  },
+  "topic": "../../topics/legis.json"
+}

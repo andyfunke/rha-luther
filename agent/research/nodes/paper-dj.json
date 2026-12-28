@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4",
+  "node": {
+    "key": "rhapaper:afade98736e39080d330",
+    "revision": "d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4",
+    "type": "paper",
+    "title": "Daedalus → Janus",
+    "slug": "dj",
+    "html": "research.html#dj",
+    "packet": "nodes/paper-dj.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69"
+      ],
+      "informs": [
+        "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69"
+      ],
+      "motivated_by": [
+        "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
+      ]
+    },
+    "identity_sha256": "afade98736e39080d330e58296db5f5d11cc31c72ce5a6de83feb8683c771c30",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "dj"
+    },
+    "payload": {
+      "slug": "dj",
+      "title": "Daedalus → Janus",
+      "question": "Where could a proposed path still fail?",
+      "challenge": "Preserve its assumptions and seek a rival outcome for the named recipient. Keep an unresolved search visible.",
+      "refs": [
+        "transfer-register"
+      ],
+      "use": "jd",
+      "group": "What crosses a Patron boundary?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-jd.json",
+  "next": "paper-discovery.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69": "paper-jd.json",
+    "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe": "topic-wiki-transfer-register.json"
+  }
+}

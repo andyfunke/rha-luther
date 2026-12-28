@@ -48,7 +48,16 @@
       "epoch": "see also",
       "order-conflict": "related subject"
     },
-    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+    "research": {
+      "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+      "papers": [
+        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-legis.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -75,5 +84,6 @@
     "intake": "../../topics/intake.json",
     "epoch": "../../topics/epoch.json",
     "order-conflict": "../../topics/order-conflict.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-legis.json"
 }

@@ -1,0 +1,56 @@
+{
+  "pin": "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759",
+  "node": {
+    "key": "rhapaper:5f79dbca44ccf47b4fd8",
+    "revision": "7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759",
+    "type": "paper",
+    "title": "Manufacturing both ends of an interface",
+    "slug": "jig",
+    "html": "research.html#jig",
+    "packet": "nodes/paper-jig.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0"
+      ],
+      "informs": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "motivated_by": [
+        "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9",
+        "rhamap:91d03596cae1511e1726@766f64658f6ce663e2226dd9597c0f71efa29b52bae52ae001f19808e28f9b3b",
+        "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce"
+      ]
+    },
+    "identity_sha256": "5f79dbca44ccf47b4fd801449569baa7dfec64902599f3438921985c4cc811c6",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "jig"
+    },
+    "payload": {
+      "slug": "jig",
+      "title": "Manufacturing both ends of an interface",
+      "question": "Which independent decisions disappear under a shared guide?",
+      "challenge": "Generalize the three-role permutation result. Vary repeated roles, symmetries and externally permissible orders.",
+      "refs": [
+        "jig",
+        "@7",
+        "@2"
+      ],
+      "use": "dual",
+      "group": "What can a specification manufacture?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-compose.json",
+  "next": "paper-born.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0": "paper-hardening.json",
+    "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": "paper-dual.json",
+    "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9": "topic-wiki-jig.json",
+    "rhamap:91d03596cae1511e1726@766f64658f6ce663e2226dd9597c0f71efa29b52bae52ae001f19808e28f9b3b": "receipt-source-7.json",
+    "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce": "receipt-source-2.json"
+  }
+}

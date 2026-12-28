@@ -1,0 +1,24 @@
+{
+  "pin": "luther:bb62e08fa89656b154b8@991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+  "node": {
+    "key": "luther:bb62e08fa89656b154b8",
+    "revision": "991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4",
+    "type": "topic",
+    "title": "ariadne.audit",
+    "slug": "port-ariadne-audit",
+    "html": "article-port-ariadne-audit.html",
+    "packet": "nodes/topic-wiki-port-ariadne-audit.json",
+    "links": {
+      "motivates": [
+        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
+      ]
+    }
+  },
+  "previous": "topic-wiki-trace.json",
+  "next": "topic-wiki-paired.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e": "paper-trace.json"
+  },
+  "topic": "../../topics/port-ariadne-audit.json"
+}

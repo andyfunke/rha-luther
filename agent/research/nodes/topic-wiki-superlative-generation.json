@@ -1,0 +1,24 @@
+{
+  "pin": "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
+  "node": {
+    "key": "luther:4428e7d49e9c6e6823a7",
+    "revision": "711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1",
+    "type": "topic",
+    "title": "Superlative generation",
+    "slug": "superlative-generation",
+    "html": "article-superlative-generation.html",
+    "packet": "nodes/topic-wiki-superlative-generation.json",
+    "links": {
+      "motivates": [
+        "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-gemma-study.json",
+  "next": "topic-wiki-quipu.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c": "paper-generate.json"
+  },
+  "topic": "../../topics/superlative-generation.json"
+}

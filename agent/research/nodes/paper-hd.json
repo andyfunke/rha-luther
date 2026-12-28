@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37",
+  "node": {
+    "key": "rhapaper:c77a52515d51b24214ed",
+    "revision": "f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37",
+    "type": "paper",
+    "title": "Hecate → Daedalus",
+    "slug": "hd",
+    "html": "research.html#hd",
+    "packet": "nodes/paper-hd.json",
+    "links": {
+      "informs": [
+        "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0"
+      ],
+      "motivated_by": [
+        "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
+      ]
+    },
+    "identity_sha256": "c77a52515d51b24214ed4d9eda110550010643c8daddc5fb4e1ffb35679faa00",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "hd"
+    },
+    "payload": {
+      "slug": "hd",
+      "title": "Hecate → Daedalus",
+      "question": "What construction could supply a missing obligation?",
+      "challenge": "Pass the broken join with its protected conditions. Require a candidate and a prediction at the downstream consumer.",
+      "refs": [
+        "transfer-register"
+      ],
+      "use": "dh",
+      "group": "What crosses a Patron boundary?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-jh.json",
+  "next": "paper-dh.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0": "paper-dh.json",
+    "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe": "topic-wiki-transfer-register.json"
+  }
+}

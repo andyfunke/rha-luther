@@ -49,7 +49,16 @@
       "rail": "declared in",
       "port-horus-admit": "supplies a port to"
     },
-    "revision": "1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa"
+    "revision": "1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+    "research": {
+      "pin": "luther:1b2b97f6408c5e636921@1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+      "papers": [
+        "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-chiron-install.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -67,5 +76,6 @@
     "constellation": "constellation.json",
     "rail": "rail.json",
     "port-horus-admit": "port-horus-admit.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-chiron-install.json"
 }

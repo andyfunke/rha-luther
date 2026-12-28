@@ -37,7 +37,16 @@
       "minimum-suite": "see also",
       "lawful-variation": "related subject"
     },
-    "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464"
+    "revision": "282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464",
+    "research": {
+      "pin": "luther:6ce15b290687b5c57a0e@282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464",
+      "papers": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-discriminate.json"
+    }
   },
   "sources": {
     "hecate": {
@@ -61,5 +70,6 @@
     "controls": "controls.json",
     "minimum-suite": "minimum-suite.json",
     "lawful-variation": "lawful-variation.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-discriminate.json"
 }

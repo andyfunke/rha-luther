@@ -33,7 +33,16 @@
       "correspondence": "see also",
       "sufficiency": "see also"
     },
-    "revision": "072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb"
+    "revision": "072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+    "research": {
+      "pin": "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+      "papers": [
+        "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-self-generation.json"
+    }
   },
   "previous": "05.json",
   "next": "07.json",
@@ -48,5 +57,6 @@
     "limits": "../../topics/limits.json",
     "correspondence": "../../topics/correspondence.json",
     "sufficiency": "../../topics/sufficiency.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-self-generation.json"
 }

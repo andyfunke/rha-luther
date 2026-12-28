@@ -30,7 +30,16 @@
       "enumerate": "see also",
       "interactions": "related subject"
     },
-    "revision": "e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b"
+    "revision": "e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+    "research": {
+      "pin": "luther:bb0ba6e31bbfdc88a33a@e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+      "papers": [
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-census.json"
+    }
   },
   "sources": {
     "luther": {
@@ -44,5 +53,6 @@
     "root-promise": "root-promise.json",
     "enumerate": "enumerate.json",
     "interactions": "interactions.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-census.json"
 }

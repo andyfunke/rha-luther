@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507",
+  "node": {
+    "key": "rhapaper:8a7fc9dd9f5ea94d2f4f",
+    "revision": "d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507",
+    "type": "paper",
+    "title": "Test-first, code-first and conditional order",
+    "slug": "order",
+    "html": "research.html#order",
+    "packet": "nodes/paper-order.json",
+    "links": {
+      "informs": [
+        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
+      ],
+      "motivated_by": [
+        "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7",
+        "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46"
+      ]
+    },
+    "identity_sha256": "8a7fc9dd9f5ea94d2f4faf63d53f8365b8589127e864ddb1b725a46b73c50e61",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "order"
+    },
+    "payload": {
+      "slug": "order",
+      "title": "Test-first, code-first and conditional order",
+      "question": "When does sequence change what a generator can legitimately infer?",
+      "challenge": "Retain the competing descriptions. Compare the active Legis assignment, actual inputs and the independence of expectations.",
+      "refs": [
+        "order-conflict",
+        "actor-testgen"
+      ],
+      "use": "legis",
+      "group": "What can a specification manufacture?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-born.json",
+  "next": "paper-root.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42": "paper-legis.json",
+    "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7": "topic-wiki-order-conflict.json",
+    "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46": "topic-wiki-actor-testgen.json"
+  }
+}

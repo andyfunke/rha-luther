@@ -1,0 +1,24 @@
+{
+  "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+  "node": {
+    "key": "luther:85bce5ae1266cb7f6bc0",
+    "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+    "type": "topic",
+    "title": "MechanicalGen",
+    "slug": "mechanicalgen",
+    "html": "article-mechanicalgen.html",
+    "packet": "nodes/topic-wiki-mechanicalgen.json",
+    "links": {
+      "motivates": [
+        "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rubric-row.json",
+  "next": "topic-wiki-mechanical-testgen.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb": "paper-mechanical.json"
+  },
+  "topic": "../../topics/mechanicalgen.json"
+}

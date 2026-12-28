@@ -1,0 +1,24 @@
+{
+  "pin": "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+  "node": {
+    "key": "luther:050a6dfbd7cb7ee48464",
+    "revision": "3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+    "type": "topic",
+    "title": "Congruency, Fidelity and Reliability",
+    "slug": "rha-techno-fidelity",
+    "html": "article-rha-techno-fidelity.html",
+    "packet": "nodes/topic-wiki-rha-techno-fidelity.json",
+    "links": {
+      "motivates": [
+        "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-preserve.json",
+  "next": "topic-wiki-correspondence.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c": "paper-fidelity.json"
+  },
+  "topic": "../../topics/rha-techno-fidelity.json"
+}

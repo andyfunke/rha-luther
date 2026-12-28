@@ -1,0 +1,24 @@
+{
+  "pin": "luther:2aa3d2f1e04fc08ed35a@28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
+  "node": {
+    "key": "luther:2aa3d2f1e04fc08ed35a",
+    "revision": "28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d",
+    "type": "topic",
+    "title": "G5 · Reconstruction",
+    "slug": "reconstruction",
+    "html": "article-reconstruction.html",
+    "packet": "nodes/topic-wiki-reconstruction.json",
+    "links": {
+      "motivates": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ]
+    }
+  },
+  "previous": "topic-wiki-gate4.json",
+  "next": "topic-wiki-gate6.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": "paper-judgments.json"
+  },
+  "topic": "../../topics/reconstruction.json"
+}

@@ -30,7 +30,16 @@
       "row": "see also",
       "controls": "see also"
     },
-    "revision": "4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164"
+    "revision": "4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164",
+    "research": {
+      "pin": "luther:e081b04e8e666f9dadaf@4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164",
+      "papers": [
+        "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-rubric-row.json"
+    }
   },
   "sources": {
     "rubric": {
@@ -43,5 +52,6 @@
     "jacquard": "jacquard.json",
     "row": "row.json",
     "controls": "controls.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-rubric-row.json"
 }

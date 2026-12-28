@@ -112,7 +112,16 @@
       "janus": "sends a workshop transfer to",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+    "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+    "research": {
+      "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+      "papers": [
+        "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-daedalus.json"
+    }
   },
   "sources": {
     "daedalus": {
@@ -145,5 +154,6 @@
     "hecate": "hecate.json",
     "janus": "janus.json",
     "rha-techno-exchange": "rha-techno-exchange.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-daedalus.json"
 }

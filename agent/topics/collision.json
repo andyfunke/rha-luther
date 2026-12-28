@@ -36,7 +36,16 @@
       "dispatch-board": "see also",
       "decoder": "related subject"
     },
-    "revision": "77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4"
+    "revision": "77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+    "research": {
+      "pin": "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+      "papers": [
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-collision.json"
+    }
   },
   "sources": {
     "doctrine": {
@@ -55,5 +64,6 @@
     "negative": "negative.json",
     "dispatch-board": "dispatch-board.json",
     "decoder": "decoder.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-collision.json"
 }

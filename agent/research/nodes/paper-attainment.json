@@ -1,0 +1,59 @@
+{
+  "pin": "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b",
+  "node": {
+    "key": "rhapaper:2948ad197772e0c842fa",
+    "revision": "b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b",
+    "type": "paper",
+    "title": "Convergence",
+    "slug": "attainment",
+    "html": "research.html#attainment",
+    "packet": "nodes/paper-attainment.json",
+    "links": {
+      "informs": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ],
+      "motivated_by": [
+        "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+        "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8",
+        "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc"
+      ],
+      "draws_on": [
+        "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9",
+        "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c"
+      ]
+    },
+    "identity_sha256": "2948ad197772e0c842fab84bb0ffc097d31dfa136722a6e01351da4a7dacb9d9",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "attainment"
+    },
+    "payload": {
+      "slug": "attainment",
+      "title": "Convergence",
+      "question": "Who must experience what, under which conditions, before we can stop?",
+      "challenge": "Hold every component green and send the correct amount to the wrong customer.",
+      "refs": [
+        "convergence",
+        "recipient",
+        "recipient-entity"
+      ],
+      "use": "root",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-conflict.json",
+  "next": "paper-horizon.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9": "paper-root.json",
+    "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978": "topic-wiki-convergence.json",
+    "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8": "topic-wiki-recipient.json",
+    "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc": "topic-wiki-recipient-entity.json",
+    "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e": "paper-parallax.json",
+    "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c": "paper-release.json"
+  }
+}

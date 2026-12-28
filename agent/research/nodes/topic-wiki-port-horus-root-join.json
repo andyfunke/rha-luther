@@ -1,0 +1,24 @@
+{
+  "pin": "luther:4c008135cf9ef1c850b1@a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+  "node": {
+    "key": "luther:4c008135cf9ef1c850b1",
+    "revision": "a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293",
+    "type": "topic",
+    "title": "horus.root_join",
+    "slug": "port-horus-root-join",
+    "html": "article-port-horus-root-join.html",
+    "packet": "nodes/topic-wiki-port-horus-root-join.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-megistus-root-integration-testgen.json",
+  "next": "topic-wiki-port-megistus-wire-gate.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9": "paper-root.json"
+  },
+  "topic": "../../topics/port-horus-root-join.json"
+}

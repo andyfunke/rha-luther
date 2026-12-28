@@ -1,0 +1,24 @@
+{
+  "pin": "luther:8eaffe0a9a8b178c607a@25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
+  "node": {
+    "key": "luther:8eaffe0a9a8b178c607a",
+    "revision": "25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76",
+    "type": "topic",
+    "title": "RHSA",
+    "slug": "rhsa",
+    "html": "article-rhsa.html",
+    "packet": "nodes/topic-wiki-rhsa.json",
+    "links": {
+      "motivates": [
+        "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94"
+      ]
+    }
+  },
+  "previous": "topic-wiki-use-fix.json",
+  "next": "topic-wiki-search.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94": "paper-search.json"
+  },
+  "topic": "../../topics/rhsa.json"
+}

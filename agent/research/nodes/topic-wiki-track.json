@@ -1,0 +1,24 @@
+{
+  "pin": "luther:4bd22834a3888b26fda6@3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6",
+  "node": {
+    "key": "luther:4bd22834a3888b26fda6",
+    "revision": "3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6",
+    "type": "topic",
+    "title": "Notated runner track",
+    "slug": "track",
+    "html": "article-track.html",
+    "packet": "nodes/topic-wiki-track.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7"
+      ]
+    }
+  },
+  "previous": "topic-wiki-assembly.json",
+  "next": "topic-wiki-density.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7": "paper-track.json"
+  },
+  "topic": "../../topics/track.json"
+}

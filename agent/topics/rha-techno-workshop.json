@@ -45,7 +45,16 @@
       "admission": "develops",
       "rha-techno-charter": "charter"
     },
-    "revision": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006"
+    "revision": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+    "research": {
+      "pin": "luther:0eeb8a0fbf6e527bbab6@93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006",
+      "papers": [
+        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-rha-techno-workshop.json"
+    }
   },
   "sources": {
     "rha-techno-workshop": {
@@ -63,5 +72,6 @@
     "regress": "regress.json",
     "admission": "admission.json",
     "rha-techno-charter": "rha-techno-charter.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-rha-techno-workshop.json"
 }

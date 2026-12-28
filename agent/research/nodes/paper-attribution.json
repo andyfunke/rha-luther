@@ -1,0 +1,60 @@
+{
+  "pin": "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54",
+  "node": {
+    "key": "rhapaper:1555cb80cee8c05ed32a",
+    "revision": "1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54",
+    "type": "paper",
+    "title": "Who deserves credit for an accepted result?",
+    "slug": "attribution",
+    "html": "research.html#attribution",
+    "packet": "nodes/paper-attribution.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288",
+        "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678",
+        "rhapaper:77904e165930dd389df1@15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13"
+      ],
+      "informs": [
+        "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a"
+      ],
+      "motivated_by": [
+        "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072",
+        "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b",
+        "luther:c28bb63abf1be8c3fafd@ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483"
+      ]
+    },
+    "identity_sha256": "1555cb80cee8c05ed32a452ba796bf757672012ce15a33d2b9daf4b55846d0c6",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "attribution"
+    },
+    "payload": {
+      "slug": "attribution",
+      "title": "Who deserves credit for an accepted result?",
+      "question": "Which producer changed what the recipient did?",
+      "challenge": "Distinguish a sent instruction, return, actual use and accepted change. Remove the producer while an independent source remains available.",
+      "refs": [
+        "artifact-credit",
+        "evidence",
+        "source-rule"
+      ],
+      "use": "telemetry",
+      "group": "What can evidence establish?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-receipt.json",
+  "next": "paper-telemetry.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288": "paper-external.json",
+    "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678": "paper-falseflag.json",
+    "rhapaper:77904e165930dd389df1@15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13": "paper-receipt.json",
+    "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a": "paper-telemetry.json",
+    "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072": "topic-wiki-artifact-credit.json",
+    "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b": "topic-wiki-evidence.json",
+    "luther:c28bb63abf1be8c3fafd@ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483": "topic-wiki-source-rule.json"
+  }
+}

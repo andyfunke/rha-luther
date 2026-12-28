@@ -1,0 +1,24 @@
+{
+  "pin": "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072",
+  "node": {
+    "key": "luther:72cae5c4d109208f6567",
+    "revision": "c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072",
+    "type": "topic",
+    "title": "Coverage of an explanatory artifact",
+    "slug": "artifact-credit",
+    "html": "article-artifact-credit.html",
+    "packet": "nodes/topic-wiki-artifact-credit.json",
+    "links": {
+      "motivates": [
+        "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54"
+      ]
+    }
+  },
+  "previous": "topic-wiki-ledger.json",
+  "next": "topic-wiki-evidence.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54": "paper-attribution.json"
+  },
+  "topic": "../../topics/artifact-credit.json"
+}

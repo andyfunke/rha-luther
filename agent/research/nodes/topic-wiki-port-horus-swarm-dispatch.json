@@ -1,0 +1,24 @@
+{
+  "pin": "luther:269c070651e5f5e68be0@2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
+  "node": {
+    "key": "luther:269c070651e5f5e68be0",
+    "revision": "2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f",
+    "type": "topic",
+    "title": "horus.swarm_dispatch",
+    "slug": "port-horus-swarm-dispatch",
+    "html": "article-port-horus-swarm-dispatch.html",
+    "packet": "nodes/topic-wiki-port-horus-swarm-dispatch.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67"
+      ]
+    }
+  },
+  "previous": "topic-wiki-recovery-continuation.json",
+  "next": "topic-wiki-port-horus-swarm-collect.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67": "paper-swarm.json"
+  },
+  "topic": "../../topics/port-horus-swarm-dispatch.json"
+}

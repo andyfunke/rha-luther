@@ -31,7 +31,16 @@
       "receipt": "see also",
       "first-use": "related subject"
     },
-    "revision": "bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79"
+    "revision": "bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79",
+    "research": {
+      "pin": "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79",
+      "papers": [
+        "rhapaper:8d2d991720a1d5da525d@f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-narrator.json"
+    }
   },
   "sources": {
     "narrator": {
@@ -44,5 +53,6 @@
     "horus": "horus.json",
     "receipt": "receipt.json",
     "first-use": "first-use.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-narrator.json"
 }

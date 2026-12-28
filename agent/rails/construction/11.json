@@ -36,7 +36,16 @@
       "quipu": "see also",
       "hecate": "see also"
     },
-    "revision": "36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710"
+    "revision": "36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+    "research": {
+      "pin": "luther:a9aba74d96b412989f17@36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+      "papers": [
+        "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-occurrence.json"
+    }
   },
   "previous": "10.json",
   "next": "12.json",
@@ -56,5 +65,6 @@
     "supergit": "../../topics/supergit.json",
     "quipu": "../../topics/quipu.json",
     "hecate": "../../topics/hecate.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-occurrence.json"
 }

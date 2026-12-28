@@ -31,7 +31,16 @@
       "join": "see also",
       "wiring": "see also"
     },
-    "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9"
+    "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+    "research": {
+      "pin": "luther:276545d7ec0a0ea4a9ed@94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+      "papers": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-gate4.json"
+    }
   },
   "sources": {
     "hecate": {
@@ -49,5 +58,6 @@
     "gates": "gates.json",
     "join": "join.json",
     "wiring": "wiring.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-gate4.json"
 }

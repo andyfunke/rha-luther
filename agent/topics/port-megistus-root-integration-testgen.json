@@ -125,7 +125,16 @@
       "port-horus-intervene": "supplies a port to",
       "port-horus-born": "supplies a port to"
     },
-    "revision": "3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45"
+    "revision": "3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+    "research": {
+      "pin": "luther:9e3ac3eb349d4a42cb2f@3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+      "papers": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-megistus-root-integration-testgen.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -148,5 +157,6 @@
     "port-ada-checkpoint": "port-ada-checkpoint.json",
     "port-horus-intervene": "port-horus-intervene.json",
     "port-horus-born": "port-horus-born.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-megistus-root-integration-testgen.json"
 }

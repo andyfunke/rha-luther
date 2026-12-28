@@ -1,0 +1,50 @@
+{
+  "pin": "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72",
+  "node": {
+    "key": "rhapaper:1f81f12d8910b4641278",
+    "revision": "5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72",
+    "type": "paper",
+    "title": "Minimum sufficient suites",
+    "slug": "minimum",
+    "html": "research.html#minimum",
+    "packet": "nodes/paper-minimum.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae"
+      ],
+      "informs": [
+        "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880"
+      ],
+      "motivated_by": [
+        "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938"
+      ]
+    },
+    "identity_sha256": "1f81f12d8910b4641278c83a11a2b00f53940d57b0de7406e6a51b444ab5b073",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "minimum"
+    },
+    "payload": {
+      "slug": "minimum",
+      "title": "Minimum sufficient suites",
+      "question": "How few observations cover a declared set of duties?",
+      "challenge": "Compare a greedy suite to an exact optimum on small instances. Preserve the witness for each duty.",
+      "refs": [
+        "minimum-suite"
+      ],
+      "use": "cases",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-archimedes.json",
+  "next": "paper-interactions.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae": "paper-archimedes.json",
+    "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880": "paper-cases.json",
+    "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938": "topic-wiki-minimum-suite.json"
+  }
+}

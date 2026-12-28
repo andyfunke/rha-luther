@@ -49,7 +49,17 @@
       "artifactgen": "related subject",
       "reduce-cases": "related subject"
     },
-    "revision": "73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f"
+    "revision": "73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+    "research": {
+      "pin": "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+      "papers": [
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-decoder.json"
+    }
   },
   "previous": "06.json",
   "next": "08.json",
@@ -68,5 +78,6 @@
     "transfer-register": "../../topics/transfer-register.json",
     "artifactgen": "../../topics/artifactgen.json",
     "reduce-cases": "../../topics/reduce-cases.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-decoder.json"
 }

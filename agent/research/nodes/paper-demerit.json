@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:08da890288b7e44e6177@e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e",
+  "node": {
+    "key": "rhapaper:08da890288b7e44e6177",
+    "revision": "e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e",
+    "type": "paper",
+    "title": "Demerit",
+    "slug": "demerit",
+    "html": "research.html#demerit",
+    "packet": "nodes/paper-demerit.json",
+    "links": {
+      "informs": [
+        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
+      ],
+      "motivated_by": [
+        "luther:80b28fa4168202f85408@e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded"
+      ]
+    },
+    "identity_sha256": "08da890288b7e44e6177f506d0a1f5c100f5c0b940ce8496e5cb9714ef5bf0e4",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "demerit"
+    },
+    "payload": {
+      "slug": "demerit",
+      "title": "Demerit",
+      "question": "What information about failure should survive a verdict?",
+      "challenge": "Compare two equally red candidates, one omitting a duty and one reversing it. Require different corrective actions.",
+      "refs": [
+        "demerit"
+      ],
+      "use": "trace",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-opposite.json",
+  "next": "paper-coherence.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e": "paper-trace.json",
+    "luther:80b28fa4168202f85408@e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded": "topic-wiki-demerit.json"
+  }
+}

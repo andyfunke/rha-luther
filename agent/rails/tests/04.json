@@ -42,7 +42,16 @@
       "controls": "see also",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
+    "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+    "research": {
+      "pin": "luther:32ccfcefbf0538613cd0@822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+      "papers": [
+        "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-enumerate.json"
+    }
   },
   "previous": "03.json",
   "next": "05.json",
@@ -63,5 +72,6 @@
     "testgen": "../../topics/testgen.json",
     "controls": "../../topics/controls.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-enumerate.json"
 }

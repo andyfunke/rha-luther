@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87",
+  "node": {
+    "key": "rhapaper:df88d3adde7a53d70dc6",
+    "revision": "faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87",
+    "type": "paper",
+    "title": "Negative Janus",
+    "slug": "negative",
+    "html": "research.html#negative",
+    "packet": "nodes/paper-negative.json",
+    "links": {
+      "informs": [
+        "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678"
+      ],
+      "motivated_by": [
+        "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993",
+        "luther:00dd9323102df47ac400@c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a",
+        "rhamap:c837487c254919f28e0d@12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495"
+      ]
+    },
+    "identity_sha256": "df88d3adde7a53d70dc62e252dcc3e2d3a0ec069aeb3d25ad6fa80d8d351cd25",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "negative"
+    },
+    "payload": {
+      "slug": "negative",
+      "title": "Negative Janus",
+      "question": "How can a proposed inference be defeated while its premises survive?",
+      "challenge": "Find a counterworld and measure which future distinctions the probe itself destroys.",
+      "refs": [
+        "negative-janus",
+        "counterexample",
+        "@4"
+      ],
+      "use": "falseflag",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-positive.json",
+  "next": "paper-parallel.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678": "paper-falseflag.json",
+    "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993": "topic-wiki-negative-janus.json",
+    "luther:00dd9323102df47ac400@c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a": "topic-wiki-counterexample.json",
+    "rhamap:c837487c254919f28e0d@12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495": "receipt-source-4.json"
+  }
+}

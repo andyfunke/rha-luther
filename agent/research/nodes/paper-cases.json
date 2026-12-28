@@ -1,0 +1,54 @@
+{
+  "pin": "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880",
+  "node": {
+    "key": "rhapaper:d922ad327349592be2a8",
+    "revision": "cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880",
+    "type": "paper",
+    "title": "Representative reduction",
+    "slug": "cases",
+    "html": "research.html#cases",
+    "packet": "nodes/paper-cases.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72",
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd",
+        "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db"
+      ],
+      "informs": [
+        "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b"
+      ],
+      "motivated_by": [
+        "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa"
+      ]
+    },
+    "identity_sha256": "d922ad327349592be2a858aac7093a5f024cbe0f7271ca6b87db144b2dbab5b7",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "cases"
+    },
+    "payload": {
+      "slug": "cases",
+      "title": "Representative reduction",
+      "question": "When may one case speak for another?",
+      "challenge": "Require the same protected duties and verdicts across the supplied models. Introduce a model that splits the class.",
+      "refs": [
+        "reduce-cases"
+      ],
+      "use": "testgen",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-interactions.json",
+  "next": "paper-notation.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72": "paper-minimum.json",
+    "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd": "paper-interactions.json",
+    "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db": "paper-reduction.json",
+    "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b": "paper-testgen.json",
+    "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa": "topic-wiki-reduce-cases.json"
+  }
+}

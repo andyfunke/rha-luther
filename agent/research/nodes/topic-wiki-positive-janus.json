@@ -1,0 +1,24 @@
+{
+  "pin": "luther:7c5c0a3f846ed4335d09@c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
+  "node": {
+    "key": "luther:7c5c0a3f846ed4335d09",
+    "revision": "c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6",
+    "type": "topic",
+    "title": "Positive Janus",
+    "slug": "positive-janus",
+    "html": "article-positive-janus.html",
+    "packet": "nodes/topic-wiki-positive-janus.json",
+    "links": {
+      "motivates": [
+        "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-janus-compare.json",
+  "next": "topic-wiki-negative-janus.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e": "paper-positive.json"
+  },
+  "topic": "../../topics/positive-janus.json"
+}

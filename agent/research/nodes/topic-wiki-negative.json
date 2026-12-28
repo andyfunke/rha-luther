@@ -1,0 +1,26 @@
+{
+  "pin": "luther:a5eb9ffcfb8a7d976611@43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e",
+  "node": {
+    "key": "luther:a5eb9ffcfb8a7d976611",
+    "revision": "43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e",
+    "type": "topic",
+    "title": "Negative construction",
+    "slug": "negative",
+    "html": "article-negative.html",
+    "packet": "nodes/topic-wiki-negative.json",
+    "links": {
+      "motivates": [
+        "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6",
+        "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e"
+      ]
+    }
+  },
+  "previous": "receipt-source-2.json",
+  "next": "topic-wiki-convergence.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6": "paper-conflict.json",
+    "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e": "paper-daedalus.json"
+  },
+  "topic": "../../topics/negative.json"
+}

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:bb0ba6e31bbfdc88a33a@e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+  "node": {
+    "key": "luther:bb0ba6e31bbfdc88a33a",
+    "revision": "e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b",
+    "type": "topic",
+    "title": "Population census",
+    "slug": "census",
+    "html": "article-census.html",
+    "packet": "nodes/topic-wiki-census.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd"
+      ]
+    }
+  },
+  "previous": "topic-wiki-interactions.json",
+  "next": "topic-wiki-reduce-cases.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd": "paper-interactions.json"
+  },
+  "topic": "../../topics/census.json"
+}

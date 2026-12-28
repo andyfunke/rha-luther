@@ -1,0 +1,24 @@
+{
+  "pin": "luther:da0cff36743e76fb9fa8@1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab",
+  "node": {
+    "key": "luther:da0cff36743e76fb9fa8",
+    "revision": "1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab",
+    "type": "topic",
+    "title": "Regress",
+    "slug": "regress",
+    "html": "article-regress.html",
+    "packet": "nodes/topic-wiki-regress.json",
+    "links": {
+      "motivates": [
+        "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93"
+      ]
+    }
+  },
+  "previous": "topic-wiki-daedalus.json",
+  "next": "topic-wiki-predecessor.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93": "paper-regress.json"
+  },
+  "topic": "../../topics/regress.json"
+}

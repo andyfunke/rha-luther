@@ -41,7 +41,16 @@
       "artifactgen": "related subject",
       "artifact-credit": "related subject"
     },
-    "revision": "61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938"
+    "revision": "61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938",
+    "research": {
+      "pin": "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938",
+      "papers": [
+        "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-minimum-suite.json"
+    }
   },
   "previous": "07.json",
   "next": "09.json",
@@ -57,5 +66,6 @@
     "fit": "../../topics/fit.json",
     "artifactgen": "../../topics/artifactgen.json",
     "artifact-credit": "../../topics/artifact-credit.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-minimum-suite.json"
 }

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
+  "node": {
+    "key": "luther:4416e6b59af2d991e346",
+    "revision": "e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef",
+    "type": "topic",
+    "title": "Atlas and architectural reconstruction",
+    "slug": "atlas",
+    "html": "article-atlas.html",
+    "packet": "nodes/topic-wiki-atlas.json",
+    "links": {
+      "motivates": [
+        "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43"
+      ]
+    }
+  },
+  "previous": "topic-wiki-artifactgen.json",
+  "next": "topic-wiki-recursive-construction.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43": "paper-atlas.json"
+  },
+  "topic": "../../topics/atlas.json"
+}

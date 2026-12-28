@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0",
+  "node": {
+    "key": "rhapaper:26e0f899593c8792d002",
+    "revision": "b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0",
+    "type": "paper",
+    "title": "Daedalus → Hecate",
+    "slug": "dh",
+    "html": "research.html#dh",
+    "packet": "nodes/paper-dh.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e",
+        "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37"
+      ],
+      "informs": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "motivated_by": [
+        "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
+      ]
+    },
+    "identity_sha256": "26e0f899593c8792d0027627f20398a380c5e1de3e4e5e3bb8b3add8adc48e2f",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "dh"
+    },
+    "payload": {
+      "slug": "dh",
+      "title": "Daedalus → Hecate",
+      "question": "Which parts of a proposed architecture earn admission?",
+      "challenge": "Remove one supplied join while keeping all nodes. Test the parent consequence of the omission.",
+      "refs": [
+        "transfer-register"
+      ],
+      "use": "judgments",
+      "group": "What crosses a Patron boundary?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-hd.json",
+  "next": "paper-jd.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e": "paper-daedalus.json",
+    "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37": "paper-hd.json",
+    "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": "paper-judgments.json",
+    "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe": "topic-wiki-transfer-register.json"
+  }
+}

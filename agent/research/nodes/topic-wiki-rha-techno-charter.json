@@ -1,0 +1,24 @@
+{
+  "pin": "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+  "node": {
+    "key": "luther:33e1ac2368c3dd035607",
+    "revision": "ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6",
+    "type": "topic",
+    "title": "The RHA Technological Charter",
+    "slug": "rha-techno-charter",
+    "html": "article-rha-techno-charter.html",
+    "packet": "nodes/topic-wiki-rha-techno-charter.json",
+    "links": {
+      "motivates": [
+        "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rha-techno-evidence.json",
+  "next": null,
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c": "paper-charter.json"
+  },
+  "topic": "../../topics/rha-techno-charter.json"
+}

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+  "node": {
+    "key": "luther:cdeb7680cd849490e225",
+    "revision": "34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+    "type": "topic",
+    "title": "Horus",
+    "slug": "horus",
+    "html": "article-horus.html",
+    "packet": "nodes/topic-wiki-horus.json",
+    "links": {
+      "motivates": [
+        "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-megistus-plan.json",
+  "next": "topic-wiki-dispatch.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4": "paper-horus.json"
+  },
+  "topic": "../../topics/horus.json"
+}

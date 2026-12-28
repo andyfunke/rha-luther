@@ -49,7 +49,16 @@
       "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
       "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
-    "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
+    "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+    "research": {
+      "pin": "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+      "papers": [
+        "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-convergence.json"
+    }
   },
   "previous": "02.json",
   "next": "04.json",
@@ -73,5 +82,6 @@
     "rha-techno-charter": "../../topics/rha-techno-charter.json",
     "rha-techno-workshop": "../../topics/rha-techno-workshop.json",
     "rha-techno-fidelity": "../../topics/rha-techno-fidelity.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-convergence.json"
 }

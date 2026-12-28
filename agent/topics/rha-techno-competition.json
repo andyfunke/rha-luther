@@ -30,7 +30,17 @@
       "mechanicalgen": "develops",
       "rha-techno-charter": "charter"
     },
-    "revision": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+    "revision": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+    "research": {
+      "pin": "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c",
+      "papers": [
+        "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d",
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-rha-techno-competition.json"
+    }
   },
   "sources": {
     "rha-techno-competition": {
@@ -43,5 +53,6 @@
     "loom": "loom.json",
     "mechanicalgen": "mechanicalgen.json",
     "rha-techno-charter": "rha-techno-charter.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-rha-techno-competition.json"
 }

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:427ac8e5bb02974bf44f@1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+  "node": {
+    "key": "luther:427ac8e5bb02974bf44f",
+    "revision": "1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+    "type": "topic",
+    "title": "Joint observations",
+    "slug": "interactions",
+    "html": "article-interactions.html",
+    "packet": "nodes/topic-wiki-interactions.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd"
+      ]
+    }
+  },
+  "previous": "topic-wiki-minimum-suite.json",
+  "next": "topic-wiki-census.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd": "paper-interactions.json"
+  },
+  "topic": "../../topics/interactions.json"
+}

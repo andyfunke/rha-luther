@@ -1,0 +1,24 @@
+{
+  "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+  "node": {
+    "key": "luther:8d5f0291cf8976c025b6",
+    "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+    "type": "topic",
+    "title": "Janus",
+    "slug": "janus",
+    "html": "article-janus.html",
+    "packet": "nodes/topic-wiki-janus.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900"
+      ]
+    }
+  },
+  "previous": "topic-wiki-actor-testgen.json",
+  "next": "topic-wiki-port-janus-compare.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900": "paper-janus.json"
+  },
+  "topic": "../../topics/janus.json"
+}

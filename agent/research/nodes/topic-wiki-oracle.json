@@ -1,0 +1,24 @@
+{
+  "pin": "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+  "node": {
+    "key": "luther:28dfd87caff4b409eb5b",
+    "revision": "8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+    "type": "topic",
+    "title": "Oracle compiler",
+    "slug": "oracle",
+    "html": "article-oracle.html",
+    "packet": "nodes/topic-wiki-oracle.json",
+    "links": {
+      "motivates": [
+        "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-megistus-wire-gate.json",
+  "next": "topic-wiki-recovery-continuation.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4": "paper-oracle.json"
+  },
+  "topic": "../../topics/oracle.json"
+}

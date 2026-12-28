@@ -33,7 +33,16 @@
       "healing": "see also",
       "frozen": "see also"
     },
-    "revision": "8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721"
+    "revision": "8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+    "research": {
+      "pin": "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+      "papers": [
+        "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-oracle.json"
+    }
   },
   "sources": {
     "oracle": {
@@ -51,5 +60,6 @@
     "fit": "fit.json",
     "healing": "healing.json",
     "frozen": "frozen.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-oracle.json"
 }

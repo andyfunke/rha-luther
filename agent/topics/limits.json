@@ -27,7 +27,16 @@
       "authority": "see also",
       "specgen": "see also"
     },
-    "revision": "1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e"
+    "revision": "1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e",
+    "research": {
+      "pin": "luther:ab801062445df517ef84@1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e",
+      "papers": [
+        "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-limits.json"
+    }
   },
   "sources": {
     "luther": {
@@ -39,5 +48,6 @@
   "links": {
     "authority": "authority.json",
     "specgen": "specgen.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-limits.json"
 }

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
+  "node": {
+    "key": "luther:091bd4018f86f364f94e",
+    "revision": "114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
+    "type": "topic",
+    "title": "Inversion",
+    "slug": "inversion",
+    "html": "article-inversion.html",
+    "packet": "nodes/topic-wiki-inversion.json",
+    "links": {
+      "motivates": [
+        "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3"
+      ]
+    }
+  },
+  "previous": "topic-wiki-superlativity.json",
+  "next": "topic-wiki-opposition.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3": "paper-opposite.json"
+  },
+  "topic": "../../topics/inversion.json"
+}

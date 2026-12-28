@@ -28,7 +28,16 @@
       "daedalus": "see also",
       "dispatch-board": "see also"
     },
-    "revision": "4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f"
+    "revision": "4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+    "research": {
+      "pin": "luther:2a34164f231b4cec1284@4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+      "papers": [
+        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-use-stock.json"
+    }
   },
   "sources": {
     "luther": {
@@ -41,5 +50,6 @@
     "janus": "janus.json",
     "daedalus": "daedalus.json",
     "dispatch-board": "dispatch-board.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-use-stock.json"
 }

@@ -42,7 +42,16 @@
       "decoder": "see also",
       "artifactgen": "related subject"
     },
-    "revision": "d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa"
+    "revision": "d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa",
+    "research": {
+      "pin": "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa",
+      "papers": [
+        "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-reduce-cases.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -59,5 +68,6 @@
     "reduction": "../../topics/reduction.json",
     "decoder": "../../topics/decoder.json",
     "artifactgen": "../../topics/artifactgen.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-reduce-cases.json"
 }

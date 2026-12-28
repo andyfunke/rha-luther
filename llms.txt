@@ -5,3 +5,7 @@ Each packet contains a canonical topic, procedure, example, scope label and sour
 Resolve next relative to the current packet. Stop at null. Follow links optionally. Deduplicate topic IDs when walking across rails. A link is a reading relationship, not an execution receipt.
 For full context use [Graph](agent/graph.json). Incoming links are referenced_by. Keep conflicting names and research status with claims. Local source labels and hashes identify context unavailable on the public web.
 [Finite experimental data](evidence/experiments.json) includes generated module text and bounded witnesses.
+
+## Research
+[Research section](research.html) · [Agent index](agent/research/index.json) · [Self-contained graph](agent/research/graph.json) · [Full text](agent/research.txt)
+Research proposals only. Resolve each full key@revision in nodes. Follow motivates from a source, motivated_by from a paper, informs to a proposed use and draws_on back. Visit each full pin once to break cycles. For complete coverage use reading_order or walk previous and next from any packet. This navigation order is separate from research relationships. Resolve packet neighbor paths relative to the current packet. A short key may return multiple revisions. Links describe research questions and proposed uses, not proven findings.

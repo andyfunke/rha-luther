@@ -1,0 +1,24 @@
+{
+  "pin": "luther:2a34164f231b4cec1284@4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+  "node": {
+    "key": "luther:2a34164f231b4cec1284",
+    "revision": "4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f",
+    "type": "topic",
+    "title": "Update a stock display",
+    "slug": "use-stock",
+    "html": "article-use-stock.html",
+    "packet": "nodes/topic-wiki-use-stock.json",
+    "links": {
+      "motivates": [
+        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
+      ]
+    }
+  },
+  "previous": "topic-wiki-use-stage.json",
+  "next": "topic-wiki-rha-techno-reader.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412": "paper-corpus.json"
+  },
+  "topic": "../../topics/use-stock.json"
+}

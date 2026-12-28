@@ -32,7 +32,16 @@
       "gates": "see also",
       "negative-janus": "see also"
     },
-    "revision": "ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782"
+    "revision": "ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782",
+    "research": {
+      "pin": "luther:2b53578161c007fbcf42@ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782",
+      "papers": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-gate2.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -51,5 +60,6 @@
   "links": {
     "gates": "../../topics/gates.json",
     "negative-janus": "../../topics/negative-janus.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-gate2.json"
 }

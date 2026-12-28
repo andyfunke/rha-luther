@@ -34,7 +34,16 @@
       "source-rule": "related subject",
       "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
-    "revision": "184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b"
+    "revision": "184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b",
+    "research": {
+      "pin": "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b",
+      "papers": [
+        "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-evidence.json"
+    }
   },
   "sources": {
     "rubric": {
@@ -49,5 +58,6 @@
     "controls": "controls.json",
     "source-rule": "source-rule.json",
     "rha-techno-evidence": "rha-techno-evidence.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-evidence.json"
 }

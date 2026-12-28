@@ -93,7 +93,16 @@
       "port-ada-checkpoint": "supplies a port to",
       "port-ariadne-audit": "supplies a port to"
     },
-    "revision": "25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e"
+    "revision": "25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e",
+    "research": {
+      "pin": "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e",
+      "papers": [
+        "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-janus-compare.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -114,5 +123,6 @@
     "port-horus-settle": "port-horus-settle.json",
     "port-ada-checkpoint": "port-ada-checkpoint.json",
     "port-ariadne-audit": "port-ariadne-audit.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-janus-compare.json"
 }

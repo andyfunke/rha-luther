@@ -51,7 +51,16 @@
       "use-fix": "extended in",
       "use-stage": "extended in"
     },
-    "revision": "ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246"
+    "revision": "ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+    "research": {
+      "pin": "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+      "papers": [
+        "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-work-pair.json"
+    }
   },
   "sources": {
     "luther": {
@@ -78,5 +87,6 @@
     "use-stock": "use-stock.json",
     "use-fix": "use-fix.json",
     "use-stage": "use-stage.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-work-pair.json"
 }

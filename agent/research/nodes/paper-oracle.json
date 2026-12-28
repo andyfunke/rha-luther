@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4",
+  "node": {
+    "key": "rhapaper:ed0794aca8bf9c9408fa",
+    "revision": "03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4",
+    "type": "paper",
+    "title": "Compiler Oracle",
+    "slug": "oracle",
+    "html": "research.html#oracle",
+    "packet": "nodes/paper-oracle.json",
+    "links": {
+      "informs": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18"
+      ],
+      "motivated_by": [
+        "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721",
+        "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5"
+      ]
+    },
+    "identity_sha256": "ed0794aca8bf9c9408fac53373d1247e3d62ae30526ee4c129612acb8e845069",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "oracle"
+    },
+    "payload": {
+      "slug": "oracle",
+      "title": "Compiler Oracle",
+      "question": "Which compiler findings determine a unique correction?",
+      "challenge": "Separate a clean check, one fitted edit, multiple survivors and an unresolved implementation. Recompile and examine behavior.",
+      "refs": [
+        "oracle",
+        "@0"
+      ],
+      "use": "recovery",
+      "group": "Which repair is justified?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-root.json",
+  "next": "paper-loomrepair.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18": "paper-recovery.json",
+    "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721": "topic-wiki-oracle.json",
+    "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5": "receipt-source-0.json"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+  "node": {
+    "key": "luther:96319f355f8fa0166438",
+    "revision": "d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+    "type": "topic",
+    "title": "Archimedes",
+    "slug": "archimedes",
+    "html": "article-archimedes.html",
+    "packet": "nodes/topic-wiki-archimedes.json",
+    "links": {
+      "motivates": [
+        "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae"
+      ]
+    }
+  },
+  "previous": "topic-wiki-fit.json",
+  "next": "topic-wiki-minimum-suite.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae": "paper-archimedes.json"
+  },
+  "topic": "../../topics/archimedes.json"
+}

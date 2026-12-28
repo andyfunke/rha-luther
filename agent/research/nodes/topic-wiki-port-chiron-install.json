@@ -1,0 +1,24 @@
+{
+  "pin": "luther:1b2b97f6408c5e636921@1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+  "node": {
+    "key": "luther:1b2b97f6408c5e636921",
+    "revision": "1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa",
+    "type": "topic",
+    "title": "chiron.install",
+    "slug": "port-chiron-install",
+    "html": "article-port-chiron-install.html",
+    "packet": "nodes/topic-wiki-port-chiron-install.json",
+    "links": {
+      "motivates": [
+        "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5"
+      ]
+    }
+  },
+  "previous": "topic-wiki-independent.json",
+  "next": "topic-wiki-first-use.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5": "paper-chiron.json"
+  },
+  "topic": "../../topics/port-chiron-install.json"
+}

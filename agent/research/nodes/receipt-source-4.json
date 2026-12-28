@@ -1,0 +1,26 @@
+{
+  "pin": "rhamap:c837487c254919f28e0d@12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495",
+  "node": {
+    "key": "rhamap:c837487c254919f28e0d",
+    "revision": "12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495",
+    "type": "receipt",
+    "title": "Patron day research",
+    "slug": "@4",
+    "html": "research.html#source-4",
+    "packet": "nodes/receipt-source-4.json",
+    "links": {
+      "motivates": [
+        "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9",
+        "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87"
+      ]
+    },
+    "availability": "Citation and reverse index only. Revision is the original byte digest."
+  },
+  "previous": "topic-wiki-occurrence.json",
+  "next": "topic-wiki-principles.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9": "paper-passive.json",
+    "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87": "paper-negative.json"
+  }
+}

@@ -33,7 +33,17 @@
       "open": "see also",
       "delivery": "see also"
     },
-    "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
+    "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677",
+    "research": {
+      "pin": "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677",
+      "papers": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1",
+        "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-gate6.json"
+    }
   },
   "sources": {
     "megistus": {
@@ -51,5 +61,6 @@
     "gates": "gates.json",
     "open": "open.json",
     "delivery": "delivery.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-gate6.json"
 }

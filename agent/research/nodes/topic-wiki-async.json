@@ -1,0 +1,24 @@
+{
+  "pin": "luther:e192d114ee3f3ad0107b@bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98",
+  "node": {
+    "key": "luther:e192d114ee3f3ad0107b",
+    "revision": "bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98",
+    "type": "topic",
+    "title": "Asynchronous production and consumption",
+    "slug": "async",
+    "html": "article-async.html",
+    "packet": "nodes/topic-wiki-async.json",
+    "links": {
+      "motivates": [
+        "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-resume.json",
+  "next": "topic-wiki-insertion.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e": "paper-schedule.json"
+  },
+  "topic": "../../topics/async.json"
+}

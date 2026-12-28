@@ -1,0 +1,24 @@
+{
+  "pin": "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
+  "node": {
+    "key": "luther:ecc70f0258c7eb2828cc",
+    "revision": "cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e",
+    "type": "topic",
+    "title": "Semantic compaction",
+    "slug": "semantic-compaction",
+    "html": "article-semantic-compaction.html",
+    "packet": "nodes/topic-wiki-semantic-compaction.json",
+    "links": {
+      "motivates": [
+        "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291"
+      ]
+    }
+  },
+  "previous": "topic-wiki-density.json",
+  "next": "topic-wiki-use-guide.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291": "paper-compaction.json"
+  },
+  "topic": "../../topics/semantic-compaction.json"
+}

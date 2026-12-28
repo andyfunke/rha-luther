@@ -34,7 +34,16 @@
       "controls": "see also",
       "join": "see also"
     },
-    "revision": "14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b"
+    "revision": "14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b",
+    "research": {
+      "pin": "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b",
+      "papers": [
+        "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-challenge.json"
+    }
   },
   "sources": {
     "daedalus": {
@@ -52,5 +61,6 @@
     "daedalus": "daedalus.json",
     "controls": "controls.json",
     "join": "join.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-challenge.json"
 }

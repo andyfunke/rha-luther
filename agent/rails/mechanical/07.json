@@ -49,7 +49,16 @@
       "recipient-entity": "related subject",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
+    "revision": "a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2",
+    "research": {
+      "pin": "luther:aa94f0528e75c09a2cdf@a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2",
+      "papers": [
+        "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-join.json"
+    }
   },
   "previous": "06.json",
   "next": "08.json",
@@ -71,5 +80,6 @@
     "wiring": "../../topics/wiring.json",
     "recipient-entity": "../../topics/recipient-entity.json",
     "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-join.json"
 }

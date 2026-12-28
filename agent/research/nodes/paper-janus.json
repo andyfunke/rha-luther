@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900",
+  "node": {
+    "key": "rhapaper:b5156bede63998ddbca7",
+    "revision": "1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900",
+    "type": "paper",
+    "title": "Janus and the structure of alternatives",
+    "slug": "janus",
+    "html": "research.html#janus",
+    "packet": "nodes/paper-janus.json",
+    "links": {
+      "informs": [
+        "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18"
+      ],
+      "motivated_by": [
+        "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+        "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e"
+      ],
+      "draws_on": [
+        "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067"
+      ]
+    },
+    "identity_sha256": "b5156bede63998ddbca76a1d76c37e3b7d1a756f7df82cfaade99d5284a228c3",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "janus"
+    },
+    "payload": {
+      "slug": "janus",
+      "title": "Janus and the structure of alternatives",
+      "question": "What is common work across worlds and what depends on a choice?",
+      "challenge": "Retain rival premises until an observation separates their consequences. Preserve the shared work.",
+      "refs": [
+        "janus",
+        "port-janus-compare"
+      ],
+      "use": "hj",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-pair.json",
+  "next": "paper-positive.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18": "paper-hj.json",
+    "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17": "topic-wiki-janus.json",
+    "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e": "topic-wiki-port-janus-compare.json",
+    "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067": "paper-parallel.json"
+  }
+}

@@ -39,7 +39,16 @@
       "upward": "see also",
       "root": "see also"
     },
-    "revision": "d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614"
+    "revision": "d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614",
+    "research": {
+      "pin": "luther:0cfc64677fcd9a5f918e@d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614",
+      "papers": [
+        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-lower.json"
+    }
   },
   "previous": "06.json",
   "next": "08.json",
@@ -59,5 +68,6 @@
     "megistus": "../../topics/megistus.json",
     "upward": "../../topics/upward.json",
     "root": "../../topics/root.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-lower.json"
 }

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:2d58909ee48f8a251400@90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+  "node": {
+    "key": "luther:2d58909ee48f8a251400",
+    "revision": "90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+    "type": "topic",
+    "title": "Epoch",
+    "slug": "epoch",
+    "html": "article-epoch.html",
+    "packet": "nodes/topic-wiki-epoch.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-admit.json",
+  "next": "topic-wiki-port-horus-epochs.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb": "paper-epoch.json"
+  },
+  "topic": "../../topics/epoch.json"
+}

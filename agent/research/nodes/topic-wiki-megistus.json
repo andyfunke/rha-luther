@@ -1,0 +1,24 @@
+{
+  "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+  "node": {
+    "key": "luther:15b9d4cd024a3aa6df1f",
+    "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+    "type": "topic",
+    "title": "Trismegistus",
+    "slug": "megistus",
+    "html": "article-megistus.html",
+    "packet": "nodes/topic-wiki-megistus.json",
+    "links": {
+      "motivates": [
+        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f"
+      ]
+    }
+  },
+  "previous": "topic-wiki-gate6.json",
+  "next": "topic-wiki-lower.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f": "paper-megistus.json"
+  },
+  "topic": "../../topics/megistus.json"
+}

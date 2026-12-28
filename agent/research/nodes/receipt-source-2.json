@@ -1,0 +1,28 @@
+{
+  "pin": "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce",
+  "node": {
+    "key": "rhamap:db07341e612ce946e991",
+    "revision": "c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce",
+    "type": "receipt",
+    "title": "Finite mathematical checks",
+    "slug": "@2",
+    "html": "research.html#source-2",
+    "packet": "nodes/receipt-source-2.json",
+    "links": {
+      "motivates": [
+        "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd",
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+        "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759"
+      ]
+    },
+    "availability": "Citation and reverse index only. Revision is the original byte digest."
+  },
+  "previous": "topic-wiki-coherence.json",
+  "next": "topic-wiki-negative.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd": "paper-ordering.json",
+    "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc": "paper-decoder.json",
+    "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759": "paper-jig.json"
+  }
+}

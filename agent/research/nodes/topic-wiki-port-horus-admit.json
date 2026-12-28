@@ -1,0 +1,24 @@
+{
+  "pin": "luther:b00413c2d93cd3f2ad1e@9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+  "node": {
+    "key": "luther:b00413c2d93cd3f2ad1e",
+    "revision": "9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+    "type": "topic",
+    "title": "horus.admit",
+    "slug": "port-horus-admit",
+    "html": "article-port-horus-admit.html",
+    "packet": "nodes/topic-wiki-port-horus-admit.json",
+    "links": {
+      "motivates": [
+        "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4"
+      ]
+    }
+  },
+  "previous": "topic-wiki-dispatch.json",
+  "next": "topic-wiki-epoch.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4": "paper-horus.json"
+  },
+  "topic": "../../topics/port-horus-admit.json"
+}

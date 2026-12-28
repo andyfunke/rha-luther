@@ -1,0 +1,24 @@
+{
+  "pin": "luther:9e3ac3eb349d4a42cb2f@3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+  "node": {
+    "key": "luther:9e3ac3eb349d4a42cb2f",
+    "revision": "3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45",
+    "type": "topic",
+    "title": "megistus.root_integration_testgen",
+    "slug": "port-megistus-root-integration-testgen",
+    "html": "article-port-megistus-root-integration-testgen.html",
+    "packet": "nodes/topic-wiki-port-megistus-root-integration-testgen.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ]
+    }
+  },
+  "previous": "topic-wiki-root.json",
+  "next": "topic-wiki-port-horus-root-join.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9": "paper-root.json"
+  },
+  "topic": "../../topics/port-megistus-root-integration-testgen.json"
+}

@@ -1,0 +1,26 @@
+{
+  "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+  "node": {
+    "key": "luther:6c6fa535489567d0f069",
+    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+    "type": "topic",
+    "title": "CodeGen",
+    "slug": "codegen",
+    "html": "article-codegen.html",
+    "packet": "nodes/topic-wiki-codegen.json",
+    "links": {
+      "motivates": [
+        "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ]
+    }
+  },
+  "previous": "receipt-source-1.json",
+  "next": "topic-wiki-port-megistus-code.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec": "paper-codegen.json",
+    "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": "paper-dual.json"
+  },
+  "topic": "../../topics/codegen.json"
+}

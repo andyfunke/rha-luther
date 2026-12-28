@@ -1,0 +1,24 @@
+{
+  "pin": "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8",
+  "node": {
+    "key": "luther:34d72de046b22fb799e6",
+    "revision": "43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8",
+    "type": "topic",
+    "title": "Recipient effect",
+    "slug": "recipient",
+    "html": "article-recipient.html",
+    "packet": "nodes/topic-wiki-recipient.json",
+    "links": {
+      "motivates": [
+        "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b"
+      ]
+    }
+  },
+  "previous": "topic-wiki-convergence.json",
+  "next": "topic-wiki-recipient-entity.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b": "paper-attainment.json"
+  },
+  "topic": "../../topics/recipient.json"
+}

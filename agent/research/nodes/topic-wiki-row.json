@@ -1,0 +1,24 @@
+{
+  "pin": "luther:6b72323226d0e1c8082d@6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4",
+  "node": {
+    "key": "luther:6b72323226d0e1c8082d",
+    "revision": "6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4",
+    "type": "topic",
+    "title": "Jacquard row",
+    "slug": "row",
+    "html": "article-row.html",
+    "packet": "nodes/topic-wiki-row.json",
+    "links": {
+      "motivates": [
+        "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f"
+      ]
+    }
+  },
+  "previous": "topic-wiki-jacquard.json",
+  "next": "topic-wiki-rubric-row.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f": "paper-jacquard.json"
+  },
+  "topic": "../../topics/row.json"
+}

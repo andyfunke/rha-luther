@@ -1,0 +1,56 @@
+{
+  "pin": "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+  "node": {
+    "key": "rhapaper:183036a5691fff7d6285",
+    "revision": "f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+    "type": "paper",
+    "title": "Corruptibility",
+    "slug": "risk",
+    "html": "research.html#risk",
+    "packet": "nodes/paper-risk.json",
+    "links": {
+      "informs": [
+        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0"
+      ],
+      "motivated_by": [
+        "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07",
+        "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+        "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      ],
+      "draws_on": [
+        "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e"
+      ]
+    },
+    "identity_sha256": "183036a5691fff7d62850e9ce4ab1e488ad69ef15dfd1ac3b767d1b7a896d1b5",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "risk"
+    },
+    "payload": {
+      "slug": "risk",
+      "title": "Corruptibility",
+      "question": "Can susceptibility to semantic loss be predicted before the transformation?",
+      "challenge": "Perturb recipient, quantifier and exception separately. Decide whether prospective risk changes a decision beyond retrospective Demerit.",
+      "refs": [
+        "corruptibility",
+        "corruption",
+        "@3"
+      ],
+      "use": "hardening",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-falseflag.json",
+  "next": "paper-hardening.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0": "paper-hardening.json",
+    "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07": "topic-wiki-corruptibility.json",
+    "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479": "topic-wiki-corruption.json",
+    "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598": "receipt-source-3.json",
+    "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e": "paper-loss.json"
+  }
+}

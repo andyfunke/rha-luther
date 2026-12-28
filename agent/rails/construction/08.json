@@ -39,7 +39,16 @@
       "controls": "see also",
       "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
     },
-    "revision": "7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5"
+    "revision": "7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5",
+    "research": {
+      "pin": "luther:413135cc96c3a3137bb9@7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5",
+      "papers": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-admission.json"
+    }
   },
   "previous": "07.json",
   "next": "09.json",
@@ -60,5 +69,6 @@
     "hecate": "../../topics/hecate.json",
     "controls": "../../topics/controls.json",
     "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-admission.json"
 }

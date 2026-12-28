@@ -1,0 +1,24 @@
+{
+  "pin": "luther:56bf3862f6b3155a8c65@eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d",
+  "node": {
+    "key": "luther:56bf3862f6b3155a8c65",
+    "revision": "eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d",
+    "type": "topic",
+    "title": "horus.wire",
+    "slug": "port-horus-wire",
+    "html": "article-port-horus-wire.html",
+    "packet": "nodes/topic-wiki-port-horus-wire.json",
+    "links": {
+      "motivates": [
+        "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6"
+      ]
+    }
+  },
+  "previous": "topic-wiki-wiring.json",
+  "next": "receipt-source-7.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6": "paper-compose.json"
+  },
+  "topic": "../../topics/port-horus-wire.json"
+}

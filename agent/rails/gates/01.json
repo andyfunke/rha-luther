@@ -54,7 +54,17 @@
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
       "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
-    "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
+    "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+    "research": {
+      "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+      "papers": [
+        "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f",
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-jacquard.json"
+    }
   },
   "previous": null,
   "next": "02.json",
@@ -77,5 +87,6 @@
     "specgen": "../../topics/specgen.json",
     "rha-techno-exchange": "../../topics/rha-techno-exchange.json",
     "rha-techno-example": "../../topics/rha-techno-example.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-jacquard.json"
 }

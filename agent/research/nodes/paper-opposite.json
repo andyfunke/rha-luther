@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3",
+  "node": {
+    "key": "rhapaper:2433f87190ffa3750281",
+    "revision": "061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3",
+    "type": "paper",
+    "title": "Inversion and opposition",
+    "slug": "opposite",
+    "html": "research.html#opposite",
+    "packet": "nodes/paper-opposite.json",
+    "links": {
+      "informs": [
+        "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9"
+      ],
+      "motivated_by": [
+        "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047",
+        "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9"
+      ]
+    },
+    "identity_sha256": "2433f87190ffa3750281eea33535b4facae3a9dc72254b9ede4cbe27d35963fb",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "opposite"
+    },
+    "payload": {
+      "slug": "opposite",
+      "title": "Inversion and opposition",
+      "question": "When does maximal contrast expose a better option?",
+      "challenge": "Reverse a direction under an asymmetric constraint. The farthest rival can be infeasible.",
+      "refs": [
+        "inversion",
+        "opposition"
+      ],
+      "use": "direction",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-direction.json",
+  "next": "paper-demerit.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9": "paper-direction.json",
+    "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047": "topic-wiki-inversion.json",
+    "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9": "topic-wiki-opposition.json"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+  "node": {
+    "key": "rhapaper:56160c5a95ca3997d7d2",
+    "revision": "4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e",
+    "type": "paper",
+    "title": "Parallax",
+    "slug": "parallax",
+    "html": "research.html#parallax",
+    "packet": "nodes/paper-parallax.json",
+    "links": {
+      "informs": [
+        "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b"
+      ],
+      "motivated_by": [
+        "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+      ]
+    },
+    "identity_sha256": "56160c5a95ca3997d7d2e0745f11b8f4a3c3e19f9301665655f961549ece5b1f",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "parallax"
+    },
+    "payload": {
+      "slug": "parallax",
+      "title": "Parallax",
+      "question": "Can apparent advancement at one observation point disappear at another?",
+      "challenge": "Compare retained intentions, admitted tests and recipient effects for the same revision.",
+      "refs": [
+        "parallax"
+      ],
+      "use": "attainment",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-ada.json",
+  "next": "paper-obviate.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b": "paper-attainment.json",
+    "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53": "topic-wiki-parallax.json"
+  }
+}

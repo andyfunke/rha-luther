@@ -36,7 +36,16 @@
       "recipient-entity": "related subject",
       "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
     },
-    "revision": "2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241"
+    "revision": "2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241",
+    "research": {
+      "pin": "luther:708913c22e16a75b335b@2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241",
+      "papers": [
+        "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-contract.json"
+    }
   },
   "sources": {
     "rubric": {
@@ -51,5 +60,6 @@
     "recipient": "recipient.json",
     "recipient-entity": "recipient-entity.json",
     "rha-techno-exchange": "rha-techno-exchange.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-contract.json"
 }

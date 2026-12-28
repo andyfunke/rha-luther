@@ -15,6 +15,12 @@ function search(e){
  const a=document.createElement('a'),li=document.createElement('li')
  a.href='article-'+id+'.html';a.textContent=title;li.append(a);ul.append(li)
  }
+ const papers=(typeof researchPapers==='undefined'?[]:researchPapers).filter(x=>x[2].includes(q))
+ res.textContent+=' · '+papers.length+' research proposals'
+ for(const [url,title] of papers){
+  const li=document.createElement('li'),a=document.createElement('a')
+  a.href=url;a.textContent='Research · '+title;li.append(a);ul.append(li)
+ }
  res.append(ul)
 }
 get('q').oninput=search

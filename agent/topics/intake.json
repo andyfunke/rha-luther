@@ -27,7 +27,16 @@
       "loom": "see also",
       "open": "see also"
     },
-    "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb"
+    "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+    "research": {
+      "pin": "luther:4684d13d5b82c4fd6670@9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+      "papers": [
+        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-intake.json"
+    }
   },
   "sources": {
     "loom": {
@@ -40,5 +49,6 @@
     "legis": "legis.json",
     "loom": "loom.json",
     "open": "open.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-intake.json"
 }

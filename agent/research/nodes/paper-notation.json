@@ -1,0 +1,50 @@
+{
+  "pin": "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e",
+  "node": {
+    "key": "rhapaper:b4a9b31a7f5a308b004a",
+    "revision": "4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e",
+    "type": "paper",
+    "title": "Loom Notation",
+    "slug": "notation",
+    "html": "research.html#notation",
+    "packet": "nodes/paper-notation.json",
+    "links": {
+      "informs": [
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a"
+      ],
+      "motivated_by": [
+        "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1"
+      ],
+      "draws_on": [
+        "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037"
+      ]
+    },
+    "identity_sha256": "b4a9b31a7f5a308b004a27423a59e627bac10e251d1f6f2b887ef45e22bf0a02",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "notation"
+    },
+    "payload": {
+      "slug": "notation",
+      "title": "Loom Notation",
+      "question": "Can a single assignment retain the relevant whole of a commission?",
+      "challenge": "Compare local extracts with relationship-preserving projections on obligations that span distant clauses.",
+      "refs": [
+        "notation"
+      ],
+      "use": "projection",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-cases.json",
+  "next": "paper-assembly.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": "paper-projection.json",
+    "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1": "topic-wiki-notation.json",
+    "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037": "paper-assembly.json"
+  }
+}

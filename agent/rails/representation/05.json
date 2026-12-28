@@ -36,7 +36,16 @@
       "bloom": "see also",
       "insertion": "see also"
     },
-    "revision": "b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e"
+    "revision": "b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+    "research": {
+      "pin": "luther:7ff1432cecbc5f55c844@b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+      "papers": [
+        "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-executable-table.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -56,5 +65,6 @@
     "superlativity": "../../topics/superlativity.json",
     "bloom": "../../topics/bloom.json",
     "insertion": "../../topics/insertion.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-executable-table.json"
 }

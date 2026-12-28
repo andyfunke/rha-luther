@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca",
+  "node": {
+    "key": "rhapaper:6c9009669c2574e63478",
+    "revision": "14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca",
+    "type": "paper",
+    "title": "ResearchGen",
+    "slug": "research",
+    "html": "research.html#research",
+    "packet": "nodes/paper-research.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559",
+        "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f"
+      ],
+      "informs": [
+        "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d"
+      ],
+      "motivated_by": [
+        "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d"
+      ]
+    },
+    "identity_sha256": "6c9009669c2574e63478f756371c689830f657e3731e24e756da719b6ec3bb5b",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "research"
+    },
+    "payload": {
+      "slug": "research",
+      "title": "ResearchGen",
+      "question": "Can an organized investigation discover a decisive experiment sooner?",
+      "challenge": "Compare proposed experiments under equal allowance. Score discrimination on a held-out rival explanation.",
+      "refs": [
+        "researchgen"
+      ],
+      "use": "growth",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-cra.json",
+  "next": "paper-artifact.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559": "paper-rra.json",
+    "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f": "paper-cra.json",
+    "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d": "paper-growth.json",
+    "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d": "topic-wiki-researchgen.json"
+  }
+}

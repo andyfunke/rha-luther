@@ -1,0 +1,24 @@
+{
+  "pin": "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4",
+  "node": {
+    "key": "luther:9a027b2df34e8f05c793",
+    "revision": "3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4",
+    "type": "topic",
+    "title": "Open work",
+    "slug": "open",
+    "html": "article-open.html",
+    "packet": "nodes/topic-wiki-open.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837"
+      ]
+    }
+  },
+  "previous": "topic-wiki-horizon.json",
+  "next": "topic-wiki-exo.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837": "paper-horizon.json"
+  },
+  "topic": "../../topics/open.json"
+}

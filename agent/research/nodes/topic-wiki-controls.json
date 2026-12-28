@@ -1,0 +1,24 @@
+{
+  "pin": "luther:dc0cf937567764a9e0fb@f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
+  "node": {
+    "key": "luther:dc0cf937567764a9e0fb",
+    "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc",
+    "type": "topic",
+    "title": "Positive, adverse and invariant twins",
+    "slug": "controls",
+    "html": "article-controls.html",
+    "packet": "nodes/topic-wiki-controls.json",
+    "links": {
+      "motivates": [
+        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
+      ]
+    }
+  },
+  "previous": "topic-wiki-telemetry.json",
+  "next": "topic-wiki-lawful-variation.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8": "paper-canary.json"
+  },
+  "topic": "../../topics/controls.json"
+}

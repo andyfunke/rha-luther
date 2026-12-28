@@ -130,7 +130,16 @@
       "port-ada-checkpoint": "supplies a port to",
       "port-horus-intervene": "supplies a port to"
     },
-    "revision": "711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9"
+    "revision": "711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9",
+    "research": {
+      "pin": "luther:db72391b028e856b9fa9@711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9",
+      "papers": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-megistus-wire-gate.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -152,5 +161,6 @@
     "port-horus-settle": "port-horus-settle.json",
     "port-ada-checkpoint": "port-ada-checkpoint.json",
     "port-horus-intervene": "port-horus-intervene.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-megistus-wire-gate.json"
 }

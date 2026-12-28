@@ -30,7 +30,16 @@
       "boundary": "see also",
       "supergit": "see also"
     },
-    "revision": "90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a"
+    "revision": "90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+    "research": {
+      "pin": "luther:2d58909ee48f8a251400@90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a",
+      "papers": [
+        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-epoch.json"
+    }
   },
   "sources": {
     "wrapper": {
@@ -48,5 +57,6 @@
     "dispatch": "dispatch.json",
     "boundary": "boundary.json",
     "supergit": "supergit.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-epoch.json"
 }

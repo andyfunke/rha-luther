@@ -1,0 +1,54 @@
+{
+  "pin": "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c",
+  "node": {
+    "key": "rhapaper:825f36331d42c31fdcfd",
+    "revision": "e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c",
+    "type": "paper",
+    "title": "Fidelity across revisions",
+    "slug": "fidelity",
+    "html": "research.html#fidelity",
+    "packet": "nodes/paper-fidelity.json",
+    "links": {
+      "informs": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "motivated_by": [
+        "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5",
+        "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70"
+      ],
+      "draws_on": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970",
+        "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18"
+      ]
+    },
+    "identity_sha256": "825f36331d42c31fdcfd1c658222ad29095a074eb07d76fd31ebcd11e39481d8",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "fidelity"
+    },
+    "payload": {
+      "slug": "fidelity",
+      "title": "Fidelity across revisions",
+      "question": "Which meaning must survive a change of representation?",
+      "challenge": "Carry a protected exception through three faithful-looking rewrites and compare the terminal effect to the original promise.",
+      "refs": [
+        "rha-techno-fidelity",
+        "preserve"
+      ],
+      "use": "dual",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-hardening.json",
+  "next": "paper-agreement.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": "paper-dual.json",
+    "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5": "topic-wiki-rha-techno-fidelity.json",
+    "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70": "topic-wiki-preserve.json",
+    "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18": "paper-artifact.json"
+  }
+}

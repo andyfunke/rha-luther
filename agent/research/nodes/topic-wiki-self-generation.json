@@ -1,0 +1,24 @@
+{
+  "pin": "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+  "node": {
+    "key": "luther:47048cd27b15bbf619f2",
+    "revision": "072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb",
+    "type": "topic",
+    "title": "Daedalus and self-generation",
+    "slug": "self-generation",
+    "html": "article-self-generation.html",
+    "packet": "nodes/topic-wiki-self-generation.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2"
+      ]
+    }
+  },
+  "previous": "topic-wiki-recursive-construction.json",
+  "next": "topic-wiki-factory.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2": "paper-recursive.json"
+  },
+  "topic": "../../topics/self-generation.json"
+}

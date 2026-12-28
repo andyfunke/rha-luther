@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+  "node": {
+    "key": "rhapaper:a0cf53351dc144ec0785",
+    "revision": "2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc",
+    "type": "paper",
+    "title": "Observation sufficiency",
+    "slug": "decoder",
+    "html": "research.html#decoder",
+    "packet": "nodes/paper-decoder.json",
+    "links": {
+      "informs": [
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a"
+      ],
+      "motivated_by": [
+        "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f",
+        "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+        "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce"
+      ]
+    },
+    "identity_sha256": "a0cf53351dc144ec078592b3fdb70c60cde1f2ca997a538f67b0c3599b4fdc9a",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "decoder"
+    },
+    "payload": {
+      "slug": "decoder",
+      "title": "Observation sufficiency",
+      "question": "Can any deterministic reader answer correctly from this view?",
+      "challenge": "Two histories share a view and demand incompatible answers. For set-valued answers test the intersection over the whole class.",
+      "refs": [
+        "decoder",
+        "collision",
+        "@2"
+      ],
+      "use": "projection",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-agreement.json",
+  "next": "paper-choice.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": "paper-projection.json",
+    "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f": "topic-wiki-decoder.json",
+    "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4": "topic-wiki-collision.json",
+    "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce": "receipt-source-2.json"
+  }
+}

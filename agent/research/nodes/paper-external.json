@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288",
+  "node": {
+    "key": "rhapaper:2e09ae19b3ac75010271",
+    "revision": "a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288",
+    "type": "paper",
+    "title": "Exoconvergence",
+    "slug": "external",
+    "html": "research.html#external",
+    "packet": "nodes/paper-external.json",
+    "links": {
+      "informs": [
+        "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54"
+      ],
+      "motivated_by": [
+        "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
+      ]
+    },
+    "identity_sha256": "2e09ae19b3ac750102718b61061fa57f29d68cf7186f9b89e488425e069f2a6a",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "external"
+    },
+    "payload": {
+      "slug": "external",
+      "title": "Exoconvergence",
+      "question": "What if an unrelated producer fulfills the commission?",
+      "challenge": "Keep the destination correct after removing the commissioned producer. Preserve fulfillment and revise credit separately.",
+      "refs": [
+        "exo"
+      ],
+      "use": "attribution",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-horizon.json",
+  "next": "paper-falseflag.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54": "paper-attribution.json",
+    "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383": "topic-wiki-exo.json"
+  }
+}

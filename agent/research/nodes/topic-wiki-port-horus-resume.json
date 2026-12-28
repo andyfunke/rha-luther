@@ -1,0 +1,24 @@
+{
+  "pin": "luther:a27ce7f06a394c6df88f@112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a",
+  "node": {
+    "key": "luther:a27ce7f06a394c6df88f",
+    "revision": "112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a",
+    "type": "topic",
+    "title": "horus.resume",
+    "slug": "port-horus-resume",
+    "html": "article-port-horus-resume.html",
+    "packet": "nodes/topic-wiki-port-horus-resume.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-defer.json",
+  "next": "topic-wiki-async.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": "paper-continue.json"
+  },
+  "topic": "../../topics/port-horus-resume.json"
+}

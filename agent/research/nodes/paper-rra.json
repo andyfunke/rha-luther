@@ -1,0 +1,50 @@
+{
+  "pin": "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559",
+  "node": {
+    "key": "rhapaper:6507bbe90935fd6fe2ec",
+    "revision": "cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559",
+    "type": "paper",
+    "title": "Recursive Research Algorithm",
+    "slug": "rra",
+    "html": "research.html#rra",
+    "packet": "nodes/paper-rra.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94"
+      ],
+      "informs": [
+        "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca"
+      ],
+      "motivated_by": [
+        "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008"
+      ]
+    },
+    "identity_sha256": "6507bbe90935fd6fe2ec5759bd472cd2bd60340db2c35811bb3d5e76163b7f47",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "rra"
+    },
+    "payload": {
+      "slug": "rra",
+      "title": "Recursive Research Algorithm",
+      "question": "Which subordinate question is worth pursuing?",
+      "challenge": "Resolve a child question and require a change to the parent conclusion or a justified finding of irrelevance.",
+      "refs": [
+        "rra"
+      ],
+      "use": "research",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-search.json",
+  "next": "paper-cra.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94": "paper-search.json",
+    "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca": "paper-research.json",
+    "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008": "topic-wiki-rra.json"
+  }
+}

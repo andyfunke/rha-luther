@@ -26,7 +26,16 @@
       "reconstruction": "see also",
       "upward": "see also"
     },
-    "revision": "cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8"
+    "revision": "cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8",
+    "research": {
+      "pin": "luther:dd323671ccd1889aa297@cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8",
+      "papers": [
+        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-reverse-check.json"
+    }
   },
   "sources": {
     "luther": {
@@ -38,5 +47,6 @@
   "links": {
     "reconstruction": "reconstruction.json",
     "upward": "upward.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-reverse-check.json"
 }

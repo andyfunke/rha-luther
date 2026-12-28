@@ -55,7 +55,17 @@
       "researchgen": "related subject",
       "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
     },
-    "revision": "af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165"
+    "revision": "af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165",
+    "research": {
+      "pin": "luther:1f2f54bd7ee0b9fd7c54@af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165",
+      "papers": [
+        "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5",
+        "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-fit.json"
+    }
   },
   "previous": "08.json",
   "next": "10.json",
@@ -79,5 +89,6 @@
     "artifactgen": "../../topics/artifactgen.json",
     "researchgen": "../../topics/researchgen.json",
     "rha-techno-capability": "../../topics/rha-techno-capability.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-fit.json"
 }

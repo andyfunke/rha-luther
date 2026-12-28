@@ -1,0 +1,24 @@
+{
+  "pin": "luther:492b4da06d41d2e94bdf@b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+  "node": {
+    "key": "luther:492b4da06d41d2e94bdf",
+    "revision": "b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f",
+    "type": "topic",
+    "title": "The Architecture of Continuation",
+    "slug": "rha-techno-continuation",
+    "html": "article-rha-techno-continuation.html",
+    "packet": "nodes/topic-wiki-rha-techno-continuation.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-continuation.json",
+  "next": "topic-wiki-port-horus-defer.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": "paper-continue.json"
+  },
+  "topic": "../../topics/rha-techno-continuation.json"
+}

@@ -1,0 +1,50 @@
+{
+  "pin": "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18",
+  "node": {
+    "key": "rhapaper:0f3f7495a7309e706956",
+    "revision": "1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18",
+    "type": "paper",
+    "title": "Hecate → Janus",
+    "slug": "hj",
+    "html": "research.html#hj",
+    "packet": "nodes/paper-hj.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900"
+      ],
+      "informs": [
+        "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea"
+      ],
+      "motivated_by": [
+        "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
+      ]
+    },
+    "identity_sha256": "0f3f7495a7309e706956ec88d9cf309207e2a9fa6a269c981891255788c2aa1f",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "hj"
+    },
+    "payload": {
+      "slug": "hj",
+      "title": "Hecate → Janus",
+      "question": "Which proposed equivalence hides a consequential distinction?",
+      "challenge": "Turn rival readings into a case that separates them and identify what can proceed either way.",
+      "refs": [
+        "transfer-register"
+      ],
+      "use": "jh",
+      "group": "What crosses a Patron boundary?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-contract.json",
+  "next": "paper-jh.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900": "paper-janus.json",
+    "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea": "paper-jh.json",
+    "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe": "topic-wiki-transfer-register.json"
+  }
+}

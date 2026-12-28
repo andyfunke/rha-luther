@@ -1,0 +1,24 @@
+{
+  "pin": "luther:e313ee22c8aafc86d418@629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048",
+  "node": {
+    "key": "luther:e313ee22c8aafc86d418",
+    "revision": "629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048",
+    "type": "topic",
+    "title": "Six judgments",
+    "slug": "gates",
+    "html": "article-gates.html",
+    "packet": "nodes/topic-wiki-gates.json",
+    "links": {
+      "motivates": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ]
+    }
+  },
+  "previous": "topic-wiki-admission.json",
+  "next": "topic-wiki-gate2.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": "paper-judgments.json"
+  },
+  "topic": "../../topics/gates.json"
+}

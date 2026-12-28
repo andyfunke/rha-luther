@@ -120,7 +120,16 @@
       "artifact-credit": "see also",
       "researchgen": "see also"
     },
-    "revision": "7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642"
+    "revision": "7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642",
+    "research": {
+      "pin": "luther:d6050e2e896c56100bbe@7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642",
+      "papers": [
+        "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-artifactgen.json"
+    }
   },
   "previous": "05.json",
   "next": "07.json",
@@ -158,5 +167,6 @@
     "ada": "../../topics/ada.json",
     "artifact-credit": "../../topics/artifact-credit.json",
     "researchgen": "../../topics/researchgen.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-artifactgen.json"
 }

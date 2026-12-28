@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43",
+  "node": {
+    "key": "rhapaper:3a981b213befc4423b7d",
+    "revision": "f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43",
+    "type": "paper",
+    "title": "Atlas and the inspection of a program",
+    "slug": "atlas",
+    "html": "research.html#atlas",
+    "packet": "nodes/paper-atlas.json",
+    "links": {
+      "informs": [
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a"
+      ],
+      "motivated_by": [
+        "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef"
+      ]
+    },
+    "identity_sha256": "3a981b213befc4423b7dfbe0959966679cb767ad2ef8185eac9c5a9a8cb3403c",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "atlas"
+    },
+    "payload": {
+      "slug": "atlas",
+      "title": "Atlas and the inspection of a program",
+      "question": "Can a reader discover a consequential relationship through its representation?",
+      "challenge": "Predict an effect from the displayed relationships and trace the prediction back to the original program.",
+      "refs": [
+        "atlas"
+      ],
+      "use": "projection",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-artifact.json",
+  "next": "paper-recursive.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": "paper-projection.json",
+    "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef": "topic-wiki-atlas.json"
+  }
+}

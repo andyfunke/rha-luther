@@ -1,0 +1,24 @@
+{
+  "pin": "luther:4684d13d5b82c4fd6670@9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+  "node": {
+    "key": "luther:4684d13d5b82c4fd6670",
+    "revision": "9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb",
+    "type": "topic",
+    "title": "Loom snapshot intake",
+    "slug": "intake",
+    "html": "article-intake.html",
+    "packet": "nodes/topic-wiki-intake.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rha-techno-workshop.json",
+  "next": "topic-wiki-specgen.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376": "paper-workshop.json"
+  },
+  "topic": "../../topics/intake.json"
+}

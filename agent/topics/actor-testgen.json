@@ -30,7 +30,17 @@
       "born": "see also",
       "root": "see also"
     },
-    "revision": "78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46"
+    "revision": "78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46",
+    "research": {
+      "pin": "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46",
+      "papers": [
+        "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9",
+        "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-actor-testgen.json"
+    }
   },
   "sources": {
     "schedule": {
@@ -54,5 +64,6 @@
     "lower": "lower.json",
     "born": "born.json",
     "root": "root.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-actor-testgen.json"
 }

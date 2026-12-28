@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d",
+  "node": {
+    "key": "rhapaper:4c4816ec7c03d19856f0",
+    "revision": "7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d",
+    "type": "paper",
+    "title": "Allocation of intelligence",
+    "slug": "allocation",
+    "html": "research.html#allocation",
+    "packet": "nodes/paper-allocation.json",
+    "links": {
+      "informs": [
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "motivated_by": [
+        "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+      ]
+    },
+    "identity_sha256": "4c4816ec7c03d19856f0d93a736c3429ded68904d05d844484de918f8e0bd172",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "allocation"
+    },
+    "payload": {
+      "slug": "allocation",
+      "title": "Allocation of intelligence",
+      "question": "Which operation can a smaller executor reliably discharge?",
+      "challenge": "Replace one assignment at a time. Measure escalation, correction and obligations preserved at the recipient.",
+      "refs": [
+        "rha-techno-competition"
+      ],
+      "use": "economics",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-reader.json",
+  "next": "paper-economics.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75": "paper-economics.json",
+    "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c": "topic-wiki-rha-techno-competition.json"
+  }
+}

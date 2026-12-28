@@ -1,0 +1,24 @@
+{
+  "pin": "luther:276545d7ec0a0ea4a9ed@94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+  "node": {
+    "key": "luther:276545d7ec0a0ea4a9ed",
+    "revision": "94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9",
+    "type": "topic",
+    "title": "G4 · Composition",
+    "slug": "gate4",
+    "html": "article-gate4.html",
+    "packet": "nodes/topic-wiki-gate4.json",
+    "links": {
+      "motivates": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ]
+    }
+  },
+  "previous": "topic-wiki-discriminate.json",
+  "next": "topic-wiki-reconstruction.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": "paper-judgments.json"
+  },
+  "topic": "../../topics/gate4.json"
+}

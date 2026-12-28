@@ -1,0 +1,24 @@
+{
+  "pin": "luther:776a63b9882fd7ac117e@803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+  "node": {
+    "key": "luther:776a63b9882fd7ac117e",
+    "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+    "type": "topic",
+    "title": "Decomposition",
+    "slug": "decompose",
+    "html": "article-decompose.html",
+    "packet": "nodes/topic-wiki-decompose.json",
+    "links": {
+      "motivates": [
+        "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-boundary.json",
+  "next": "topic-wiki-join.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d": "paper-decomposition.json"
+  },
+  "topic": "../../topics/decompose.json"
+}

@@ -40,7 +40,16 @@
       "testgen": "see also",
       "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
     },
-    "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3"
+    "revision": "0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+    "research": {
+      "pin": "luther:6db8f47d165760895075@0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3",
+      "papers": [
+        "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-assay.json"
+    }
   },
   "previous": "08.json",
   "next": "10.json",
@@ -61,5 +70,6 @@
     "telemetry": "../../topics/telemetry.json",
     "testgen": "../../topics/testgen.json",
     "rha-techno-evidence": "../../topics/rha-techno-evidence.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-assay.json"
 }

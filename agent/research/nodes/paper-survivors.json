@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d",
+  "node": {
+    "key": "rhapaper:57c01db9652439ba475b",
+    "revision": "cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d",
+    "type": "paper",
+    "title": "The thirteen indistinguishable variations",
+    "slug": "survivors",
+    "html": "research.html#survivors",
+    "packet": "nodes/paper-survivors.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b"
+      ],
+      "informs": [
+        "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae"
+      ],
+      "motivated_by": [
+        "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80",
+        "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495"
+      ]
+    },
+    "identity_sha256": "57c01db9652439ba475b96eb7431985328227f610726c5ad4458afe6dae194ce",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "survivors"
+    },
+    "payload": {
+      "slug": "survivors",
+      "title": "The thirteen indistinguishable variations",
+      "question": "What does a surviving alternative actually mean?",
+      "challenge": "For each stored same entry seek a separating case, equivalence proof, unreachable premise or unresolved search. Keep attribution open.",
+      "refs": [
+        "mechanical-testgen",
+        "@1"
+      ],
+      "use": "archimedes",
+      "group": "What can a specification manufacture?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-dual.json",
+  "next": "paper-compose.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b": "paper-testgen.json",
+    "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae": "paper-archimedes.json",
+    "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80": "topic-wiki-mechanical-testgen.json",
+    "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495": "receipt-source-1.json"
+  }
+}

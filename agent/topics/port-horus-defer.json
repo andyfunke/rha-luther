@@ -64,7 +64,16 @@
       "port-horus-resume": "supplies a port to",
       "port-horus-partial": "supplies a port to"
     },
-    "revision": "62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0"
+    "revision": "62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+    "research": {
+      "pin": "luther:9d08f74ccba5631e7856@62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0",
+      "papers": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-horus-defer.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -83,5 +92,6 @@
     "rail": "rail.json",
     "port-horus-resume": "port-horus-resume.json",
     "port-horus-partial": "port-horus-partial.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-horus-defer.json"
 }

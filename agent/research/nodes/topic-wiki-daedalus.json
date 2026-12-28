@@ -1,0 +1,24 @@
+{
+  "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+  "node": {
+    "key": "luther:c057cb781df32d151b51",
+    "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+    "type": "topic",
+    "title": "Daedalus",
+    "slug": "daedalus",
+    "html": "article-daedalus.html",
+    "packet": "nodes/topic-wiki-daedalus.json",
+    "links": {
+      "motivates": [
+        "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e"
+      ]
+    }
+  },
+  "previous": "topic-wiki-bitparallel.json",
+  "next": "topic-wiki-regress.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e": "paper-daedalus.json"
+  },
+  "topic": "../../topics/daedalus.json"
+}

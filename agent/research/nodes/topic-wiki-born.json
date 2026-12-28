@@ -1,0 +1,24 @@
+{
+  "pin": "luther:ebd220e7d812ecd82bc5@4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
+  "node": {
+    "key": "luther:ebd220e7d812ecd82bc5",
+    "revision": "4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931",
+    "type": "topic",
+    "title": "Born red / born green",
+    "slug": "born",
+    "html": "article-born.html",
+    "packet": "nodes/topic-wiki-born.json",
+    "links": {
+      "motivates": [
+        "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56"
+      ]
+    }
+  },
+  "previous": "receipt-source-7.json",
+  "next": "topic-wiki-port-horus-born.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56": "paper-born.json"
+  },
+  "topic": "../../topics/born.json"
+}

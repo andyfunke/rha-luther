@@ -1,0 +1,24 @@
+{
+  "pin": "luther:39c23f7c3635c210c3c6@bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0",
+  "node": {
+    "key": "luther:39c23f7c3635c210c3c6",
+    "revision": "bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0",
+    "type": "topic",
+    "title": "horus.epochs",
+    "slug": "port-horus-epochs",
+    "html": "article-port-horus-epochs.html",
+    "packet": "nodes/topic-wiki-port-horus-epochs.json",
+    "links": {
+      "motivates": [
+        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
+      ]
+    }
+  },
+  "previous": "topic-wiki-epoch.json",
+  "next": "topic-wiki-port-horus-epoch-join.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb": "paper-epoch.json"
+  },
+  "topic": "../../topics/port-horus-epochs.json"
+}

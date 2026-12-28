@@ -1,0 +1,24 @@
+{
+  "pin": "luther:2cf048635872fb7e5bbc@ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
+  "node": {
+    "key": "luther:2cf048635872fb7e5bbc",
+    "revision": "ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830",
+    "type": "topic",
+    "title": "hecate.enumerate",
+    "slug": "port-hecate-enumerate",
+    "html": "article-port-hecate-enumerate.html",
+    "packet": "nodes/topic-wiki-port-hecate-enumerate.json",
+    "links": {
+      "motivates": [
+        "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912"
+      ]
+    }
+  },
+  "previous": "topic-wiki-enumerate.json",
+  "next": "topic-wiki-recursion.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912": "paper-enumeration.json"
+  },
+  "topic": "../../topics/port-hecate-enumerate.json"
+}

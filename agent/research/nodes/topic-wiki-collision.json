@@ -1,0 +1,24 @@
+{
+  "pin": "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+  "node": {
+    "key": "luther:b5e004870a5d8deb8279",
+    "revision": "77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4",
+    "type": "topic",
+    "title": "Consequential collision",
+    "slug": "collision",
+    "html": "article-collision.html",
+    "packet": "nodes/topic-wiki-collision.json",
+    "links": {
+      "motivates": [
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc"
+      ]
+    }
+  },
+  "previous": "topic-wiki-decoder.json",
+  "next": "topic-wiki-limits.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc": "paper-decoder.json"
+  },
+  "topic": "../../topics/collision.json"
+}

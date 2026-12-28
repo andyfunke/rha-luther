@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:8d2d991720a1d5da525d@f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d",
+  "node": {
+    "key": "rhapaper:8d2d991720a1d5da525d",
+    "revision": "f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d",
+    "type": "paper",
+    "title": "Loom and human intervention",
+    "slug": "interface",
+    "html": "research.html#interface",
+    "packet": "nodes/paper-interface.json",
+    "links": {
+      "informs": [
+        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
+      ],
+      "motivated_by": [
+        "luther:af0267a2ce80e6f59377@83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78",
+        "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79",
+        "luther:5a582dee5ce04f0234d5@6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7"
+      ]
+    },
+    "identity_sha256": "8d2d991720a1d5da525df8e6afbcf31f7e64a98b62ea00eb6722e3ff5c6131f2",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "interface"
+    },
+    "payload": {
+      "slug": "interface",
+      "title": "Loom and human intervention",
+      "question": "Which decisions must remain visible to the commissioner?",
+      "challenge": "Pause an assignment, change authority and resume. Compare silent and narrated runs against the same underlying evidence.",
+      "refs": [
+        "loom",
+        "narrator",
+        "port-horus-intervene"
+      ],
+      "use": "workshop",
+      "group": "How is the work actually orchestrated?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-release.json",
+  "next": "paper-rha.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376": "paper-workshop.json",
+    "luther:af0267a2ce80e6f59377@83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78": "topic-wiki-loom.json",
+    "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79": "topic-wiki-narrator.json",
+    "luther:5a582dee5ce04f0234d5@6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7": "topic-wiki-port-horus-intervene.json"
+  }
+}

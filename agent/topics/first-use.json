@@ -41,7 +41,16 @@
       "source-rule": "see also",
       "recovery-continuation": "see also"
     },
-    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+    "revision": "9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d",
+    "research": {
+      "pin": "luther:e6f39b7213093755c8dd@9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d",
+      "papers": [
+        "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-first-use.json"
+    }
   },
   "sources": {
     "wrapper": {
@@ -67,5 +76,6 @@
     "workshop": "workshop.json",
     "source-rule": "source-rule.json",
     "recovery-continuation": "recovery-continuation.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-first-use.json"
 }

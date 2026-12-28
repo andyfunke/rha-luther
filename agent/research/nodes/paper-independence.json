@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce",
+  "node": {
+    "key": "rhapaper:f34828deec2b213b0605",
+    "revision": "66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce",
+    "type": "paper",
+    "title": "Independence of the examiner",
+    "slug": "independence",
+    "html": "research.html#independence",
+    "packet": "nodes/paper-independence.json",
+    "links": {
+      "informs": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "motivated_by": [
+        "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893"
+      ]
+    },
+    "identity_sha256": "f34828deec2b213b0605d508fb8ed4a2bb26502524d09e3d4f5b9f9833fbb3fb",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "independence"
+    },
+    "payload": {
+      "slug": "independence",
+      "title": "Independence of the examiner",
+      "question": "What dependence can survive separate producer and judge identities?",
+      "challenge": "Share a faulty interpretation across two examiners. Introduce an independent recipient contract.",
+      "refs": [
+        "independent"
+      ],
+      "use": "dual",
+      "group": "What can evidence establish?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-closure.json",
+  "next": "paper-chiron.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": "paper-dual.json",
+    "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893": "topic-wiki-independent.json"
+  }
+}

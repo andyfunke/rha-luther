@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+  "node": {
+    "key": "rhapaper:f0d5b117e60bf6833b56",
+    "revision": "82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+    "type": "paper",
+    "title": "Mechanical CodeGen",
+    "slug": "codegen",
+    "html": "research.html#codegen",
+    "packet": "nodes/paper-codegen.json",
+    "links": {
+      "informs": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "motivated_by": [
+        "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+        "luther:2970f65cd7c28e13304f@c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f",
+        "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495"
+      ]
+    },
+    "identity_sha256": "f0d5b117e60bf6833b564e75771f7a4c2d54930aeef83bfcce388e7787f5abcc",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "codegen"
+    },
+    "payload": {
+      "slug": "codegen",
+      "title": "Mechanical CodeGen",
+      "question": "Which settled operations can be emitted without another decision?",
+      "challenge": "Prove preservation for a bounded expression fragment. Refuse unsupported operations and return genuinely rival bindings.",
+      "refs": [
+        "codegen",
+        "port-megistus-code",
+        "@1"
+      ],
+      "use": "dual",
+      "group": "What can a specification manufacture?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-testgen.json",
+  "next": "paper-dual.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": "paper-dual.json",
+    "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7": "topic-wiki-codegen.json",
+    "luther:2970f65cd7c28e13304f@c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f": "topic-wiki-port-megistus-code.json",
+    "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495": "receipt-source-1.json"
+  }
+}

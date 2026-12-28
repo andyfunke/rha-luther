@@ -1,0 +1,24 @@
+{
+  "pin": "luther:36ab12091143512f3e4c@a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05",
+  "node": {
+    "key": "luther:36ab12091143512f3e4c",
+    "revision": "a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05",
+    "type": "topic",
+    "title": "megistus.plan",
+    "slug": "port-megistus-plan",
+    "html": "article-port-megistus-plan.html",
+    "packet": "nodes/topic-wiki-port-megistus-plan.json",
+    "links": {
+      "motivates": [
+        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
+      ]
+    }
+  },
+  "previous": "topic-wiki-rail.json",
+  "next": "topic-wiki-horus.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42": "paper-legis.json"
+  },
+  "topic": "../../topics/port-megistus-plan.json"
+}

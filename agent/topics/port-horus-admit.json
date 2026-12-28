@@ -140,7 +140,16 @@
       "port-megistus-root-integration-testgen": "supplies a port to",
       "port-horus-swarm-dispatch": "supplies a port to"
     },
-    "revision": "9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c"
+    "revision": "9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+    "research": {
+      "pin": "luther:b00413c2d93cd3f2ad1e@9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c",
+      "papers": [
+        "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-port-horus-admit.json"
+    }
   },
   "sources": {
     "routing-data": {
@@ -161,5 +170,6 @@
     "port-horus-port-contract": "port-horus-port-contract.json",
     "port-megistus-root-integration-testgen": "port-megistus-root-integration-testgen.json",
     "port-horus-swarm-dispatch": "port-horus-swarm-dispatch.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-port-horus-admit.json"
 }

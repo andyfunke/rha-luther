@@ -1,0 +1,57 @@
+{
+  "pin": "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e",
+  "node": {
+    "key": "rhapaper:72b0cd95cf96c5e55467",
+    "revision": "35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e",
+    "type": "paper",
+    "title": "Closure on one revision",
+    "slug": "closure",
+    "html": "research.html#closure",
+    "packet": "nodes/paper-closure.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1",
+        "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff",
+        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
+      ],
+      "informs": [
+        "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c"
+      ],
+      "motivated_by": [
+        "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677",
+        "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1"
+      ]
+    },
+    "identity_sha256": "72b0cd95cf96c5e55467d2551b4546e7a7f3a5b35c64d8f33a3ed7323c64d3b3",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "closure"
+    },
+    "payload": {
+      "slug": "closure",
+      "title": "Closure on one revision",
+      "question": "Can locally valid conclusions be jointly stale?",
+      "challenge": "Combine claims supported on incompatible revisions. Require a current common snapshot or an explicit residual.",
+      "refs": [
+        "gate6",
+        "frozen"
+      ],
+      "use": "release",
+      "group": "What can evidence establish?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-invalidate.json",
+  "next": "paper-independence.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": "paper-judgments.json",
+    "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff": "paper-invalidate.json",
+    "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb": "paper-epoch.json",
+    "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c": "paper-release.json",
+    "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677": "topic-wiki-gate6.json",
+    "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1": "topic-wiki-frozen.json"
+  }
+}

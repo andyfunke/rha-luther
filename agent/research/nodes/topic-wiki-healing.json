@@ -1,0 +1,26 @@
+{
+  "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+  "node": {
+    "key": "luther:ca046d285597fa83fbb6",
+    "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+    "type": "topic",
+    "title": "Self-healing",
+    "slug": "healing",
+    "html": "article-healing.html",
+    "packet": "nodes/topic-wiki-healing.json",
+    "links": {
+      "motivates": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18",
+        "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71"
+      ]
+    }
+  },
+  "previous": "topic-wiki-tombstone.json",
+  "next": "topic-wiki-recovery-test.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18": "paper-recovery.json",
+    "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71": "paper-restore.json"
+  },
+  "topic": "../../topics/healing.json"
+}

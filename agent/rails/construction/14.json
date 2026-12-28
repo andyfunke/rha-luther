@@ -38,7 +38,16 @@
       "wiring": "see also",
       "artifact-credit": "related subject"
     },
-    "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620"
+    "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620",
+    "research": {
+      "pin": "luther:a14c6c2bef8dbd40bcdb@c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620",
+      "papers": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-recovery-test.json"
+    }
   },
   "previous": "13.json",
   "next": null,
@@ -54,5 +63,6 @@
     "reconstruction": "../../topics/reconstruction.json",
     "wiring": "../../topics/wiring.json",
     "artifact-credit": "../../topics/artifact-credit.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-recovery-test.json"
 }

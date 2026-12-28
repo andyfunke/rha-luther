@@ -34,7 +34,17 @@
       "parking": "see also",
       "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
     },
-    "revision": "6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1"
+    "revision": "6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1",
+    "research": {
+      "pin": "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1",
+      "papers": [
+        "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+        "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-rollback.json"
+    }
   },
   "sources": {
     "recovery": {
@@ -48,5 +58,6 @@
     "healing": "healing.json",
     "parking": "parking.json",
     "rha-techno-continuation": "rha-techno-continuation.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-rollback.json"
 }

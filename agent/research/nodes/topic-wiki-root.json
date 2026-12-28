@@ -1,0 +1,24 @@
+{
+  "pin": "luther:3a24dc3a8c01b7daf5e6@05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c",
+  "node": {
+    "key": "luther:3a24dc3a8c01b7daf5e6",
+    "revision": "05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c",
+    "type": "topic",
+    "title": "ROOT",
+    "slug": "root",
+    "html": "article-root.html",
+    "packet": "nodes/topic-wiki-root.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ]
+    }
+  },
+  "previous": "topic-wiki-order-conflict.json",
+  "next": "topic-wiki-port-megistus-root-integration-testgen.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9": "paper-root.json"
+  },
+  "topic": "../../topics/root.json"
+}

@@ -25,7 +25,16 @@
       "correspondence": "see also",
       "recovery-test": "see also"
     },
-    "revision": "4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e"
+    "revision": "4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e",
+    "research": {
+      "pin": "luther:8020b914860880c4a0f3@4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e",
+      "papers": [
+        "rhapaper:ee15c30f00692272b4f1@58fe41d5e12be3eb0456bd857197ea88ad9d64687b9edc0a46d2d63455c33d9e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-sufficiency.json"
+    }
   },
   "sources": {
     "luther": {
@@ -37,5 +46,6 @@
   "links": {
     "correspondence": "correspondence.json",
     "recovery-test": "recovery-test.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-sufficiency.json"
 }

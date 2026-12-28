@@ -1,0 +1,26 @@
+{
+  "pin": "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70",
+  "node": {
+    "key": "luther:1d78f920f9842a92366c",
+    "revision": "b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70",
+    "type": "topic",
+    "title": "Preserve settled obligations",
+    "slug": "preserve",
+    "html": "article-preserve.html",
+    "packet": "nodes/topic-wiki-preserve.json",
+    "links": {
+      "motivates": [
+        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0",
+        "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-jig.json",
+  "next": "topic-wiki-rha-techno-fidelity.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0": "paper-hardening.json",
+    "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c": "paper-fidelity.json"
+  },
+  "topic": "../../topics/preserve.json"
+}

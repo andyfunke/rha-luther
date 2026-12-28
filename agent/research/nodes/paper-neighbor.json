@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+  "node": {
+    "key": "rhapaper:9954671a3f4299c2f3a1",
+    "revision": "d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88",
+    "type": "paper",
+    "title": "Repair that breaks a neighbor",
+    "slug": "neighbor",
+    "html": "research.html#neighbor",
+    "packet": "nodes/paper-neighbor.json",
+    "links": {
+      "informs": [
+        "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff"
+      ],
+      "motivated_by": [
+        "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa",
+        "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1",
+        "rhamap:91d03596cae1511e1726@8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a"
+      ]
+    },
+    "identity_sha256": "9954671a3f4299c2f3a18e337b697cd2a7611a1527712b341942c781b51b2d9f",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "neighbor"
+    },
+    "payload": {
+      "slug": "neighbor",
+      "title": "Repair that breaks a neighbor",
+      "question": "What must remain green after a local fix?",
+      "challenge": "Restore the parking cap while perturbing the block price. Detect the regression and verify restoration.",
+      "refs": [
+        "parking",
+        "rollback",
+        "@8"
+      ],
+      "use": "invalidate",
+      "group": "Which repair is justified?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-loss.json",
+  "next": "paper-restore.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff": "paper-invalidate.json",
+    "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa": "topic-wiki-parking.json",
+    "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1": "topic-wiki-rollback.json",
+    "rhamap:91d03596cae1511e1726@8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a": "receipt-source-8.json"
+  }
+}

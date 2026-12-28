@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6",
+  "node": {
+    "key": "rhapaper:65144fbe72668fb722e4",
+    "revision": "71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6",
+    "type": "paper",
+    "title": "The upward counterexample",
+    "slug": "upward",
+    "html": "research.html#upward",
+    "packet": "nodes/paper-upward.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c"
+      ],
+      "informs": [
+        "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9"
+      ],
+      "motivated_by": [
+        "luther:60c3b8e2c3e5f68a877f@8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194",
+        "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b"
+      ]
+    },
+    "identity_sha256": "65144fbe72668fb722e4acb59c42f56999ad20be672ec2f4c7ebe4f12bb8a934",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "upward"
+    },
+    "payload": {
+      "slug": "upward",
+      "title": "The upward counterexample",
+      "question": "Where should a discrepancy return when every child passes?",
+      "challenge": "Construct a broken parent join with correct children. Compare fixing one child with correcting the decomposition.",
+      "refs": [
+        "upward",
+        "challenge"
+      ],
+      "use": "pair",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-megistus.json",
+  "next": "paper-pair.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c": "paper-recursion.json",
+    "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9": "paper-pair.json",
+    "luther:60c3b8e2c3e5f68a877f@8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194": "topic-wiki-upward.json",
+    "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b": "topic-wiki-challenge.json"
+  }
+}

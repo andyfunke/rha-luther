@@ -1,0 +1,24 @@
+{
+  "pin": "luther:a9aba74d96b412989f17@36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+  "node": {
+    "key": "luther:a9aba74d96b412989f17",
+    "revision": "36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710",
+    "type": "topic",
+    "title": "Quipu occurrence",
+    "slug": "occurrence",
+    "html": "article-occurrence.html",
+    "packet": "nodes/topic-wiki-occurrence.json",
+    "links": {
+      "motivates": [
+        "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc"
+      ]
+    }
+  },
+  "previous": "topic-wiki-linked.json",
+  "next": "receipt-source-4.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc": "paper-occurrence.json"
+  },
+  "topic": "../../topics/occurrence.json"
+}

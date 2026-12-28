@@ -48,7 +48,17 @@
       "delivery": "see also",
       "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
     },
-    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+    "research": {
+      "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+      "papers": [
+        "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec",
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-codegen.json"
+    }
   },
   "sources": {
     "code": {
@@ -74,5 +84,6 @@
     "join": "join.json",
     "delivery": "delivery.json",
     "rha-techno-example": "rha-techno-example.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-codegen.json"
 }

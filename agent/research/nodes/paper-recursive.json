@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2",
+  "node": {
+    "key": "rhapaper:b4f709915da26f1228d1",
+    "revision": "0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2",
+    "type": "paper",
+    "title": "Recursive qualification of descendants",
+    "slug": "recursive",
+    "html": "research.html#recursive",
+    "packet": "nodes/paper-recursive.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102"
+      ],
+      "informs": [
+        "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c"
+      ],
+      "motivated_by": [
+        "luther:cbc9c9a53e46d18939ec@4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c",
+        "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb"
+      ]
+    },
+    "identity_sha256": "b4f709915da26f1228d10596f41c9e342e55d6b0793a981eb0ad070362ec8ef5",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "recursive"
+    },
+    "payload": {
+      "slug": "recursive",
+      "title": "Recursive qualification of descendants",
+      "question": "What does a successful birth establish about the producer and the child?",
+      "challenge": "Apply equivalent duties to a descendant. Require separate observations of construction, invocation and delivery.",
+      "refs": [
+        "recursive-construction",
+        "self-generation"
+      ],
+      "use": "rha",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-atlas.json",
+  "next": "paper-factory.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102": "paper-battery.json",
+    "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c": "paper-rha.json",
+    "luther:cbc9c9a53e46d18939ec@4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c": "topic-wiki-recursive-construction.json",
+    "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb": "topic-wiki-self-generation.json"
+  }
+}

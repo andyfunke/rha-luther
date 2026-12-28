@@ -1,0 +1,26 @@
+{
+  "pin": "luther:4e50400561b0ef7708b5@7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
+  "node": {
+    "key": "luther:4e50400561b0ef7708b5",
+    "revision": "7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6",
+    "type": "topic",
+    "title": "Dispatch Board",
+    "slug": "dispatch-board",
+    "html": "article-dispatch-board.html",
+    "packet": "nodes/topic-wiki-dispatch-board.json",
+    "links": {
+      "motivates": [
+        "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120",
+        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
+      ]
+    }
+  },
+  "previous": "topic-wiki-assay.json",
+  "next": "topic-wiki-receipt.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120": "paper-paired.json",
+    "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412": "paper-corpus.json"
+  },
+  "topic": "../../topics/dispatch-board.json"
+}

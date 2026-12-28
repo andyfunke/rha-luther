@@ -1,0 +1,36 @@
+{
+  "pin": "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe",
+  "node": {
+    "key": "luther:6b1d387651f3f32693c7",
+    "revision": "09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe",
+    "type": "topic",
+    "title": "Transfers among Hecate, Janus and Daedalus",
+    "slug": "transfer-register",
+    "html": "article-transfer-register.html",
+    "packet": "nodes/topic-wiki-transfer-register.json",
+    "links": {
+      "motivates": [
+        "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18",
+        "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea",
+        "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37",
+        "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0",
+        "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69",
+        "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4",
+        "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-port-contract.json",
+  "next": "receipt-source-0.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18": "paper-hj.json",
+    "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea": "paper-jh.json",
+    "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37": "paper-hd.json",
+    "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0": "paper-dh.json",
+    "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69": "paper-jd.json",
+    "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4": "paper-dj.json",
+    "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886": "paper-composition.json"
+  },
+  "topic": "../../topics/transfer-register.json"
+}

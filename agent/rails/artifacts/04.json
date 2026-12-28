@@ -39,7 +39,16 @@
       "transfer-register": "see also",
       "artifactgen": "related subject"
     },
-    "revision": "1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd"
+    "revision": "1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+    "research": {
+      "pin": "luther:427ac8e5bb02974bf44f@1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd",
+      "papers": [
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-interactions.json"
+    }
   },
   "previous": "03.json",
   "next": "05.json",
@@ -55,5 +64,6 @@
     "census": "../../topics/census.json",
     "transfer-register": "../../topics/transfer-register.json",
     "artifactgen": "../../topics/artifactgen.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-interactions.json"
 }

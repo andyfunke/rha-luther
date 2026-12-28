@@ -1762,5 +1762,2912 @@
         "document": "agent/charter.txt"
       }
     }
+  },
+  "research": {
+    "key": "luther:974cf965e9561b029d37",
+    "identity_sha256": "974cf965e9561b029d377233ed98f274eaa65989fad679e2527442a49c6fa76f",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "luther",
+      "kind": "section",
+      "slug": "research"
+    },
+    "revision": "d3edd2fb212bd931fd167e38191540ab099b1f8c3fbe85250b852f9dd0d488fa",
+    "index": "research/index.json",
+    "graph": "research/graph.json",
+    "document": "research.txt",
+    "sha256": "4005b3747663fbffe89bd46a9076d17f5d42d9134d7029cf16ff268064714f5d",
+    "guide": "Research proposals only. Resolve each full key@revision in nodes. Follow motivates from a source, motivated_by from a paper, informs to a proposed use and draws_on back. Visit each full pin once to break cycles. For complete coverage use reading_order or walk previous and next from any packet. This navigation order is separate from research relationships. Resolve packet neighbor paths relative to the current packet. A short key may return multiple revisions. Links describe research questions and proposed uses, not proven findings.",
+    "pins": {
+      "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9": {
+        "title": "Superlativity",
+        "type": "paper",
+        "packet": "nodes/paper-direction.json",
+        "html": "research.html#direction"
+      },
+      "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3": {
+        "title": "Inversion and opposition",
+        "type": "paper",
+        "packet": "nodes/paper-opposite.json",
+        "html": "research.html#opposite"
+      },
+      "rhapaper:08da890288b7e44e6177@e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e": {
+        "title": "Demerit",
+        "type": "paper",
+        "packet": "nodes/paper-demerit.json",
+        "html": "research.html#demerit"
+      },
+      "rhapaper:5d53d5aeead1cf639edc@b122a2f4fc9d3bb65be4026a90c6bbf652f37a5cc57ba9b8034c496b2090a2b0": {
+        "title": "Coherence",
+        "type": "paper",
+        "packet": "nodes/paper-coherence.json",
+        "html": "research.html#coherence"
+      },
+      "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd": {
+        "title": "Strict precedence as a first Coherence calculus",
+        "type": "paper",
+        "packet": "nodes/paper-ordering.json",
+        "html": "research.html#ordering"
+      },
+      "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6": {
+        "title": "What exactly must change in an incoherent design?",
+        "type": "paper",
+        "packet": "nodes/paper-conflict.json",
+        "html": "research.html#conflict"
+      },
+      "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b": {
+        "title": "Convergence",
+        "type": "paper",
+        "packet": "nodes/paper-attainment.json",
+        "html": "research.html#attainment"
+      },
+      "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837": {
+        "title": "The convergence horizon",
+        "type": "paper",
+        "packet": "nodes/paper-horizon.json",
+        "html": "research.html#horizon"
+      },
+      "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288": {
+        "title": "Exoconvergence",
+        "type": "paper",
+        "packet": "nodes/paper-external.json",
+        "html": "research.html#external"
+      },
+      "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678": {
+        "title": "False Flag",
+        "type": "paper",
+        "packet": "nodes/paper-falseflag.json",
+        "html": "research.html#falseflag"
+      },
+      "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24": {
+        "title": "Corruptibility",
+        "type": "paper",
+        "packet": "nodes/paper-risk.json",
+        "html": "research.html#risk"
+      },
+      "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0": {
+        "title": "Hardening by construction",
+        "type": "paper",
+        "packet": "nodes/paper-hardening.json",
+        "html": "research.html#hardening"
+      },
+      "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c": {
+        "title": "Fidelity across revisions",
+        "type": "paper",
+        "packet": "nodes/paper-fidelity.json",
+        "html": "research.html#fidelity"
+      },
+      "rhapaper:657319fd9e5e858454c0@7fa6c75d1e436a55006580cf7818157d295cb0e2b6f703cff62811b8a8e7d900": {
+        "title": "Congruency in both directions",
+        "type": "paper",
+        "packet": "nodes/paper-agreement.json",
+        "html": "research.html#agreement"
+      },
+      "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc": {
+        "title": "Observation sufficiency",
+        "type": "paper",
+        "packet": "nodes/paper-decoder.json",
+        "html": "research.html#decoder"
+      },
+      "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5": {
+        "title": "The boundary of determination",
+        "type": "paper",
+        "packet": "nodes/paper-choice.json",
+        "html": "research.html#choice"
+      },
+      "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae": {
+        "title": "Archimedes and the price of one more observation",
+        "type": "paper",
+        "packet": "nodes/paper-archimedes.json",
+        "html": "research.html#archimedes"
+      },
+      "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72": {
+        "title": "Minimum sufficient suites",
+        "type": "paper",
+        "packet": "nodes/paper-minimum.json",
+        "html": "research.html#minimum"
+      },
+      "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd": {
+        "title": "Interaction coverage",
+        "type": "paper",
+        "packet": "nodes/paper-interactions.json",
+        "html": "research.html#interactions"
+      },
+      "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880": {
+        "title": "Representative reduction",
+        "type": "paper",
+        "packet": "nodes/paper-cases.json",
+        "html": "research.html#cases"
+      },
+      "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e": {
+        "title": "Loom Notation",
+        "type": "paper",
+        "packet": "nodes/paper-notation.json",
+        "html": "research.html#notation"
+      },
+      "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037": {
+        "title": "Recursive assertion assembly",
+        "type": "paper",
+        "packet": "nodes/paper-assembly.json",
+        "html": "research.html#assembly"
+      },
+      "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7": {
+        "title": "One emitted track, many readers",
+        "type": "paper",
+        "packet": "nodes/paper-track.json",
+        "html": "research.html#track"
+      },
+      "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a": {
+        "title": "Prisms and sufficient views",
+        "type": "paper",
+        "packet": "nodes/paper-projection.json",
+        "html": "research.html#projection"
+      },
+      "rhapaper:e61d0c6f713abdd5e6a0@bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4": {
+        "title": "Notation density",
+        "type": "paper",
+        "packet": "nodes/paper-density.json",
+        "html": "research.html#density"
+      },
+      "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291": {
+        "title": "Semantic compaction",
+        "type": "paper",
+        "packet": "nodes/paper-compaction.json",
+        "html": "research.html#compaction"
+      },
+      "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f": {
+        "title": "The lexical versus multipropositional experiment",
+        "type": "paper",
+        "packet": "nodes/paper-gemma.json",
+        "html": "research.html#gemma"
+      },
+      "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c": {
+        "title": "Superlative generation",
+        "type": "paper",
+        "packet": "nodes/paper-generate.json",
+        "html": "research.html#generate"
+      },
+      "rhapaper:b4d9dbd2d88d1a018938@7b0132097ba63d3d67e0266f40e08dbd3d73f430b4daa490d59e7a98de790d56": {
+        "title": "Quipu and persistent reference",
+        "type": "paper",
+        "packet": "nodes/paper-quipu.json",
+        "html": "research.html#quipu"
+      },
+      "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc": {
+        "title": "Same subject, different continuation",
+        "type": "paper",
+        "packet": "nodes/paper-occurrence.json",
+        "html": "research.html#occurrence"
+      },
+      "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9": {
+        "title": "Passive computation",
+        "type": "paper",
+        "packet": "nodes/paper-passive.json",
+        "html": "research.html#passive"
+      },
+      "rhapaper:d4664f823b7fd62fcb8b@b17d02a6f1c4f8476a79dbd2a36f3e7c6f94aac2cd694240f05c16b57d111319": {
+        "title": "The five invariants",
+        "type": "paper",
+        "packet": "nodes/paper-invariants.json",
+        "html": "research.html#invariants"
+      },
+      "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d": {
+        "title": "Decomposition and parent sufficiency",
+        "type": "paper",
+        "packet": "nodes/paper-decomposition.json",
+        "html": "research.html#decomposition"
+      },
+      "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912": {
+        "title": "Enumeration and its boundary",
+        "type": "paper",
+        "packet": "nodes/paper-enumeration.json",
+        "html": "research.html#enumeration"
+      },
+      "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c": {
+        "title": "Recursion and residual work",
+        "type": "paper",
+        "packet": "nodes/paper-recursion.json",
+        "html": "research.html#recursion"
+      },
+      "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de": {
+        "title": "Triple Hecate and sufficiency",
+        "type": "paper",
+        "packet": "nodes/paper-hecate.json",
+        "html": "research.html#hecate"
+      },
+      "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db": {
+        "title": "Hecate and necessity",
+        "type": "paper",
+        "packet": "nodes/paper-reduction.json",
+        "html": "research.html#reduction"
+      },
+      "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1": {
+        "title": "Six judgments of admission",
+        "type": "paper",
+        "packet": "nodes/paper-judgments.json",
+        "html": "research.html#judgments"
+      },
+      "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f": {
+        "title": "Trismegistus and preservation under lowering",
+        "type": "paper",
+        "packet": "nodes/paper-megistus.json",
+        "html": "research.html#megistus"
+      },
+      "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6": {
+        "title": "The upward counterexample",
+        "type": "paper",
+        "packet": "nodes/paper-upward.json",
+        "html": "research.html#upward"
+      },
+      "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9": {
+        "title": "The Hecate–Megistus division of labor",
+        "type": "paper",
+        "packet": "nodes/paper-pair.json",
+        "html": "research.html#pair"
+      },
+      "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900": {
+        "title": "Janus and the structure of alternatives",
+        "type": "paper",
+        "packet": "nodes/paper-janus.json",
+        "html": "research.html#janus"
+      },
+      "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e": {
+        "title": "Positive Janus",
+        "type": "paper",
+        "packet": "nodes/paper-positive.json",
+        "html": "research.html#positive"
+      },
+      "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87": {
+        "title": "Negative Janus",
+        "type": "paper",
+        "packet": "nodes/paper-negative.json",
+        "html": "research.html#negative"
+      },
+      "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067": {
+        "title": "Bit-parallel Janus",
+        "type": "paper",
+        "packet": "nodes/paper-parallel.json",
+        "html": "research.html#parallel"
+      },
+      "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e": {
+        "title": "Daedalus and Negative Construction",
+        "type": "paper",
+        "packet": "nodes/paper-daedalus.json",
+        "html": "research.html#daedalus"
+      },
+      "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93": {
+        "title": "Regression to the nearest attainable predecessor",
+        "type": "paper",
+        "packet": "nodes/paper-regress.json",
+        "html": "research.html#regress"
+      },
+      "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00": {
+        "title": "Lovelace and Interpolate",
+        "type": "paper",
+        "packet": "nodes/paper-ada.json",
+        "html": "research.html#ada"
+      },
+      "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e": {
+        "title": "Parallax",
+        "type": "paper",
+        "packet": "nodes/paper-parallax.json",
+        "html": "research.html#parallax"
+      },
+      "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113": {
+        "title": "Obviate",
+        "type": "paper",
+        "packet": "nodes/paper-obviate.json",
+        "html": "research.html#obviate"
+      },
+      "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098": {
+        "title": "Umbrallax",
+        "type": "paper",
+        "packet": "nodes/paper-umbra.json",
+        "html": "research.html#umbra"
+      },
+      "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872": {
+        "title": "The semantics of Patron I/O",
+        "type": "paper",
+        "packet": "nodes/paper-contract.json",
+        "html": "research.html#contract"
+      },
+      "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18": {
+        "title": "Hecate → Janus",
+        "type": "paper",
+        "packet": "nodes/paper-hj.json",
+        "html": "research.html#hj"
+      },
+      "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea": {
+        "title": "Janus → Hecate",
+        "type": "paper",
+        "packet": "nodes/paper-jh.json",
+        "html": "research.html#jh"
+      },
+      "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37": {
+        "title": "Hecate → Daedalus",
+        "type": "paper",
+        "packet": "nodes/paper-hd.json",
+        "html": "research.html#hd"
+      },
+      "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0": {
+        "title": "Daedalus → Hecate",
+        "type": "paper",
+        "packet": "nodes/paper-dh.json",
+        "html": "research.html#dh"
+      },
+      "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69": {
+        "title": "Janus → Daedalus",
+        "type": "paper",
+        "packet": "nodes/paper-jd.json",
+        "html": "research.html#jd"
+      },
+      "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4": {
+        "title": "Daedalus → Janus",
+        "type": "paper",
+        "packet": "nodes/paper-dj.json",
+        "html": "research.html#dj"
+      },
+      "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7": {
+        "title": "When does a new Patron earn its role?",
+        "type": "paper",
+        "packet": "nodes/paper-discovery.json",
+        "html": "research.html#discovery"
+      },
+      "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5": {
+        "title": "Equivalent syllogisms, unequal execution",
+        "type": "paper",
+        "packet": "nodes/paper-expression.json",
+        "html": "research.html#expression"
+      },
+      "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886": {
+        "title": "The marginal contribution of a directed exchange",
+        "type": "paper",
+        "packet": "nodes/paper-composition.json",
+        "html": "research.html#composition"
+      },
+      "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d": {
+        "title": "Compositional growth of the Pantheon",
+        "type": "paper",
+        "packet": "nodes/paper-growth.json",
+        "html": "research.html#growth"
+      },
+      "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376": {
+        "title": "Workshop as an engineering undertaking",
+        "type": "paper",
+        "packet": "nodes/paper-workshop.json",
+        "html": "research.html#workshop"
+      },
+      "rhapaper:9e6f47d999ddf37798d4@1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f": {
+        "title": "SpecGen and consequential ambiguity",
+        "type": "paper",
+        "packet": "nodes/paper-specgen.json",
+        "html": "research.html#specgen"
+      },
+      "rhapaper:ee15c30f00692272b4f1@58fe41d5e12be3eb0456bd857197ea88ad9d64687b9edc0a46d2d63455c33d9e": {
+        "title": "The shortest sufficient commission",
+        "type": "paper",
+        "packet": "nodes/paper-sufficient.json",
+        "html": "research.html#sufficient"
+      },
+      "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f": {
+        "title": "Jacquard as a specification language",
+        "type": "paper",
+        "packet": "nodes/paper-jacquard.json",
+        "html": "research.html#jacquard"
+      },
+      "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb": {
+        "title": "MechanicalGen and the frontier of judgment",
+        "type": "paper",
+        "packet": "nodes/paper-mechanical.json",
+        "html": "research.html#mechanical"
+      },
+      "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b": {
+        "title": "Mechanical TestGen",
+        "type": "paper",
+        "packet": "nodes/paper-testgen.json",
+        "html": "research.html#testgen"
+      },
+      "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec": {
+        "title": "Mechanical CodeGen",
+        "type": "paper",
+        "packet": "nodes/paper-codegen.json",
+        "html": "research.html#codegen"
+      },
+      "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970": {
+        "title": "One specification, two generators and an independent witness",
+        "type": "paper",
+        "packet": "nodes/paper-dual.json",
+        "html": "research.html#dual"
+      },
+      "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d": {
+        "title": "The thirteen indistinguishable variations",
+        "type": "paper",
+        "packet": "nodes/paper-survivors.json",
+        "html": "research.html#survivors"
+      },
+      "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6": {
+        "title": "Mechanical composition",
+        "type": "paper",
+        "packet": "nodes/paper-compose.json",
+        "html": "research.html#compose"
+      },
+      "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759": {
+        "title": "Manufacturing both ends of an interface",
+        "type": "paper",
+        "packet": "nodes/paper-jig.json",
+        "html": "research.html#jig"
+      },
+      "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56": {
+        "title": "Born and the limits of pre-build screening",
+        "type": "paper",
+        "packet": "nodes/paper-born.json",
+        "html": "research.html#born"
+      },
+      "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507": {
+        "title": "Test-first, code-first and conditional order",
+        "type": "paper",
+        "packet": "nodes/paper-order.json",
+        "html": "research.html#order"
+      },
+      "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9": {
+        "title": "ROOT TestGen and assembled behavior",
+        "type": "paper",
+        "packet": "nodes/paper-root.json",
+        "html": "research.html#root"
+      },
+      "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4": {
+        "title": "Compiler Oracle",
+        "type": "paper",
+        "packet": "nodes/paper-oracle.json",
+        "html": "research.html#oracle"
+      },
+      "rhapaper:ddcbd1d6834b212131f1@70c875e6b4822c748fc647e01a27985a3421ebe1316a621567ee1e6fa6676539": {
+        "title": "Loom Repair",
+        "type": "paper",
+        "packet": "nodes/paper-loomrepair.json",
+        "html": "research.html#loomrepair"
+      },
+      "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67": {
+        "title": "Owner-directed healing",
+        "type": "paper",
+        "packet": "nodes/paper-swarm.json",
+        "html": "research.html#swarm"
+      },
+      "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb": {
+        "title": "Flash Heal within healing",
+        "type": "paper",
+        "packet": "nodes/paper-flash.json",
+        "html": "research.html#flash"
+      },
+      "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e": {
+        "title": "Ariadne and Trace",
+        "type": "paper",
+        "packet": "nodes/paper-trace.json",
+        "html": "research.html#trace"
+      },
+      "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e": {
+        "title": "Reaper and multiple causes",
+        "type": "paper",
+        "packet": "nodes/paper-reaper.json",
+        "html": "research.html#reaper"
+      },
+      "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18": {
+        "title": "The marginal utility of recovery",
+        "type": "paper",
+        "packet": "nodes/paper-recovery.json",
+        "html": "research.html#recovery"
+      },
+      "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e": {
+        "title": "Is a repair evidence of a lossy specification?",
+        "type": "paper",
+        "packet": "nodes/paper-loss.json",
+        "html": "research.html#loss"
+      },
+      "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88": {
+        "title": "Repair that breaks a neighbor",
+        "type": "paper",
+        "packet": "nodes/paper-neighbor.json",
+        "html": "research.html#neighbor"
+      },
+      "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71": {
+        "title": "Rollback and preserved advancement",
+        "type": "paper",
+        "packet": "nodes/paper-restore.json",
+        "html": "research.html#restore"
+      },
+      "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988": {
+        "title": "When a healer stays silent",
+        "type": "paper",
+        "packet": "nodes/paper-silence.json",
+        "html": "research.html#silence"
+      },
+      "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8": {
+        "title": "Canary and the observer under test",
+        "type": "paper",
+        "packet": "nodes/paper-canary.json",
+        "html": "research.html#canary"
+      },
+      "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102": {
+        "title": "A recursive battery of observers",
+        "type": "paper",
+        "packet": "nodes/paper-battery.json",
+        "html": "research.html#battery"
+      },
+      "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120": {
+        "title": "Masked faults and interaction effects",
+        "type": "paper",
+        "packet": "nodes/paper-paired.json",
+        "html": "research.html#paired"
+      },
+      "rhapaper:77904e165930dd389df1@15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13": {
+        "title": "Receipt integrity",
+        "type": "paper",
+        "packet": "nodes/paper-receipt.json",
+        "html": "research.html#receipt"
+      },
+      "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54": {
+        "title": "Who deserves credit for an accepted result?",
+        "type": "paper",
+        "packet": "nodes/paper-attribution.json",
+        "html": "research.html#attribution"
+      },
+      "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a": {
+        "title": "Accounting for useful inference",
+        "type": "paper",
+        "packet": "nodes/paper-telemetry.json",
+        "html": "research.html#telemetry"
+      },
+      "rhapaper:888a15abf96ea5fc0d6f@aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615": {
+        "title": "Supergit and the identity of evidence",
+        "type": "paper",
+        "packet": "nodes/paper-supergit.json",
+        "html": "research.html#supergit"
+      },
+      "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff": {
+        "title": "Behavioral invalidation",
+        "type": "paper",
+        "packet": "nodes/paper-invalidate.json",
+        "html": "research.html#invalidate"
+      },
+      "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e": {
+        "title": "Closure on one revision",
+        "type": "paper",
+        "packet": "nodes/paper-closure.json",
+        "html": "research.html#closure"
+      },
+      "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce": {
+        "title": "Independence of the examiner",
+        "type": "paper",
+        "packet": "nodes/paper-independence.json",
+        "html": "research.html#independence"
+      },
+      "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5": {
+        "title": "Chiron and executable admission",
+        "type": "paper",
+        "packet": "nodes/paper-chiron.json",
+        "html": "research.html#chiron"
+      },
+      "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42": {
+        "title": "Legis as a compiler of obligations",
+        "type": "paper",
+        "packet": "nodes/paper-legis.json",
+        "html": "research.html#legis"
+      },
+      "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4": {
+        "title": "Horus and the commissioned run",
+        "type": "paper",
+        "packet": "nodes/paper-horus.json",
+        "html": "research.html#horus"
+      },
+      "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb": {
+        "title": "Epoch boundaries and qualified joins",
+        "type": "paper",
+        "packet": "nodes/paper-epoch.json",
+        "html": "research.html#epoch"
+      },
+      "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": {
+        "title": "The architecture of continuation",
+        "type": "paper",
+        "packet": "nodes/paper-continue.json",
+        "html": "research.html#continue"
+      },
+      "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e": {
+        "title": "Asynchronous intelligence production",
+        "type": "paper",
+        "packet": "nodes/paper-schedule.json",
+        "html": "research.html#schedule"
+      },
+      "rhapaper:b98b97eec40bb84ddc9d@6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a": {
+        "title": "Incremental insertion",
+        "type": "paper",
+        "packet": "nodes/paper-insertion.json",
+        "html": "research.html#insertion"
+      },
+      "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891": {
+        "title": "An executable Superlativity table",
+        "type": "paper",
+        "packet": "nodes/paper-table.json",
+        "html": "research.html#table"
+      },
+      "rhapaper:c8e00464f5c038309f9d@85620166c5b036aee9b01cccddf1b914c5c60788b60a8ad7e6ca1968720fa9f5": {
+        "title": "Superlative Bloom",
+        "type": "paper",
+        "packet": "nodes/paper-bloom.json",
+        "html": "research.html#bloom"
+      },
+      "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c": {
+        "title": "Release, reproduction and partial fulfillment",
+        "type": "paper",
+        "packet": "nodes/paper-release.json",
+        "html": "research.html#release"
+      },
+      "rhapaper:8d2d991720a1d5da525d@f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d": {
+        "title": "Loom and human intervention",
+        "type": "paper",
+        "packet": "nodes/paper-interface.json",
+        "html": "research.html#interface"
+      },
+      "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c": {
+        "title": "Recursive Healing Algorithm",
+        "type": "paper",
+        "packet": "nodes/paper-rha.json",
+        "html": "research.html#rha"
+      },
+      "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94": {
+        "title": "RHSA and evidence acquisition",
+        "type": "paper",
+        "packet": "nodes/paper-search.json",
+        "html": "research.html#search"
+      },
+      "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559": {
+        "title": "Recursive Research Algorithm",
+        "type": "paper",
+        "packet": "nodes/paper-rra.json",
+        "html": "research.html#rra"
+      },
+      "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f": {
+        "title": "Cascading Reasoning Algorithm",
+        "type": "paper",
+        "packet": "nodes/paper-cra.json",
+        "html": "research.html#cra"
+      },
+      "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca": {
+        "title": "ResearchGen",
+        "type": "paper",
+        "packet": "nodes/paper-research.json",
+        "html": "research.html#research"
+      },
+      "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18": {
+        "title": "ArtifactGen beyond software",
+        "type": "paper",
+        "packet": "nodes/paper-artifact.json",
+        "html": "research.html#artifact"
+      },
+      "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43": {
+        "title": "Atlas and the inspection of a program",
+        "type": "paper",
+        "packet": "nodes/paper-atlas.json",
+        "html": "research.html#atlas"
+      },
+      "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2": {
+        "title": "Recursive qualification of descendants",
+        "type": "paper",
+        "packet": "nodes/paper-recursive.json",
+        "html": "research.html#recursive"
+      },
+      "rhapaper:7df2effaba95a401296f@27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8": {
+        "title": "One-shot factory",
+        "type": "paper",
+        "packet": "nodes/paper-factory.json",
+        "html": "research.html#factory"
+      },
+      "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412": {
+        "title": "From a tariff to a stateful dispatch board",
+        "type": "paper",
+        "packet": "nodes/paper-corpus.json",
+        "html": "research.html#corpus"
+      },
+      "rhapaper:aad9bce990e0ed59cf3f@8353338bf46ff6594aee3a3ad7e6bf6cd4c786756b9da1e8160486cd0182f799": {
+        "title": "Can an AI reader reconstruct the technology?",
+        "type": "paper",
+        "packet": "nodes/paper-reader.json",
+        "html": "research.html#reader"
+      },
+      "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d": {
+        "title": "Allocation of intelligence",
+        "type": "paper",
+        "packet": "nodes/paper-allocation.json",
+        "html": "research.html#allocation"
+      },
+      "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75": {
+        "title": "The cost of an accepted undertaking",
+        "type": "paper",
+        "packet": "nodes/paper-economics.json",
+        "html": "research.html#economics"
+      },
+      "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558": {
+        "title": "Capability beyond the unaided model",
+        "type": "paper",
+        "packet": "nodes/paper-amplification.json",
+        "html": "research.html#amplification"
+      },
+      "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c": {
+        "title": "The composition of engineering intelligence",
+        "type": "paper",
+        "packet": "nodes/paper-charter.json",
+        "html": "research.html#charter"
+      },
+      "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d": {
+        "title": "Superlativity",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-superlativity.json",
+        "html": "article-superlativity.html"
+      },
+      "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047": {
+        "title": "Inversion",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-inversion.json",
+        "html": "article-inversion.html"
+      },
+      "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9": {
+        "title": "Directional maximum",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-opposition.json",
+        "html": "article-opposition.html"
+      },
+      "luther:80b28fa4168202f85408@e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded": {
+        "title": "Demerit",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-demerit.json",
+        "html": "article-demerit.html"
+      },
+      "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343": {
+        "title": "Coherence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-coherence.json",
+        "html": "article-coherence.html"
+      },
+      "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce": {
+        "title": "Finite mathematical checks",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-2.json",
+        "html": "research.html#source-2"
+      },
+      "luther:a5eb9ffcfb8a7d976611@43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e": {
+        "title": "Negative construction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-negative.json",
+        "html": "article-negative.html"
+      },
+      "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978": {
+        "title": "Convergence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-convergence.json",
+        "html": "article-convergence.html"
+      },
+      "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8": {
+        "title": "Recipient effect",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recipient.json",
+        "html": "article-recipient.html"
+      },
+      "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc": {
+        "title": "Recipient",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recipient-entity.json",
+        "html": "article-recipient-entity.html"
+      },
+      "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77": {
+        "title": "Convergence horizon",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-horizon.json",
+        "html": "article-horizon.html"
+      },
+      "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4": {
+        "title": "Open work",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-open.json",
+        "html": "article-open.html"
+      },
+      "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383": {
+        "title": "Exoconvergence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-exo.json",
+        "html": "article-exo.html"
+      },
+      "luther:c2598d2fb9416a1cfa03@1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2": {
+        "title": "False Flag",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-false-flag.json",
+        "html": "article-false-flag.html"
+      },
+      "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07": {
+        "title": "Corruptibility",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-corruptibility.json",
+        "html": "article-corruptibility.html"
+      },
+      "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479": {
+        "title": "Corruption",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-corruption.json",
+        "html": "article-corruption.html"
+      },
+      "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598": {
+        "title": "Patron night research",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-3.json",
+        "html": "research.html#source-3"
+      },
+      "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9": {
+        "title": "Fabrication jig",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-jig.json",
+        "html": "article-jig.html"
+      },
+      "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70": {
+        "title": "Preserve settled obligations",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-preserve.json",
+        "html": "article-preserve.html"
+      },
+      "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5": {
+        "title": "Congruency, Fidelity and Reliability",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-fidelity.json",
+        "html": "article-rha-techno-fidelity.html"
+      },
+      "luther:c0d57fbe4e0978e3f0b0@0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e": {
+        "title": "Structural correspondence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-correspondence.json",
+        "html": "article-correspondence.html"
+      },
+      "luther:2e94c2f3b3777afe98bb@ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e": {
+        "title": "Obligation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-obligation.json",
+        "html": "article-obligation.html"
+      },
+      "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f": {
+        "title": "Decoder and blind pair",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-decoder.json",
+        "html": "article-decoder.html"
+      },
+      "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4": {
+        "title": "Consequential collision",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-collision.json",
+        "html": "article-collision.html"
+      },
+      "luther:ab801062445df517ef84@1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e": {
+        "title": "Limits of self-generation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-limits.json",
+        "html": "article-limits.html"
+      },
+      "luther:cd529a3947d509040070@1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6": {
+        "title": "Authority",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-authority.json",
+        "html": "article-authority.html"
+      },
+      "luther:1f2f54bd7ee0b9fd7c54@af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165": {
+        "title": "Fit",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-fit.json",
+        "html": "article-fit.html"
+      },
+      "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b": {
+        "title": "Archimedes",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-archimedes.json",
+        "html": "article-archimedes.html"
+      },
+      "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938": {
+        "title": "Minimum suite",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-minimum-suite.json",
+        "html": "article-minimum-suite.html"
+      },
+      "luther:427ac8e5bb02974bf44f@1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd": {
+        "title": "Joint observations",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-interactions.json",
+        "html": "article-interactions.html"
+      },
+      "luther:bb0ba6e31bbfdc88a33a@e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b": {
+        "title": "Population census",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-census.json",
+        "html": "article-census.html"
+      },
+      "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa": {
+        "title": "Representative selection",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-reduce-cases.json",
+        "html": "article-reduce-cases.html"
+      },
+      "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1": {
+        "title": "Loom Notation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-notation.json",
+        "html": "article-notation.html"
+      },
+      "luther:4791c52859c8e3439a4f@7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2": {
+        "title": "Multipropositional assembly",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-assembly.json",
+        "html": "article-assembly.html"
+      },
+      "luther:4bd22834a3888b26fda6@3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6": {
+        "title": "Notated runner track",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-track.json",
+        "html": "article-track.html"
+      },
+      "luther:e0fd95fc98c471c27ccb@3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5": {
+        "title": "Notation density",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-density.json",
+        "html": "article-density.html"
+      },
+      "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e": {
+        "title": "Semantic compaction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-semantic-compaction.json",
+        "html": "article-semantic-compaction.html"
+      },
+      "luther:4a385cc2970eec321c7b@757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f": {
+        "title": "Condense a return policy",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-use-guide.json",
+        "html": "article-use-guide.html"
+      },
+      "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e": {
+        "title": "Multipropositional generation experiment",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gemma-study.json",
+        "html": "article-gemma-study.html"
+      },
+      "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1": {
+        "title": "Superlative generation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-superlative-generation.json",
+        "html": "article-superlative-generation.html"
+      },
+      "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220": {
+        "title": "Quipu",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-quipu.json",
+        "html": "article-quipu.html"
+      },
+      "luther:74a61be33a64e2a82b8b@0580fdd35716c5fe69176b4876c535fc5d52dd277997e51e2c57e53d1d9c0b04": {
+        "title": "Linked",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-linked.json",
+        "html": "article-linked.html"
+      },
+      "luther:a9aba74d96b412989f17@36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710": {
+        "title": "Quipu occurrence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-occurrence.json",
+        "html": "article-occurrence.html"
+      },
+      "rhamap:c837487c254919f28e0d@12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495": {
+        "title": "Patron day research",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-4.json",
+        "html": "research.html#source-4"
+      },
+      "luther:a8f11f765db443a96385@f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6": {
+        "title": "Five invariants",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-principles.json",
+        "html": "article-principles.html"
+      },
+      "luther:f33131875db8a8963689@54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18": {
+        "title": "Demarcation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-boundary.json",
+        "html": "article-boundary.html"
+      },
+      "luther:776a63b9882fd7ac117e@803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a": {
+        "title": "Decomposition",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-decompose.json",
+        "html": "article-decompose.html"
+      },
+      "luther:aa94f0528e75c09a2cdf@a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2": {
+        "title": "Join",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-join.json",
+        "html": "article-join.html"
+      },
+      "luther:32ccfcefbf0538613cd0@822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b": {
+        "title": "Enumerate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-enumerate.json",
+        "html": "article-enumerate.html"
+      },
+      "luther:2cf048635872fb7e5bbc@ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830": {
+        "title": "hecate.enumerate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-hecate-enumerate.json",
+        "html": "article-port-hecate-enumerate.html"
+      },
+      "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29": {
+        "title": "Recursion",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recursion.json",
+        "html": "article-recursion.html"
+      },
+      "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2": {
+        "title": "Triple Hecate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-hecate.json",
+        "html": "article-hecate.html"
+      },
+      "luther:e4bed4bfe6600f302493@aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb": {
+        "title": "Expansion",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-expansion.json",
+        "html": "article-expansion.html"
+      },
+      "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95": {
+        "title": "Determination through reduction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-reduction.json",
+        "html": "article-reduction.html"
+      },
+      "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4": {
+        "title": "G1 · Necessity",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gate1.json",
+        "html": "article-gate1.html"
+      },
+      "luther:413135cc96c3a3137bb9@7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5": {
+        "title": "Tier 3 admission",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-admission.json",
+        "html": "article-admission.html"
+      },
+      "luther:e313ee22c8aafc86d418@629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048": {
+        "title": "Six judgments",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gates.json",
+        "html": "article-gates.html"
+      },
+      "luther:2b53578161c007fbcf42@ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782": {
+        "title": "G2 · Sufficiency",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gate2.json",
+        "html": "article-gate2.html"
+      },
+      "luther:6ce15b290687b5c57a0e@282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464": {
+        "title": "G3 · Discrimination",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-discriminate.json",
+        "html": "article-discriminate.html"
+      },
+      "luther:276545d7ec0a0ea4a9ed@94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9": {
+        "title": "G4 · Composition",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gate4.json",
+        "html": "article-gate4.html"
+      },
+      "luther:2aa3d2f1e04fc08ed35a@28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d": {
+        "title": "G5 · Reconstruction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-reconstruction.json",
+        "html": "article-reconstruction.html"
+      },
+      "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677": {
+        "title": "G6 · Closure",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-gate6.json",
+        "html": "article-gate6.html"
+      },
+      "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d": {
+        "title": "Trismegistus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-megistus.json",
+        "html": "article-megistus.html"
+      },
+      "luther:0cfc64677fcd9a5f918e@d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614": {
+        "title": "Lowering",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-lower.json",
+        "html": "article-lower.html"
+      },
+      "luther:dd323671ccd1889aa297@cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8": {
+        "title": "Forward recovery after regress",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-reverse-check.json",
+        "html": "article-reverse-check.html"
+      },
+      "luther:60c3b8e2c3e5f68a877f@8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194": {
+        "title": "Upward examination",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-upward.json",
+        "html": "article-upward.html"
+      },
+      "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b": {
+        "title": "Challenge the join",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-challenge.json",
+        "html": "article-challenge.html"
+      },
+      "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246": {
+        "title": "Division of work between Hecate and Megistus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-work-pair.json",
+        "html": "article-work-pair.html"
+      },
+      "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46": {
+        "title": "TestGen through Patrons",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-actor-testgen.json",
+        "html": "article-actor-testgen.html"
+      },
+      "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17": {
+        "title": "Janus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-janus.json",
+        "html": "article-janus.html"
+      },
+      "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e": {
+        "title": "janus.compare",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-janus-compare.json",
+        "html": "article-port-janus-compare.html"
+      },
+      "luther:7c5c0a3f846ed4335d09@c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6": {
+        "title": "Positive Janus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-positive-janus.json",
+        "html": "article-positive-janus.html"
+      },
+      "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993": {
+        "title": "Negative Janus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-negative-janus.json",
+        "html": "article-negative-janus.html"
+      },
+      "luther:00dd9323102df47ac400@c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a": {
+        "title": "Counterexample",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-counterexample.json",
+        "html": "article-counterexample.html"
+      },
+      "luther:b3fe9f9c12266324a1b4@774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71": {
+        "title": "Janus bit parallelism",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-bitparallel.json",
+        "html": "article-bitparallel.html"
+      },
+      "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3": {
+        "title": "Daedalus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-daedalus.json",
+        "html": "article-daedalus.html"
+      },
+      "luther:da0cff36743e76fb9fa8@1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab": {
+        "title": "Regress",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-regress.json",
+        "html": "article-regress.html"
+      },
+      "luther:9864ccedcff5b96d6994@1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685": {
+        "title": "Required predecessor",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-predecessor.json",
+        "html": "article-predecessor.html"
+      },
+      "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0": {
+        "title": "Ada Lovelace",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-ada.json",
+        "html": "article-ada.html"
+      },
+      "luther:72bea4a069387edca3cf@a4833f0a4af89e55331e24a386cb98e7b88954b7b3c11db9dfc3c60a6c9dac91": {
+        "title": "Interpolate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-interpolate.json",
+        "html": "article-interpolate.html"
+      },
+      "luther:b335bcbbf77790dfaef8@a4f35f5c519ac4de2db135bfc5e16dd2789bf98946b2df0f110d79678fe80b03": {
+        "title": "ada.checkpoint",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-ada-checkpoint.json",
+        "html": "article-port-ada-checkpoint.html"
+      },
+      "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53": {
+        "title": "Parallax",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-parallax.json",
+        "html": "article-parallax.html"
+      },
+      "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee": {
+        "title": "Obviate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-obviate.json",
+        "html": "article-obviate.html"
+      },
+      "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476": {
+        "title": "Patron",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-patron.json",
+        "html": "article-patron.html"
+      },
+      "luther:708913c22e16a75b335b@2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241": {
+        "title": "Contract",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-contract.json",
+        "html": "article-contract.html"
+      },
+      "luther:ede704d0225666b1201a@e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8": {
+        "title": "The Composition of Patron Intelligence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-exchange.json",
+        "html": "article-rha-techno-exchange.html"
+      },
+      "luther:70e2df30eb4dd3a9a761@4b0980c227638faf9349315432b2df83af90b2cff1a04790c9313df8e226a59d": {
+        "title": "horus.port_contract",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-port-contract.json",
+        "html": "article-port-horus-port-contract.html"
+      },
+      "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe": {
+        "title": "Transfers among Hecate, Janus and Daedalus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-transfer-register.json",
+        "html": "article-transfer-register.html"
+      },
+      "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5": {
+        "title": "Research register",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-0.json",
+        "html": "research.html#source-0"
+      },
+      "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3": {
+        "title": "Workshop",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-workshop.json",
+        "html": "article-workshop.html"
+      },
+      "luther:0eeb8a0fbf6e527bbab6@93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006": {
+        "title": "The Engineering of Specifications",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-workshop.json",
+        "html": "article-rha-techno-workshop.html"
+      },
+      "luther:4684d13d5b82c4fd6670@9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb": {
+        "title": "Loom snapshot intake",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-intake.json",
+        "html": "article-intake.html"
+      },
+      "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f": {
+        "title": "SpecGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-specgen.json",
+        "html": "article-specgen.html"
+      },
+      "luther:90af65c37605c8bd949d@5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841": {
+        "title": "Quote a print order",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-use-bill.json",
+        "html": "article-use-bill.html"
+      },
+      "luther:9a645c0f69ea68813a79@4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e": {
+        "title": "The Complete Engineering Undertaking",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-example.json",
+        "html": "article-rha-techno-example.html"
+      },
+      "luther:8020b914860880c4a0f3@4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e": {
+        "title": "Minimum generative contract",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-sufficiency.json",
+        "html": "article-sufficiency.html"
+      },
+      "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d": {
+        "title": "Jacquard",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-jacquard.json",
+        "html": "article-jacquard.html"
+      },
+      "luther:6b72323226d0e1c8082d@6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4": {
+        "title": "Jacquard row",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-row.json",
+        "html": "article-row.html"
+      },
+      "luther:e081b04e8e666f9dadaf@4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164": {
+        "title": "Jacquard rubric",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rubric-row.json",
+        "html": "article-rubric-row.html"
+      },
+      "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d": {
+        "title": "MechanicalGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-mechanicalgen.json",
+        "html": "article-mechanicalgen.html"
+      },
+      "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80": {
+        "title": "Mechanical TestGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-mechanical-testgen.json",
+        "html": "article-mechanical-testgen.html"
+      },
+      "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e": {
+        "title": "TestGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-testgen.json",
+        "html": "article-testgen.html"
+      },
+      "luther:c6a36fee18c9a2045b7e@bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b": {
+        "title": "megistus.testgen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-megistus-testgen.json",
+        "html": "article-port-megistus-testgen.html"
+      },
+      "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495": {
+        "title": "Recovery and generation observations",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-1.json",
+        "html": "research.html#source-1"
+      },
+      "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7": {
+        "title": "CodeGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-codegen.json",
+        "html": "article-codegen.html"
+      },
+      "luther:2970f65cd7c28e13304f@c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f": {
+        "title": "megistus.code",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-megistus-code.json",
+        "html": "article-port-megistus-code.html"
+      },
+      "rhamap:91d03596cae1511e1726@8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a": {
+        "title": "Recursive Test Battery",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-8.json",
+        "html": "research.html#source-8"
+      },
+      "luther:fcb786be3dc5a36bbcf6@868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb": {
+        "title": "Mechanical composition",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-mechanical-composition.json",
+        "html": "article-mechanical-composition.html"
+      },
+      "luther:68f947a512f5a3a8e96e@916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc": {
+        "title": "Duplex Desk",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-wiring.json",
+        "html": "article-wiring.html"
+      },
+      "luther:56bf3862f6b3155a8c65@eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d": {
+        "title": "horus.wire",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-wire.json",
+        "html": "article-port-horus-wire.html"
+      },
+      "rhamap:91d03596cae1511e1726@766f64658f6ce663e2226dd9597c0f71efa29b52bae52ae001f19808e28f9b3b": {
+        "title": "Fabrication jig experiment",
+        "type": "receipt",
+        "packet": "nodes/receipt-source-7.json",
+        "html": "research.html#source-7"
+      },
+      "luther:ebd220e7d812ecd82bc5@4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931": {
+        "title": "Born red / born green",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-born.json",
+        "html": "article-born.html"
+      },
+      "luther:0995c5ac9856a06bcf30@15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3": {
+        "title": "horus.born",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-born.json",
+        "html": "article-port-horus-born.html"
+      },
+      "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7": {
+        "title": "Instruction order and observed order",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-order-conflict.json",
+        "html": "article-order-conflict.html"
+      },
+      "luther:3a24dc3a8c01b7daf5e6@05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c": {
+        "title": "ROOT",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-root.json",
+        "html": "article-root.html"
+      },
+      "luther:9e3ac3eb349d4a42cb2f@3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45": {
+        "title": "megistus.root_integration_testgen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-megistus-root-integration-testgen.json",
+        "html": "article-port-megistus-root-integration-testgen.html"
+      },
+      "luther:4c008135cf9ef1c850b1@a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293": {
+        "title": "horus.root_join",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-root-join.json",
+        "html": "article-port-horus-root-join.html"
+      },
+      "luther:db72391b028e856b9fa9@711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9": {
+        "title": "megistus.wire_gate",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-megistus-wire-gate.json",
+        "html": "article-port-megistus-wire-gate.html"
+      },
+      "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721": {
+        "title": "Oracle compiler",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-oracle.json",
+        "html": "article-oracle.html"
+      },
+      "luther:f7efe003584d08bc377d@46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a": {
+        "title": "Recovery and continuation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recovery-continuation.json",
+        "html": "article-recovery-continuation.html"
+      },
+      "luther:269c070651e5f5e68be0@2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f": {
+        "title": "horus.swarm_dispatch",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-swarm-dispatch.json",
+        "html": "article-port-horus-swarm-dispatch.html"
+      },
+      "luther:8685ec7f2ee6c8fc0e36@7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b": {
+        "title": "horus.swarm_collect",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-swarm-collect.json",
+        "html": "article-port-horus-swarm-collect.html"
+      },
+      "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f": {
+        "title": "Flash Healing",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-flash.json",
+        "html": "article-flash.html"
+      },
+      "luther:e889cd91454cfb493e76@2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e": {
+        "title": "horus.flash",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-flash.json",
+        "html": "article-port-horus-flash.html"
+      },
+      "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8": {
+        "title": "Ariadne",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-ariadne.json",
+        "html": "article-ariadne.html"
+      },
+      "luther:371360a624b11187e973@33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc": {
+        "title": "Trace",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-trace.json",
+        "html": "article-trace.html"
+      },
+      "luther:bb62e08fa89656b154b8@991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4": {
+        "title": "ariadne.audit",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-ariadne-audit.json",
+        "html": "article-port-ariadne-audit.html"
+      },
+      "luther:4dcf4d4e74c3f6c69b64@a9663f0e8c0f3c47e53b318e68cef7f30a523f4b306f6066a0da3e51ddf9bb98": {
+        "title": "Paired corruption",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-paired.json",
+        "html": "article-paired.html"
+      },
+      "luther:ef398aecbf33a7323160@c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4": {
+        "title": "Tombstone",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-tombstone.json",
+        "html": "article-tombstone.html"
+      },
+      "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d": {
+        "title": "Self-healing",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-healing.json",
+        "html": "article-healing.html"
+      },
+      "luther:a14c6c2bef8dbd40bcdb@c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620": {
+        "title": "Recovery test",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recovery-test.json",
+        "html": "article-recovery-test.html"
+      },
+      "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa": {
+        "title": "Parking repair",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-parking.json",
+        "html": "article-parking.html"
+      },
+      "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1": {
+        "title": "Rollback",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rollback.json",
+        "html": "article-rollback.html"
+      },
+      "luther:c629abe025d70c7f4e2b@833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f": {
+        "title": "Telemetry",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-telemetry.json",
+        "html": "article-telemetry.html"
+      },
+      "luther:dc0cf937567764a9e0fb@f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc": {
+        "title": "Positive, adverse and invariant twins",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-controls.json",
+        "html": "article-controls.html"
+      },
+      "luther:e875a4e9dfea95fbb86c@eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78": {
+        "title": "Lawful variation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-lawful-variation.json",
+        "html": "article-lawful-variation.html"
+      },
+      "luther:b6fa5eb2c445c8808740@4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8": {
+        "title": "Recursive Test Battery",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-battery.json",
+        "html": "article-battery.html"
+      },
+      "luther:6db8f47d165760895075@0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3": {
+        "title": "Mechanical generation trial",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-assay.json",
+        "html": "article-assay.html"
+      },
+      "luther:4e50400561b0ef7708b5@7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6": {
+        "title": "Dispatch Board",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-dispatch-board.json",
+        "html": "article-dispatch-board.html"
+      },
+      "luther:e70b876226c24a71e85f@0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71": {
+        "title": "Receipt",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-receipt.json",
+        "html": "article-receipt.html"
+      },
+      "luther:52a18539bf0a974c7208@1a859f8b7f85285f4d8292a1274db806f8fae58b97feb667a222a85bf2c5ab53": {
+        "title": "Ledgers",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-ledger.json",
+        "html": "article-ledger.html"
+      },
+      "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072": {
+        "title": "Coverage of an explanatory artifact",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-artifact-credit.json",
+        "html": "article-artifact-credit.html"
+      },
+      "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b": {
+        "title": "Witness",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-evidence.json",
+        "html": "article-evidence.html"
+      },
+      "luther:c28bb63abf1be8c3fafd@ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483": {
+        "title": "Authority and evidence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-source-rule.json",
+        "html": "article-source-rule.html"
+      },
+      "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1": {
+        "title": "Supergit",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-supergit.json",
+        "html": "article-supergit.html"
+      },
+      "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1": {
+        "title": "Frozen tests",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-frozen.json",
+        "html": "article-frozen.html"
+      },
+      "luther:192280b6d18707476ac4@33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6": {
+        "title": "horus.reopen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-reopen.json",
+        "html": "article-port-horus-reopen.html"
+      },
+      "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893": {
+        "title": "Independent expectation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-independent.json",
+        "html": "article-independent.html"
+      },
+      "luther:1b2b97f6408c5e636921@1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa": {
+        "title": "chiron.install",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-chiron-install.json",
+        "html": "article-port-chiron-install.html"
+      },
+      "luther:e6f39b7213093755c8dd@9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d": {
+        "title": "Constellation installation and first commission",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-first-use.json",
+        "html": "article-first-use.html"
+      },
+      "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f": {
+        "title": "Legis",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-legis.json",
+        "html": "article-legis.html"
+      },
+      "luther:d43fb3d27b27e19d9e35@3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67": {
+        "title": "Rail",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rail.json",
+        "html": "article-rail.html"
+      },
+      "luther:36ab12091143512f3e4c@a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05": {
+        "title": "megistus.plan",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-megistus-plan.json",
+        "html": "article-port-megistus-plan.html"
+      },
+      "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861": {
+        "title": "Horus",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-horus.json",
+        "html": "article-horus.html"
+      },
+      "luther:e165111ffcb19607a06a@91ce1f6e3fb36b33ce9ec35a52ee380be33d74db9028d566034b06c4a5e0bcda": {
+        "title": "Swarm dispatch",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-dispatch.json",
+        "html": "article-dispatch.html"
+      },
+      "luther:b00413c2d93cd3f2ad1e@9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c": {
+        "title": "horus.admit",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-admit.json",
+        "html": "article-port-horus-admit.html"
+      },
+      "luther:2d58909ee48f8a251400@90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a": {
+        "title": "Epoch",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-epoch.json",
+        "html": "article-epoch.html"
+      },
+      "luther:39c23f7c3635c210c3c6@bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0": {
+        "title": "horus.epochs",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-epochs.json",
+        "html": "article-port-horus-epochs.html"
+      },
+      "luther:67bbd20f399ceb63095b@7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4": {
+        "title": "horus.epoch_join",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-epoch-join.json",
+        "html": "article-port-horus-epoch-join.html"
+      },
+      "luther:63a7c1b6d149f151e43d@90c684585106fd370291c33ee1ae52001684b7ab5fb9c9117962f88192cc81a4": {
+        "title": "horus.epoch_qualify",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-epoch-qualify.json",
+        "html": "article-port-horus-epoch-qualify.html"
+      },
+      "luther:059f2c6477ca48798e43@e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75": {
+        "title": "Continuation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-continuation.json",
+        "html": "article-continuation.html"
+      },
+      "luther:492b4da06d41d2e94bdf@b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f": {
+        "title": "The Architecture of Continuation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-continuation.json",
+        "html": "article-rha-techno-continuation.html"
+      },
+      "luther:9d08f74ccba5631e7856@62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0": {
+        "title": "horus.defer",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-defer.json",
+        "html": "article-port-horus-defer.html"
+      },
+      "luther:a27ce7f06a394c6df88f@112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a": {
+        "title": "horus.resume",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-resume.json",
+        "html": "article-port-horus-resume.html"
+      },
+      "luther:e192d114ee3f3ad0107b@bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98": {
+        "title": "Asynchronous production and consumption",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-async.json",
+        "html": "article-async.html"
+      },
+      "luther:25bc98a5403ab807a910@404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2": {
+        "title": "Incremental insertion",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-insertion.json",
+        "html": "article-insertion.html"
+      },
+      "luther:7ff1432cecbc5f55c844@b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e": {
+        "title": "Executable superlativity table",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-executable-table.json",
+        "html": "article-executable-table.html"
+      },
+      "luther:82d4095cb6a670eb5a6a@49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96": {
+        "title": "Superlative Bloom",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-bloom.json",
+        "html": "article-bloom.html"
+      },
+      "luther:424454b36103390fcb4e@8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a": {
+        "title": "Delivery",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-delivery.json",
+        "html": "article-delivery.html"
+      },
+      "luther:f45edf72e0f2373d3399@97849666b06775e6f755c5229ef657c418fa69f5367b57d1511505788a9a425a": {
+        "title": "horus.deliver",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-deliver.json",
+        "html": "article-port-horus-deliver.html"
+      },
+      "luther:22926dc9e5267fab8ad8@5a7eb7ed5f9b85159967d7fa85a9fcebbc814773891c1467282c894ece980235": {
+        "title": "horus.reproduce",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-reproduce.json",
+        "html": "article-port-horus-reproduce.html"
+      },
+      "luther:216187c0c2afc1e62b44@7d2686db16c067158c7eb3a698aa046b76e00b89ce02cca20b7e82f0eb752957": {
+        "title": "horus.settle",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-settle.json",
+        "html": "article-port-horus-settle.html"
+      },
+      "luther:0ee80c5420b53062539c@56e2aaa7a9e57af4a62b3bcdde8587c020ef3d038ac82a36dccaeb1506aa94f3": {
+        "title": "horus.partial",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-partial.json",
+        "html": "article-port-horus-partial.html"
+      },
+      "luther:2e7abaf9ab001c038a78@13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d": {
+        "title": "horus.reduce",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-reduce.json",
+        "html": "article-port-horus-reduce.html"
+      },
+      "luther:af0267a2ce80e6f59377@83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78": {
+        "title": "Jacquard’s Loom",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-loom.json",
+        "html": "article-loom.html"
+      },
+      "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79": {
+        "title": "Narrator",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-narrator.json",
+        "html": "article-narrator.html"
+      },
+      "luther:5a582dee5ce04f0234d5@6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7": {
+        "title": "horus.intervene",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-port-horus-intervene.json",
+        "html": "article-port-horus-intervene.html"
+      },
+      "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8": {
+        "title": "RHA",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha.json",
+        "html": "article-rha.html"
+      },
+      "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0": {
+        "title": "RHA Compendium Fully Enumerated and Linked",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-root-promise.json",
+        "html": "article-root-promise.html"
+      },
+      "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51": {
+        "title": "Repair a parking charge",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-use-fix.json",
+        "html": "article-use-fix.html"
+      },
+      "luther:8eaffe0a9a8b178c607a@25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76": {
+        "title": "RHSA",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rhsa.json",
+        "html": "article-rhsa.html"
+      },
+      "luther:57c57b29eb5f60f37d7e@d5170d243c98a0e97f08eccf5b818988875dbcaa4b18ef75d5a97cfc30566b88": {
+        "title": "RHSA · Search",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-search.json",
+        "html": "article-search.html"
+      },
+      "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008": {
+        "title": "RRA",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rra.json",
+        "html": "article-rra.html"
+      },
+      "luther:4a8176888fdb9b74e816@5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31": {
+        "title": "CRA",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-cra.json",
+        "html": "article-cra.html"
+      },
+      "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d": {
+        "title": "ResearchGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-researchgen.json",
+        "html": "article-researchgen.html"
+      },
+      "luther:d6050e2e896c56100bbe@7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642": {
+        "title": "ArtifactGen",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-artifactgen.json",
+        "html": "article-artifactgen.html"
+      },
+      "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef": {
+        "title": "Atlas and architectural reconstruction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-atlas.json",
+        "html": "article-atlas.html"
+      },
+      "luther:cbc9c9a53e46d18939ec@4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c": {
+        "title": "Recursive Negative Construction",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-recursive-construction.json",
+        "html": "article-recursive-construction.html"
+      },
+      "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb": {
+        "title": "Daedalus and self-generation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-self-generation.json",
+        "html": "article-self-generation.html"
+      },
+      "luther:33f00a99400d73efcf59@b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4": {
+        "title": "One-shot factory",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-factory.json",
+        "html": "article-factory.html"
+      },
+      "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585": {
+        "title": "Constellation",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-constellation.json",
+        "html": "article-constellation.html"
+      },
+      "luther:c7ab70304271c5f924da@39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f": {
+        "title": "Stage a reporting migration",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-use-stage.json",
+        "html": "article-use-stage.html"
+      },
+      "luther:2a34164f231b4cec1284@4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f": {
+        "title": "Update a stock display",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-use-stock.json",
+        "html": "article-use-stock.html"
+      },
+      "luther:1ce4079d83c7ee26af38@cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940": {
+        "title": "Instructions for Interpreting the RHA Portfolio",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-reader.json",
+        "html": "article-rha-techno-reader.html"
+      },
+      "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c": {
+        "title": "The Competitive and Economic Proposition",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-competition.json",
+        "html": "article-rha-techno-competition.html"
+      },
+      "luther:ef36fea59e8cf71901a4@bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798": {
+        "title": "The Externalization of Engineering Intelligence",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-capability.json",
+        "html": "article-rha-techno-capability.html"
+      },
+      "luther:c81af141844c0009c76d@aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476": {
+        "title": "The Demonstration of Technological Advantage",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-evidence.json",
+        "html": "article-rha-techno-evidence.html"
+      },
+      "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6": {
+        "title": "The RHA Technological Charter",
+        "type": "topic",
+        "packet": "nodes/topic-wiki-rha-techno-charter.json",
+        "html": "article-rha-techno-charter.html"
+      }
+    },
+    "by_key": {
+      "rhapaper:0b6d80fd260ffd2453d8": [
+        "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9"
+      ],
+      "rhapaper:2433f87190ffa3750281": [
+        "rhapaper:2433f87190ffa3750281@061381759c9a47ddc43189d3ba40f576eb3c0125352244b89571e3a3564712f3"
+      ],
+      "rhapaper:08da890288b7e44e6177": [
+        "rhapaper:08da890288b7e44e6177@e56537b131187a6bbbeeab3aaff5bb7ad24ce29c0f81d66167bab81d15a6430e"
+      ],
+      "rhapaper:5d53d5aeead1cf639edc": [
+        "rhapaper:5d53d5aeead1cf639edc@b122a2f4fc9d3bb65be4026a90c6bbf652f37a5cc57ba9b8034c496b2090a2b0"
+      ],
+      "rhapaper:371751ec0ebba09ebe92": [
+        "rhapaper:371751ec0ebba09ebe92@6e8f9534c905a3b29fbda62f0222653b98f55eca714e0499e5d33d9119610cbd"
+      ],
+      "rhapaper:03e044e367d0ec0662b8": [
+        "rhapaper:03e044e367d0ec0662b8@ce5160044a6c9e8bb5333efd782a50ed087595f37f342a515ed1c5d7cf2171e6"
+      ],
+      "rhapaper:2948ad197772e0c842fa": [
+        "rhapaper:2948ad197772e0c842fa@b18974fce508f012f8538cb1e2a388460aa47e4366658da5be028e008546f51b"
+      ],
+      "rhapaper:b2d07ebdd79e63c89505": [
+        "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837"
+      ],
+      "rhapaper:2e09ae19b3ac75010271": [
+        "rhapaper:2e09ae19b3ac75010271@a730433b19fcde2b85a0d3572de3910804473e8c2462b8fb602f58956c017288"
+      ],
+      "rhapaper:790ac757d80a4c97c69f": [
+        "rhapaper:790ac757d80a4c97c69f@14356c4d599579ead5148ac23cae358f50fedde899cd2e88ddf017400c4b1678"
+      ],
+      "rhapaper:183036a5691fff7d6285": [
+        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24"
+      ],
+      "rhapaper:1983d8ab1f963e4f7f0a": [
+        "rhapaper:1983d8ab1f963e4f7f0a@98525599abdb00083f821ce0f857ba50cdeb8ce66887e2bf1a01a5ad4bd7dcc0"
+      ],
+      "rhapaper:825f36331d42c31fdcfd": [
+        "rhapaper:825f36331d42c31fdcfd@e6e6e27529c549562c95762b94d5beb2ab34333257151cce33a83425f390147c"
+      ],
+      "rhapaper:657319fd9e5e858454c0": [
+        "rhapaper:657319fd9e5e858454c0@7fa6c75d1e436a55006580cf7818157d295cb0e2b6f703cff62811b8a8e7d900"
+      ],
+      "rhapaper:a0cf53351dc144ec0785": [
+        "rhapaper:a0cf53351dc144ec0785@2b1846c025a87bbba4bfe6bd2dfb3065492cbfae158e3d9d84788434fe2a46fc"
+      ],
+      "rhapaper:eab5e8fb4216da0a5cc1": [
+        "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5"
+      ],
+      "rhapaper:8b96dd14ca089f6eb379": [
+        "rhapaper:8b96dd14ca089f6eb379@3bdf0abc12a62e70ff17e74874e488b46ab603bd3a97114acf4cbd36f248b4ae"
+      ],
+      "rhapaper:1f81f12d8910b4641278": [
+        "rhapaper:1f81f12d8910b4641278@5b03d51a9764d69219f8b433e07f197fb65e7fc6ca2e8f7317ee52800bad2c72"
+      ],
+      "rhapaper:e5390f97d7932a3769c0": [
+        "rhapaper:e5390f97d7932a3769c0@a4075b8073fda82dd205159e626db946182336667cd436e30ae94a204a3501fd"
+      ],
+      "rhapaper:d922ad327349592be2a8": [
+        "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880"
+      ],
+      "rhapaper:b4a9b31a7f5a308b004a": [
+        "rhapaper:b4a9b31a7f5a308b004a@4ab220532d09dd3522371face59b46fd106bfe73ab1724b5c732a8306806340e"
+      ],
+      "rhapaper:bffb519b09dc131e8663": [
+        "rhapaper:bffb519b09dc131e8663@60bba09957403dc2bf9c05a3f045996d24fb727640e47a8f1cfafd12237a9037"
+      ],
+      "rhapaper:e2a33f75ce98c60eae7b": [
+        "rhapaper:e2a33f75ce98c60eae7b@799a294dc74b0726b74a148321e78227794a1a67fb1aa775704aa809605cbff7"
+      ],
+      "rhapaper:e7916f914d4ba2ced766": [
+        "rhapaper:e7916f914d4ba2ced766@bc4dbb796128d2bca5e013e0cc1833c80a02330e4f4a61d963caae86db60d00a"
+      ],
+      "rhapaper:e61d0c6f713abdd5e6a0": [
+        "rhapaper:e61d0c6f713abdd5e6a0@bfe61ed4bdccf3ddeb6d2e9ec248a7b3c66d1faf8836e85e718d29e496c591a4"
+      ],
+      "rhapaper:9ff0c309d6607d81fd4c": [
+        "rhapaper:9ff0c309d6607d81fd4c@b435fa078fd1af9fd5bea00bad1c815442032d0492ec157dee1cdb2ff6545291"
+      ],
+      "rhapaper:74e31710b7afd752ef5d": [
+        "rhapaper:74e31710b7afd752ef5d@66f4aea03b00183fd5c92f74aaf642bc1d4ad3f6eca72b37757944629836093f"
+      ],
+      "rhapaper:f004cd1c0cb5bc356a71": [
+        "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c"
+      ],
+      "rhapaper:b4d9dbd2d88d1a018938": [
+        "rhapaper:b4d9dbd2d88d1a018938@7b0132097ba63d3d67e0266f40e08dbd3d73f430b4daa490d59e7a98de790d56"
+      ],
+      "rhapaper:e11f3690913435073c05": [
+        "rhapaper:e11f3690913435073c05@32a9636007fe4d067f07d574db20b13a95511e70d30ac3bbf44249ef95ac76fc"
+      ],
+      "rhapaper:755e4b9ab51f160ba775": [
+        "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9"
+      ],
+      "rhapaper:d4664f823b7fd62fcb8b": [
+        "rhapaper:d4664f823b7fd62fcb8b@b17d02a6f1c4f8476a79dbd2a36f3e7c6f94aac2cd694240f05c16b57d111319"
+      ],
+      "rhapaper:007f64202705c166d321": [
+        "rhapaper:007f64202705c166d321@29f583747389240a4e5edb876e139b342755bea76cbe54446b3e2ff537860d8d"
+      ],
+      "rhapaper:2eb7c1a4e3004e20dd76": [
+        "rhapaper:2eb7c1a4e3004e20dd76@e01fbed50b55d315f765deaf2b106f17a00ba77bbbc207809428cb29d6ab8912"
+      ],
+      "rhapaper:c94f60b5d9e2e55190fc": [
+        "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c"
+      ],
+      "rhapaper:6917a0607f488b26e1c8": [
+        "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de"
+      ],
+      "rhapaper:1c89019d65be63a7d937": [
+        "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db"
+      ],
+      "rhapaper:14472b784421c36f4071": [
+        "rhapaper:14472b784421c36f4071@0d44e633001b2a29addb11166d8fb90608e7bf40b7cd09dc2fec17f6aecd0da1"
+      ],
+      "rhapaper:5fcb2bb27d65a1597e1c": [
+        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f"
+      ],
+      "rhapaper:65144fbe72668fb722e4": [
+        "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6"
+      ],
+      "rhapaper:de3a8c9090615d1eecfc": [
+        "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9"
+      ],
+      "rhapaper:b5156bede63998ddbca7": [
+        "rhapaper:b5156bede63998ddbca7@1f3db4a4d11d9267a0ce5cfaf0e65c6275343efb9864114e737dda35d49f1900"
+      ],
+      "rhapaper:d33082d1724050d82ede": [
+        "rhapaper:d33082d1724050d82ede@54d854d9efab66dedfaeaaa00506de33ee060df35636bf84d48b8eaba013c04e"
+      ],
+      "rhapaper:df88d3adde7a53d70dc6": [
+        "rhapaper:df88d3adde7a53d70dc6@faf6069705b4852b49908e57fe7bf77c4e03a4717192dd500194cad4a3160c87"
+      ],
+      "rhapaper:8c1ddddcf559a9947d3c": [
+        "rhapaper:8c1ddddcf559a9947d3c@70369c13d4b2243834c690a1e8c1851bc31eb8a45ebd52a767f975a532ba9067"
+      ],
+      "rhapaper:0a747d3548aca6ea32e9": [
+        "rhapaper:0a747d3548aca6ea32e9@be191c54cb15c02f316ac8e91210ed16b2c21be760c9efab390bd132ca309f4e"
+      ],
+      "rhapaper:723cdfafd8432e9cd01f": [
+        "rhapaper:723cdfafd8432e9cd01f@9062404e3c32b36ba843269c3a775608f4269fa1d48d6644bc5204a1d0e80d93"
+      ],
+      "rhapaper:c29563a50302fb112519": [
+        "rhapaper:c29563a50302fb112519@6f123a78df539ef90c99fef8f215ab2756899dc6c0108fc85160dfef607d9a00"
+      ],
+      "rhapaper:56160c5a95ca3997d7d2": [
+        "rhapaper:56160c5a95ca3997d7d2@4b1ead479357d53bb193ea0de268432765266300a9629a87f5c6dffa82d2fb4e"
+      ],
+      "rhapaper:f12b21ff71635591e9b4": [
+        "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113"
+      ],
+      "rhapaper:27bbeae27a687ba9cb7a": [
+        "rhapaper:27bbeae27a687ba9cb7a@1c49e84265145666f3e807087faa5baf27f90902318ab6a5f35a49a7e2d38098"
+      ],
+      "rhapaper:5276d4349d195223b8bd": [
+        "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872"
+      ],
+      "rhapaper:0f3f7495a7309e706956": [
+        "rhapaper:0f3f7495a7309e706956@1bd342f17d33aa4291576fcc832fa6764b134c6c593db8c652b14033c800df18"
+      ],
+      "rhapaper:c8d16b5ce980d0854011": [
+        "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea"
+      ],
+      "rhapaper:c77a52515d51b24214ed": [
+        "rhapaper:c77a52515d51b24214ed@f20f1f62755eb1365b2ac5caf803e40cf4a7933252531c9c21becd5de7ac5e37"
+      ],
+      "rhapaper:26e0f899593c8792d002": [
+        "rhapaper:26e0f899593c8792d002@b2fefbd38c476cdff1e2fb8b5d6c5765b0e669f5fbbd2087fb069dec3d5873c0"
+      ],
+      "rhapaper:594eb9968e308b848f44": [
+        "rhapaper:594eb9968e308b848f44@d69206456ef0eb231643aaeb5bae555dc3dfc9bf9c574cf982c78d892b903f69"
+      ],
+      "rhapaper:afade98736e39080d330": [
+        "rhapaper:afade98736e39080d330@d6e8b8a77a9d78667125a13e3860b445d44fd02c15f20beed24f1b096abba7d4"
+      ],
+      "rhapaper:4656dce49c7a0008a23b": [
+        "rhapaper:4656dce49c7a0008a23b@ab3c753bf3e8cfe6b371339a77351cf735e0018bd9c1b9a1542b54aa8767eca7"
+      ],
+      "rhapaper:a947564aaf4e9aef3e12": [
+        "rhapaper:a947564aaf4e9aef3e12@88115bdfed6b68cbbde9a549132c2ce986939f34409f134638bcefd511f9d6d5"
+      ],
+      "rhapaper:4780cae48aa31b0f029e": [
+        "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886"
+      ],
+      "rhapaper:5020be42af86b1b14209": [
+        "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d"
+      ],
+      "rhapaper:b5cb6a3e9c151939e6ac": [
+        "rhapaper:b5cb6a3e9c151939e6ac@6ae8e4305ba9683e7f920d8e1b614bf7d454bf1ee685949401dbd24e3b1a7376"
+      ],
+      "rhapaper:9e6f47d999ddf37798d4": [
+        "rhapaper:9e6f47d999ddf37798d4@1ac2a5bccacbe18b07b8ef7170ab646907d82f5a56ea76def644fc7f80106e4f"
+      ],
+      "rhapaper:ee15c30f00692272b4f1": [
+        "rhapaper:ee15c30f00692272b4f1@58fe41d5e12be3eb0456bd857197ea88ad9d64687b9edc0a46d2d63455c33d9e"
+      ],
+      "rhapaper:9840a7bdeffb2ae7624a": [
+        "rhapaper:9840a7bdeffb2ae7624a@1e4da04fce823fde07a17536f7473d10b2d5b644402dc51942a7164eb573817f"
+      ],
+      "rhapaper:237dcbdf5841b5243bf6": [
+        "rhapaper:237dcbdf5841b5243bf6@08a716627a1a2177ebd4e281f3f9657c15e20322c52cb35bd836aab9b016f1cb"
+      ],
+      "rhapaper:76cbacd145e343be52a6": [
+        "rhapaper:76cbacd145e343be52a6@cfca74c35fd409c8815e6358cbf341c25fee77283e9dcb44ae45e8a492b7ad6b"
+      ],
+      "rhapaper:f0d5b117e60bf6833b56": [
+        "rhapaper:f0d5b117e60bf6833b56@82709d99a859ced7f8baff3288ec5f029f909f450d62254d0ffa0983216567ec"
+      ],
+      "rhapaper:a9e804a2b870961d2500": [
+        "rhapaper:a9e804a2b870961d2500@0b83a6350a0860e692b6134d749e4d8acc01eb3595a6071f570a326a2099f970"
+      ],
+      "rhapaper:57c01db9652439ba475b": [
+        "rhapaper:57c01db9652439ba475b@cd70f3154259eb221746bb63f80b4d78737e9cc80959937374c5b9cfee39039d"
+      ],
+      "rhapaper:94969e45057f49b0a336": [
+        "rhapaper:94969e45057f49b0a336@96f959d93d99e76998823d2cc1ec92396ebcd45ade9b8e36ce436d210cd5cde6"
+      ],
+      "rhapaper:5f79dbca44ccf47b4fd8": [
+        "rhapaper:5f79dbca44ccf47b4fd8@7a4192a734484b76e27d7d2d7730dbd3a7fec536ad1d704646858775f2f18759"
+      ],
+      "rhapaper:293a092267302bc1ae21": [
+        "rhapaper:293a092267302bc1ae21@b3a9c44f57d7ce4192f5ba9eb80bacb9993dc5b19ce0ab873e320df0f8ce1b56"
+      ],
+      "rhapaper:8a7fc9dd9f5ea94d2f4f": [
+        "rhapaper:8a7fc9dd9f5ea94d2f4f@d15c14bdeffb5eaf0e684d865f7d9e2af239f288727da0b1c280dcc00d5f8507"
+      ],
+      "rhapaper:e6aeb1dd40dd2fe27290": [
+        "rhapaper:e6aeb1dd40dd2fe27290@b0abc13deca18697cde2adf98384c54c985a75d0606e41be067320f6e6d3f4a9"
+      ],
+      "rhapaper:ed0794aca8bf9c9408fa": [
+        "rhapaper:ed0794aca8bf9c9408fa@03d4dbaff66efb979e3dd3f3194366575e3df1486756ebafe6729310f51998d4"
+      ],
+      "rhapaper:ddcbd1d6834b212131f1": [
+        "rhapaper:ddcbd1d6834b212131f1@70c875e6b4822c748fc647e01a27985a3421ebe1316a621567ee1e6fa6676539"
+      ],
+      "rhapaper:e3e98f06e31d51df2447": [
+        "rhapaper:e3e98f06e31d51df2447@949972bd4a70506add5d82dcf4b9e16067f55077fd0c59291228630bc6197f67"
+      ],
+      "rhapaper:8230d4eb5b0268c798ef": [
+        "rhapaper:8230d4eb5b0268c798ef@3c3af79f62440170fe9ee7377bc7d08ddd29a3ab6aec1c1be32e083ac6d176bb"
+      ],
+      "rhapaper:1581773af767f7d65533": [
+        "rhapaper:1581773af767f7d65533@c96f97e80b135f5e7dd63423e5322af2b918ca7c4f79dc14f19d5d315810fe3e"
+      ],
+      "rhapaper:c3bc59c9850b1069cb77": [
+        "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e"
+      ],
+      "rhapaper:f665c967fe511377cb9c": [
+        "rhapaper:f665c967fe511377cb9c@013d7e64e322aced99c62a6f56de0f3f6bf6c22b8b660c8e1134922f18067b18"
+      ],
+      "rhapaper:7273ca59dc1386b40843": [
+        "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e"
+      ],
+      "rhapaper:9954671a3f4299c2f3a1": [
+        "rhapaper:9954671a3f4299c2f3a1@d2d5fda3105f4ff76f27a75650ba7ed59fd0600a759bc390a50ebd7e0dbedc88"
+      ],
+      "rhapaper:f3032fdd3b1b38738d18": [
+        "rhapaper:f3032fdd3b1b38738d18@4c3becef7adfd8a9128369f27d693c65d3c2cd000693866482e76a50f336ab71"
+      ],
+      "rhapaper:97f9917409071a7f3880": [
+        "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988"
+      ],
+      "rhapaper:d982daa9ec2fc6024b50": [
+        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
+      ],
+      "rhapaper:ef7dab6e3dcfbd784b3c": [
+        "rhapaper:ef7dab6e3dcfbd784b3c@319a3850ac972a07ba7bb627525a9ce625681269cc0b6e65c47a19d455f26102"
+      ],
+      "rhapaper:c036113ee0c3e1db6e9d": [
+        "rhapaper:c036113ee0c3e1db6e9d@a098b68e6f3637d2850c0c3e065adfa97dc724af6aa8589bc039c23509b2b120"
+      ],
+      "rhapaper:77904e165930dd389df1": [
+        "rhapaper:77904e165930dd389df1@15cff0f689e488a0218b273cead62c8715cfc538471f021b2a643a41068c7c13"
+      ],
+      "rhapaper:1555cb80cee8c05ed32a": [
+        "rhapaper:1555cb80cee8c05ed32a@1ca9eea221e5df8e301f3651725eac625a7aaac4895719a272915732e5ff9c54"
+      ],
+      "rhapaper:7d30389ef4c3414be0ba": [
+        "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a"
+      ],
+      "rhapaper:888a15abf96ea5fc0d6f": [
+        "rhapaper:888a15abf96ea5fc0d6f@aa55196c382c9a24fb51ff7907cb07859de7129911f6033ef6695b5394430615"
+      ],
+      "rhapaper:50305850f035c97831fe": [
+        "rhapaper:50305850f035c97831fe@c42abc520bdd778f7c2fa9b0995151e33a5f9d42945b8513f802d26a03faa5ff"
+      ],
+      "rhapaper:72b0cd95cf96c5e55467": [
+        "rhapaper:72b0cd95cf96c5e55467@35e8328be6122823f00a5acf6e17f7ad0586b247afcd58cd2544b17998f7e90e"
+      ],
+      "rhapaper:f34828deec2b213b0605": [
+        "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce"
+      ],
+      "rhapaper:1c85f46c2318a7b40931": [
+        "rhapaper:1c85f46c2318a7b40931@c4ca0e9bc78a20c8450b32c58c6c134884ef9c1e6fb955c7ce3c1c8efa630fc5"
+      ],
+      "rhapaper:c037e756df2fcd722d18": [
+        "rhapaper:c037e756df2fcd722d18@74f22b1bcb257a6ebc39b6569b4d21e40e79076c7d59780b17a31ec6f250dd42"
+      ],
+      "rhapaper:19ef5d5badb8969769c2": [
+        "rhapaper:19ef5d5badb8969769c2@6f77fd62d00af5091c0f3ade0e8996341c13610bef6186cb05d88eb9e89ea1f4"
+      ],
+      "rhapaper:b3e1dab89754aa788b72": [
+        "rhapaper:b3e1dab89754aa788b72@e76fd68d66c9e688a639ea7b2a85c526e5267c0f549b12c4e20ae6ea21fbd3fb"
+      ],
+      "rhapaper:b58c04e2759b38e0f20f": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "rhapaper:a38cd98c98c0148dcbeb": [
+        "rhapaper:a38cd98c98c0148dcbeb@5f3118529169d46a919e0566cde098474c293f34b07dc98fc4dbfbeba0a9365e"
+      ],
+      "rhapaper:b98b97eec40bb84ddc9d": [
+        "rhapaper:b98b97eec40bb84ddc9d@6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a"
+      ],
+      "rhapaper:0fe06590ac0807ac9544": [
+        "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891"
+      ],
+      "rhapaper:c8e00464f5c038309f9d": [
+        "rhapaper:c8e00464f5c038309f9d@85620166c5b036aee9b01cccddf1b914c5c60788b60a8ad7e6ca1968720fa9f5"
+      ],
+      "rhapaper:d57c7cb72059a5bbc944": [
+        "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c"
+      ],
+      "rhapaper:8d2d991720a1d5da525d": [
+        "rhapaper:8d2d991720a1d5da525d@f572c6bb4907023aa02d7271afcd07b33c2ef4ed3086ca26cd16725ee24a709d"
+      ],
+      "rhapaper:238319d49bf2cc691172": [
+        "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c"
+      ],
+      "rhapaper:8c848552b6870d43f53e": [
+        "rhapaper:8c848552b6870d43f53e@a4a6548106a25adbbc3373af2ac25b9830cbbf1aa1db71353668884027312d94"
+      ],
+      "rhapaper:6507bbe90935fd6fe2ec": [
+        "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559"
+      ],
+      "rhapaper:24d2669e9288e7247566": [
+        "rhapaper:24d2669e9288e7247566@2719c240ad95b66493bb6f695a0b08caa7432cf3b021209d8d73bcdf4d4c7b2f"
+      ],
+      "rhapaper:6c9009669c2574e63478": [
+        "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca"
+      ],
+      "rhapaper:6efbb107e07bd394ed4c": [
+        "rhapaper:6efbb107e07bd394ed4c@b78211551bd020068ff60eddb8678519fe0d204364a2c5e06f670bd187099e18"
+      ],
+      "rhapaper:3a981b213befc4423b7d": [
+        "rhapaper:3a981b213befc4423b7d@f383799e9585886bcc75eee2a8a8b7a2805aa20a5fd7bc7a790a964e5aca8e43"
+      ],
+      "rhapaper:b4f709915da26f1228d1": [
+        "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2"
+      ],
+      "rhapaper:7df2effaba95a401296f": [
+        "rhapaper:7df2effaba95a401296f@27c545942ca4f7528ee2e22db5982f0f054a050221d17c70a486e87fc69597c8"
+      ],
+      "rhapaper:1378591d5bac7cfa8dbb": [
+        "rhapaper:1378591d5bac7cfa8dbb@57ecc2f766a94fa6358447b7603cacfe39452af789c1cd66c295fd0ea991d412"
+      ],
+      "rhapaper:aad9bce990e0ed59cf3f": [
+        "rhapaper:aad9bce990e0ed59cf3f@8353338bf46ff6594aee3a3ad7e6bf6cd4c786756b9da1e8160486cd0182f799"
+      ],
+      "rhapaper:4c4816ec7c03d19856f0": [
+        "rhapaper:4c4816ec7c03d19856f0@7e922e52b365b1df980596581acd1c8830fd842e10deb4849eabd5ef2714281d"
+      ],
+      "rhapaper:0890d28a06fc8eb7c405": [
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "rhapaper:b27a28397d3c59b50ed6": [
+        "rhapaper:b27a28397d3c59b50ed6@fd897f29bf40d42e404346d199080b9264714a466e1e733e6a99832e94e4c558"
+      ],
+      "rhapaper:88aa4c6fbf818e605017": [
+        "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c"
+      ],
+      "luther:7eb24222e520bd7a8e01": [
+        "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
+      ],
+      "luther:091bd4018f86f364f94e": [
+        "luther:091bd4018f86f364f94e@114a68b145ce82c634f36a2a033ee725bec71ffda9c777eb6d482f04d5bdc047"
+      ],
+      "luther:81d21297422a3321e44c": [
+        "luther:81d21297422a3321e44c@948c4d89e77b3b44fd8193afd3cf3b39f0d4b70b1f000dbf948c8b78a6293bb9"
+      ],
+      "luther:80b28fa4168202f85408": [
+        "luther:80b28fa4168202f85408@e3bdd79cd5c36ee6bea1dc154f8cddd9a1213876b4937add36df183f6f101ded"
+      ],
+      "luther:ce7418581d14ba2f9fdf": [
+        "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
+      ],
+      "rhamap:db07341e612ce946e991": [
+        "rhamap:db07341e612ce946e991@c6933eba87f674b667e088cf4e54c5d47187601f74254a0bf2d492a1ad2b45ce"
+      ],
+      "luther:a5eb9ffcfb8a7d976611": [
+        "luther:a5eb9ffcfb8a7d976611@43ab18e897a4c8d232282e3f94c9a90244d4ed978934b39e66a8c55f1d66949e"
+      ],
+      "luther:ed2b1ed459b9a72b13c1": [
+        "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
+      ],
+      "luther:34d72de046b22fb799e6": [
+        "luther:34d72de046b22fb799e6@43c58c7248ec1a478af14306e19e2a5460847aad8af035e1aa9d3f03f874cda8"
+      ],
+      "luther:0e62e75acbb16241ba2e": [
+        "luther:0e62e75acbb16241ba2e@b3a6e40dd22ac72b296bb078324eb8b47a6035fe9ea969bf389fa69985239efc"
+      ],
+      "luther:ad0d7f7e0b1ae70a7ee4": [
+        "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
+      ],
+      "luther:9a027b2df34e8f05c793": [
+        "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4"
+      ],
+      "luther:f9d1d84faa966c770f19": [
+        "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
+      ],
+      "luther:c2598d2fb9416a1cfa03": [
+        "luther:c2598d2fb9416a1cfa03@1415ce40b8bee2fbbb7706db006ff584cf93c8cd78ac1eefad2d7fbc971b7ca2"
+      ],
+      "luther:b4577f4768cfae1ba20b": [
+        "luther:b4577f4768cfae1ba20b@486f622efea29f62cb58fb37aabc4ec25c29c622489fd8fcdd745f484053dc07"
+      ],
+      "luther:5e7f6d5a11b1ea386071": [
+        "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479"
+      ],
+      "rhamap:dbc49fdeafc9a3af0209": [
+        "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      ],
+      "luther:cacb550f84419e0006e1": [
+        "luther:cacb550f84419e0006e1@d7b80048fa6d452f106c74ad99e8e938bc33e87411e9c52984d96f85a3dc11f9"
+      ],
+      "luther:1d78f920f9842a92366c": [
+        "luther:1d78f920f9842a92366c@b3e7bc1b2b71d898421d8e014b82bc9ca105fab52f12245e6966d6ab1d72be70"
+      ],
+      "luther:050a6dfbd7cb7ee48464": [
+        "luther:050a6dfbd7cb7ee48464@3894ef762526a068d56a6c6b3e1e8cb7cc470a57ddfd681852b77b8f15ec6bb5"
+      ],
+      "luther:c0d57fbe4e0978e3f0b0": [
+        "luther:c0d57fbe4e0978e3f0b0@0e4c92443ea18adf8f92a24a3220260459135bda37582252821ff99e7fb3c05e"
+      ],
+      "luther:2e94c2f3b3777afe98bb": [
+        "luther:2e94c2f3b3777afe98bb@ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
+      ],
+      "luther:fcfcdfac87bfc6abd388": [
+        "luther:fcfcdfac87bfc6abd388@73552ce3590e167be3c5369e653100d749acd3dcc006842c793ed8108302706f"
+      ],
+      "luther:b5e004870a5d8deb8279": [
+        "luther:b5e004870a5d8deb8279@77d8c44f7f27681b461962facc7d2c6edb21c0f3ae4e92a3c4f12648326103d4"
+      ],
+      "luther:ab801062445df517ef84": [
+        "luther:ab801062445df517ef84@1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e"
+      ],
+      "luther:cd529a3947d509040070": [
+        "luther:cd529a3947d509040070@1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6"
+      ],
+      "luther:1f2f54bd7ee0b9fd7c54": [
+        "luther:1f2f54bd7ee0b9fd7c54@af72a853df8fb4d66d5e7d7f2ba36f743eb76a7135ba25571bb48a46cebf3165"
+      ],
+      "luther:96319f355f8fa0166438": [
+        "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b"
+      ],
+      "luther:6dd1b225efb16b079b99": [
+        "luther:6dd1b225efb16b079b99@61bdf506e43361eaa7d4a86d711f54d286b134ed035f99327affeccea8af6938"
+      ],
+      "luther:427ac8e5bb02974bf44f": [
+        "luther:427ac8e5bb02974bf44f@1b23fc50f662bdf627f522553bff05d945700b3c72463171a80088c03d4841fd"
+      ],
+      "luther:bb0ba6e31bbfdc88a33a": [
+        "luther:bb0ba6e31bbfdc88a33a@e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b"
+      ],
+      "luther:4232a0d525b42e242c1a": [
+        "luther:4232a0d525b42e242c1a@d99481350cb53129699e6135b568006d1ae19ff30cf973884abd352e25fccdaa"
+      ],
+      "luther:efd137e1d395dc182671": [
+        "luther:efd137e1d395dc182671@445e6f6a3cecaf8772e45f181bdc194a8941a1035bfb11491c6510ff67b5f1d1"
+      ],
+      "luther:4791c52859c8e3439a4f": [
+        "luther:4791c52859c8e3439a4f@7b05e2e1b5681f3c0ef948aa150f8cdb7e936fd1edc1401ac48301fdfd9491b2"
+      ],
+      "luther:4bd22834a3888b26fda6": [
+        "luther:4bd22834a3888b26fda6@3a0af19f6046df30fdbcb5722f2eb567ba78017a4c6c57f710cdf2591133dfe6"
+      ],
+      "luther:e0fd95fc98c471c27ccb": [
+        "luther:e0fd95fc98c471c27ccb@3416cf4b2674e61b9e75dd62991235f70eff0a69a0d0b4414b6a97cf682542a5"
+      ],
+      "luther:ecc70f0258c7eb2828cc": [
+        "luther:ecc70f0258c7eb2828cc@cab344b171876541618fe987358fc278206d8f0d3129e027c6eaa6dd7ecd4f7e"
+      ],
+      "luther:4a385cc2970eec321c7b": [
+        "luther:4a385cc2970eec321c7b@757a032b3cae4cd20824ec3a3985a36f724ff29a9dd3150794e0558c7b653a7f"
+      ],
+      "luther:5b7fe7604ac376a39be8": [
+        "luther:5b7fe7604ac376a39be8@da7b0be42043a00f4e00638d281869269f93e113ddce437654841fddbad0ef9e"
+      ],
+      "luther:4428e7d49e9c6e6823a7": [
+        "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1"
+      ],
+      "luther:3ddec6bc86af3507d3ca": [
+        "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+      ],
+      "luther:74a61be33a64e2a82b8b": [
+        "luther:74a61be33a64e2a82b8b@0580fdd35716c5fe69176b4876c535fc5d52dd277997e51e2c57e53d1d9c0b04"
+      ],
+      "luther:a9aba74d96b412989f17": [
+        "luther:a9aba74d96b412989f17@36b6aa89b5530a4d8852c73d74768ddd9729a972de4b6b168a01a19992b54710"
+      ],
+      "rhamap:c837487c254919f28e0d": [
+        "rhamap:c837487c254919f28e0d@12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495"
+      ],
+      "luther:a8f11f765db443a96385": [
+        "luther:a8f11f765db443a96385@f8534935dac206a78516a9c62d9973daab3fba10d5ae672f7b58448d990be8b6"
+      ],
+      "luther:f33131875db8a8963689": [
+        "luther:f33131875db8a8963689@54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18"
+      ],
+      "luther:776a63b9882fd7ac117e": [
+        "luther:776a63b9882fd7ac117e@803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
+      ],
+      "luther:aa94f0528e75c09a2cdf": [
+        "luther:aa94f0528e75c09a2cdf@a5c735d3da7ab4a4d22c4a678c4d6465a5600a66f43ab51b521da1cb16c64fd2"
+      ],
+      "luther:32ccfcefbf0538613cd0": [
+        "luther:32ccfcefbf0538613cd0@822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
+      ],
+      "luther:2cf048635872fb7e5bbc": [
+        "luther:2cf048635872fb7e5bbc@ba5eb19f71f7295c3a115d7c30c8ca4933a0ae9d83b143bdff25df8ffea3c830"
+      ],
+      "luther:7bb3daffbece6faf7bbb": [
+        "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+      ],
+      "luther:737829f35054a6255a99": [
+        "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
+      ],
+      "luther:e4bed4bfe6600f302493": [
+        "luther:e4bed4bfe6600f302493@aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb"
+      ],
+      "luther:b54d61a6820dbc5d311e": [
+        "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95"
+      ],
+      "luther:059d007a07706aaa8114": [
+        "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4"
+      ],
+      "luther:413135cc96c3a3137bb9": [
+        "luther:413135cc96c3a3137bb9@7b77c7b0f78863e39770f4d8911d6f7b223b714eb0d926eed55304db7efd48c5"
+      ],
+      "luther:e313ee22c8aafc86d418": [
+        "luther:e313ee22c8aafc86d418@629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048"
+      ],
+      "luther:2b53578161c007fbcf42": [
+        "luther:2b53578161c007fbcf42@ad2b74eb62599d8cf6a99fd198b73cb94c3406aeafc4aadc48e41778344f4782"
+      ],
+      "luther:6ce15b290687b5c57a0e": [
+        "luther:6ce15b290687b5c57a0e@282fc40ac18eabc556ff0994297e8b89713a5877f2a8a75b456e94f018177464"
+      ],
+      "luther:276545d7ec0a0ea4a9ed": [
+        "luther:276545d7ec0a0ea4a9ed@94285c92449060d3a7a2a7541a4f8203039327505da58f317a59fbb1e6de27a9"
+      ],
+      "luther:2aa3d2f1e04fc08ed35a": [
+        "luther:2aa3d2f1e04fc08ed35a@28f78f45977cbd03e9faa6c2ca20a41cf9ab9b4f28d3bcdf3240ab25c43d838d"
+      ],
+      "luther:36d0efdc4e553d85ed12": [
+        "luther:36d0efdc4e553d85ed12@e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
+      ],
+      "luther:15b9d4cd024a3aa6df1f": [
+        "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d"
+      ],
+      "luther:0cfc64677fcd9a5f918e": [
+        "luther:0cfc64677fcd9a5f918e@d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614"
+      ],
+      "luther:dd323671ccd1889aa297": [
+        "luther:dd323671ccd1889aa297@cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8"
+      ],
+      "luther:60c3b8e2c3e5f68a877f": [
+        "luther:60c3b8e2c3e5f68a877f@8eb45c85152074e478ab59e2e9f3cb9bdac86964f5a703f931d882ba8727f194"
+      ],
+      "luther:bbfdb0929d24804538dc": [
+        "luther:bbfdb0929d24804538dc@14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b"
+      ],
+      "luther:5a77d9bc27199be1cb99": [
+        "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246"
+      ],
+      "luther:7a3a7dd426d9f2dd0fe7": [
+        "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46"
+      ],
+      "luther:8d5f0291cf8976c025b6": [
+        "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
+      ],
+      "luther:f0923289f63f0a724bcc": [
+        "luther:f0923289f63f0a724bcc@25f1efa4ed65f35bd9ff9645b9ee9b36d8a8f4702ad05be661fbd5fcc129190e"
+      ],
+      "luther:7c5c0a3f846ed4335d09": [
+        "luther:7c5c0a3f846ed4335d09@c0ce5a6d06539d91ab43a4512c724e6f138d5f0d8f5c31d9d97ba65b38d161d6"
+      ],
+      "luther:7911a9e176d7f1666af7": [
+        "luther:7911a9e176d7f1666af7@82dd132c630ddca63ac99df671d19f7b946f5822885473f3412f6286cef50993"
+      ],
+      "luther:00dd9323102df47ac400": [
+        "luther:00dd9323102df47ac400@c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a"
+      ],
+      "luther:b3fe9f9c12266324a1b4": [
+        "luther:b3fe9f9c12266324a1b4@774464d58188fe6a0389701c7660babd84c2ab303759d2e85625a8c12eea7e71"
+      ],
+      "luther:c057cb781df32d151b51": [
+        "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+      ],
+      "luther:da0cff36743e76fb9fa8": [
+        "luther:da0cff36743e76fb9fa8@1b9941db8ceb2539346f047008dc6afa6cc96d595d0342070de3fa4ef39464ab"
+      ],
+      "luther:9864ccedcff5b96d6994": [
+        "luther:9864ccedcff5b96d6994@1d93bb344a0f484245cbbce21d4c28ee773900a718c83a79415ecd623252d685"
+      ],
+      "luther:1be906cf2063de603952": [
+        "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
+      ],
+      "luther:72bea4a069387edca3cf": [
+        "luther:72bea4a069387edca3cf@a4833f0a4af89e55331e24a386cb98e7b88954b7b3c11db9dfc3c60a6c9dac91"
+      ],
+      "luther:b335bcbbf77790dfaef8": [
+        "luther:b335bcbbf77790dfaef8@a4f35f5c519ac4de2db135bfc5e16dd2789bf98946b2df0f110d79678fe80b03"
+      ],
+      "luther:ebf8ac1a259240f28bf2": [
+        "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+      ],
+      "luther:51233fe5c01dd727ceb4": [
+        "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee"
+      ],
+      "luther:bdd389af190c012e9492": [
+        "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
+      ],
+      "luther:708913c22e16a75b335b": [
+        "luther:708913c22e16a75b335b@2ec001a7ba3329fbe80452a227b513bd6853f524cb1615beeb329e2265bf2241"
+      ],
+      "luther:ede704d0225666b1201a": [
+        "luther:ede704d0225666b1201a@e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8"
+      ],
+      "luther:70e2df30eb4dd3a9a761": [
+        "luther:70e2df30eb4dd3a9a761@4b0980c227638faf9349315432b2df83af90b2cff1a04790c9313df8e226a59d"
+      ],
+      "luther:6b1d387651f3f32693c7": [
+        "luther:6b1d387651f3f32693c7@09f7e23574fc7894925e047fb160190c2a1a8ef1094cf6fd0842ba19e2e8f1fe"
+      ],
+      "rhamap:5c47dd9991abf643dff1": [
+        "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5"
+      ],
+      "luther:e81bbae572e7c2d27964": [
+        "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+      ],
+      "luther:0eeb8a0fbf6e527bbab6": [
+        "luther:0eeb8a0fbf6e527bbab6@93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006"
+      ],
+      "luther:4684d13d5b82c4fd6670": [
+        "luther:4684d13d5b82c4fd6670@9761d2665428d18d1c074f8594e4d32e5682afefad8d95b6cc7f75ca2fec2bdb"
+      ],
+      "luther:2d91dd0f918ec60da595": [
+        "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
+      ],
+      "luther:90af65c37605c8bd949d": [
+        "luther:90af65c37605c8bd949d@5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841"
+      ],
+      "luther:9a645c0f69ea68813a79": [
+        "luther:9a645c0f69ea68813a79@4475550ba23eac848777e08936c6fd42a1bbed7719997f1f63b5fd1c55256f3e"
+      ],
+      "luther:8020b914860880c4a0f3": [
+        "luther:8020b914860880c4a0f3@4c11bd154d5484d224418926f6f790dff8f2c39d82e7ca7e1f449247de767a5e"
+      ],
+      "luther:cd87aa4b2bb6f5565583": [
+        "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
+      ],
+      "luther:6b72323226d0e1c8082d": [
+        "luther:6b72323226d0e1c8082d@6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4"
+      ],
+      "luther:e081b04e8e666f9dadaf": [
+        "luther:e081b04e8e666f9dadaf@4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164"
+      ],
+      "luther:85bce5ae1266cb7f6bc0": [
+        "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
+      ],
+      "luther:f000b0c90571fdb7f573": [
+        "luther:f000b0c90571fdb7f573@987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80"
+      ],
+      "luther:d03445d67efa4d7da7d6": [
+        "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
+      ],
+      "luther:c6a36fee18c9a2045b7e": [
+        "luther:c6a36fee18c9a2045b7e@bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b"
+      ],
+      "rhamap:451d29ab202186ce1480": [
+        "rhamap:451d29ab202186ce1480@f5136c26dd61fc1056ebe3334339ceb9eb81f6fbfb03537e88892b6cd4d54495"
+      ],
+      "luther:6c6fa535489567d0f069": [
+        "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+      ],
+      "luther:2970f65cd7c28e13304f": [
+        "luther:2970f65cd7c28e13304f@c013c044d9348cfbc9aca81544fd2ae56193fb20a8bb0e21d7c0e97708b6624f"
+      ],
+      "rhamap:91d03596cae1511e1726": [
+        "rhamap:91d03596cae1511e1726@8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a",
+        "rhamap:91d03596cae1511e1726@766f64658f6ce663e2226dd9597c0f71efa29b52bae52ae001f19808e28f9b3b"
+      ],
+      "luther:fcb786be3dc5a36bbcf6": [
+        "luther:fcb786be3dc5a36bbcf6@868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb"
+      ],
+      "luther:68f947a512f5a3a8e96e": [
+        "luther:68f947a512f5a3a8e96e@916c3f55232f7a90d7ddcf440e8daed05489c9933416d6f84ff6c7cbc9cd6bbc"
+      ],
+      "luther:56bf3862f6b3155a8c65": [
+        "luther:56bf3862f6b3155a8c65@eb684911509f3b601afc034d71c480fd0ecabcccb94b170e3585dab071e8871d"
+      ],
+      "luther:ebd220e7d812ecd82bc5": [
+        "luther:ebd220e7d812ecd82bc5@4e8456dcf2c11ee00460d3402acb36be88efe4725049a284f4ef77a9e2f2b931"
+      ],
+      "luther:0995c5ac9856a06bcf30": [
+        "luther:0995c5ac9856a06bcf30@15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3"
+      ],
+      "luther:c4711a308dafe24b8f8f": [
+        "luther:c4711a308dafe24b8f8f@bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7"
+      ],
+      "luther:3a24dc3a8c01b7daf5e6": [
+        "luther:3a24dc3a8c01b7daf5e6@05166c9892acd44f7269161c46a68f111a8eb90ad15c0aa69afa630382d2378c"
+      ],
+      "luther:9e3ac3eb349d4a42cb2f": [
+        "luther:9e3ac3eb349d4a42cb2f@3778c8971a76b0ef4fea3a14ba25844b24f3612ff5d6dfdda2baf3da1bc76f45"
+      ],
+      "luther:4c008135cf9ef1c850b1": [
+        "luther:4c008135cf9ef1c850b1@a104c1c0f81d84b742d406df139665b0ad40b40f67d475a179ff591bf67bc293"
+      ],
+      "luther:db72391b028e856b9fa9": [
+        "luther:db72391b028e856b9fa9@711b5302697e3e7419aa6c040b76b8b20345da44a9c00d04e10b7a21e55d95f9"
+      ],
+      "luther:28dfd87caff4b409eb5b": [
+        "luther:28dfd87caff4b409eb5b@8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721"
+      ],
+      "luther:f7efe003584d08bc377d": [
+        "luther:f7efe003584d08bc377d@46989b2c5f54d06f9bc25c1c901e2f381f59bd6e640b3c71750a697fefe9441a"
+      ],
+      "luther:269c070651e5f5e68be0": [
+        "luther:269c070651e5f5e68be0@2cfef52f1832debf824d987b32ebf7e878a7ef9c6aeef39efd62aae17786a54f"
+      ],
+      "luther:8685ec7f2ee6c8fc0e36": [
+        "luther:8685ec7f2ee6c8fc0e36@7c4f54869cdd552b9b09697555bb2da03da1fc7d46520bfe98a3a2ac5df5fd0b"
+      ],
+      "luther:fb989824cccb5667245e": [
+        "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f"
+      ],
+      "luther:e889cd91454cfb493e76": [
+        "luther:e889cd91454cfb493e76@2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e"
+      ],
+      "luther:c6fde3950f4b7c0af212": [
+        "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
+      ],
+      "luther:371360a624b11187e973": [
+        "luther:371360a624b11187e973@33836fc4ac80b1c2139a1ab67c8e90dddf51d27b6de52d940cc31904cc35a0bc"
+      ],
+      "luther:bb62e08fa89656b154b8": [
+        "luther:bb62e08fa89656b154b8@991dbcf8e6dacc0e6e75ac6b37fcc804120c0e98e8a83b67677629d39c2f39f4"
+      ],
+      "luther:4dcf4d4e74c3f6c69b64": [
+        "luther:4dcf4d4e74c3f6c69b64@a9663f0e8c0f3c47e53b318e68cef7f30a523f4b306f6066a0da3e51ddf9bb98"
+      ],
+      "luther:ef398aecbf33a7323160": [
+        "luther:ef398aecbf33a7323160@c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4"
+      ],
+      "luther:ca046d285597fa83fbb6": [
+        "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
+      ],
+      "luther:a14c6c2bef8dbd40bcdb": [
+        "luther:a14c6c2bef8dbd40bcdb@c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620"
+      ],
+      "luther:da8b1d0f695b3c21e2b7": [
+        "luther:da8b1d0f695b3c21e2b7@e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa"
+      ],
+      "luther:a2e2bcd80ef2b43ed199": [
+        "luther:a2e2bcd80ef2b43ed199@6ccc2953ddfb2cfdcb0d244010428e86ceabaaa39908112ff8a73107b76c8dd1"
+      ],
+      "luther:c629abe025d70c7f4e2b": [
+        "luther:c629abe025d70c7f4e2b@833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f"
+      ],
+      "luther:dc0cf937567764a9e0fb": [
+        "luther:dc0cf937567764a9e0fb@f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc"
+      ],
+      "luther:e875a4e9dfea95fbb86c": [
+        "luther:e875a4e9dfea95fbb86c@eadc54a91d0adaf4527652f60ea768cea6c676075510ae44b02c44e35d2c4f78"
+      ],
+      "luther:b6fa5eb2c445c8808740": [
+        "luther:b6fa5eb2c445c8808740@4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8"
+      ],
+      "luther:6db8f47d165760895075": [
+        "luther:6db8f47d165760895075@0a6351614e0cc4a2036c5acb288d1ab4cf3af3a16c5025b6b6d373a7aea5bca3"
+      ],
+      "luther:4e50400561b0ef7708b5": [
+        "luther:4e50400561b0ef7708b5@7a2ae91c6917509c112edc97d81b8b6024406e319e9a11dfe090609a21c202b6"
+      ],
+      "luther:e70b876226c24a71e85f": [
+        "luther:e70b876226c24a71e85f@0b376df24fde0fd24ee3159eda7f7dbe1f294e6a28abc06ec53b9513b8fc3a71"
+      ],
+      "luther:52a18539bf0a974c7208": [
+        "luther:52a18539bf0a974c7208@1a859f8b7f85285f4d8292a1274db806f8fae58b97feb667a222a85bf2c5ab53"
+      ],
+      "luther:72cae5c4d109208f6567": [
+        "luther:72cae5c4d109208f6567@c68d499e62bc4356a7fbddd6a20d9f4773408e3f4653c64cf738cafa17c5a072"
+      ],
+      "luther:58fd30b69754bc8e21bf": [
+        "luther:58fd30b69754bc8e21bf@184e700bd695de78fcaa10d991ded949f61f1849caba591df21cedd45b2f9f9b"
+      ],
+      "luther:c28bb63abf1be8c3fafd": [
+        "luther:c28bb63abf1be8c3fafd@ed26224b608bcf0d875b65e4fcd8e87366bd652dee93a409a780859268cc8483"
+      ],
+      "luther:e9f163bbdcd152c986a1": [
+        "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
+      ],
+      "luther:0f721fc5e7ede49a5dea": [
+        "luther:0f721fc5e7ede49a5dea@d2cf2e3e532e9ff2413ec79c22b037c5be07842746c942381090f638d2c61bc1"
+      ],
+      "luther:192280b6d18707476ac4": [
+        "luther:192280b6d18707476ac4@33ce96240e8504719f5644058a00e0a0d199cf554326451f6dcd66e8f9b073a6"
+      ],
+      "luther:a0ed09271f6e75791bb4": [
+        "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893"
+      ],
+      "luther:1b2b97f6408c5e636921": [
+        "luther:1b2b97f6408c5e636921@1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa"
+      ],
+      "luther:e6f39b7213093755c8dd": [
+        "luther:e6f39b7213093755c8dd@9b85b8fcc70c6646a282c50f226fa2bc89de03a4c8ab392bb020fa653a26f50d"
+      ],
+      "luther:f0221973ca2b738b358f": [
+        "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+      ],
+      "luther:d43fb3d27b27e19d9e35": [
+        "luther:d43fb3d27b27e19d9e35@3dd7594e7cc916d8bf15734db44569e2d63cc37f5214fa2da5ae4a6ba23d0d67"
+      ],
+      "luther:36ab12091143512f3e4c": [
+        "luther:36ab12091143512f3e4c@a86ac329616b0c901d42ff0f7855de33f9516558b567636beffdb8d681639c05"
+      ],
+      "luther:cdeb7680cd849490e225": [
+        "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861"
+      ],
+      "luther:e165111ffcb19607a06a": [
+        "luther:e165111ffcb19607a06a@91ce1f6e3fb36b33ce9ec35a52ee380be33d74db9028d566034b06c4a5e0bcda"
+      ],
+      "luther:b00413c2d93cd3f2ad1e": [
+        "luther:b00413c2d93cd3f2ad1e@9944c47541e5de63fea8ebfc4b1d10d5dbd494d0a27ed713cc71219cad55e00c"
+      ],
+      "luther:2d58909ee48f8a251400": [
+        "luther:2d58909ee48f8a251400@90bd06edbff1478f6a4b2015cc327342f4c60529dc062ccc9265222b51cf983a"
+      ],
+      "luther:39c23f7c3635c210c3c6": [
+        "luther:39c23f7c3635c210c3c6@bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0"
+      ],
+      "luther:67bbd20f399ceb63095b": [
+        "luther:67bbd20f399ceb63095b@7be18470de72791e47627fca908ed1baaa01bf70a21e998b052c083ddc1f1aa4"
+      ],
+      "luther:63a7c1b6d149f151e43d": [
+        "luther:63a7c1b6d149f151e43d@90c684585106fd370291c33ee1ae52001684b7ab5fb9c9117962f88192cc81a4"
+      ],
+      "luther:059f2c6477ca48798e43": [
+        "luther:059f2c6477ca48798e43@e89610f0c2a16ea7f5f0fb7ecbbea39a083f63d46f58d20d30905abcc2dcad75"
+      ],
+      "luther:492b4da06d41d2e94bdf": [
+        "luther:492b4da06d41d2e94bdf@b5d715418bb8551dbda12a91724185f3079cd2c5d08dc0b5f1da6923e6e57e2f"
+      ],
+      "luther:9d08f74ccba5631e7856": [
+        "luther:9d08f74ccba5631e7856@62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0"
+      ],
+      "luther:a27ce7f06a394c6df88f": [
+        "luther:a27ce7f06a394c6df88f@112e6521b5b5faf869afee454fe86101080bab13d161d98943ef4e8262c9e24a"
+      ],
+      "luther:e192d114ee3f3ad0107b": [
+        "luther:e192d114ee3f3ad0107b@bbe7fb1e4d0deefea1ddbdc69a9b790e2b2b73ec6f207de9670f38daa4cbfc98"
+      ],
+      "luther:25bc98a5403ab807a910": [
+        "luther:25bc98a5403ab807a910@404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2"
+      ],
+      "luther:7ff1432cecbc5f55c844": [
+        "luther:7ff1432cecbc5f55c844@b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e"
+      ],
+      "luther:82d4095cb6a670eb5a6a": [
+        "luther:82d4095cb6a670eb5a6a@49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96"
+      ],
+      "luther:424454b36103390fcb4e": [
+        "luther:424454b36103390fcb4e@8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a"
+      ],
+      "luther:f45edf72e0f2373d3399": [
+        "luther:f45edf72e0f2373d3399@97849666b06775e6f755c5229ef657c418fa69f5367b57d1511505788a9a425a"
+      ],
+      "luther:22926dc9e5267fab8ad8": [
+        "luther:22926dc9e5267fab8ad8@5a7eb7ed5f9b85159967d7fa85a9fcebbc814773891c1467282c894ece980235"
+      ],
+      "luther:216187c0c2afc1e62b44": [
+        "luther:216187c0c2afc1e62b44@7d2686db16c067158c7eb3a698aa046b76e00b89ce02cca20b7e82f0eb752957"
+      ],
+      "luther:0ee80c5420b53062539c": [
+        "luther:0ee80c5420b53062539c@56e2aaa7a9e57af4a62b3bcdde8587c020ef3d038ac82a36dccaeb1506aa94f3"
+      ],
+      "luther:2e7abaf9ab001c038a78": [
+        "luther:2e7abaf9ab001c038a78@13e731c65252f64a1c5c517380b7215410a830b6da7f87b5bf9c20f7eed6175d"
+      ],
+      "luther:af0267a2ce80e6f59377": [
+        "luther:af0267a2ce80e6f59377@83534f79a98afbc095912b59a71c0c43b96666bf9609be14e5ab4aa604293c78"
+      ],
+      "luther:086c279915f0513a1019": [
+        "luther:086c279915f0513a1019@bad0d13520808d6bc2d15fcb9b698ccbf0834591e4b3194f2a4dcaf7b31a8b79"
+      ],
+      "luther:5a582dee5ce04f0234d5": [
+        "luther:5a582dee5ce04f0234d5@6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7"
+      ],
+      "luther:39602d818b9949c2d05a": [
+        "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
+      ],
+      "luther:2a3dc0e7b15e04817992": [
+        "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0"
+      ],
+      "luther:dc8612db47f9dbed5a5a": [
+        "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51"
+      ],
+      "luther:8eaffe0a9a8b178c607a": [
+        "luther:8eaffe0a9a8b178c607a@25c9eca8c0bf68369f4f74a4d5aa062e262cf424b1918482001614a806751e76"
+      ],
+      "luther:57c57b29eb5f60f37d7e": [
+        "luther:57c57b29eb5f60f37d7e@d5170d243c98a0e97f08eccf5b818988875dbcaa4b18ef75d5a97cfc30566b88"
+      ],
+      "luther:9c48ba9e0ad521661009": [
+        "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008"
+      ],
+      "luther:4a8176888fdb9b74e816": [
+        "luther:4a8176888fdb9b74e816@5f6142606e00c74c78d1c383df3c77eda4a409a6474f2d08cce7ad8b866fce31"
+      ],
+      "luther:f09bda75396563b59861": [
+        "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d"
+      ],
+      "luther:d6050e2e896c56100bbe": [
+        "luther:d6050e2e896c56100bbe@7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642"
+      ],
+      "luther:4416e6b59af2d991e346": [
+        "luther:4416e6b59af2d991e346@e12d215f3ee6a0d8e3f4947f5752ea26f63d0df77e116cd11ef59049788447ef"
+      ],
+      "luther:cbc9c9a53e46d18939ec": [
+        "luther:cbc9c9a53e46d18939ec@4391df54c26a69af37d94d91e43c37c0dbef6bc3d491f625cf047e68b08b643c"
+      ],
+      "luther:47048cd27b15bbf619f2": [
+        "luther:47048cd27b15bbf619f2@072d37835fcddcd3e0c7cf8f48c3262699a408c2df7e6f40ce5a48c580534ecb"
+      ],
+      "luther:33f00a99400d73efcf59": [
+        "luther:33f00a99400d73efcf59@b1da84944c641289f8e602e3eb62ebe5f6f4c783cfca62cb6ed7f8f88d0794f4"
+      ],
+      "luther:1fc2aa73c7b4514379a6": [
+        "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+      ],
+      "luther:c7ab70304271c5f924da": [
+        "luther:c7ab70304271c5f924da@39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f"
+      ],
+      "luther:2a34164f231b4cec1284": [
+        "luther:2a34164f231b4cec1284@4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f"
+      ],
+      "luther:1ce4079d83c7ee26af38": [
+        "luther:1ce4079d83c7ee26af38@cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940"
+      ],
+      "luther:76749d515f261ed1942e": [
+        "luther:76749d515f261ed1942e@18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+      ],
+      "luther:ef36fea59e8cf71901a4": [
+        "luther:ef36fea59e8cf71901a4@bdca1dd52d2f7fc910328337b2d83f7fc634cd87d76c5c4783a56ba28ba00798"
+      ],
+      "luther:c81af141844c0009c76d": [
+        "luther:c81af141844c0009c76d@aec544f98fd2903b4ab4538f9976a162038fdc374430638b8258ca9cb96e5476"
+      ],
+      "luther:33e1ac2368c3dd035607": [
+        "luther:33e1ac2368c3dd035607@ab51867158cff01bc5c14f1ca3b0015c23bfa318c1368eaf41bbd54ea56e0cb6"
+      ]
+    }
   }
 }

@@ -1,0 +1,24 @@
+{
+  "pin": "luther:7ff1432cecbc5f55c844@b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+  "node": {
+    "key": "luther:7ff1432cecbc5f55c844",
+    "revision": "b52c035b5b959c101af803eb8786bb6be70c066c78171e07bc9fa18d4058058e",
+    "type": "topic",
+    "title": "Executable superlativity table",
+    "slug": "executable-table",
+    "html": "article-executable-table.html",
+    "packet": "nodes/topic-wiki-executable-table.json",
+    "links": {
+      "motivates": [
+        "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891"
+      ]
+    }
+  },
+  "previous": "topic-wiki-insertion.json",
+  "next": "topic-wiki-bloom.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891": "paper-table.json"
+  },
+  "topic": "../../topics/executable-table.json"
+}

@@ -1,0 +1,50 @@
+{
+  "pin": "rhapaper:b98b97eec40bb84ddc9d@6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a",
+  "node": {
+    "key": "rhapaper:b98b97eec40bb84ddc9d",
+    "revision": "6b07d6f991bb78b727bf6d3dfd60c504ac8be4e6b4e5099eb66d95118b78ad2a",
+    "type": "paper",
+    "title": "Incremental insertion",
+    "slug": "insertion",
+    "html": "research.html#insertion",
+    "packet": "nodes/paper-insertion.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9"
+      ],
+      "informs": [
+        "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891"
+      ],
+      "motivated_by": [
+        "luther:25bc98a5403ab807a910@404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2"
+      ]
+    },
+    "identity_sha256": "b98b97eec40bb84ddc9d72b53cc5b1c3e21cc21bdffe2fdfbc0a0ed3493104f7",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "insertion"
+    },
+    "payload": {
+      "slug": "insertion",
+      "title": "Incremental insertion",
+      "question": "Must a partial order be reconstructed after each discovery?",
+      "challenge": "Insert a new candidate with only two established comparisons. Retain every unaffected incomparability.",
+      "refs": [
+        "insertion"
+      ],
+      "use": "table",
+      "group": "How is the work actually orchestrated?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-schedule.json",
+  "next": "paper-table.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0b6d80fd260ffd2453d8@3b91373a62c50a708a44218109f7f7b4adfb400d274ec661ea75c6386caa98d9": "paper-direction.json",
+    "rhapaper:0fe06590ac0807ac9544@64519c1250ac36b51c4e3c37f410bc38eb428862544b5ddcced9d7723f0c1891": "paper-table.json",
+    "luther:25bc98a5403ab807a910@404540d2f3f25b28235b47c7ef9134f182a36a854d40bfe71538ae068696aff2": "topic-wiki-insertion.json"
+  }
+}

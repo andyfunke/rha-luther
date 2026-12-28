@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:f12b21ff71635591e9b4@474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+  "node": {
+    "key": "rhapaper:f12b21ff71635591e9b4",
+    "revision": "474e4afb76de2b64b55074107304bb66ee61d48d0120ae642aaa6d1f61718113",
+    "type": "paper",
+    "title": "Obviate",
+    "slug": "obviate",
+    "html": "research.html#obviate",
+    "packet": "nodes/paper-obviate.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9"
+      ],
+      "informs": [
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "motivated_by": [
+        "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee",
+        "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      ]
+    },
+    "identity_sha256": "f12b21ff71635591e9b46b86cd7dd250f0c73d86b61b1ad3bc194e7a017cae16",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "obviate"
+    },
+    "payload": {
+      "slug": "obviate",
+      "title": "Obviate",
+      "question": "When can a computation be removed entirely?",
+      "challenge": "Supply its result by established construction. Require identical decisions on boundary cases before counting avoided work.",
+      "refs": [
+        "obviate",
+        "@3"
+      ],
+      "use": "economics",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-parallax.json",
+  "next": "paper-umbra.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:755e4b9ab51f160ba775@33631cccbd77c62a8db3376cca4c0d1c62bb1e9eee7f8d043df891e8ecddf6c9": "paper-passive.json",
+    "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75": "paper-economics.json",
+    "luther:51233fe5c01dd727ceb4@07d68568d524429133db9dd3bbbdc63ff98d195b0d76802f0697ca52b3d1b4ee": "topic-wiki-obviate.json",
+    "rhamap:dbc49fdeafc9a3af0209@e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598": "receipt-source-3.json"
+  }
+}

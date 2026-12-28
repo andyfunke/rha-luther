@@ -45,7 +45,16 @@
       "recovery-continuation": "related subject",
       "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
     },
-    "revision": "8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a"
+    "revision": "8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a",
+    "research": {
+      "pin": "luther:424454b36103390fcb4e@8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a",
+      "papers": [
+        "rhapaper:d57c7cb72059a5bbc944@d4bef1a02694338c6a3220bf8a990da1fab4cec1290b4b699f5f19b3d395ec2c"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-delivery.json"
+    }
   },
   "previous": "09.json",
   "next": null,
@@ -67,5 +76,6 @@
     "convergence": "../../topics/convergence.json",
     "recovery-continuation": "../../topics/recovery-continuation.json",
     "rha-techno-fidelity": "../../topics/rha-techno-fidelity.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-delivery.json"
 }

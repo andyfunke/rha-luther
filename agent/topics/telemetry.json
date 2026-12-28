@@ -29,7 +29,17 @@
       "ledger": "see also",
       "narrator": "see also"
     },
-    "revision": "833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f"
+    "revision": "833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f",
+    "research": {
+      "pin": "luther:c629abe025d70c7f4e2b@833410e3f47f9e6603d44d73e3277a36f5091b440b17e79c87b7edd1e8a6fa4f",
+      "papers": [
+        "rhapaper:97f9917409071a7f3880@641e115360167801ac14d54519f063d0d2b0d64448158d10e86594924feaf988",
+        "rhapaper:7d30389ef4c3414be0ba@2ea73869fd7b195d03762ae7f3e671654db58722c70bb30148abbdfbe45b513a"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-telemetry.json"
+    }
   },
   "sources": {
     "audit": {
@@ -47,5 +57,6 @@
     "receipt": "receipt.json",
     "ledger": "ledger.json",
     "narrator": "narrator.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-telemetry.json"
 }

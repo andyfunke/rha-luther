@@ -1,0 +1,26 @@
+{
+  "pin": "luther:5e7f6d5a11b1ea386071@13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+  "node": {
+    "key": "luther:5e7f6d5a11b1ea386071",
+    "revision": "13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479",
+    "type": "topic",
+    "title": "Corruption",
+    "slug": "corruption",
+    "html": "article-corruption.html",
+    "packet": "nodes/topic-wiki-corruption.json",
+    "links": {
+      "motivates": [
+        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24",
+        "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8"
+      ]
+    }
+  },
+  "previous": "topic-wiki-corruptibility.json",
+  "next": "receipt-source-3.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24": "paper-risk.json",
+    "rhapaper:d982daa9ec2fc6024b50@3fba8c6762ae47f091c9a5d6a189d04ec4c742fa94d76363ebfb7babef864fa8": "paper-canary.json"
+  },
+  "topic": "../../topics/corruption.json"
+}

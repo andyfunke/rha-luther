@@ -32,7 +32,16 @@
       "rollback": "see also",
       "healing": "see also"
     },
-    "revision": "c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4"
+    "revision": "c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4",
+    "research": {
+      "pin": "luther:ef398aecbf33a7323160@c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4",
+      "papers": [
+        "rhapaper:c3bc59c9850b1069cb77@f44e080ca7091c4100d19c5d9e1990d570f8c27b660b066ca7758c0d509b6b6e"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-tombstone.json"
+    }
   },
   "previous": "06.json",
   "next": "08.json",
@@ -46,5 +55,6 @@
   "links": {
     "rollback": "../../topics/rollback.json",
     "healing": "../../topics/healing.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-tombstone.json"
 }

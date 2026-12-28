@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c",
+  "node": {
+    "key": "rhapaper:c94f60b5d9e2e55190fc",
+    "revision": "13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c",
+    "type": "paper",
+    "title": "Recursion and residual work",
+    "slug": "recursion",
+    "html": "research.html#recursion",
+    "packet": "nodes/paper-recursion.json",
+    "links": {
+      "informs": [
+        "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6"
+      ],
+      "motivated_by": [
+        "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+      ]
+    },
+    "identity_sha256": "c94f60b5d9e2e55190fc26cbc5857f0b32d0d2e5c3834d3fa9325deedba154cf",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "recursion"
+    },
+    "payload": {
+      "slug": "recursion",
+      "title": "Recursion and residual work",
+      "question": "When does a subordinate investigation advance its parent?",
+      "challenge": "Make the child succeed and discard its result. Compare the set of decisions now possible at the parent.",
+      "refs": [
+        "recursion"
+      ],
+      "use": "upward",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-enumeration.json",
+  "next": "paper-hecate.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6": "paper-upward.json",
+    "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29": "topic-wiki-recursion.json"
+  }
+}

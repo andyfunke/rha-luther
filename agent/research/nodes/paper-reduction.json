@@ -1,0 +1,53 @@
+{
+  "pin": "rhapaper:1c89019d65be63a7d937@185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db",
+  "node": {
+    "key": "rhapaper:1c89019d65be63a7d937",
+    "revision": "185229dc30ccea9ff887a8620737cfe61a0b1ecbc5427608decd89c3eb26c1db",
+    "type": "paper",
+    "title": "Hecate and necessity",
+    "slug": "reduction",
+    "html": "research.html#reduction",
+    "packet": "nodes/paper-reduction.json",
+    "links": {
+      "informs": [
+        "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880"
+      ],
+      "motivated_by": [
+        "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95",
+        "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4"
+      ],
+      "draws_on": [
+        "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea"
+      ]
+    },
+    "identity_sha256": "1c89019d65be63a7d9371d3f719b6e849b5da07542bcbc75a397f3126ae4aba3",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "reduction"
+    },
+    "payload": {
+      "slug": "reduction",
+      "title": "Hecate and necessity",
+      "question": "Can two individually removable components both be removed?",
+      "challenge": "Construct redundant supports whose joint removal destroys the last witness. Compare elimination, consolidation and reconstruction.",
+      "refs": [
+        "reduction",
+        "gate1"
+      ],
+      "use": "cases",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-hecate.json",
+  "next": "paper-judgments.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:d922ad327349592be2a8@cff737982ce1ea6441a2ecd403c49a66eecc40e39938ae23751e0b1865135880": "paper-cases.json",
+    "luther:b54d61a6820dbc5d311e@c7e36241eced8d578d6369e4baddf2af123cb04c6936492b3826f47ba674ff95": "topic-wiki-reduction.json",
+    "luther:059d007a07706aaa8114@d14b9305a68afe854e9cdae1fbcf143be0b0e39c67cd33fd9a11dcd568140fb4": "topic-wiki-gate1.json",
+    "rhapaper:c8d16b5ce980d0854011@1a23a70145d54e49a2f1da8ac43f47ad42aaf6d28aa1b45ef567979bc11242ea": "paper-jh.json"
+  }
+}

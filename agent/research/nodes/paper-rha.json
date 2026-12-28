@@ -1,0 +1,56 @@
+{
+  "pin": "rhapaper:238319d49bf2cc691172@91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c",
+  "node": {
+    "key": "rhapaper:238319d49bf2cc691172",
+    "revision": "91965ecb6b4d8cb03aa5e75493bcf1bef7c2bfe0b3dc2d9bbd6ad9f00c19ea2c",
+    "type": "paper",
+    "title": "Recursive Healing Algorithm",
+    "slug": "rha",
+    "html": "research.html#rha",
+    "packet": "nodes/paper-rha.json",
+    "links": {
+      "informs": [
+        "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c"
+      ],
+      "motivated_by": [
+        "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+        "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0",
+        "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51"
+      ],
+      "draws_on": [
+        "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2"
+      ]
+    },
+    "identity_sha256": "238319d49bf2cc6911727274b71f72e6200266f8caf4fec8689c98eefa48ae54",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "rha"
+    },
+    "payload": {
+      "slug": "rha",
+      "title": "Recursive Healing Algorithm",
+      "question": "When does a sequence of corrections preserve the original standard?",
+      "challenge": "Make a failed check disappear by weakening the requirement. Contrast genuine repair with apparent completion.",
+      "refs": [
+        "rha",
+        "root-promise",
+        "use-fix"
+      ],
+      "use": "charter",
+      "group": "What generalizes beyond one harness?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-interface.json",
+  "next": "paper-search.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:88aa4c6fbf818e605017@1beb74f05f59eab4f526f3911e52b18d26520ed5ef2d128b881581307732893c": "paper-charter.json",
+    "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8": "topic-wiki-rha.json",
+    "luther:2a3dc0e7b15e04817992@d7469a4c6f55d892442b832dbf022037be4c73829d79f2c0c619d8edfaf92eb0": "topic-wiki-root-promise.json",
+    "luther:dc8612db47f9dbed5a5a@d2c7d808979fbfc176af1faa10d2b3342ab5fcd959540c86541f451237602b51": "topic-wiki-use-fix.json",
+    "rhapaper:b4f709915da26f1228d1@0de758ce0c8aa55f453a728abe59b5eab3cecd004d141b8c4bc1c3958d53ecb2": "paper-recursive.json"
+  }
+}

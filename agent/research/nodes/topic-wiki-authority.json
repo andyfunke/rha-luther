@@ -1,0 +1,24 @@
+{
+  "pin": "luther:cd529a3947d509040070@1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6",
+  "node": {
+    "key": "luther:cd529a3947d509040070",
+    "revision": "1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6",
+    "type": "topic",
+    "title": "Authority",
+    "slug": "authority",
+    "html": "article-authority.html",
+    "packet": "nodes/topic-wiki-authority.json",
+    "links": {
+      "motivates": [
+        "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5"
+      ]
+    }
+  },
+  "previous": "topic-wiki-limits.json",
+  "next": "topic-wiki-fit.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:eab5e8fb4216da0a5cc1@683ada3cee84b702a76036c77bb6ce69be0aba1f9ba501b2b70df17d697f75e5": "paper-choice.json"
+  },
+  "topic": "../../topics/authority.json"
+}

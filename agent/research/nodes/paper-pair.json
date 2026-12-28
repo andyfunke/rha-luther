@@ -1,0 +1,57 @@
+{
+  "pin": "rhapaper:de3a8c9090615d1eecfc@b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9",
+  "node": {
+    "key": "rhapaper:de3a8c9090615d1eecfc",
+    "revision": "b78cde519459754a85c56b3588a27e276cf6982bb97f8c99de88ee513530bfb9",
+    "type": "paper",
+    "title": "The Hecate–Megistus division of labor",
+    "slug": "pair",
+    "html": "research.html#pair",
+    "packet": "nodes/paper-pair.json",
+    "links": {
+      "draws_on": [
+        "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de",
+        "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f",
+        "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6"
+      ],
+      "informs": [
+        "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886"
+      ],
+      "motivated_by": [
+        "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246",
+        "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46"
+      ]
+    },
+    "identity_sha256": "de3a8c9090615d1eecfc13645f19083c52c6abbf27bc88b6ad402f92a5c27e91",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "pair"
+    },
+    "payload": {
+      "slug": "pair",
+      "title": "The Hecate–Megistus division of labor",
+      "question": "What does expansion supply that lowering cannot recover on its own?",
+      "challenge": "Hold the commission fixed, remove the upward return and observe which defect remains invisible. Separate role allocation from measured cost.",
+      "refs": [
+        "work-pair",
+        "actor-testgen"
+      ],
+      "use": "composition",
+      "group": "What makes a reasoning procedure composable?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-upward.json",
+  "next": "paper-janus.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:6917a0607f488b26e1c8@3e76675fa6cbbd27083c8b74a887d859e94b2319a2a34fb4f83ca534a75061de": "paper-hecate.json",
+    "rhapaper:5fcb2bb27d65a1597e1c@8f769b61a8c49424360f299c4f10a47c8345a6185d842a1cbd5088a771d78f0f": "paper-megistus.json",
+    "rhapaper:65144fbe72668fb722e4@71c901d3b246f848a61bb5f63a49a765d93ef8b4c0dd18e1ca7327279eaab3e6": "paper-upward.json",
+    "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886": "paper-composition.json",
+    "luther:5a77d9bc27199be1cb99@ac90c30ee31bc49856317603428b3522f223aebc7b16aa43633040299e2dc246": "topic-wiki-work-pair.json",
+    "luther:7a3a7dd426d9f2dd0fe7@78bbbb3777325890c8246812d2d9594a6c1a704f2dd0b6a09e22c0b824821a46": "topic-wiki-actor-testgen.json"
+  }
+}

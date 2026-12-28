@@ -38,7 +38,16 @@
       "recursion": "see also",
       "researchgen": "related subject"
     },
-    "revision": "ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008"
+    "revision": "ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008",
+    "research": {
+      "pin": "luther:9c48ba9e0ad521661009@ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008",
+      "papers": [
+        "rhapaper:6507bbe90935fd6fe2ec@cf179c6014badf6f14df8936ba5d88c25ce048ae38b86af85e4776254757b559"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-rra.json"
+    }
   },
   "previous": "04.json",
   "next": "06.json",
@@ -54,5 +63,6 @@
     "rhsa": "../../topics/rhsa.json",
     "recursion": "../../topics/recursion.json",
     "researchgen": "../../topics/researchgen.json"
-  }
+  },
+  "research": "../../research/nodes/topic-wiki-rra.json"
 }

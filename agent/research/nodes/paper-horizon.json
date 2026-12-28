@@ -1,0 +1,49 @@
+{
+  "pin": "rhapaper:b2d07ebdd79e63c89505@ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837",
+  "node": {
+    "key": "rhapaper:b2d07ebdd79e63c89505",
+    "revision": "ce9757db6266a1ff0b9af72b6692912a17db7fb9f21ad210ad058553e0c1c837",
+    "type": "paper",
+    "title": "The convergence horizon",
+    "slug": "horizon",
+    "html": "research.html#horizon",
+    "packet": "nodes/paper-horizon.json",
+    "links": {
+      "informs": [
+        "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d"
+      ],
+      "motivated_by": [
+        "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
+        "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4"
+      ]
+    },
+    "identity_sha256": "b2d07ebdd79e63c8950595c629f95e876a7923c27820516c8adae5ee346ec91d",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "horizon"
+    },
+    "payload": {
+      "slug": "horizon",
+      "title": "The convergence horizon",
+      "question": "When is another step useful, impossible or merely unaffordable?",
+      "challenge": "Exhaust one search grammar, then admit a new witness. Separate impossibility inside a bound from resource exhaustion.",
+      "refs": [
+        "horizon",
+        "open"
+      ],
+      "use": "continue",
+      "group": "What makes a move worth taking?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-attainment.json",
+  "next": "paper-external.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:b58c04e2759b38e0f20f@03600aa8b5a6cb19adb1db9f63bb39d83cf6d83641deb539388039feb671ee6d": "paper-continue.json",
+    "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77": "topic-wiki-horizon.json",
+    "luther:9a027b2df34e8f05c793@3a8c7f278bdf2bfef474741e995504509d5877cc5df8968d183bc727c3e68cd4": "topic-wiki-open.json"
+  }
+}

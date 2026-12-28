@@ -1,0 +1,24 @@
+{
+  "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+  "node": {
+    "key": "luther:7bb3daffbece6faf7bbb",
+    "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+    "type": "topic",
+    "title": "Recursion",
+    "slug": "recursion",
+    "html": "article-recursion.html",
+    "packet": "nodes/topic-wiki-recursion.json",
+    "links": {
+      "motivates": [
+        "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-hecate-enumerate.json",
+  "next": "topic-wiki-hecate.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:c94f60b5d9e2e55190fc@13b0aa6adb66866a32634e8f0d4c5b598d94837166f526f2338841e225239e7c": "paper-recursion.json"
+  },
+  "topic": "../../topics/recursion.json"
+}

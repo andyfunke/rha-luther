@@ -1,0 +1,46 @@
+{
+  "pin": "rhapaper:f004cd1c0cb5bc356a71@8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c",
+  "node": {
+    "key": "rhapaper:f004cd1c0cb5bc356a71",
+    "revision": "8cf9383b5ee2381f96e240391fc94a164a4f8580e3fea2a98e1fc9724f9c768c",
+    "type": "paper",
+    "title": "Superlative generation",
+    "slug": "generate",
+    "html": "research.html#generate",
+    "packet": "nodes/paper-generate.json",
+    "links": {
+      "informs": [
+        "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75"
+      ],
+      "motivated_by": [
+        "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1"
+      ]
+    },
+    "identity_sha256": "f004cd1c0cb5bc356a71cb760fc774feb9472092e1c9b4282437652cd6d0306b",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "generate"
+    },
+    "payload": {
+      "slug": "generate",
+      "title": "Superlative generation",
+      "question": "Can one output improve the next operation even when it is more expensive to produce?",
+      "challenge": "Measure decisions eliminated downstream by placing a distinction at the point of use.",
+      "refs": [
+        "superlative-generation"
+      ],
+      "use": "economics",
+      "group": "How much information makes an answer possible?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-gemma.json",
+  "next": "paper-quipu.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:0890d28a06fc8eb7c405@27219b1007472297193377e4e054279b17e094cd5b203ad13cc526a5d1b6ed75": "paper-economics.json",
+    "luther:4428e7d49e9c6e6823a7@711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1": "topic-wiki-superlative-generation.json"
+  }
+}

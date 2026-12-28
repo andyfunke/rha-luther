@@ -40,7 +40,16 @@
       "fit": "see also",
       "artifactgen": "related subject"
     },
-    "revision": "8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d"
+    "revision": "8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d",
+    "research": {
+      "pin": "luther:f09bda75396563b59861@8d869ef6390fea9501111c315a566b3b80cefb8454551ec349b2efdf6ece5b1d",
+      "papers": [
+        "rhapaper:6c9009669c2574e63478@14a8268798eee97820768f1a461116fa4f4c49893f0966b9b03a0120bea256ca"
+      ],
+      "index": "research/index.json",
+      "paths_relative_to": "agent/",
+      "packet": "research/nodes/topic-wiki-researchgen.json"
+    }
   },
   "sources": {
     "luther": {
@@ -61,5 +70,6 @@
     "gemma-study": "gemma-study.json",
     "fit": "fit.json",
     "artifactgen": "artifactgen.json"
-  }
+  },
+  "research": "../research/nodes/topic-wiki-researchgen.json"
 }

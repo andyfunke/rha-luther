@@ -1,0 +1,24 @@
+{
+  "pin": "luther:a0ed09271f6e75791bb4@7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
+  "node": {
+    "key": "luther:a0ed09271f6e75791bb4",
+    "revision": "7304e03166e0d6b60a0602616068d971cd108e856642bfdfb25903697be2e893",
+    "type": "topic",
+    "title": "Independent expectation",
+    "slug": "independent",
+    "html": "article-independent.html",
+    "packet": "nodes/topic-wiki-independent.json",
+    "links": {
+      "motivates": [
+        "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce"
+      ]
+    }
+  },
+  "previous": "topic-wiki-port-horus-reopen.json",
+  "next": "topic-wiki-port-chiron-install.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:f34828deec2b213b0605@66e93c1f6a7756bfbc2c96c3d033d2fd7b325e27073967053cc48f65b2a1c4ce": "paper-independence.json"
+  },
+  "topic": "../../topics/independent.json"
+}

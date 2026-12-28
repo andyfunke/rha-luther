@@ -1,0 +1,28 @@
+{
+  "pin": "luther:ede704d0225666b1201a@e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+  "node": {
+    "key": "luther:ede704d0225666b1201a",
+    "revision": "e9110a417ccd8e111b0e36c5f7ecc5c73392fcf8f0686eee0243aeb85fe5cfa8",
+    "type": "topic",
+    "title": "The Composition of Patron Intelligence",
+    "slug": "rha-techno-exchange",
+    "html": "article-rha-techno-exchange.html",
+    "packet": "nodes/topic-wiki-rha-techno-exchange.json",
+    "links": {
+      "motivates": [
+        "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872",
+        "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886",
+        "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d"
+      ]
+    }
+  },
+  "previous": "topic-wiki-contract.json",
+  "next": "topic-wiki-port-horus-port-contract.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:5276d4349d195223b8bd@4204be2b57e687ec8ac5da013026bb4fdcdf92f9d9ebacea8b64ff0e7a0f1872": "paper-contract.json",
+    "rhapaper:4780cae48aa31b0f029e@286b6572ef30bd1f479b3b23188be5c56312adbfbc7114dba79e8075e2418886": "paper-composition.json",
+    "rhapaper:5020be42af86b1b14209@9f97335a20df05f438b13c6688e9c9dfbcdfd5c09f4509dedd5c343875d0ca9d": "paper-growth.json"
+  },
+  "topic": "../../topics/rha-techno-exchange.json"
+}

@@ -1,0 +1,52 @@
+{
+  "pin": "rhapaper:7273ca59dc1386b40843@eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
+  "node": {
+    "key": "rhapaper:7273ca59dc1386b40843",
+    "revision": "eab960dd3512daf37a36391a0c1f83218cacbc0025ddccdd8dbeb9d07e395c8e",
+    "type": "paper",
+    "title": "Is a repair evidence of a lossy specification?",
+    "slug": "loss",
+    "html": "research.html#loss",
+    "packet": "nodes/paper-loss.json",
+    "links": {
+      "informs": [
+        "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24"
+      ],
+      "motivated_by": [
+        "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f",
+        "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+        "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5"
+      ]
+    },
+    "identity_sha256": "7273ca59dc1386b4084303096b6ee63dcc855bdce0dfb559d0be7611af8e80f4",
+    "mint": {
+      "scheme": "ecta:v1",
+      "namespace": "rhapaper",
+      "kind": "proposal",
+      "slug": "loss"
+    },
+    "payload": {
+      "slug": "loss",
+      "title": "Is a repair evidence of a lossy specification?",
+      "question": "Where did a consequential distinction first disappear?",
+      "challenge": "Create the same failure with a missing decision, lost transfer, ignored instruction and broken observer. Compare the routes each induces.",
+      "refs": [
+        "flash",
+        "specgen",
+        "@0"
+      ],
+      "use": "risk",
+      "group": "Which repair is justified?"
+    },
+    "status": "Research proposal"
+  },
+  "previous": "paper-recovery.json",
+  "next": "paper-neighbor.json",
+  "index": "../index.json",
+  "neighbors": {
+    "rhapaper:183036a5691fff7d6285@f0a3920b50a168a56603d98733be60874cf05d095c45c2d3d5cf4e56fefc2a24": "paper-risk.json",
+    "luther:fb989824cccb5667245e@c481f8c0cef502bf706d4877d03e5d7a31bdcd8b3a2fffeafc346ee222b5295f": "topic-wiki-flash.json",
+    "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f": "topic-wiki-specgen.json",
+    "rhamap:5c47dd9991abf643dff1@e991bd54837734a7d079f9caae24437bb14313c319dcb340c52c53114892e6a5": "receipt-source-0.json"
+  }
+}
