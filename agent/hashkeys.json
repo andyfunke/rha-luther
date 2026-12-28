@@ -1655,6 +1655,69 @@
       "source_key": "luther:6d3499c0e14f3d0ac4a2",
       "source_sha256": "8c413de12c6dd0d833d819565d1f91e44e3b40b3b550d2e5a2eabb0f7854959b",
       "path": "guides/specimens.html"
+    },
+    "article-op-daedalus-construct.html": {
+      "key": "luther:2dbeb5ad9fb3630297a5",
+      "body_sha256": "52f24cc9c347e5163f65474c3f8fe1c774b813d09a84ddebb4db546b2d7a53eb",
+      "revision": "230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989",
+      "path": "articles/constellation/support/article-op-daedalus-construct.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "04799d16f53c0055ee17b80bcd996faac2f2e392ec22b874c16812bb3f227fff",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/workshop.md"
+    },
+    "article-op-archimedes-distinguish.html": {
+      "key": "luther:d679992c452149332865",
+      "body_sha256": "5eac5be4b162a3b601d568b7235b4ffc4a8d70263e797d6ea034d6fd4f991acf",
+      "revision": "955561a8edd2568b3de51301b50efe104e00440231a4db2c340e8f2f4b38813b",
+      "path": "articles/constellation/support/article-op-archimedes-distinguish.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "04799d16f53c0055ee17b80bcd996faac2f2e392ec22b874c16812bb3f227fff",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/workshop.md"
+    },
+    "article-op-legis-compile.html": {
+      "key": "luther:b9b4d15b2cf32258c7e4",
+      "body_sha256": "107928ef6b525de69bd3d59ec81a9fc22eb5f7d39937e8549c19c186ac208c6a",
+      "revision": "2f8a9be6ed50906e3fe6b6b2b01e1641596ccbb7eeaaf70b4e4d2c4260c134b9",
+      "path": "articles/constellation/support/article-op-legis-compile.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/horus/references/legis.md"
+    },
+    "article-op-horus-run-suite.html": {
+      "key": "luther:e821a9ab6ae5a719af56",
+      "body_sha256": "1446ff501996f98e298eba8468d312a5cd30d49c32a3dae6a7b2b27b8badd298",
+      "revision": "b156be0990852b288be19d09941b49c68da7118c24548e61b0a22684e730ac46",
+      "path": "articles/constellation/support/article-op-horus-run-suite.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/horus/references/legis.md"
+    },
+    "article-op-false-battery.html": {
+      "key": "luther:26162896f537b91dbe32",
+      "body_sha256": "10a26135b12fbe3ae4934e1613153dc728c702214799c6c756632a66de9fcc0d",
+      "revision": "1fcb14fede151479aeb291313acf6864fef347645d73f0e0e3e3730f9f5f870c",
+      "path": "articles/constellation/support/article-op-false-battery.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/horus/references/legis.md"
+    },
+    "article-op-supergit-capture.html": {
+      "key": "luther:c5f0f4ca23cafbbcf646",
+      "body_sha256": "8c8fe63d3bb30c0e7391a84f40a15bd8a945f04e43016c05fe3f4cbf010ec790",
+      "revision": "3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5",
+      "path": "articles/constellation/support/article-op-supergit-capture.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/doctrine/records.md"
+    },
+    "article-op-chiron-ledgers-record.html": {
+      "key": "luther:a61d9f7af9935bbcdfca",
+      "body_sha256": "6e06079caa8ad5f38aeea045230d45984f64ac9393b94524f6ee504462d1fb16",
+      "revision": "39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1",
+      "path": "articles/constellation/support/article-op-chiron-ledgers-record.html",
+      "origin": "Live supplement outside the original export",
+      "source_sha256": "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b",
+      "source_url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/doctrine/records.md"
     }
   },
   "charter": {

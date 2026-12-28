@@ -11421,6 +11421,258 @@
         "paths_relative_to": "agent/",
         "packet": "research/nodes/topic-wiki-rha-techno-reader.json"
       }
+    },
+    "op-daedalus-construct": {
+      "id": "op-daedalus-construct",
+      "title": "daedalus.construct",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Daedalus works backward from the effect a recipient must observe and tests whether the available inputs can produce it.",
+      "procedure": "Try the direct path first. Record what is available, what is required, who receives it, how it travels and what observation could refute the proposal. When the path fails, describe the smallest alteration that could restore it. Return that alteration to Workshop for challenge by Janus. A draft still needs owner approval and a separate construction request.",
+      "example": "A receipt must show parked minutes. Two different stays can cost the same amount. If the printer receives only the fee, it cannot recover the minutes. Pass the measured duration to the printer and check the printed receipt.",
+      "sources": [
+        "schematic-Workshop",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "workshop",
+        "daedalus",
+        "janus",
+        "op-archimedes-distinguish",
+        "specgen"
+      ],
+      "referenced_by": [
+        "op-archimedes-distinguish"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:2dbeb5ad9fb3630297a5",
+      "aliases": [],
+      "relations": {
+        "workshop": "related operation or subject",
+        "daedalus": "related operation or subject",
+        "janus": "related operation or subject",
+        "op-archimedes-distinguish": "related operation or subject",
+        "specgen": "related operation or subject"
+      },
+      "revision": "230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989"
+    },
+    "op-archimedes-distinguish": {
+      "id": "op-archimedes-distinguish",
+      "title": "archimedes.distinguish",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Archimedes checks which rival explanations a finite set of observations can separate.",
+      "procedure": "Supply a prediction for each model at each probe. Include an observed value only when it was measured. The host computes groups, surviving models, blind pairs and minimum probes. When two predictions coincide everywhere, return the blind pair to Daedalus. Change the observation, supply new evidence or ask the owner. A proposed probe still needs a measurement.",
+      "example": "At 150 cents both an 11-minute stay and a 30-minute stay can look identical. Observing the pair of duration and fee separates them. That comparison alone cannot establish which duration the printer received.",
+      "sources": [
+        "schematic-Workshop",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "workshop",
+        "archimedes",
+        "op-daedalus-construct",
+        "minimum-suite"
+      ],
+      "referenced_by": [
+        "op-daedalus-construct"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:d679992c452149332865",
+      "aliases": [],
+      "relations": {
+        "workshop": "related operation or subject",
+        "archimedes": "related operation or subject",
+        "op-daedalus-construct": "related operation or subject",
+        "minimum-suite": "related operation or subject"
+      },
+      "revision": "955561a8edd2568b3de51301b50efe104e00440231a4db2c340e8f2f4b38813b"
+    },
+    "op-legis-compile": {
+      "id": "op-legis-compile",
+      "title": "legis.compile",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Legis turns the approved commission, feature cards and crossings into ordered Execution and Healing instructions for Horus.",
+      "procedure": "Bind the exact source, authority, runtime contracts and independent duty list. Give repeated crossings distinct addresses. Compare the compiled population with that list and retain the program digest. Horus dispatches eligible positions. Ada checks each return before dependent work proceeds. A scope change requires a new compilation.",
+      "example": "A fee calculator sends a value to a display and a receipt printer. The two readers need separate handoffs. If the compiled program names only the display, reconcile the missing printer duty before claiming coverage.",
+      "sources": [
+        "schematic-Dispatch",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "legis",
+        "horus",
+        "ada",
+        "port-horus-admit",
+        "port-horus-swarm-dispatch"
+      ],
+      "referenced_by": [],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:b9b4d15b2cf32258c7e4",
+      "aliases": [],
+      "relations": {
+        "legis": "related operation or subject",
+        "horus": "related operation or subject",
+        "ada": "related operation or subject",
+        "port-horus-admit": "related operation or subject",
+        "port-horus-swarm-dispatch": "related operation or subject"
+      },
+      "revision": "2f8a9be6ed50906e3fe6b6b2b01e1641596ccbb7eeaaf70b4e4d2c4260c134b9"
+    },
+    "op-horus-run-suite": {
+      "id": "op-horus-run-suite",
+      "title": "horus.run_suite",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Horus asks the bound runner to execute the frozen tests and a blank control, then uses the ROOT report to locate failures.",
+      "procedure": "Keep the ticket and suite identity across both runs. The blank control preserves names while removing behavior. Record each case outcome. The central report lists red cases, missing tests and changed frozen test files. For each red, identify its owner and key. After a repair, run the affected portion again and check for regressions before keeping the change.",
+      "example": "The calculator returns 150 cents, yet the receipt prints zero. The failing receipt check identifies the affected handoff. A repair must make that check green while preserving the checks that already passed.",
+      "sources": [
+        "schematic-Dispatch",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "horus",
+        "testgen",
+        "born",
+        "healing",
+        "port-horus-flash",
+        "op-false-battery"
+      ],
+      "referenced_by": [
+        "op-false-battery"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:e821a9ab6ae5a719af56",
+      "aliases": [],
+      "relations": {
+        "horus": "related operation or subject",
+        "testgen": "related operation or subject",
+        "born": "related operation or subject",
+        "healing": "related operation or subject",
+        "port-horus-flash": "related operation or subject",
+        "op-false-battery": "related operation or subject"
+      },
+      "revision": "b156be0990852b288be19d09941b49c68da7118c24548e61b0a22684e730ac46"
+    },
+    "op-false-battery": {
+      "id": "op-false-battery",
+      "title": "false_battery",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "The false_battery record identifies the independent release challenge Horus runs before each delivery attempt.",
+      "procedure": "Horus runs the pinned adapter outside worker control. Bind the result to the authority, execution, attempt ticket, revision, declared inputs, frozen suites and report. Reconstruct the Born proofs for the feature cards and ROOT. Check the subject before and after the suite. A fresh PASS permits the exact snapshot to proceed. Keep the snapshot unchanged and obtain a separate receipt from the recipient.",
+      "example": "A destination refuses the first send. Even when the artifact bytes remain unchanged, the next attempt needs a fresh check. A hold preserves a local continuation and authorizes no partial delivery.",
+      "sources": [
+        "schematic-Dispatch",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "port-horus-deliver",
+        "horus",
+        "born",
+        "delivery",
+        "receipt",
+        "op-horus-run-suite"
+      ],
+      "referenced_by": [
+        "op-horus-run-suite"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:26162896f537b91dbe32",
+      "aliases": [],
+      "relations": {
+        "port-horus-deliver": "related operation or subject",
+        "horus": "related operation or subject",
+        "born": "related operation or subject",
+        "delivery": "related operation or subject",
+        "receipt": "related operation or subject",
+        "op-horus-run-suite": "related operation or subject"
+      },
+      "revision": "1fcb14fede151479aeb291313acf6864fef347645d73f0e0e3e3730f9f5f870c"
+    },
+    "op-supergit-capture": {
+      "id": "op-supergit-capture",
+      "title": "supergit.capture",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Supergit stores the identity and lineage of work so a later reader can trace exactly which revision it consumed.",
+      "procedure": "At an applicable event, append the raw receipt and its references. Retain reciprocal links, the current snapshot and any invalidations. A stable key identifies the entry while its revision identifies the content. Preserve the original evidence when a correction changes what a reader must examine. Horus decides which work can proceed.",
+      "example": "The printer read fee revision A. A later correction creates revision B. The old receipt still describes A. Follow its reader link to request a fresh observation before crediting B.",
+      "sources": [
+        "schematic-Records",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "supergit",
+        "receipt",
+        "evidence",
+        "port-horus-reopen",
+        "op-chiron-ledgers-record"
+      ],
+      "referenced_by": [
+        "op-chiron-ledgers-record"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:c5f0f4ca23cafbbcf646",
+      "aliases": [],
+      "relations": {
+        "supergit": "related operation or subject",
+        "receipt": "related operation or subject",
+        "evidence": "related operation or subject",
+        "port-horus-reopen": "related operation or subject",
+        "op-chiron-ledgers-record": "related operation or subject"
+      },
+      "revision": "3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5"
+    },
+    "op-chiron-ledgers-record": {
+      "id": "op-chiron-ledgers-record",
+      "title": "chiron-ledgers.record",
+      "section": "Constellation operation register",
+      "status": "Supporting operation",
+      "definition": "Chiron ledgers retain the events and measurements available to the host, including evidence about how those measurements were collected.",
+      "procedure": "Record the observed event at the applicable hook and retain its run, occurrence and evidence references. Distinguish a dispatch, a returned product and a recipient read. Identify gaps when a host supplies only part of the telemetry. A ledger records observations. Horus and Ada determine what those observations authorize.",
+      "example": "A worker returns a receipt template after twelve seconds. The host reports elapsed time but supplies no token count or printer observation. Record the duration, leave token use unknown and keep the printer handoff open.",
+      "sources": [
+        "schematic-Records",
+        "schematic-Bindings"
+      ],
+      "related": [
+        "ledger",
+        "telemetry",
+        "horus",
+        "receipt",
+        "op-supergit-capture"
+      ],
+      "referenced_by": [
+        "op-supergit-capture"
+      ],
+      "rails": [],
+      "ports": {},
+      "outputs": [],
+      "key": "luther:a61d9f7af9935bbcdfca",
+      "aliases": [],
+      "relations": {
+        "ledger": "related operation or subject",
+        "telemetry": "related operation or subject",
+        "horus": "related operation or subject",
+        "receipt": "related operation or subject",
+        "op-supergit-capture": "related operation or subject"
+      },
+      "revision": "39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1"
     }
   },
   "sources": {
@@ -11718,6 +11970,26 @@
       "title": "Instructions for Interpreting the RHA Portfolio",
       "url": "agent/charter/rha-techno-reader.md",
       "sha256": "cba34767bd4ec02fc397008beb28107d4ecbb7ce90033e8b57b14cd30c989940"
+    },
+    "schematic-Workshop": {
+      "title": "Constellation / workshop.md",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/workshop.md",
+      "sha256": "04799d16f53c0055ee17b80bcd996faac2f2e392ec22b874c16812bb3f227fff"
+    },
+    "schematic-Dispatch": {
+      "title": "Constellation / legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "schematic-Records": {
+      "title": "Constellation / records.md",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/doctrine/records.md",
+      "sha256": "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b"
+    },
+    "schematic-Bindings": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
     }
   },
   "research": {

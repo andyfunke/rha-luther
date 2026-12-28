@@ -1740,5 +1740,49 @@
       "acceptance": "Match the current stalled frame and decision. Observe the selected authorized operation and actual saved recipient read. Preserve unqualified work."
     }
   ],
-  "scope": "Static routing declarations. No execution counts or event rates."
+  "scope": "Static routing declarations. No execution counts or event rates.",
+  "supporting_operations": {
+    "daedalus.construct": {
+      "topic": "op-daedalus-construct",
+      "key": "luther:2dbeb5ad9fb3630297a5",
+      "revision": "230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989",
+      "role": "Daedalus works backward from the effect a recipient must observe and tests whether the available inputs can produce it."
+    },
+    "archimedes.distinguish": {
+      "topic": "op-archimedes-distinguish",
+      "key": "luther:d679992c452149332865",
+      "revision": "955561a8edd2568b3de51301b50efe104e00440231a4db2c340e8f2f4b38813b",
+      "role": "Archimedes checks which rival explanations a finite set of observations can separate."
+    },
+    "legis.compile": {
+      "topic": "op-legis-compile",
+      "key": "luther:b9b4d15b2cf32258c7e4",
+      "revision": "2f8a9be6ed50906e3fe6b6b2b01e1641596ccbb7eeaaf70b4e4d2c4260c134b9",
+      "role": "Legis turns the approved commission, feature cards and crossings into ordered Execution and Healing instructions for Horus."
+    },
+    "horus.run_suite": {
+      "topic": "op-horus-run-suite",
+      "key": "luther:e821a9ab6ae5a719af56",
+      "revision": "b156be0990852b288be19d09941b49c68da7118c24548e61b0a22684e730ac46",
+      "role": "Horus asks the bound runner to execute the frozen tests and a blank control, then uses the ROOT report to locate failures."
+    },
+    "false_battery": {
+      "topic": "op-false-battery",
+      "key": "luther:26162896f537b91dbe32",
+      "revision": "1fcb14fede151479aeb291313acf6864fef347645d73f0e0e3e3730f9f5f870c",
+      "role": "The false_battery record identifies the independent release challenge Horus runs before each delivery attempt."
+    },
+    "supergit.capture": {
+      "topic": "op-supergit-capture",
+      "key": "luther:c5f0f4ca23cafbbcf646",
+      "revision": "3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5",
+      "role": "Supergit stores the identity and lineage of work so a later reader can trace exactly which revision it consumed."
+    },
+    "chiron-ledgers.record": {
+      "topic": "op-chiron-ledgers-record",
+      "key": "luther:a61d9f7af9935bbcdfca",
+      "revision": "39d3ae57695bc08110afb1eef114ee196c33d7f7b179133e839bbefe8ee3ced1",
+      "role": "Chiron ledgers retain the events and measurements available to the host, including evidence about how those measurements were collected."
+    }
+  }
 }
