@@ -222,5 +222,129 @@
   "programmatic-invariants": {
     "pin": "luther:3eea973f717ac09e25fa@e637f4db6c94028a2cdad7a84b4c481c0ddc62b30ed50e486bc5340c843e5b7c",
     "text": "If a Python caller relies on rejection of an invalid value, test that same value in the browser port."
+  },
+  "atlas-visualizer": {
+    "pin": "luther:81e068fd237d8faaa0b2@f5ba17ac69979261fc33086807e7bd1391e2a12ff7f6cb03f2c92d0b135d8f99",
+    "text": "If a displayed connection is in doubt, follow it back to the handoff recorded by the rail that produced it."
+  },
+  "harmony": {
+    "pin": "luther:bd60be0c079faed3daea@800341d2572b6c335f8328a13f08c15fa0f2d44bccf130e4d515b8d053acaa4b",
+    "text": "For a target of mirror symmetry, the Harmonic specifies the pairing to look for and Harmony describes how closely the arrangement matches it."
+  },
+  "artifact": {
+    "pin": "luther:c8da10c6fb1943f5fc57@1e9efa8b579501a71dc838b9d880b12de11038f261c4a8d88a3c95366ccf2ee6",
+    "text": "To check Construction, pick a connection and find the corresponding exchange in the original handshake log."
+  },
+  "metaharmonics": {
+    "pin": "luther:03660e4dec57a30d334a@28b305453362f7df425d5f18c9a99625c0b881f7c1dafa38a055997bfbf2a785",
+    "text": "Given a target with paired branches, ask which unpaired dependency in the program prevents that arrangement."
+  },
+  "organizational-harmonic": {
+    "pin": "luther:894022b1581a33997634@4ac1c42c01141d1e6b663c39527fde7a7d59ad7746c8796211026420b6cf0de9",
+    "text": "Grouping callers around a shared dependency can reveal which tasks rely on it while leaving execution unchanged."
+  },
+  "harmonic-resonance": {
+    "pin": "luther:8b9694eda430cf6a9625@4f2b4c91d0c05f071a314dad31c8dac1dc7e44a13c28a615fcd6714edd5da9a3",
+    "text": "Try changing the drawing convention while keeping the source fixed to see whether the apparent pattern depends on the renderer."
+  },
+  "default-harmonics": {
+    "pin": "luther:934060d67fd41f671ab4@833d180c5e62778752e0b02aee904c4f1a39066b58724f524093427dbe513944",
+    "text": "Switching off the overlay should leave the original nodes and their relationships available for inspection."
+  },
+  "coefficient-bank": {
+    "pin": "luther:6a0a82cad58fe60866f0@3d9c86bcb39a77da66367ee9a33254cb2037a6cd0b1d4ed08c491ef918ac3cd5",
+    "text": "A player might choose a ratio from one collection and a radial layout from the other to test where that ratio appears."
+  },
+  "target-harmonic-bank": {
+    "pin": "luther:02fd079106d1189d7eeb@f6832e16dd61fb89eec32ae7409ebbf3e00375751c34e5be7971413a8d385d38",
+    "text": "Choosing symmetry before rearranging the graph gives the player a way to judge each move against the same goal."
+  },
+  "harmonic-convergence-state": {
+    "pin": "luther:94c814f8536f59766092@cc0e1cd9d64ea5402a5eb751c9471019156ccdfb41d2a2992a2a8953fdadb339",
+    "text": "If the goal covers every selected node, one unpaired node keeps the symmetry challenge open."
+  },
+  "harmonic-representation": {
+    "pin": "luther:c0e276db82acf8a332f2@a1c59b5daafe1c9d8447c1148e7c6e623c597f1fb803e32a5e260a678a33a930",
+    "text": "Compare successive views to find the first transformation that brings two previously separate branches together."
+  },
+  "charismatic-coefficients": {
+    "pin": "luther:37e2f3f1478f7e1bfe3c@b02d929594e564899214ef3e56c2316adba69c3e7696b0fd31bc0ab0b88d06c2",
+    "text": "A familiar ratio gives the player something to look for, but the player still has to identify which quantities exhibit it."
+  },
+  "universal-coefficients": {
+    "pin": "luther:5b5d2c124b9f3f2fbb51@f446f70d795610e1dfe64b2c7282658910889476083fd1de974847b90b70d0cd",
+    "text": "A hundred rearrangements of one program still leave open whether the coefficient appears in a second program."
+  },
+  "recursive-coefficient-promotion": {
+    "pin": "luther:a1668b84426f05e3979d@5263033dcc6750ee9f33ba2796dba48390fa8f84b00fe4770d835acfbbb4dbfb",
+    "text": "A ratio found among individual nodes could become the rule for comparing groups of nodes in the next round."
+  },
+  "bidirectional-operators": {
+    "pin": "luther:dd56ed4f1e967f117269@3c9539316de7dae82ba32b9a0c9dbb37bbc38f4438323ae57906bbea4d4cf81d",
+    "text": "If several inputs lead to one output, following the relationship backward reveals a choice the forward trip concealed."
+  },
+  "reductive-convergence-horizon": {
+    "pin": "luther:f565cf1db03ded9fd497@5b40ff4d95c7851edf0183608e8abec121fa990b5d1d3b94fc21f8724250bb5b",
+    "text": "If every remaining arrangement violates the target, the search has exhausted its options without reaching the goal."
+  },
+  "hunt": {
+    "pin": "luther:51758a61c951e1875f24@fc93d2e51f961c0436786601df815716bcd1a0603a24ddfe1f288a5509ea5169",
+    "text": "A ratio found in one cluster gives the player a concrete relationship to look for after rearranging another cluster."
+  },
+  "permute": {
+    "pin": "luther:87981678299ab5d444ff@d8979f9f3c30482fc915a3d1a3ae21e53f90bb07c86b853d1eed39a5979b8dbb",
+    "text": "Saving the selection first lets the player try a different ordering with the same pieces."
+  },
+  "compose": {
+    "pin": "luther:3b8cd4c7530dccb8b019@21dfbf9f9414782865281e6075e814b7898307ee010ff6c7d7925294077c46bf",
+    "text": "Keep the starting node and operation fixed, then select another recipient to see where the result would go."
+  },
+  "manifest": {
+    "pin": "luther:851262a8d7dbe3f7fe80@a8a4121824815c4321fac585501c86c94ecea178fb1a597c7235e275ca0e549d",
+    "text": "Selecting a second node would let the player compare which destinations the two starting points share."
+  },
+  "grab-bag": {
+    "pin": "luther:f9c0e5348fd9daaeb08c@f69306ca919ac4f67ea85f6624859bcb293f2895de5f297b7901f3de170dc295",
+    "text": "To explain a solution, trace which rule joined the selected pieces and how the result met the target."
+  },
+  "kaleidoscope": {
+    "pin": "luther:6cb5b99589f7fd080355@00bdb69379b67813631a542dd1e71bd63554039bfa2104d8615f73d063ac6309",
+    "text": "A player pursuing symmetry asks which move creates a matching pair, while a player investigating a score asks which pair contributed to it."
+  },
+  "entropic-characterization": {
+    "pin": "luther:d53a6992215a44d39dab@7a4f3370939c931c0797ba949464d30d7c93b4cf22663f214be63a7dcffb7565",
+    "text": "Counting distinct branch lengths and measuring their spread can rank the same two programs differently."
+  },
+  "world-plane": {
+    "pin": "luther:a20fd4ae6684f09d3cbe@42ae3810ea06c9f9772937580b1765ee2d3b2e8af24bee6d27c5faae95bbb69f",
+    "text": "A player could return to the last arrangement that exhibited a ratio and try a different next move."
+  },
+  "janus-state": {
+    "pin": "luther:18807b1b8bfcbbe2b927@8c9997ee8986bd9e3fae33a6fb60435057f707c9911333d2b4f6f3c253778494",
+    "text": "To compare two transformations fairly, start each from the saved graph so the second trial does not inherit the first edit."
+  },
+  "categorical-coherence": {
+    "pin": "luther:b4558b7c8cf5d9da897c@61a5100b532936ad54dd8fcd3e04f0e5b61a648b1c19514c66506e1fe2bc1345",
+    "text": "Two nodes can belong together by input type and fall into different groups by destination."
+  },
+  "collision-identification": {
+    "pin": "luther:46f662aacc81e5becf8f@c11048d7337f0a5775119b9f931390dee5abd2d20ec2fe79eccdf2a891e1c954",
+    "text": "Move one node and check the recorded dependencies. A crossing can disappear while every handoff stays the same."
+  },
+  "particle-collisions": {
+    "pin": "luther:cf80c9347a368b744e7a@3403398278d043b76a7453128cf605d98cba5b64fe60ee995a130c1630c0cc96",
+    "text": "Two traces may cross on screen even when their recorded events occurred at different times."
+  },
+  "atlas-canary": {
+    "pin": "luther:fc759731a3134e8a1570@45311d901d887e35b287bab44d9121760f47b0e3af5c8732fc8782a3f8f46b35",
+    "text": "Run the same transformation from the terminal and the graphical control, then compare which nodes each changed."
+  },
+  "byor": {
+    "pin": "luther:09a5d0431a27d5fabf9a@1bfe311911131adb0a5bbb008569a7f62b4e01741d4e874170f675a0e3baca19",
+    "text": "An adapter that supplies only the finished program leaves Atlas unable to show when a particular handoff occurred."
+  },
+  "ganymede": {
+    "pin": "luther:e80dccd791823928156c@488db8dabb273e715de236903bd9600ddffbf666531f62d4ab0b8c92a170fa79",
+    "text": "A fresh input helps distinguish work done after disconnection from a result the page could have prepared while online."
   }
 }
