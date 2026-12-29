@@ -104,7 +104,7 @@ files['index.html']=page('RHA compendium',home)
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
 essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
-files['master.html']=page('Complete RHA compendium','<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins · <a href="#why-patrons">Why Patrons?</a> · <a href="#patron-rail">Where the Patrons fire</a></p>'+''.join(map(definition,rows))+'<section id="why-patrons">'+essay+'</section>'+rail_chapter(files['patron-rail.html'])+'<p id="end-of-wiki">End of the compendium</p>',False)
+files['master.html']=page('Complete RHA compendium','<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins · <a href="https://rha.software/why-patrons">Why Patrons?</a> (<a href="#why-patrons">Read here</a>) · <a href="#patron-rail">Where the Patrons fire</a></p>'+''.join(map(definition,rows))+'<section id="why-patrons">'+essay+'</section>'+rail_chapter(files['patron-rail.html'])+'<p id="end-of-wiki">End of the compendium</p>',False)
 files['glossary.html']=files['alphabetical.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
 files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
 for r in rows:
