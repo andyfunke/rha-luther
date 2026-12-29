@@ -15,37 +15,43 @@
     "topic": "superlativity",
     "term": "Superlativity",
     "definition": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
-    "pin": "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
+    "pin": "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
+    "exposition": "Two candidates can both improve on the starting point even when there is too little evidence to rank them."
   },
   {
     "topic": "coherence",
     "term": "Coherence",
     "definition": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
-    "pin": "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
+    "pin": "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+    "exposition": "If a redesign must preserve every existing feature, try running the old workflow under the conditions the redesign requires."
   },
   {
     "topic": "convergence",
     "term": "Convergence",
     "definition": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
-    "pin": "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
+    "pin": "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+    "exposition": "A redesign can make an operation faster and still fall short if the user loses a required feature."
   },
   {
     "topic": "horizon",
     "term": "Convergence horizon",
     "definition": "A defined intermediate attainment used to decide what can happen next. It has a recipient and a deciding observation of its own.",
-    "pin": "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
+    "pin": "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
+    "exposition": "Work backward from the next decision and ask what its maker must already be able to observe."
   },
   {
     "topic": "recursion",
     "term": "Recursion",
     "definition": "Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.",
-    "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+    "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+    "exposition": "When a test depends on an ambiguous rule, resolve the ambiguity and then use the answer to determine what the test should expect."
   },
   {
     "topic": "harmonic",
     "term": "Harmonic",
     "definition": "A consequential property that persists across arrangements, including rejected worlds, and contributes to attainment. Earlier name: Superlative Echoance.",
-    "pin": "luther:97e51d9adf02cb994839@de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc"
+    "pin": "luther:97e51d9adf02cb994839@de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc",
+    "exposition": "A discarded layout may put two controls within reach of one hand. Try separating them in the chosen layout to see whether that advantage survives."
   },
   {
     "topic": "exo",
@@ -57,7 +63,8 @@
     "topic": "quipu",
     "term": "Quipu",
     "definition": "A way to address the same object from several relationships. Identity stays stable while a reference locates a particular revision or syntax position.",
-    "pin": "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+    "pin": "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
+    "exposition": "A task can appear under both its author and its deadline while an edit through either view reaches the same task."
   },
   {
     "topic": "jacquard",
@@ -179,7 +186,8 @@
     "definition": "A move has directional correctness when it improves the current position relative to the intended result. It can qualify before the best possible answer is known.",
     "pin": "luther:e7eff28884b64d93d6df@181b276626f445a796cc3b0f4ecf7ee1030d4f7fcba2ffe9a88faf76ec232571",
     "status": "Glossary",
-    "url": "glossary.html#term-directional-correctness"
+    "url": "glossary.html#term-directional-correctness",
+    "exposition": "Shortening a prompt helps a dispatch-time goal only if the shorter prompt still tells the worker which job to perform."
   },
   {
     "topic": "superlative-horizon",
@@ -187,7 +195,8 @@
     "definition": "The best attainable state being sought under the present constraints. It gives the builder a target against which to compare smaller gains.",
     "pin": "luther:15021c8d79b8e847965c@a4d38075c8e1eb8e8179a2878df22472f21066a2152665ab99669962f0d13e57",
     "status": "Research",
-    "url": "glossary.html#term-superlative-horizon"
+    "url": "glossary.html#term-superlative-horizon",
+    "exposition": "A faster dispatch establishes a gain while leaving open how much more delay the design could remove."
   },
   {
     "topic": "end-state-regression",
@@ -195,7 +204,8 @@
     "definition": "Begin with what the recipient must be able to do. Work backward through the conditions that would make that possible until the next action is available.",
     "pin": "luther:29ab5d774801941e4df9@442809fe4a48b66fc1965380a42cea0b0b4333bddb36792be8551cd9c433b396",
     "status": "Glossary",
-    "url": "glossary.html#term-end-state-regression"
+    "url": "glossary.html#term-end-state-regression",
+    "exposition": "For a report that must support a decision, Daedalus can start with the choice and ask which facts would change it."
   },
   {
     "topic": "negative-construction",
@@ -203,7 +213,8 @@
     "definition": "Find what prevents the required result, then design the smallest alteration that removes that obstruction while preserving the other requirements.",
     "pin": "luther:799dd859a5b850c724ba@ecb8fd76144f9107d65dcdf15799a47db9ea89687f10cb5f95fb8ac4ce2e5a14",
     "status": "Glossary",
-    "url": "glossary.html#term-negative-construction"
+    "url": "glossary.html#term-negative-construction",
+    "exposition": "If two orders look identical to a clerk who must route them differently, add the missing destination to the order."
   },
   {
     "topic": "consequential-distinction",
@@ -211,7 +222,8 @@
     "definition": "A difference between possible situations that changes what the recipient must do. A design must make that difference observable to the recipient.",
     "pin": "luther:12a7c6755305fe97519d@59bd7e95540ca174e953685362848e22f310f1fd089c6a2268c7056761696cdd",
     "status": "Glossary",
-    "url": "glossary.html#term-consequential-distinction"
+    "url": "glossary.html#term-consequential-distinction",
+    "exposition": "A destination matters to a routing clerk when changing it changes the route, even if the parcels look identical."
   },
   {
     "topic": "superlative-echoance",
@@ -219,7 +231,8 @@
     "definition": "An earlier name for the survival of a useful property across alternative worlds. A rejected design can reveal a property that still matters in the chosen one.",
     "pin": "luther:a4b233c0b3809d2f4de4@d4d1c6d765cfba7ec2484e6d512770b82a52473de1c21dfe1ba8c10c88f04c67",
     "status": "Glossary",
-    "url": "glossary.html#term-superlative-echoance"
+    "url": "glossary.html#term-superlative-echoance",
+    "exposition": "The current term is Harmonic, so a search for examples should include that name."
   },
   {
     "topic": "demerit",
@@ -227,7 +240,8 @@
     "definition": "A description of how far and in what direction an answer misses its target. Two incorrect answers can suggest very different repairs.",
     "pin": "luther:eefa33e4004dadc3b57b@660f573ffde3b04495d5fc558ac89d8db86c678340d7dbd23cfed35410e80114",
     "status": "Glossary",
-    "url": "glossary.html#term-demerit"
+    "url": "glossary.html#term-demerit",
+    "exposition": "A delivery two days early and one two days late miss by the same amount but call for opposite schedule changes."
   },
   {
     "topic": "corruptibility",
@@ -235,7 +249,8 @@
     "definition": "The susceptibility of a representation or procedure to losing a consequential distinction as work passes between steps.",
     "pin": "luther:e30468812326323c4bd2@41012aab8a130316dd20e4abbaf69b3e90dda35008e1813ffce4f7c15b969f82",
     "status": "Glossary",
-    "url": "glossary.html#term-corruptibility"
+    "url": "glossary.html#term-corruptibility",
+    "exposition": "A form that accepts a quantity without its unit lets a perfectly copied number change meaning in transit."
   },
   {
     "topic": "false-flag",
@@ -243,7 +258,8 @@
     "definition": "A success that appears to validate a method even though another cause could explain it. Buying a poker pot can make a poor strategy look effective.",
     "pin": "luther:20b5722c76825cbd2f57@999ea93b23261f7e65e9ee26e24b6a5f407f78e15594eceec55578c648484598",
     "status": "Glossary",
-    "url": "glossary.html#term-false-flag"
+    "url": "glossary.html#term-false-flag",
+    "exposition": "Compare the chips gained with the chips risked across similar hands, including those where another player called."
   },
   {
     "topic": "anti-trough-mechanism",
@@ -251,7 +267,8 @@
     "definition": "A way to keep a search moving when successive attempts stop improving the result. The research question is which change restores useful progress.",
     "pin": "luther:bdcbf00feadaca98a54f@6b5423c9cb7a428b31ac788263ff66fce3cd5c51ab467682edbb10a9be4bdc05",
     "status": "Research",
-    "url": "glossary.html#term-anti-trough-mechanism"
+    "url": "glossary.html#term-anti-trough-mechanism",
+    "exposition": "Changing the wording of ten proposals leaves the search stalled if all ten encounter the same obstacle."
   },
   {
     "topic": "accretion",
@@ -259,7 +276,8 @@
     "definition": "An exploratory name for catching waste as work accumulates. Repeatedly copying the same value can expose an opportunity to refer to it once instead.",
     "pin": "luther:a4348991b999b0215e8d@9faec82949035bb1afef95131086e6cf3828cd11f0da1e91ea88a99ce60d55e2",
     "status": "Research",
-    "url": "glossary.html#term-accretion"
+    "url": "glossary.html#term-accretion",
+    "exposition": "For a repeatedly copied document, count how much copying the next revision could avoid."
   },
   {
     "topic": "obviate",
@@ -267,7 +285,8 @@
     "definition": "Change the design so an obligation can be met without a previously necessary expenditure. A jig can remove the need to determine alignment separately on every attempt.",
     "pin": "luther:a2274bc09e1c35941d87@8637b302bea673ced9dcd708114ff3ca25aec647bc6a3c12f58c3fda691512f0",
     "status": "Research",
-    "url": "glossary.html#term-obviate"
+    "url": "glossary.html#term-obviate",
+    "exposition": "Giving each reader a reference to the same document can eliminate the separate update of every copy."
   },
   {
     "topic": "negative-superlativity",
@@ -275,7 +294,8 @@
     "definition": "An approach to optimization that starts by identifying work the design could make unnecessary. Negative compute was the narrower formulation focused on computation.",
     "pin": "luther:3172ecd56e654758c349@d609eb8236fd31d464c064c874c301348929e2a1faac14b653a1d1c51c4910e9",
     "status": "Research",
-    "url": "glossary.html#term-negative-superlativity"
+    "url": "glossary.html#term-negative-superlativity",
+    "exposition": "A change to a specification can spare every downstream reader the work of resolving the same ambiguity."
   },
   {
     "topic": "reasonable-candidate",
@@ -283,7 +303,8 @@
     "definition": "A plausible answer consistent with the known conditions and worth testing against an alternative.",
     "pin": "luther:dde40ee3363fc5d5d5a2@409bd65bf0d0b9cebd040e0ec6876104d4574eae35a24a31d587ad6b7d35dfad",
     "status": "Research",
-    "url": "glossary.html#term-reasonable-candidate"
+    "url": "glossary.html#term-reasonable-candidate",
+    "exposition": "Janus can challenge a plausible proposal by asking which observation would favor a rival."
   },
   {
     "topic": "soft-assumptions",
@@ -291,7 +312,8 @@
     "definition": "Provisional choices that allow work to proceed while retaining the ability to challenge or replace the premises they depend on.",
     "pin": "luther:0e1f8846554b29863d7a@1b7006b046bd243f0eabd9c5f43e88a30aa80d58600eba8e68c452082d91c2dd",
     "status": "Research",
-    "url": "glossary.html#term-soft-assumptions"
+    "url": "glossary.html#term-soft-assumptions",
+    "exposition": "If a plan assumes two people can work simultaneously, mark the completion date as dependent on that assumption."
   },
   {
     "topic": "superlative-index",
@@ -299,7 +321,8 @@
     "definition": "A set of ways a proposition might improve. The wheel applies each in turn and removes alternatives that cannot be attained.",
     "pin": "luther:af022469576ddd9426ab@0e9a21707f61cf1fdd12c6aeb967c6a8304874304e7dd76fc4b4c384d2df540d",
     "status": "Research",
-    "url": "glossary.html#term-superlative-index"
+    "url": "glossary.html#term-superlative-index",
+    "exposition": "A proposed speedup that requires unavailable hardware drops out of the comparison for the current machine."
   },
   {
     "topic": "recursive-superlativity",
@@ -307,7 +330,8 @@
     "definition": "Apply the same comparison to the surviving candidates. A set is exhausted once every admitted alternative has been considered.",
     "pin": "luther:b5fc6ff2cd5e320a84f9@ddf52f67cd91b5d6a1b3cf9fb7fd35604519e178bfefe0260bbd00e3bdb0bed7",
     "status": "Research",
-    "url": "glossary.html#term-recursive-superlativity"
+    "url": "glossary.html#term-recursive-superlativity",
+    "exposition": "The strongest result from one round can become the starting proposition for the next."
   },
   {
     "topic": "incremental-insertion",
@@ -315,7 +339,8 @@
     "definition": "Place a new obligation where its dependencies permit and reconsider the affected relationships. Unrelated work keeps its place.",
     "pin": "luther:41dad8ac33e87cfe89ec@79c25013666169c1625f72bc8a73a20b0179ee3aee9270f006aee3abea743767",
     "status": "Research",
-    "url": "glossary.html#term-incremental-insertion"
+    "url": "glossary.html#term-incremental-insertion",
+    "exposition": "Place a new unit conversion after the measurement arrives and before the first calculation that assumes the converted unit."
   },
   {
     "topic": "executable-superlativity-table",
@@ -323,7 +348,8 @@
     "definition": "A proposed reusable program of comparison criteria and moves. A builder could apply the table to a new artifact instead of reconstructing the search each time.",
     "pin": "luther:493ff68b64a466c4300a@2eb637e7f02dd2806a86f66454200957bcfd9e151ec8a1b3a87131d6a83c45cd",
     "status": "Research",
-    "url": "glossary.html#term-executable-superlativity-table"
+    "url": "glossary.html#term-executable-superlativity-table",
+    "exposition": "For each comparison the table would need to specify what to read, which move to try and where to send the result."
   },
   {
     "topic": "superlative-bloom",
@@ -331,7 +357,8 @@
     "definition": "The alternatives opened by applying a superlativity table to a particular proposition. A large expansion may warrant an approval decision.",
     "pin": "luther:959dd58e592f8d9845b7@3247072a33aa0b34e28368dfe0ba1a8df8d8384ed1d4c95d74672ccad01d67b4",
     "status": "Research",
-    "url": "glossary.html#term-superlative-bloom"
+    "url": "glossary.html#term-superlative-bloom",
+    "exposition": "A reviewer could authorize the cost of exploring a large set while leaving the choice of design open."
   },
   {
     "topic": "superlative-generation",
@@ -339,7 +366,8 @@
     "definition": "The study of how a representation helps a generator produce a better candidate from the same starting position.",
     "pin": "luther:aeb5d4387ace011477c9@b95146a5b6cd3775027afd2a6988cce950ace097348e6421a7b61d5b1762345a",
     "status": "Research",
-    "url": "glossary.html#term-superlative-generation"
+    "url": "glossary.html#term-superlative-generation",
+    "exposition": "To test whether linked claims help a model write tests, give it the same obligations in both formats and score both outputs against the same cases."
   },
   {
     "topic": "superlative-contracts",
@@ -347,7 +375,8 @@
     "definition": "A proposed way to state the best attainable effect of a node and then identify earlier states from which that effect can be reached.",
     "pin": "luther:b9ae8b4a69510801c1ff@2d30fc468f50f7aa057795dd92b3109f3ab7085c1e1e74130acbf52542f192ca",
     "status": "Research",
-    "url": "glossary.html#term-superlative-contracts"
+    "url": "glossary.html#term-superlative-contracts",
+    "exposition": "If the final node must explain a choice, an earlier node may need to preserve the alternatives it considered."
   },
   {
     "topic": "five-invariants",
@@ -355,7 +384,8 @@
     "definition": "Decomposition separates obligations. Enumeration identifies the cases. Recursion repeats the method inside unresolved parts. Demarcation fixes the boundaries. Convergence checks the intended effect.",
     "pin": "luther:ef793812959801c8de1d@1c27eefadb8f8ba66f85c28dae3e88e9217ad24f945c4545cb826aa526795b84",
     "status": "Glossary",
-    "url": "glossary.html#term-five-invariants"
+    "url": "glossary.html#term-five-invariants",
+    "exposition": "For a routing rule, separate the decisions, list the destinations, resolve ambiguous routes, assign responsibility for each handoff and check where the parcel arrives."
   },
   {
     "topic": "quipu-identity",
@@ -363,7 +393,8 @@
     "definition": "The identity that stays with an object when several paths point to it. Reorganizing the paths must preserve what each reference denotes.",
     "pin": "luther:0ef2892d4e960e7b97c6@0abcdf285bf5355fb9477c0fab8427e993a5ba6208a03f717549d5a1f2bcb342",
     "status": "Glossary",
-    "url": "glossary.html#term-quipu-identity"
+    "url": "glossary.html#term-quipu-identity",
+    "exposition": "Move a task to another column and follow a previously saved reference to see which task it opens."
   },
   {
     "topic": "radial-quipu-matrix",
@@ -371,7 +402,8 @@
     "definition": "A proposed arrangement of references around a common center so that relative positions and proportions can be read geometrically.",
     "pin": "luther:4e50006fbf427a7250ee@968d0e8af4ee4c24ba0801f54ca2e478d444f0961fb28484bd9656c798bade33",
     "status": "Research",
-    "url": "glossary.html#term-radial-quipu-matrix"
+    "url": "glossary.html#term-radial-quipu-matrix",
+    "exposition": "A spoke could group tasks by owner while distance from the center shows how many handoffs separate each task from the root."
   },
   {
     "topic": "quipu-track",
@@ -379,7 +411,8 @@
     "definition": "A program represented as a path through linked positions. Each knot identifies a transformation whose contribution the runner can follow.",
     "pin": "luther:fef7de9830a9ee118f8b@11e30d708fb7aa63e07265700d7fc67c4afbe37619baae52df613e7c61ab362b",
     "status": "Research",
-    "url": "glossary.html#term-quipu-track"
+    "url": "glossary.html#term-quipu-track",
+    "exposition": "A runner arriving at a conversion would need both the value to transform and a path to the next consumer."
   },
   {
     "topic": "quipu-base-derivation",
@@ -387,7 +420,8 @@
     "definition": "The research problem of deriving a common underlying representation from which several arrangements of pointers can be read.",
     "pin": "luther:ffde57121c473f14f85c@671b1c84a2be18f94eb6837870512c064d7a09ddfbfcc3db378cf4073265edc6",
     "status": "Research",
-    "url": "glossary.html#term-quipu-base-derivation"
+    "url": "glossary.html#term-quipu-base-derivation",
+    "exposition": "Try deriving both an ownership view and a dependency view from one set of tasks, then check whether both still resolve the same references."
   },
   {
     "topic": "quipu-hierarchy",
@@ -395,7 +429,8 @@
     "definition": "A nested organization of references that lets a reader move from a subject to its parts while preserving their shared identity.",
     "pin": "luther:5d133691b57723c12723@e8faff5484afa2385d7f5deb5849a15d3e4e26dadff835077d1fd39ca3dad338",
     "status": "Glossary",
-    "url": "glossary.html#term-quipu-hierarchy"
+    "url": "glossary.html#term-quipu-hierarchy",
+    "exposition": "Two branches of a project can refer to the same underlying requirement, giving a reader two ways to reach its history."
   },
   {
     "topic": "hashkey-doctrine",
@@ -403,7 +438,8 @@
     "definition": "Give a source or passage a stable address and distinguish the revision being read. Later readers can return to the same evidence.",
     "pin": "luther:959859141ca7c48b8655@da5d1174bb612af03be70fac075938d45ac3cc19d7267b1e90e8ebabdcadc009",
     "status": "Glossary",
-    "url": "glossary.html#term-hashkey-doctrine"
+    "url": "glossary.html#term-hashkey-doctrine",
+    "exposition": "To explain yesterday’s decision, follow the reference to the wording available yesterday."
   },
   {
     "topic": "hash-receipt",
@@ -411,7 +447,8 @@
     "definition": "A searchable record that ties an action or patch to an identifiable revision.",
     "pin": "luther:49e987f9395486086f00@ad7b83564590369fda21d35610b76897f65a45a63c012707aad8bc1eac65587d",
     "status": "Glossary",
-    "url": "glossary.html#term-hash-receipt"
+    "url": "glossary.html#term-hash-receipt",
+    "exposition": "A patch receipt can locate the change for review even when the effect on the reader still needs testing."
   },
   {
     "topic": "hash-matrix",
@@ -419,7 +456,8 @@
     "definition": "A proposed way to compare the evolution of a graph with a starting value, the seed, and an arrangement of hashes for its parts.",
     "pin": "luther:a2a54b36e4106f97b00a@339957584d3cae31b3acefcd22a1b869c147df14a25643da7a14a162ebc050e3",
     "status": "Research",
-    "url": "glossary.html#term-hash-matrix"
+    "url": "glossary.html#term-hash-matrix",
+    "exposition": "To study one changed node, keep the seed fixed and compare which entries change with it."
   },
   {
     "topic": "supraposition",
@@ -427,7 +465,8 @@
     "definition": "A proposal to place one object in several overlapping patterns. Its memberships convey relationships that a single ordered list would lose.",
     "pin": "luther:0ee413815e12207c0af6@01d634505b3fb79bb2509c10cf2def775aff371d31577bfcddd341dba14b6eec",
     "status": "Research",
-    "url": "glossary.html#term-supraposition"
+    "url": "glossary.html#term-supraposition",
+    "exposition": "The same task could belong to a release sequence and a group of tasks sharing a single input."
   },
   {
     "topic": "fiberoptic-algorithm",
@@ -435,7 +474,8 @@
     "definition": "A design analogy for Supergit in which chords and colors carry several relationships along the same underlying structure.",
     "pin": "luther:b5f34a8059fea7aae902@043393370e41a14e445d89330fccbec269244c35ab807af9763dea6ebbd51870",
     "status": "Research",
-    "url": "glossary.html#term-fiberoptic-algorithm"
+    "url": "glossary.html#term-fiberoptic-algorithm",
+    "exposition": "A reader might follow a line to see execution order and follow one color across lines to find a shared dependency."
   },
   {
     "topic": "contract-grammar",
@@ -443,7 +483,8 @@
     "definition": "Rules for expressing what a node receives, what it must produce and which recipient can use the result.",
     "pin": "luther:5d0914428da376f11c27@68c3003111cb3474c91b1c30bd02fa021d4d0c5fdd7e3a2c67fc6efd861ece8a",
     "status": "Research",
-    "url": "glossary.html#term-contract-grammar"
+    "url": "glossary.html#term-contract-grammar",
+    "exposition": "Two nodes can agree on a field called duration and still disagree on whether it carries seconds or minutes."
   },
   {
     "topic": "loom-notation",
@@ -451,7 +492,8 @@
     "definition": "A proposed way to encode obligations and relationships so a runner can dispatch a task with less interpretation of the surrounding text.",
     "pin": "luther:9a76cd76fc619ac375be@fa685d247bf901810490070b68c07ccf6ef0ed5f8f4335a38fa3218d22a79fb9",
     "status": "Research",
-    "url": "glossary.html#term-loom-notation"
+    "url": "glossary.html#term-loom-notation",
+    "exposition": "One useful measurement is the time from receiving a job to knowing which worker can start it."
   },
   {
     "topic": "loom-grammar",
@@ -459,7 +501,8 @@
     "definition": "The grammar defines how expressions fit together. A prism exposes one aspect of the same work. A cipher changes how that work is encoded.",
     "pin": "luther:80e7c6535af4c584e732@87a61c6b5d5b01631105ccd8866e6c9b070c20e7f0fcab0970ac585093c7fde1",
     "status": "Research",
-    "url": "glossary.html#term-loom-grammar"
+    "url": "glossary.html#term-loom-grammar",
+    "exposition": "A testing view could expose the expected result of a rule while a dispatch view exposes the worker responsible for it."
   },
   {
     "topic": "multipropositional-assertion",
@@ -467,7 +510,8 @@
     "definition": "A claim composed of linked claims. Each can be expanded until a reader can identify the individual obligations.",
     "pin": "luther:43e4baae9cdd9864dc03@493d7c6fbbcd91105cda452d3f56f0b6e95bb9c1f58fc6c1d11db681446a0231",
     "status": "Research",
-    "url": "glossary.html#term-multipropositional-assertion"
+    "url": "glossary.html#term-multipropositional-assertion",
+    "exposition": "An instruction to validate an order and report errors still contains two duties even when written on one line."
   },
   {
     "topic": "multipropositional-notation",
@@ -475,7 +519,8 @@
     "definition": "Writing and joining related claims so their constraints travel together. A value and its type can jointly determine how a generator should use it.",
     "pin": "luther:e75e5f3d4ed1bf1c3e6b@f024dbd9ad417625573b2d10ba36933c6c5a04c68112238e40d0d4852308ff8a",
     "status": "Research",
-    "url": "glossary.html#term-multipropositional-notation"
+    "url": "glossary.html#term-multipropositional-notation",
+    "exposition": "Writing a quantity together with its unit tells a generator which conversions it may need before comparing two values."
   },
   {
     "topic": "multipropositional-expansion",
@@ -483,7 +528,8 @@
     "definition": "The hypothesis that adding connected statements can reduce the number of decisions a reader must infer.",
     "pin": "luther:c3a6c3c85ed9fee12b69@c01f08e7a00d7e58a7130d56344d5a87d8b1f31ec34652122bc0eed0a1b6f90a",
     "status": "Research",
-    "url": "glossary.html#term-multipropositional-expansion"
+    "url": "glossary.html#term-multipropositional-expansion",
+    "exposition": "Adding “round after summing” can settle a choice that a shorter instruction to calculate the total leaves open."
   },
   {
     "topic": "semantic-grammar",
@@ -491,7 +537,8 @@
     "definition": "A system for showing how parts of a statement constrain one another. A grammar tree makes the nested dependencies visible.",
     "pin": "luther:4a8df1b1733a280ef08c@098c68a38164a555f663dbea67244db4967914f7163f376cae95d8b1d8cd3baa",
     "status": "Research",
-    "url": "glossary.html#term-semantic-grammar"
+    "url": "glossary.html#term-semantic-grammar",
+    "exposition": "In a pricing rule, attaching rounding to the total rather than each item can change the amount due."
   },
   {
     "topic": "notation-density",
@@ -499,7 +546,8 @@
     "definition": "Density concerns what fits into a given space. Compaction concerns how much of the required meaning survives a shorter expression.",
     "pin": "luther:573d2d0344bc704733a7@80a0bd876a144803a1264d42aad9d644d8ee96a58c83de07a8f1aa286101a17b",
     "status": "Research",
-    "url": "glossary.html#term-notation-density"
+    "url": "glossary.html#term-notation-density",
+    "exposition": "A shorter pricing rule loses information if the reader can no longer tell when to round."
   },
   {
     "topic": "notation-fidelity",
@@ -507,7 +555,8 @@
     "definition": "The extent to which someone using the notation can recover the same obligations and distinctions as someone reading the source.",
     "pin": "luther:89911a0414005c85d179@7f57264d9e82edb7f10020f696efa73cdd99c290c9d64650c7c27173d5d3afe7",
     "status": "Research",
-    "url": "glossary.html#term-notation-fidelity"
+    "url": "glossary.html#term-notation-fidelity",
+    "exposition": "Give two readers the source and the notation separately and compare the tests they derive for the same boundary case."
   },
   {
     "topic": "passive-computation",
@@ -515,7 +564,8 @@
     "definition": "Work accomplished through a prepared structure or a fixed traversal. The arrangement itself determines part of the result.",
     "pin": "luther:9a5e1f47b8c31c37c558@bb57703cc90331a646b0c1530e1388379a969065e247a965e5550add71ef0550",
     "status": "Research",
-    "url": "glossary.html#term-passive-computation"
+    "url": "glossary.html#term-passive-computation",
+    "exposition": "A track laid out in dependency order can spare the runner a fresh scheduling decision at each step."
   },
   {
     "topic": "precomputation",
@@ -523,7 +573,8 @@
     "definition": "Produce material before the consuming step needs it. A GPU can prepare later outputs while the runner works through earlier ones.",
     "pin": "luther:a2d17706212913a52234@af028607f5a08d99195dd14aef8f8e31bd1ad44ffe9798cc9cc6a1e1c1656923",
     "status": "Research",
-    "url": "glossary.html#term-precomputation"
+    "url": "glossary.html#term-precomputation",
+    "exposition": "If two runners need the same prepared track, check that both still expect the inputs used to produce it."
   },
   {
     "topic": "asynchronous-production-and-consumption-of-intelligence",
@@ -531,7 +582,8 @@
     "definition": "Separate the timing of generation from the timing of use. A consumer can take the next prepared result when its prerequisites are satisfied.",
     "pin": "luther:599c7bd2f384f74a5621@78c8d94a121f094a0716ca3a49b334b4c8421073dacfdd9a6b405ee011982c30",
     "status": "Research",
-    "url": "glossary.html#term-asynchronous-production-and-consumption-of-intelligence"
+    "url": "glossary.html#term-asynchronous-production-and-consumption-of-intelligence",
+    "exposition": "A result that arrives first may have to wait for a prerequisite that finishes last."
   },
   {
     "topic": "osmosis",
@@ -539,7 +591,8 @@
     "definition": "An analogy for information that travels through a structure without a separate instruction to handle each item.",
     "pin": "luther:906dd5965d1080104fd6@61754476c541a459cb5c7d9010d64b129723e736b882f817013919b7290b4bbb",
     "status": "Research",
-    "url": "glossary.html#term-osmosis"
+    "url": "glossary.html#term-osmosis",
+    "exposition": "A column heading can supply the unit for every measurement beneath it without repeating the unit in each cell."
   },
   {
     "topic": "ingestion-optimizer",
@@ -547,7 +600,8 @@
     "definition": "A proposed way to simplify what a model has to read and interpret before it can produce the next result.",
     "pin": "luther:eff9d4d32703c75d39d3@dcf07a19d20518328a9d38f6a8ffa44b50d2060c566b2bf833d713a89fd8fea5",
     "status": "Research",
-    "url": "glossary.html#term-ingestion-optimizer"
+    "url": "glossary.html#term-ingestion-optimizer",
+    "exposition": "Measure the work of producing a usable answer as well, since a shorter input can leave more decisions to the model."
   },
   {
     "topic": "fabrication-jig",
@@ -555,7 +609,8 @@
     "definition": "A reusable constraint that guides construction. A template with fixed positions can prevent a component from being placed incorrectly.",
     "pin": "luther:63c569fe43ebf5669b35@9cd21f3ce45566470b6fb1f0aefd45deea063a46a0fc564f4493ba7ec711e7ae",
     "status": "Research",
-    "url": "glossary.html#term-fabrication-jig"
+    "url": "glossary.html#term-fabrication-jig",
+    "exposition": "A mounting plate with an asymmetric hole pattern can make a reversed fit impossible before inspection begins."
   },
   {
     "topic": "programmatic-invariants",
@@ -563,7 +618,8 @@
     "definition": "Properties an operation must preserve across implementations. A browser implementation of a Python operation must account for the behavior its callers rely on.",
     "pin": "luther:3eea973f717ac09e25fa@e637f4db6c94028a2cdad7a84b4c481c0ddc62b30ed50e486bc5340c843e5b7c",
     "status": "Research",
-    "url": "glossary.html#term-programmatic-invariants"
+    "url": "glossary.html#term-programmatic-invariants",
+    "exposition": "If a Python caller relies on rejection of an invalid value, test that same value in the browser port."
   },
   {
     "topic": "atlas-visualizer",

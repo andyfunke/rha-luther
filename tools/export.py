@@ -12,6 +12,13 @@ assert len(rows) == len(topics) == 29
 def pin(t):
     return t['key']+'@'+t['revision']
 assert len({pin(t) for t in topics.values()}) == len(rows)
+# Keep editorial examples separate from the source text and its revision.
+examples = json.loads((SRC/'exposition.json').read_bytes())
+def exposition(key):
+    if key not in examples:
+        return ''
+    return '<p class="exposition">'+esc(examples[key]['text'])+'</p>'
+
 files = {}
 revision = '2da866eb1b0df76ece071674b0a73a9321d89b6f'
 package = 'https://github.com/andyfunke/constellation/tree/'+revision
@@ -49,7 +56,7 @@ def definition(r):
         extra += f'<details id="{former}"><summary>Earlier wording · superseded</summary><p>{esc(prev["definition"])}</p><p>This earlier wording concerned causal attribution. The current definition concerns the two objectives.</p></details>'
     refs = ''.join('<li>'+source(v)+'</li>' for v in r['sources'].values())
     return f"""<section id="{pin(t)}"><h2 id="article-{t['id']}">{entry(t)}</h2>
-<p>{esc(t['definition'])}</p>{extra}<p class="meta">{esc(t['status'])} · {link('master.html#'+pin(t),pin(t))}</p>
+<p>{esc(t['definition'])}</p>{exposition(t['id'])}{extra}<p class="meta">{esc(t['status'])} · {link('master.html#'+pin(t),pin(t))}</p>
 <details><summary>Sources</summary><ul>{refs}</ul></details></section>"""
 groups = {}
 for t in topics.values():
@@ -80,7 +87,7 @@ function update(){
  const term=q.value.toLowerCase().trim()
  out.replaceChildren()
  if(!term)return
- const hits=subjects.filter(t=>[t.title,...t.aliases,t.definition].some(v=>v.toLowerCase().includes(term)))
+ const hits=subjects.filter(t=>[t.title,...t.aliases,t.definition,t.exposition||''].some(v=>v.toLowerCase().includes(term)))
  hits.sort((a,b)=>Number(b.title.toLowerCase().startsWith(term))-Number(a.title.toLowerCase().startsWith(term)))
  for(const t of hits){const a=document.createElement('a');a.href=t.href;a.textContent=t.title;out.append(a)}
  if(!hits.length)out.textContent='No matching definition'
@@ -106,6 +113,9 @@ files['definitions.html']=page('RHA definitions',home)
 files['index.html']=(SRC/'front.html').read_text('utf8')
 companion=json.loads((SRC/'companion.json').read_bytes())
 invariants=list(companion)[:5]
+for key in invariants:
+    if key not in topics:
+        companion[key][1] = companion[key][1].replace('</p>', '</p>'+exposition(key), 1)
 tools=list(companion)[5:]
 def article_list(keys):
     return ' · '.join(link('article-'+key+'.html',companion[key][0]) for key in keys)
@@ -222,7 +232,7 @@ def term_block(v,master):
     if 'source' in v:
         more+=' · '+link(v['source'],'Project source')
     return (f'<section id="{v["pin"]}"><h3 id="term-{slug}">{link(target,name)}</h3>'
-            f'<p>{esc(v["definition"])}</p><p class="meta">{v["status"]}{more} · '
+            f'<p>{esc(v["definition"])}</p>{exposition(slug)}<p class="meta">{v["status"]}{more} · '
             +link(target,'Glossary' if master else 'Master page')+' · '+link('#vocabulary','Subjects')+'</p></section>')
 def supplement(master):
     parts=['<h2 id="vocabulary">Research and working vocabulary</h2>',
@@ -259,9 +269,24 @@ files['glossary.html']=page('Glossary','<h1>Glossary</h1><p>'+link('alphabetical
 files['definitions.html']=files['definitions.html'].replace('<h1>','<p>'+link('glossary.html#vocabulary','Research and working vocabulary')+'</p><h1>',1)
 files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1><ul class="toc">'+''.join(
     '<li>'+link(t['href'],t['title'])+'</li>' for t in ordered(terms))+'</ul>')
+glossary = [dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()]+records
+by_title = {r['term']:r['topic'] for r in glossary}
+for r in glossary:
+    if r['topic'] in examples:
+        example = examples[r['topic']]
+        assert example['pin'] == r['pin'], r['topic']
+        r['exposition'] = example['text']
+for key in invariants:
+    if key not in topics:
+        by_title[companion[key][0]] = key
+assert set(examples) <= set(by_title.values())
+for term in terms:
+    key = by_title.get(term['title'])
+    if key in examples:
+        term['exposition'] = examples[key]['text']
 files['lookup.js']='const subjects='+json.dumps(terms,ensure_ascii=False)+';\n'+lookup_script
-files['catalog.js']='const catalog='+json.dumps([[t['title'],t['href'],t['status'],' '.join(t['aliases']+[t['definition']])] for t in terms],ensure_ascii=False)+';\n'
-data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()]+records)
+files['catalog.js']='const catalog='+json.dumps([[t['title'],t['href'],t['status'],' '.join(t['aliases']+[t['definition']]+([t['exposition']] if 'exposition' in t and t['status']!='Invariant' else []))] for t in terms],ensure_ascii=False)+';\n'
+data('agent/glossary.json',glossary)
 data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics}))
 original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}
 assert not original.keys() & pins.keys()
