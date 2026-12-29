@@ -169,7 +169,7 @@
       "id": "ada",
       "key": "luther:1be906cf2063de603952",
       "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
-      "title": "Ada Lovelace",
+      "title": "Lovelace",
       "section": "Patrons",
       "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
       "sources": [
@@ -178,7 +178,8 @@
         "lock"
       ],
       "aliases": [
-        "Lovelace"
+        "Lovelace",
+        "Ada Lovelace"
       ],
       "status": "Pinned procedure"
     },
@@ -280,7 +281,7 @@
       "id": "megistus",
       "key": "luther:15b9d4cd024a3aa6df1f",
       "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
-      "title": "Trismegistus",
+      "title": "Megistus",
       "section": "Patrons",
       "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
       "sources": [
@@ -289,7 +290,8 @@
         "lock"
       ],
       "aliases": [
-        "Megistus"
+        "Megistus",
+        "Trismegistus"
       ],
       "status": "Pinned procedure"
     },

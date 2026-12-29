@@ -49,6 +49,13 @@ assert set(reading['notes'])==set(topics)
 assert set(reading['modules'].values())==set(reading['references'])
 assert set(reading['abilities'])==set(reading['modules'])|{'patron'}
 assert len({pin(t) for t in topics.values()})==len(topics)
+import copy
+stored_rows = copy.deepcopy(rows)
+# Displayed names only. Keys, revisions, pins and the stored records stay as they are.
+for _id,_name in {'ada':'Lovelace','megistus':'Megistus'}.items():
+    _t=topics[_id]
+    _t['aliases']=list(dict.fromkeys(list(_t['aliases'])+[_t['title']]))
+    _t['title']=_name
 
 revision = '2da866eb1b0df76ece071674b0a73a9321d89b6f'
 package = 'https://github.com/andyfunke/constellation/tree/'+revision
@@ -257,7 +264,7 @@ for r in rows:
         continue
     files[article(t)]=page(t['title'],definition(r).replace('<h2 ','<h1 ').replace('</h2>','</h1>')+'<p>'+link('glossary.html','All definitions')+'</p>')
     if t['id'] in original_ids:
-        data('agent/topics/'+t['id']+'.json',r)
+        data('agent/topics/'+t['id']+'.json',next(x for x in stored_rows if x['topic']['id']==t['id']))
 data('agent/topics/constellation.json',dict(next(r for r in rows if r['topic']['id']=='constellation'),
      published_edition=dict(revision=revision, package=package, rail='patron-rail.html', body=edition)))
 for key,(title,body) in companion.items():
