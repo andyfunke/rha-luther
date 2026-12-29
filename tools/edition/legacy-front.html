@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RHA compendium — Luther</title><link rel="stylesheet" href="style.css"><link rel="alternate" type="application/json" href="agent/index.json">
+<script defer src="catalog.js?v=terms1"></script><script defer src="legacy-lookup.js"></script><meta name="luther-hashkey" content="luther:4b4af0b9a08a00ccd0e4"><meta name="luther-export-sha256" content="3526354244b74bb47f3871f417b2ba24ff4904aa18598bf9936819667e89b76d"></head>
+<body><header><a href="index.html">Luther</a> &nbsp; The Interactive RHA Compendium &nbsp; · &nbsp; <a href="research.html">Research</a></header>
+<p><strong><a href="master.html">Read the complete compendium on one page</a></strong> · Full text with hashkeys, no JavaScript required.</p>
+<section id="schematic" aria-labelledby="schematic-title">
+<h2 id="schematic-title"><a href="https://andyfunke.github.io/rha-application-schematic/">RHA Application Schematic</a></h2>
+
+<details><summary style="cursor:pointer;color:#0645ad">Explore the interactive map on this page</summary>
+<iframe title="RHA Application Schematic — interactive rail map" loading="lazy" src="https://andyfunke.github.io/rha-application-schematic/" style="display:block;box-sizing:border-box;width:100%;height:80vh;max-height:1140px;margin-top:.6em;border:1px solid #bccdc7"></iframe>
+</details>
+</section>
+<section><h2><a href="article-rha-techno-charter.html">The RHA Technological Charter</a></h2><p>RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.</p><p><a href="rail-charter.html">Charter contents</a> · <a href="agent/charter.txt">Full text with hashkeys</a> · <a href="agent/rails/charter/01.json">AI reading sequence</a></p></section>
+<section><h2><a href="research.html">Research</a></h2><p>Study the foundations of RHA, Atlas, self-healing, rail design, Jacquard and MechanicalGen, different intelligences and integration with other tools.</p></section><section id="jacquard-battery"><h2><a href="evidence/jacquard/Jacquard.html">Jacquard experiment builder</a></h2><p>Choose one of ten specifications, swap faults and compare the resulting instructions. Download a single <code>spec.md</code> for a blind trial or get all 3,260 ordered cases with their examiner records.</p><p><a href="evidence/jacquard/Jacquard-all-nodes.zip" download>Download all cases (ZIP, 9.8 MB)</a> · <a href="evidence/jacquard/JQ-01-plan.csv" download>Research plan (CSV)</a> · <a href="evidence/jacquard/JQ-01-examiner.json" download>Examiner pack (JSON)</a></p></section>
+<section id="read-with-ai" aria-labelledby="ai-heading">
+<h2 id="ai-heading" style="margin-top:.4em">Use Luther with your own AI</h2>
+<p>The <a href="https://github.com/andyfunke/luther-skill">Luther skill</a> helps your assistant explain RHA through examples from your work. Start anywhere, ask follow-up questions, or change the subject.</p>
+<p>Paste this into a chat with an AI that can read web links. Add your own question if you have one.</p>
+<blockquote id="luther-prompt" style="margin:.6em 0 .6em 1em;padding-left:1em;border-left:2px solid #aaa">Read https://andyfunke.github.io/rha-luther/master.html starting with the Charter. Use the article bodies and cite their hashkeys. Follow Patron inputs, transformations, returns and recipient effects. Distinguish doctrine from measured results. Help me understand RHA through a problem I care about. Start with one concrete example, then follow my questions. Tell me which sections you could actually read and where the text stopped.</blockquote>
+<p><button type="button" id="copy-luther" hidden>Copy prompt</button> <span role="status" id="copy-status"></span> <a href="https://github.com/andyfunke/luther-skill/blob/main/skills/luther/SKILL.md">Read the instructions</a></p>
+<details><summary style="cursor:pointer">Install the skill or use it offline</summary>
+<p>For repeated use, install <a href="https://github.com/andyfunke/luther-skill/tree/main/skills/luther">the <code>skills/luther</code> folder</a> with your assistant’s skill installer. In Codex, start a new session after installation and type <code>$luther</code> followed by your question.</p>
+<p>If your AI cannot open links, <a href="https://github.com/andyfunke/luther-skill/archive/refs/heads/main.zip">download the ZIP</a> and extract it. Open <code>skills/luther</code>. Give your assistant <code>SKILL.md</code> and the <code>references</code> folder, or attach the individual reference files it needs. The separate package includes 192 entries. The web edition also includes seven supporting operations and three entries on control and reliability. Ask it to use the local copy.</p>
+</details>
+</section>
+<script>
+(function(){
+ const button=document.getElementById('copy-luther'),prompt=document.getElementById('luther-prompt'),status=document.getElementById('copy-status')
+ button.hidden=false
+ button.addEventListener('click',async function(){
+  try{
+   await navigator.clipboard.writeText(prompt.textContent)
+   status.textContent='Copied. Paste into your AI chat.'
+  }catch{
+   const range=document.createRange(),selection=window.getSelection()
+   range.selectNodeContents(prompt)
+   selection.removeAllRanges()
+   selection.addRange(range)
+   status.textContent='Prompt selected. Use your device’s Copy command.'
+  }
+ })
+})()
+</script>
+<div role="search"><label for="q">Search the compendium</label> <input id="q" type="search" autocomplete="off"> <button>Search</button></div><div id="results" aria-live="polite"></div>
+<nav><a href="index.html">Contents</a> · <a href="glossary.html">Glossary</a> · <a href="alphabetical.html">Alphabetical index</a> · <a href="cases.html">Hypothetical use cases</a> · <a href="rails.html">Reading sequences</a> · <a href="sources.html">Sources</a> · <a href="agent.html">Agent access</a></nav>
+<main><h1>Contents</h1><!-- subject list --><p>Hashkey · <code id="luther:4b4af0b9a08a00ccd0e4" data-hashkey="luther:4b4af0b9a08a00ccd0e4">luther:4b4af0b9a08a00ccd0e4</code></p></main></body></html>

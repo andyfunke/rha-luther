@@ -63,16 +63,14 @@ files['universe.css']=(SRC/'site.css').read_text('utf8')+"""
 .copy blockquote{margin:1em 0;border-left:3px solid #a2a9b1;padding:.4em 1em}
 .copy .toc{columns:2 220px}.toc li{break-inside:avoid}section{scroll-margin-top:20px}
 """
-files['lookup.js']='const subjects='+json.dumps(list(topics.values()),ensure_ascii=False)+""";
-subjects.push({id:'governer',title:'Governer',aliases:['Ada','control theory'],definition:'Binds a continuation decision to the current caller.'})
-const q=document.querySelector('#keyword'),out=document.querySelector('#matches')
+lookup_script="""const q=document.querySelector('#keyword'),out=document.querySelector('#matches')
 function update(){
  const term=q.value.toLowerCase().trim()
  out.replaceChildren()
  if(!term)return
- const hits=subjects.filter(t=>[t.title,t.id,...t.aliases,t.definition].some(v=>v.toLowerCase().includes(term)))
+ const hits=subjects.filter(t=>[t.title,...t.aliases,t.definition].some(v=>v.toLowerCase().includes(term)))
  hits.sort((a,b)=>Number(b.title.toLowerCase().startsWith(term))-Number(a.title.toLowerCase().startsWith(term)))
- for(const t of hits){const a=document.createElement('a');a.href='article-'+t.id+'.html';a.textContent=t.title;out.append(a)}
+ for(const t of hits){const a=document.createElement('a');a.href=t.href;a.textContent=t.title;out.append(a)}
  if(!hits.length)out.textContent='No matching definition'
 }
 q.addEventListener('input',update)
@@ -160,23 +158,104 @@ for key,(title,body) in companion.items():
         files[name]=page(title,'<h1>'+esc(title)+'</h1>'+body+'<p>'+back+'</p>')
     if key in invariants:
         files[name]=files[name].replace('</div><footer','<p>'+link('article-principles.html','Five invariants')+'</p></div><footer')
-# The main index covers the entire reading collection, including restored articles.
-alphabet = {}
-for path in ROOT.glob('article-*.html'):
-    text = files.get(path.name) or path.read_text('utf8')
-    title = re.search(r'<h1[^>]*>(.*?)</h1>',text,re.S)
-    if title:
-        alphabet[path.name] = html.unescape(re.sub('<[^>]*>', '', title[1]))
-alphabet['article-governer.html']='Governer'
-alphabet['why-patrons.html']='Why Patrons?'
-files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1><ul class="toc">'+''.join(
-    '<li>'+link(url,title)+'</li>' for url,title in sorted(alphabet.items(),key=lambda item:item[1].casefold()))+'</ul>')
 data('agent/topics/governer.json',dict(title='Governer',article='article-governer.html',master='master.html#governer',
     related=['article-control-theory.html','article-ada.html','article-governor.html'],body=governer))
-data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',topics={i:'topics/'+i+'.json' for i in topics}))
 data('agent/graph.json',dict(topics=topics))
-data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
-data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}))
+# The current reading edition has an explicit vocabulary. An old file on disk
+# does not make an article a current subject.
+from hashlib import sha256
+vocabulary=json.loads((SRC/'vocabulary.json').read_bytes())
+by_group = {}
+terms = []
+records = []
+pins = {}
+def add_term(title, description, href, status, aliases=()):
+    terms.append(dict(title=title,definition=description,href=href,aliases=list(aliases),status=status))
+
+for t in topics.values():
+    extra={'patron':['Patrons','agent aliases'],'hecate':['Hecate'],'testgen':['Mechanical TestGen'],
+           'codegen':['Mechanical CodeGen'],'healing':['Self Healing'],'rha':['Recursive Healing Algorithm']}.get(t['id'],[])
+    add_term(t['title'],t['definition'],article(t),'Definition',t['aliases']+extra)
+for key in invariants:
+    name,body=companion[key]
+    if key not in topics:
+        add_term(name,html.unescape(re.sub('<[^>]*>','',body.split('</p>')[0])),'article-'+key+'.html','Invariant')
+add_term('Why Patrons?', 'How the defining act of a Patron explains a procedure.', 'why-patrons.html','Guide')
+for v in vocabulary:
+    name=v['title']
+    slug=re.sub('[^a-z0-9]+','-',name.split(' · ')[0].casefold()).strip('-')
+    key='luther:'+sha256(('vocabulary/'+slug).encode()).hexdigest()[:20]
+    rev=sha256(json.dumps(v,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+    address=key+'@'+rev
+    assert key not in pins and slug not in topics,slug
+    path='glossary.html#term-'+slug
+    v.update(slug=slug,pin=address,href=path)
+    pins[key]=dict(pin=address,revision=rev,source=path,basis=v['status'])
+    by_group.setdefault(v['section'],[]).append(v)
+    add_term(name,v['definition'],path,v['status'],v.get('aliases',[]))
+    records.append(dict(topic=slug,term=name,definition=v['definition'],pin=address,status=v['status'],url=path))
+assert len({t['title'].casefold() for t in terms})==len(terms)
+def ordered(seq):
+    return sorted(seq,key=lambda x:x['title'].casefold())
+def term_block(v,master):
+    name,slug=v['title'],v['slug']
+    target=v['href'] if master else 'master.html#'+v['pin']
+    more=''
+    if 'article' in v:
+        more=' · '+link('article-'+v['article']+'.html','Full article')
+    if 'source' in v:
+        more+=' · '+link(v['source'],'Project source')
+    return (f'<section id="{v["pin"]}"><h3 id="term-{slug}">{link(target,name)}</h3>'
+            f'<p>{esc(v["definition"])}</p><p class="meta">{v["status"]}{more} · '
+            +link(target,'Glossary' if master else 'Master page')+' · '+link('#vocabulary','Subjects')+'</p></section>')
+def supplement(master):
+    parts=['<h2 id="vocabulary">Research and working vocabulary</h2>',
+        '<p>Entries marked Research describe proposals or open questions. Historical names identify earlier work. '+link('alphabetical.html','Browse A–Z')+'</p>']
+    parts.append('<ul>'+''.join(f'<li>{link("#group-"+str(i),g)}</li>' for i,g in enumerate(by_group,1))+'</ul>')
+    for i,(g,vs) in enumerate(by_group.items(),1):
+        parts.append(f'<h2 id="group-{i}">{esc(g)}</h2>')
+        parts.extend(term_block(v,master) for v in ordered(vs))
+    return '\n'.join(parts)
+home_groups={'Core definitions':[entry(t) for t in ordered(topics.values())],
+    'Five invariants':[link('article-principles.html','Five invariants')]+[link('article-'+k+'.html',companion[k][0]) for k in invariants],
+    'Patron guides':[link('why-patrons.html','Why Patrons?'),link('patron-rail.html','Patron rail'),link('article-governer.html','Governer')],
+    'Tools':[link('article-'+k+'.html',companion[k][0]) for k in tools]}
+for g,vs in by_group.items():
+    home_groups[g]=[link(v['href'],v['title']) for v in ordered(vs) if 'article' not in v]
+sidenav=sections=''
+for i,(g,links) in enumerate(home_groups.items(),1):
+    anchor='tools' if g=='Tools' else 'section-'+str(i)
+    sidenav+=link('#'+anchor,g)
+    sections+=f'<h2 id="{anchor}">{esc(g)}</h2><p>'+' · '.join(links)+'</p>'
+# Retain incoming fragment links from the earlier navigation.
+old_ids=['section-4']+['section-'+str(i) for i in range(len(home_groups)+1,18)]
+jump=' · '.join(link('#'+('tools' if g=='Tools' else 'section-'+str(i)),g) for i,g in enumerate(home_groups,1))
+files['index.html']=front.replace('<!-- subject navigation -->',sidenav).replace('<!-- subject list -->',
+    ''.join(f'<span id="{i}"></span>' for i in old_ids)+'<p>'+jump+'</p>'+sections)
+files['luther.html']=(SRC/'legacy-front.html').read_text('utf8').replace('<!-- subject list -->',sections)
+legacy=(ROOT/'app.js').read_text('utf8').split("if(get('omit'))")[0]
+files['legacy-lookup.js']=legacy.replace('const matches=entries.filter','const matches=catalog.map(([title,url,kind,text])=>[url,title,(title+" "+text).toLowerCase()]).filter').replace("a.href='article-'+id+'.html'","a.href=id")
+files['master.html']=files['master.html'].replace(
+    '<p id="end-of-wiki">',supplement(True)+'<p id="end-of-wiki">').replace(
+    '<p>29 definitions with their original source pins</p>','<p>29 original definitions · '+link('#vocabulary','Research and working vocabulary')+'</p>')
+files['glossary.html']=page('Glossary','<h1>Glossary</h1><p>'+link('alphabetical.html','Alphabetical index')+' · '+link('#vocabulary','Research and working vocabulary')+'</p>'+
+    ''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold()))+supplement(False))
+files['definitions.html']=files['definitions.html'].replace('<h1>','<p>'+link('glossary.html#vocabulary','Research and working vocabulary')+'</p><h1>',1)
+files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1><ul class="toc">'+''.join(
+    '<li>'+link(t['href'],t['title'])+'</li>' for t in ordered(terms))+'</ul>')
+files['lookup.js']='const subjects='+json.dumps(terms,ensure_ascii=False)+';\n'+lookup_script
+files['catalog.js']='const catalog='+json.dumps([[t['title'],t['href'],t['status'],' '.join(t['aliases']+[t['definition']])] for t in terms],ensure_ascii=False)+';\n'
+data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()]+records)
+data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics}))
+original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}
+assert not original.keys() & pins.keys()
+data('master-hashkeys.json',dict(document='master.html',count=len(rows)+len(records),entries={**original,**pins}))
+for name in ['index.html','luther.html','alphabetical.html','catalog.js','lookup.js','glossary.html','master.html']:
+    assert not re.search(r'(?i)featuregen|megistus[.]code|artifactgen|researchgen|202 entries|id="compendium"',files[name]),name
+for document in ['master.html','glossary.html']:
+    anchors=re.findall(r'\bid="([^"]+)"',files[document])
+    assert len(set(anchors))==len(anchors)
+    assert all(x['pin'] in anchors for x in [*pins.values(),*original.values()])
 files['luther-chat.html']=(SRC/'Luther.html').read_text('utf8')
 files['llms.txt']='# RHA Wiki\n\n[Full definitions and Patron guides]('+PAGES+'master.html)\n[Topic index]('+PAGES+'agent/index.json)\n'
 # Keep restored articles and search dependencies in a clean Pages build.

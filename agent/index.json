@@ -4,6 +4,7 @@
   },
   "schema": "luther/definitions/1",
   "entry": "graph.json",
+  "glossary": "glossary.json",
   "topics": {
     "rha": "topics/rha.json",
     "constellation": "topics/constellation.json",
