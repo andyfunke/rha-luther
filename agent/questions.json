@@ -1,0 +1,34 @@
+[
+  {
+    "subject": "Specification",
+    "question": "A customer asks for seven cents per unit. A duplex order has three pages. Can the invoice be determined?"
+  },
+  {
+    "subject": "Discrimination",
+    "question": "Two rules round a partial sheet in opposite directions. Both pass a four-page example. What further example separates them?"
+  },
+  {
+    "subject": "Composition",
+    "question": "Both functions pass their individual checks. A five-page order is billed at 35 cents instead of 21. Which handoff needs examination?"
+  },
+  {
+    "subject": "Negative construction",
+    "question": "A rounded stock bar shows the same reading in two histories. The same dispatch now requires different displays. What must be preserved?"
+  },
+  {
+    "subject": "Patron composition",
+    "question": "A proposed design needs examination for a counterexample and a separate decision about admission. Which exchanges apply?"
+  },
+  {
+    "subject": "Research",
+    "question": "An extended prompt appears to improve test generation. Can the result be credited to semantic grammar?"
+  },
+  {
+    "subject": "Evidence",
+    "question": "A package declares a route, and its adapter acknowledges a request. Which recipient claim remains open?"
+  },
+  {
+    "subject": "Closure",
+    "question": "A repair satisfies the long-stay cap. Which additional check can reveal a changed base rate?"
+  }
+]

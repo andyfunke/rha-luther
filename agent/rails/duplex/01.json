@@ -1,0 +1,82 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 1,
+  "total": 11,
+  "topic": {
+    "id": "specgen",
+    "title": "SpecGen",
+    "section": "Generation and recovery",
+    "status": "Operating mode",
+    "definition": "Turn a request into executable Jacquard rows. Surface an ambiguity wherever different reasonable interpretations lead to different recipient effects.",
+    "procedure": "Keep the owner’s words, identify independently checkable duties and specify conditions and examples. Ask for a decision only where the difference matters. Submit the resulting rows for authorization.",
+    "example": "“Seven cents per unit” leaves an important choice. A three-page duplex order costs 14 cents by sheet or 21 by page. An accepted decision makes the next operation simpler.",
+    "sources": [
+      "manual",
+      "rubric"
+    ],
+    "related": [
+      "jacquard",
+      "hecate",
+      "janus",
+      "row",
+      "work-pair",
+      "rha-techno-workshop",
+      "rha-techno-example"
+    ],
+    "referenced_by": [
+      "workshop",
+      "jacquard",
+      "rail",
+      "limits",
+      "authority",
+      "work-pair",
+      "use-bill",
+      "rha-techno-workshop",
+      "rha-techno-example"
+    ],
+    "rails": [
+      "workshop",
+      "duplex"
+    ],
+    "sections": {
+      "Approval and reuse": "The owner can settle the consequential question once. After the owner selects a physical sheet, the same rule supplies the row, the expected invoice and the consumer contract. An implementation billing by page now contradicts an admitted duty. A request that never specified the unit still needs a decision."
+    },
+    "key": "luther:2d91dd0f918ec60da595",
+    "aliases": [],
+    "relations": {
+      "jacquard": "see also",
+      "hecate": "see also",
+      "janus": "see also",
+      "row": "see also",
+      "work-pair": "uses",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
+    },
+    "revision": "c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
+  },
+  "previous": null,
+  "next": "02.json",
+  "sources": {
+    "manual": {
+      "title": "Constellation user manual · The Rails",
+      "url": null,
+      "sha256": "be9356608a2c178d5724c68d8a77a6068524e51813daf1920d897df62a7c919f"
+    },
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    }
+  },
+  "links": {
+    "jacquard": "../../topics/jacquard.json",
+    "hecate": "../../topics/hecate.json",
+    "janus": "../../topics/janus.json",
+    "row": "../../topics/row.json",
+    "work-pair": "../../topics/work-pair.json",
+    "rha-techno-workshop": "../../topics/rha-techno-workshop.json",
+    "rha-techno-example": "../../topics/rha-techno-example.json"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "luther/1",
+  "rail": "research",
+  "question": "Can representation remove work from a model?",
+  "step": 2,
+  "total": 10,
+  "topic": {
+    "id": "coherence",
+    "title": "Coherence",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
+    "procedure": "Produce a common realization, expose an incompatibility or name the missing information. Pairwise agreement can conceal a contradiction in the whole.",
+    "example": "A, B and C each need one of two time slots. If every pair must occupy different slots, every pair alone is feasible but the three together are impossible.",
+    "sources": [
+      "night",
+      "day"
+    ],
+    "related": [
+      "superlativity",
+      "convergence",
+      "join",
+      "rha-techno-charter",
+      "rha-techno-workshop"
+    ],
+    "referenced_by": [
+      "superlativity",
+      "assembly",
+      "rha-techno-charter",
+      "rha-techno-workshop"
+    ],
+    "rails": [
+      "research"
+    ],
+    "key": "luther:ce7418581d14ba2f9fdf",
+    "aliases": [],
+    "relations": {
+      "superlativity": "see also",
+      "convergence": "see also",
+      "join": "see also",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
+    },
+    "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
+  },
+  "previous": "01.json",
+  "next": "03.json",
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "day": {
+      "title": "Patron Day Research · proposed operations",
+      "url": null,
+      "sha256": "12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495"
+    }
+  },
+  "links": {
+    "superlativity": "../../topics/superlativity.json",
+    "convergence": "../../topics/convergence.json",
+    "join": "../../topics/join.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json",
+    "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
+  }
+}

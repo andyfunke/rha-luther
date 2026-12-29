@@ -1,0 +1,49 @@
+{
+  "schema": "luther/1",
+  "rail": "construction",
+  "question": "What does a fully linked compendium require?",
+  "step": 13,
+  "total": 14,
+  "topic": {
+    "id": "reverse-check",
+    "title": "Forward recovery after regress",
+    "section": "Constructing Luther",
+    "status": "Luther method",
+    "definition": "Reassemble the proposed solution and see whether the original promise can be recovered from what reaches the recipient.",
+    "procedure": "Follow the artifact from the smallest dependency through each join. Reopen the first remaining gap and preserve verified branches.",
+    "example": "The packet exists. Fetch it through the named rail, follow next and recover the same subject through the index.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "reconstruction",
+      "upward"
+    ],
+    "referenced_by": [
+      "recursive-construction"
+    ],
+    "rails": [
+      "construction"
+    ],
+    "key": "luther:dd323671ccd1889aa297",
+    "aliases": [],
+    "relations": {
+      "reconstruction": "see also",
+      "upward": "see also"
+    },
+    "revision": "cafd9c3d2954e54b8a6467467231db520a65d4dcaa7aa55ba7d6bbc5ef872cd8"
+  },
+  "previous": "12.json",
+  "next": "14.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "reconstruction": "../../topics/reconstruction.json",
+    "upward": "../../topics/upward.json"
+  }
+}

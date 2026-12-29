@@ -1,0 +1,89 @@
+{
+  "topic": {
+    "id": "port-horus-flash",
+    "title": "horus.flash",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Flash Healing through authorized connected intelligence",
+    "procedure": "Apply pinned relevant God procedures, preserve source promise and original branch; commit independently qualified correction to responsible epoch exactly.",
+    "example": "Input ports: authority, finding, epoch, repair_grant. Output ports: changed_premise, defect.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-reopen",
+      "port-horus-settle"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-ariadne-audit"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "authority",
+        "finding",
+        "epoch",
+        "repair_grant"
+      ],
+      "outputs": [
+        "changed_premise",
+        "defect"
+      ],
+      "actor": "horus",
+      "id": "horus.flash"
+    },
+    "outputs": [
+      {
+        "from": "horus.flash",
+        "emit": "changed_premise",
+        "to": "horus.reopen",
+        "consume": "changed_premise",
+        "guard": "qualified_changed_premise",
+        "scope": "responsible_epoch",
+        "occurrence": 17,
+        "condition": "Exact correction qualified; source authority unchanged unless separately amended."
+      },
+      {
+        "from": "horus.flash",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 30,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      }
+    ],
+    "key": "luther:e889cd91454cfb493e76",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-reopen": "supplies a port to",
+      "port-horus-settle": "supplies a port to"
+    },
+    "revision": "2f7ac179d8ee3b94bb5d4ec338cd83dd357cc8c4675ca41dc5978d4f6c785d0e"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-reopen": "port-horus-reopen.json",
+    "port-horus-settle": "port-horus-settle.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "topic": {
+    "id": "rha-techno-competition",
+    "title": "The Competitive and Economic Proposition",
+    "section": "Technological Charter",
+    "status": "Architectural and Economic Proposition",
+    "definition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence.",
+    "procedure": "# The Competitive and Economic Proposition\n\n## The location of technological value\n\nThe technological value of RHA is proposed to reside in the discovery, specification and composition of reasoning procedures capable of advancing the fulfillment of complex engineering undertakings.\n\nThe value of an individual procedure may be evaluated through its contribution to a particular engineering responsibility.\n\nThe value of a composition may be evaluated through its capacity to produce an engineering result unavailable to its constituents operating independently under the relevant conditions.\n\nThe value of the complete system may be evaluated through the quality, complexity, reliability and cost of the undertakings it successfully fulfills.\n\n## Agent independence\n\nThe expression of logical operations independently of their executors permits the consideration of multiple intelligence providers for the same engineering responsibility.\n\nA responsibility may be assigned to:\n\n- A small local model.\n- A larger local model.\n- A remotely operated model.\n- A specialized model.\n- A human participant.\n- A mechanical procedure.\n- A composition of the foregoing.\n\nThe suitability of a proposed executor depends upon the actual demands of the responsibility.\n\nAgent independence permits substitution subject to demonstrated adequacy.\n\nThe successful substitution of one executor for another is an empirical result.\n\n## The economics of intelligence allocation\n\nWhere an undertaking possesses responsibilities of differing difficulty, the indiscriminate assignment of the most expensive available intelligence may constitute unnecessary expenditure.\n\nAn engineering system capable of distinguishing those responsibilities can investigate the allocation of intelligence according to the demands of the work.\n\nDetermined operations may be performed mechanically.\n\nBounded inference may be assigned to a smaller intelligence.\n\nDifficult or unresolved inference may be assigned to a more capable intelligence.\n\nConsequential decisions may return to the relevant authority.\n\nThe economic objective is the fulfillment of the undertaking at a satisfactory expenditure of inference, computation, time and human participation.\n\nThe appropriate unit of comparison is the cost of an accepted undertaking.\n\nA low expenditure on an unsuccessful generation may possess little economic value.\n\n## Local intelligence\n\nThe ability to fulfill substantial engineering commissions using locally operated intelligence has several consequential applications.\n\nIt may permit:\n\n- Development on privately controlled hardware.\n- Reduced dependency upon external inference providers.\n- Operation in environments possessing restricted connectivity.\n- Greater control over the disposition of engineering material.\n- Predictable access to computational resources.\n- Continued development under changing model availability and pricing.\n- The productive employment of smaller, widely accessible models.\n\nThe economic viability of a local deployment depends upon its hardware requirements, throughput, energy expenditure, success rate, supervision requirements and maintenance.\n\nThe principal technological question is how much engineering capability can be obtained from the available intelligence.\n\n## The complete competitive proposition\n\nThe competitive proposition of RHA comprises several related capabilities.\n\n1. The development of specifications from initially incomplete commissions.\n2. The externalization of identifiable logical responsibilities.\n3. The decomposition of complex undertakings into bounded operations.\n4. The composition of distinct reasoning procedures through transformative contracts.\n5. The preservation of authority and evidence across successive transformations.\n6. The development of tests and implementations from accepted obligations.\n7. The examination of implementation congruency and specification fidelity.\n8. The diagnosis and correction of discrepancies across engineering stages.\n9. The substitution and allocation of intelligence according to demonstrated suitability.\n10. The determination of fulfillment through observed recipient effects.\n\nEach capability may have analogues in other engineering systems.\n\nThe competitive significance of RHA depends upon the effectiveness of their particular composition and the outcomes that composition permits.\n\n## The relationship to improvements in artificial intelligence\n\nAn improvement in the capability of a participating intelligence may increase the population of operations that intelligence can successfully discharge.\n\nIt may increase the complexity of individual assignments, reduce the need for repetition or improve the quality of generated candidates.\n\nThe structure of the engineering undertaking may continue to supply value through preservation, examination, coordination and the allocation of responsibility.\n\nThe advantage of RHA may vary as intelligence providers improve.\n\nThe technology must therefore be evaluated against contemporary alternatives under comparable conditions.\n\nThe continued improvement of artificial intelligence supplies an opportunity to increase the capability of the composed system.\n\n## The accumulation of technological advantage\n\nThe accumulated intellectual and engineering value of RHA may reside in:\n\n- The individual reasoning procedures.\n- The conditions under which those procedures are applicable.\n- The products required by their recipients.\n- The directional contracts between procedures.\n- The selection of productive compositions.\n- The identification of unnecessary operations.\n- The preservation of authority and evidence.\n- The investigation of recurrent failure mechanisms.\n- The demonstrated suitability of different intelligence providers.\n- The accumulated evidence concerning successful engineering undertakings.\n\nThe interactions between these bodies of knowledge constitute a substantial subject of continued research and development.\n",
+    "example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice.",
+    "sources": [
+      "rha-techno-competition"
+    ],
+    "related": [
+      "loom",
+      "mechanicalgen",
+      "rha-techno-charter"
+    ],
+    "referenced_by": [
+      "rha-techno-charter",
+      "loom",
+      "mechanicalgen"
+    ],
+    "rails": [
+      "charter"
+    ],
+    "key": "luther:76749d515f261ed1942e",
+    "aliases": [],
+    "relations": {
+      "loom": "develops",
+      "mechanicalgen": "develops",
+      "rha-techno-charter": "charter"
+    },
+    "revision": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+  },
+  "sources": {
+    "rha-techno-competition": {
+      "title": "The Competitive and Economic Proposition",
+      "url": "agent/charter/rha-techno-competition.md",
+      "sha256": "18ea483aa260f2ea34a5494314aa8ea6f7066451cb432700dd8f6d3657483f1c"
+    }
+  },
+  "links": {
+    "loom": "../../topics/loom.json",
+    "mechanicalgen": "../../topics/mechanicalgen.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json"
+  },
+  "schema": "luther/1",
+  "rail": "charter",
+  "question": "How can the same decomposition advance engineering capability and reliability?",
+  "step": 8,
+  "total": 10,
+  "previous": "07.json",
+  "next": "09.json"
+}

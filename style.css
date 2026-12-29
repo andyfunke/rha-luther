@@ -1,0 +1,13 @@
+body{font:17px/1.5 Georgia,"Times New Roman",serif;color:#111;background:white;margin:1em auto 4em;max-width:56em;padding:0 1em;overflow-wrap:anywhere}
+nav,[role="search"],header,small{font:15px/1.6 Arial,sans-serif;margin:.65em 0}
+header a{font:24px Georgia,serif;margin-right:.5em}
+a{color:#0645ad}a:visited{color:#572d89}
+h1,h2,h3{font-weight:normal;line-height:1.2;margin:1em 0 .45em}
+h1,h2{border-bottom:1px solid #aaa;padding-bottom:.15em}
+h1{font-size:1.85em}h2{font-size:1.4em}h3{font-size:1.15em;font-weight:bold}
+p{margin:.6em 0}ul,ol{margin:.5em 0;padding-left:1.4em}
+table{border-collapse:collapse;margin:1em 0}td,th{border:1px solid #bbb;padding:.3em .6em;vertical-align:top;text-align:left}
+input,button,select{font:inherit;max-width:100%;box-sizing:border-box}
+code{font-size:.88em}#results{max-height:20em;overflow:auto}
+@media(max-width:500px){body{padding:0 .75em;font-size:16px}[role="search"] label{display:block}td,th{padding:.25em}header a{display:block}}
+@media print{nav,[role="search"],#results,button{display:none}a,a:visited{color:black}}

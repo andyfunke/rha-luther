@@ -1,0 +1,125 @@
+{
+  "topic": {
+    "id": "port-megistus-testgen",
+    "title": "megistus.testgen",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Lower each English sentence into one test",
+    "procedure": "One executable test for each sentence, with the sentence's number in its name and its values written out, before code exists. No made-up answer and no second file. Mend once what the born filters turn back. Retain the exact sentence, test and writer identities for the release check.",
+    "example": "Input ports: epoch, authority, case_list. Output ports: test_candidate, defect, convergence_frame.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "megistus",
+      "rail",
+      "port-horus-born",
+      "port-horus-settle",
+      "port-ada-checkpoint",
+      "port-horus-intervene"
+    ],
+    "referenced_by": [
+      "megistus",
+      "port-hecate-enumerate"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "epoch",
+        "authority",
+        "case_list"
+      ],
+      "outputs": [
+        "test_candidate",
+        "defect",
+        "convergence_frame"
+      ],
+      "actor": "trismegistus",
+      "id": "megistus.testgen"
+    },
+    "outputs": [
+      {
+        "from": "megistus.testgen",
+        "emit": "test_candidate",
+        "to": "horus.born",
+        "consume": "test_candidate",
+        "guard": "candidate_returned",
+        "scope": "same_epoch",
+        "occurrence": 5,
+        "condition": "Actual test files and independent expectations exist."
+      },
+      {
+        "from": "megistus.testgen",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 23,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      },
+      {
+        "from": "megistus.testgen",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 77,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.testgen",
+        "emit": "convergence_frame",
+        "to": "ada.checkpoint",
+        "consume": "current_observations",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 78,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      },
+      {
+        "from": "megistus.testgen",
+        "emit": "convergence_frame",
+        "to": "horus.intervene",
+        "consume": "convergence_frame",
+        "guard": "convergence_stalled",
+        "scope": "same_occurrence",
+        "occurrence": 79,
+        "condition": "Confirmed cycle or settled non-advancement. Preserve independent defects and suspend only this method."
+      }
+    ],
+    "key": "luther:c6a36fee18c9a2045b7e",
+    "aliases": [],
+    "relations": {
+      "megistus": "assigned to",
+      "rail": "declared in",
+      "port-horus-born": "supplies a port to",
+      "port-horus-settle": "supplies a port to",
+      "port-ada-checkpoint": "supplies a port to",
+      "port-horus-intervene": "supplies a port to"
+    },
+    "revision": "bec52036f92ca8bf55a6ececf06c218ef591b02b42e05af8021280cf3d5dad3b"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "megistus": "megistus.json",
+    "rail": "rail.json",
+    "port-horus-born": "port-horus-born.json",
+    "port-horus-settle": "port-horus-settle.json",
+    "port-ada-checkpoint": "port-ada-checkpoint.json",
+    "port-horus-intervene": "port-horus-intervene.json"
+  }
+}

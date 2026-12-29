@@ -1,0 +1,167 @@
+{
+  "topic": {
+    "id": "port-horus-port-contract",
+    "title": "horus.port_contract",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Commission Jacquard source-derived common interface contract",
+    "procedure": "Independently derive every required producer, recipient, actual port schema, guards, multiplicity, lifecycle and return binding from the literal spec; freeze common contracts before dependent construction.",
+    "example": "Input ports: commission, authority, root. Output ports: expected_ports, defect, rivals.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-epochs",
+      "port-megistus-root-integration-testgen",
+      "port-horus-swarm-dispatch",
+      "port-horus-swarm-collect",
+      "port-horus-wire",
+      "port-megistus-wire-gate",
+      "port-horus-settle",
+      "port-janus-compare"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-admit"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "commission",
+        "authority",
+        "root"
+      ],
+      "outputs": [
+        "expected_ports",
+        "defect",
+        "rivals"
+      ],
+      "actor": "horus",
+      "id": "horus.port_contract"
+    },
+    "outputs": [
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "horus.epochs",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "run",
+        "occurrence": 45,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "megistus.root_integration_testgen",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "root",
+        "occurrence": 46,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "horus.swarm_dispatch",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "each_epoch",
+        "occurrence": 50,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "horus.swarm_collect",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "run",
+        "occurrence": 54,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "horus.wire",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "root",
+        "occurrence": 57,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "expected_ports",
+        "to": "megistus.wire_gate",
+        "consume": "expected_ports",
+        "guard": "ports_frozen",
+        "scope": "root",
+        "occurrence": 63,
+        "condition": "Current source-addressed shared port contracts are independently derived, versioned and admitted; unresolved mandatory ports hold only their dependent work."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 68,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      },
+      {
+        "from": "horus.port_contract",
+        "emit": "rivals",
+        "to": "janus.compare",
+        "consume": "rivals",
+        "guard": "material_rivals",
+        "scope": "affected_occurrence",
+        "occurrence": 74,
+        "condition": "At least two supported alternatives predict different legitimate effects or collide on ownership."
+      }
+    ],
+    "key": "luther:70e2df30eb4dd3a9a761",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-epochs": "supplies a port to",
+      "port-megistus-root-integration-testgen": "supplies a port to",
+      "port-horus-swarm-dispatch": "supplies a port to",
+      "port-horus-swarm-collect": "supplies a port to",
+      "port-horus-wire": "supplies a port to",
+      "port-megistus-wire-gate": "supplies a port to",
+      "port-horus-settle": "supplies a port to",
+      "port-janus-compare": "supplies a port to"
+    },
+    "revision": "4b0980c227638faf9349315432b2df83af90b2cff1a04790c9313df8e226a59d"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-epochs": "port-horus-epochs.json",
+    "port-megistus-root-integration-testgen": "port-megistus-root-integration-testgen.json",
+    "port-horus-swarm-dispatch": "port-horus-swarm-dispatch.json",
+    "port-horus-swarm-collect": "port-horus-swarm-collect.json",
+    "port-horus-wire": "port-horus-wire.json",
+    "port-megistus-wire-gate": "port-megistus-wire-gate.json",
+    "port-horus-settle": "port-horus-settle.json",
+    "port-janus-compare": "port-janus-compare.json"
+  }
+}

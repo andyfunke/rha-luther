@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": "authority",
+    "title": "Authority",
+    "section": "Constructing Luther",
+    "status": "Design doctrine",
+    "definition": "The source entitled to settle a consequential choice.",
+    "procedure": "Separate supplied decisions from implications. Offer alternatives with their consequences where authorization is missing.",
+    "example": "Neither rounding formula determines whether a shop charges by page or sheet.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "specgen",
+      "workshop",
+      "source-rule"
+    ],
+    "referenced_by": [
+      "limits",
+      "preserve",
+      "source-rule"
+    ],
+    "rails": [
+      "direction"
+    ],
+    "key": "luther:cd529a3947d509040070",
+    "aliases": [],
+    "relations": {
+      "specgen": "see also",
+      "workshop": "see also",
+      "source-rule": "related subject"
+    },
+    "revision": "1340707b5547d778b223f7eb714dec99adfaab87392f2b23f02447bf2f6be8b6"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "specgen": "specgen.json",
+    "workshop": "workshop.json",
+    "source-rule": "source-rule.json"
+  }
+}

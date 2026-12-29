@@ -1,0 +1,67 @@
+{
+  "topic": {
+    "id": "controls",
+    "title": "Positive, adverse and invariant twins",
+    "section": "Verification",
+    "status": "Pinned procedure",
+    "definition": "A positive input establishes the intended behavior. An adverse twin changes something consequential. An invariant twin changes something that should preserve the decision.",
+    "procedure": "Keep the same observer and bind each expected effect independently. A valid adverse input may require a different answer rather than outright rejection.",
+    "example": "Three pages cost 14 cents. Two must cost 7. Four differ from three yet still cost 14. All three orders are lawful.",
+    "sources": [
+      "rubric",
+      "duplex"
+    ],
+    "related": [
+      "discriminate",
+      "row",
+      "lawful-variation",
+      "rha-techno-evidence"
+    ],
+    "referenced_by": [
+      "jacquard",
+      "enumerate",
+      "admission",
+      "challenge",
+      "evidence",
+      "rubric-row",
+      "obligation",
+      "frozen",
+      "discriminate",
+      "wiring",
+      "paired",
+      "independent",
+      "lawful-variation",
+      "rha-techno-evidence"
+    ],
+    "rails": [
+      "design"
+    ],
+    "key": "luther:dc0cf937567764a9e0fb",
+    "aliases": [],
+    "relations": {
+      "discriminate": "see also",
+      "row": "see also",
+      "lawful-variation": "related subject",
+      "rha-techno-evidence": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions."
+    },
+    "revision": "f02b7cb9f76197933b7ee3b51b6ab9de27e8346c6e3505062e3d0b195e06eacc"
+  },
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    },
+    "duplex": {
+      "title": "recursive-test-battery / specs/cascade01-duplex.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/specs/cascade01-duplex.md",
+      "sha256": "1e553f8742660e4fff9789b59e52583293b3e0909328da2c7e8b355f29f4b803"
+    }
+  },
+  "links": {
+    "discriminate": "discriminate.json",
+    "row": "row.json",
+    "lawful-variation": "lawful-variation.json",
+    "rha-techno-evidence": "rha-techno-evidence.json"
+  }
+}

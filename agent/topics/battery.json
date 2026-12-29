@@ -1,0 +1,58 @@
+{
+  "topic": {
+    "id": "battery",
+    "title": "Recursive Test Battery",
+    "section": "Verification",
+    "status": "Released package",
+    "definition": "A wrapper for testing a candidate, the checks judging it and the evidence reporting those checks. Each layer can be challenged with its own controlled faults.",
+    "procedure": "Freeze the controls. Visit the clean state before the individual faults, then test their combination and restoration. Reopen a child only on a supported discrepancy. The entire planned queue has 1,494 tickets.",
+    "example": "A passing corruption trial means the intended defect was observed. It does not mean the corrupted application is acceptable. The native pilot covers 56 tickets.",
+    "sources": [
+      "battery",
+      "campaign"
+    ],
+    "related": [
+      "wiring",
+      "parking",
+      "paired",
+      "assay",
+      "corruption"
+    ],
+    "referenced_by": [
+      "recursion",
+      "daedalus",
+      "paired",
+      "corruption"
+    ],
+    "rails": [],
+    "key": "luther:b6fa5eb2c445c8808740",
+    "aliases": [],
+    "relations": {
+      "wiring": "see also",
+      "parking": "see also",
+      "paired": "see also",
+      "assay": "see also",
+      "corruption": "related subject"
+    },
+    "revision": "4074dabe6f1ea27353e8fd164f5f02322e17df8097dfb2de1c1aa50ff41b1dc8"
+  },
+  "sources": {
+    "battery": {
+      "title": "recursive-test-battery / README.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/README.md",
+      "sha256": "8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a"
+    },
+    "campaign": {
+      "title": "recursive-test-battery / CAMPAIGN.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/CAMPAIGN.md",
+      "sha256": "9758a502d2b9e00b834a3944bac70e4fdc1da793aa63512a61395bb5accb68f4"
+    }
+  },
+  "links": {
+    "wiring": "wiring.json",
+    "parking": "parking.json",
+    "paired": "paired.json",
+    "assay": "assay.json",
+    "corruption": "corruption.json"
+  }
+}

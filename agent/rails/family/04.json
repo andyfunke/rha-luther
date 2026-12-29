@@ -1,0 +1,49 @@
+{
+  "schema": "luther/1",
+  "rail": "family",
+  "question": "What belongs to the method, the portfolio and the product?",
+  "step": 4,
+  "total": 10,
+  "topic": {
+    "id": "search",
+    "title": "RHSA · Search",
+    "section": "RHA family",
+    "status": "Engineering name",
+    "definition": "Recursive Healing Search Algorithm is the name used in the engineering specification for the search system, evaluator and supporting tools.",
+    "procedure": "Keep document revision, search population, source identity and evaluator separate. Retain both expansions when transporting material between the portfolio and software specifications.",
+    "example": "An improvement in retrieval can be measured against the same query deck. It cannot by itself settle whether the selected sources establish a conclusion.",
+    "sources": [
+      "search"
+    ],
+    "related": [
+      "rhsa",
+      "evidence"
+    ],
+    "referenced_by": [
+      "rhsa"
+    ],
+    "rails": [
+      "family"
+    ],
+    "key": "luther:57c57b29eb5f60f37d7e",
+    "aliases": [],
+    "relations": {
+      "rhsa": "see also",
+      "evidence": "see also"
+    },
+    "revision": "d5170d243c98a0e97f08eccf5b818988875dbcaa4b18ef75d5a97cfc30566b88"
+  },
+  "previous": "03.json",
+  "next": "05.json",
+  "sources": {
+    "search": {
+      "title": "RHSA master specification · engineering edition, December 2026",
+      "url": null,
+      "sha256": "25bd63e3215d27e3667be5f2737c6690570a44263dcd791d3c889e029d60f6d6"
+    }
+  },
+  "links": {
+    "rhsa": "../../topics/rhsa.json",
+    "evidence": "../../topics/evidence.json"
+  }
+}

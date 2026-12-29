@@ -1,0 +1,52 @@
+{
+  "schema": "luther/1",
+  "rail": "workshop",
+  "question": "When does a job need a specialist?",
+  "step": 5,
+  "total": 9,
+  "topic": {
+    "id": "use-bill",
+    "title": "Quote a print order",
+    "section": "Hypothetical use cases",
+    "status": "Hypothetical",
+    "definition": "A print shop requests seven cents per unit. Three duplex pages expose a choice.",
+    "procedure": "Hecate expands units into pages and sheets. Drop color because the price is flat. Once the owner chooses sheets, Megistus lowers the rule to a row and a check at the invoice.",
+    "example": "The approved row requires two sheets and 14 cents. A 21-cent invoice reopens the caller. No new design is needed.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "work-pair",
+      "specgen",
+      "wiring"
+    ],
+    "referenced_by": [
+      "work-pair"
+    ],
+    "rails": [
+      "workshop"
+    ],
+    "key": "luther:90af65c37605c8bd949d",
+    "aliases": [],
+    "relations": {
+      "work-pair": "see also",
+      "specgen": "see also",
+      "wiring": "see also"
+    },
+    "revision": "5d84a6f02c28e329a124c9479c0e34d991a2651727e84bc1f53133913775f841"
+  },
+  "previous": "04.json",
+  "next": "06.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "work-pair": "../../topics/work-pair.json",
+    "specgen": "../../topics/specgen.json",
+    "wiring": "../../topics/wiring.json"
+  }
+}

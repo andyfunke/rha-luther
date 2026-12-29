@@ -1,0 +1,49 @@
+{
+  "topic": {
+    "id": "corruption",
+    "title": "Corruption",
+    "section": "Specification and comprehension",
+    "status": "Glossary",
+    "definition": "A change that violates a protected obligation, whether introduced deliberately for an experiment or accidentally during construction.",
+    "procedure": "Identify the protected behavior and change one consequential property. Keep the observer fixed. Examine both detection and attribution.",
+    "example": "Passing pages instead of sheets preserves the two function bodies but changes the invoice for a three-page order.",
+    "sources": [
+      "glossary"
+    ],
+    "related": [
+      "paired",
+      "corruptibility",
+      "battery",
+      "lawful-variation"
+    ],
+    "referenced_by": [
+      "corruptibility",
+      "battery",
+      "paired",
+      "lawful-variation"
+    ],
+    "rails": [],
+    "key": "luther:5e7f6d5a11b1ea386071",
+    "aliases": [],
+    "relations": {
+      "paired": "see also",
+      "corruptibility": "see also",
+      "battery": "see also",
+      "lawful-variation": "see also"
+    },
+    "revision": "13cf668f1371f7035d40f2902377f20cb4a4f6d12fe3b8e23c98ae6a6af38479"
+  },
+  "sources": {
+    "glossary": {
+      "title": "Lviv glossary · RHA and Constellation",
+      "url": null,
+      "sha256": "4d2dfaaa33adc554a212a33f177624924bb4a2e9b53b92869dc278daa0985e40"
+    }
+  },
+  "links": {
+    "paired": "paired.json",
+    "corruptibility": "corruptibility.json",
+    "battery": "battery.json",
+    "lawful-variation": "lawful-variation.json"
+  }
+}

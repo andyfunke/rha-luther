@@ -1,0 +1,61 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 2,
+  "total": 11,
+  "topic": {
+    "id": "row",
+    "title": "Jacquard row",
+    "section": "Contracts and evidence",
+    "status": "Executable example",
+    "definition": "A numbered entry tying a source obligation to an operation, condition, declaration and examples of observable behavior.",
+    "procedure": "R02.1-Sheets declares result = ceil(pages / 2). The separate refusal row rejects invalid types and out-of-range values. The integration row specifies how the result is consumed.",
+    "example": "Three pages give two sheets. Two give one. Four still give two. A Boolean must be rejected even though Python permits Boolean arithmetic.",
+    "sources": [
+      "duplex"
+    ],
+    "related": [
+      "rubric-row",
+      "contract",
+      "codegen",
+      "rha-techno-example"
+    ],
+    "referenced_by": [
+      "mechanicalgen",
+      "specgen",
+      "rubric-row",
+      "controls",
+      "mechanical-testgen",
+      "rha-techno-example"
+    ],
+    "rails": [
+      "mechanical",
+      "duplex"
+    ],
+    "key": "luther:6b72323226d0e1c8082d",
+    "aliases": [],
+    "relations": {
+      "rubric-row": "see also",
+      "contract": "see also",
+      "codegen": "see also",
+      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
+    },
+    "revision": "6e59042ecc4f308602911ccd796bef022dfdf7336ec8aeedfc05b3e89ef6f1d4"
+  },
+  "previous": "01.json",
+  "next": "03.json",
+  "sources": {
+    "duplex": {
+      "title": "recursive-test-battery / specs/cascade01-duplex.md",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/specs/cascade01-duplex.md",
+      "sha256": "1e553f8742660e4fff9789b59e52583293b3e0909328da2c7e8b355f29f4b803"
+    }
+  },
+  "links": {
+    "rubric-row": "../../topics/rubric-row.json",
+    "contract": "../../topics/contract.json",
+    "codegen": "../../topics/codegen.json",
+    "rha-techno-example": "../../topics/rha-techno-example.json"
+  }
+}

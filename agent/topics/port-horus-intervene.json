@@ -1,0 +1,93 @@
+{
+  "topic": {
+    "id": "port-horus-intervene",
+    "title": "horus.intervene",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Consume the selected recovery and return its actual consequences",
+    "procedure": "Match the current stalled frame and decision. Observe the selected authorized operation and actual saved recipient read. Preserve unqualified work.",
+    "example": "Input ports: convergence_frame, continuation_decision. Output ports: recovery_effect, blocker, changed_premise.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-defer",
+      "port-horus-reopen"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-megistus-testgen",
+      "port-megistus-plan",
+      "port-megistus-code",
+      "port-ada-checkpoint",
+      "port-megistus-root-integration-testgen",
+      "port-megistus-wire-gate"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "convergence_frame",
+        "continuation_decision"
+      ],
+      "outputs": [
+        "recovery_effect",
+        "blocker",
+        "changed_premise"
+      ],
+      "actor": "horus",
+      "id": "horus.intervene"
+    },
+    "outputs": [
+      {
+        "from": "horus.intervene",
+        "emit": "blocker",
+        "to": "horus.defer",
+        "consume": "blocker",
+        "guard": "recovery_blocked",
+        "scope": "same_occurrence",
+        "occurrence": 93,
+        "condition": "Saved caller has an actual unresolved prerequisite or uncertain effect."
+      },
+      {
+        "from": "horus.intervene",
+        "emit": "changed_premise",
+        "to": "horus.reopen",
+        "consume": "changed_premise",
+        "guard": "recovery_changed",
+        "scope": "same_occurrence",
+        "occurrence": 94,
+        "condition": "Qualified changed premise and observed effect require reopening affected readers."
+      }
+    ],
+    "key": "luther:5a582dee5ce04f0234d5",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-defer": "supplies a port to",
+      "port-horus-reopen": "supplies a port to"
+    },
+    "revision": "6205957f1051d7288896cc50878d65a408096633a10adc5dc569c36a905a91f7"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-defer": "port-horus-defer.json",
+    "port-horus-reopen": "port-horus-reopen.json"
+  }
+}

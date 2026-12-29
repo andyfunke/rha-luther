@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "id": "rra",
+    "title": "RRA",
+    "section": "RHA family",
+    "status": "Working definition",
+    "definition": "Recursive Research Algorithm. A research inquiry can yield smaller unsettled questions whose answers change the parent conclusion.",
+    "procedure": "Track the starting claim, the question it depends on, supporting and contrary observations, and the return to that claim. The expansion of the name comes from the owner. This operational description is an interpretation pending a primary procedure.",
+    "example": "Two publications agree but both quote the same survey. Reopen the independence question before crediting two observations.",
+    "sources": [
+      "owner"
+    ],
+    "related": [
+      "rha",
+      "rhsa",
+      "recursion",
+      "researchgen"
+    ],
+    "referenced_by": [
+      "rha",
+      "rhsa",
+      "researchgen"
+    ],
+    "rails": [
+      "family",
+      "inquiry"
+    ],
+    "key": "luther:9c48ba9e0ad521661009",
+    "aliases": [],
+    "relations": {
+      "rha": "see also",
+      "rhsa": "see also",
+      "recursion": "see also",
+      "researchgen": "related subject"
+    },
+    "revision": "ca1b8d66e56c734eaf8454d61a01243f073e7e66785f6bae6805f82495e5a008"
+  },
+  "sources": {
+    "owner": {
+      "title": "Owner terminology · RRA name, operational reading provisional",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "rha": "rha.json",
+    "rhsa": "rhsa.json",
+    "recursion": "recursion.json",
+    "researchgen": "researchgen.json"
+  }
+}

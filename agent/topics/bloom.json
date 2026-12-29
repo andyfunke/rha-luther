@@ -1,0 +1,53 @@
+{
+  "topic": {
+    "id": "bloom",
+    "title": "Superlative Bloom",
+    "section": "Research and development",
+    "status": "Research proposal",
+    "definition": "A subordinate experiment within the executable table. Recursive application of several categories can produce a large population of possible advancements.",
+    "procedure": "Bound expansion, preserve ancestry and require review before an expensive expansion. Compare the gain in useful distinctions with the cost. Directional progress does not require exhausting every candidate.",
+    "example": "A second application can expose a condition omitted in the first pass. Branch depth alone cannot rank the reader’s benefit.",
+    "sources": [
+      "night",
+      "genesis"
+    ],
+    "related": [
+      "executable-table",
+      "superlativity",
+      "inversion"
+    ],
+    "referenced_by": [
+      "superlativity",
+      "inversion",
+      "executable-table"
+    ],
+    "rails": [
+      "representation"
+    ],
+    "key": "luther:82d4095cb6a670eb5a6a",
+    "aliases": [],
+    "relations": {
+      "executable-table": "see also",
+      "superlativity": "see also",
+      "inversion": "see also"
+    },
+    "revision": "49b6ebb41d35ff7c0d9e6ca10ea7ee749d156028d62540e84a1b84517f01cd96"
+  },
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    }
+  },
+  "links": {
+    "executable-table": "executable-table.json",
+    "superlativity": "superlativity.json",
+    "inversion": "inversion.json"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": "use-stock",
+    "title": "Update a stock display",
+    "section": "Hypothetical use cases",
+    "status": "Hypothetical",
+    "definition": "Two stores show the same stock bar. After the same shipment they need different bars.",
+    "procedure": "Janus constructs the two histories. Daedalus identifies the missing distinction. Hecate admits the exact-count requirement. Megistus tests the new handoff.",
+    "example": "20 and 19 units both show 50. Ship three and the bars become 50 and 40. Retain exact stock behind the display.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "janus",
+      "daedalus",
+      "dispatch-board"
+    ],
+    "referenced_by": [
+      "work-pair"
+    ],
+    "rails": [
+      "workshop"
+    ],
+    "key": "luther:2a34164f231b4cec1284",
+    "aliases": [],
+    "relations": {
+      "janus": "see also",
+      "daedalus": "see also",
+      "dispatch-board": "see also"
+    },
+    "revision": "4da6ffc815d426f458b3b503b5fb05fc93405e42379e6f5587b490dff3eda65f"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "janus": "janus.json",
+    "daedalus": "daedalus.json",
+    "dispatch-board": "dispatch-board.json"
+  }
+}

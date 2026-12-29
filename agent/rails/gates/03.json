@@ -1,0 +1,74 @@
+{
+  "schema": "luther/1",
+  "rail": "gates",
+  "question": "What would justify accepting this result?",
+  "step": 3,
+  "total": 9,
+  "topic": {
+    "id": "gates",
+    "title": "Six judgments",
+    "section": "Verification",
+    "status": "Pinned procedure",
+    "definition": "Six separate decisions about one bounded claim. All applicable judgments need current support. A judge records the result and leaves changes to the repair worker.",
+    "procedure": "Keep OPEN, PASS, FAIL, MISSING_EVIDENCE and STALE distinct. Identify the revision and scope behind each decision. An aggregate score cannot discharge a missing duty.",
+    "example": "A suite can catch the wrong calculation yet fail to observe the right consumer. Discrimination can hold while composition remains open.",
+    "sources": [
+      "megistus",
+      "hecate"
+    ],
+    "related": [
+      "gate1",
+      "gate2",
+      "discriminate",
+      "gate4",
+      "reconstruction",
+      "gate6"
+    ],
+    "referenced_by": [
+      "megistus",
+      "admission",
+      "gate1",
+      "gate2",
+      "discriminate",
+      "gate4",
+      "reconstruction",
+      "gate6"
+    ],
+    "rails": [
+      "gates"
+    ],
+    "key": "luther:e313ee22c8aafc86d418",
+    "aliases": [],
+    "relations": {
+      "gate1": "see also",
+      "gate2": "see also",
+      "discriminate": "see also",
+      "gate4": "see also",
+      "reconstruction": "see also",
+      "gate6": "see also"
+    },
+    "revision": "629ecd0e01fa42ae86d8ae53a24e9a2eba05815bc4848da895dc1184970df048"
+  },
+  "previous": "02.json",
+  "next": "04.json",
+  "sources": {
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    }
+  },
+  "links": {
+    "gate1": "../../topics/gate1.json",
+    "gate2": "../../topics/gate2.json",
+    "discriminate": "../../topics/discriminate.json",
+    "gate4": "../../topics/gate4.json",
+    "reconstruction": "../../topics/reconstruction.json",
+    "gate6": "../../topics/gate6.json"
+  }
+}

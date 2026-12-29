@@ -1,0 +1,72 @@
+{
+  "topic": {
+    "id": "control-theory",
+    "title": "Control theory",
+    "section": "Control and reliability",
+    "status": "Related research",
+    "definition": "Control theory studies how a system behaves when a controller chooses actions from observations to meet an objective under disturbances and uncertainty.",
+    "procedure": "Read Constellation as a feedback loop The approved specification defines the required effect. Legis supplies the ordered work. Horus dispatches a selected action. The recipient produces an observation. Ada reviews that evidence and constrains the next action. The loop closes when the observation changes what may happen next. Controlled process The evolving artifact, active work, pending handoffs and actual recipients. Reference The effect required by the approved rule at the named recipient. Observation Current test results, reader receipts, revisions and contrary evidence. Parallax compares predictions with observations where bound. Control decision Ada permits or withholds a continuation. Horus carries out the authorized dispatch. Disturbance A changed input, late return, failed worker or broken handoff. Why discrete events matter A worker can fail without permission. The supervisor can control whether a dependent job starts. This distinction between events that can and cannot be disabled makes supervisory control of discrete-event systems a useful model. See Ramadge and Wonham, Supervisory Control of a Class of Discrete Event Processes (1987) and Åström and Murray, Feedback Systems, chapter 1 . Three questions to test separately Safety. Can a stale receipt ever release the wrong revision? Progress. When a missing prerequisite arrives, does the saved caller resume under fair scheduling and available capacity? Stability. Does repeated correction settle the disturbance, or do repairs alternate between two failures? A hold may preserve safety while leaving the requested effect unmet. The analogy supplies questions to investigate. It establishes neither a stability proof nor a guarantee of convergence.",
+    "example": "Give two runs the same completed worker ticket. Supply a matching recipient receipt in one and a stale receipt in the other. Keep all other prerequisites satisfied. Compare the next dispatch and the eventual recipient effect. If both runs advance the same dependent claim, the observation failed to govern that decision.",
+    "sources": [
+      "ramadge-wonham",
+      "astrom-murray",
+      "legis-feedback"
+    ],
+    "related": [
+      "governor",
+      "ada",
+      "parallax",
+      "port-ada-checkpoint",
+      "convergence",
+      "automated-recovery"
+    ],
+    "referenced_by": [
+      "governor",
+      "ada",
+      "parallax",
+      "port-ada-checkpoint",
+      "convergence",
+      "automated-recovery"
+    ],
+    "rails": [],
+    "ports": {},
+    "outputs": [],
+    "key": "luther:fe544de2cf997e5f17b5",
+    "aliases": [
+      "feedback control",
+      "discrete-event supervisory control"
+    ],
+    "relations": {
+      "governor": "related research",
+      "ada": "related research",
+      "parallax": "related research",
+      "port-ada-checkpoint": "related research",
+      "convergence": "related research",
+      "automated-recovery": "related research"
+    },
+    "revision": "1b5e65a35e1e1dd15e45bb6da6e9fb071865450b9c77c4a70f80f3449b8d1177"
+  },
+  "sources": {
+    "ramadge-wonham": {
+      "title": "Ramadge and Wonham, Supervisory Control of a Class of Discrete Event Processes (1987)",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/0325013"
+    },
+    "astrom-murray": {
+      "title": "Åström and Murray, Feedback Systems, chapter 1",
+      "url": "https://www.cds.caltech.edu/~murray/books/AM08/pdf/am08-intro_28Sep12.pdf"
+    },
+    "legis-feedback": {
+      "title": "Horus dispatch contract",
+      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "governor": "governor.json",
+    "ada": "ada.json",
+    "parallax": "parallax.json",
+    "port-ada-checkpoint": "port-ada-checkpoint.json",
+    "convergence": "convergence.json",
+    "automated-recovery": "automated-recovery.json"
+  }
+}

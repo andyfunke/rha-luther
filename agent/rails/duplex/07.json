@@ -1,0 +1,64 @@
+{
+  "schema": "luther/1",
+  "rail": "duplex",
+  "question": "What information determines the next operation?",
+  "step": 7,
+  "total": 11,
+  "topic": {
+    "id": "mechanical-composition",
+    "title": "Mechanical composition",
+    "section": "Generation and recovery",
+    "status": "Doctrine",
+    "definition": "Reuse already settled rules and relationships to construct an output without asking another worker to decide those rules again.",
+    "procedure": "Fix the operands, admissible transformations and destination. Generate the output and inspect it at the consumer. A shared mistake can be reproduced consistently, so preserve an independent expectation.",
+    "example": "Both an invoice and its export should consume the same approved sheet count. Compare each against an independently calculated order.",
+    "sources": [
+      "night",
+      "code"
+    ],
+    "related": [
+      "mechanicalgen",
+      "jig",
+      "join",
+      "rha-techno-capability"
+    ],
+    "referenced_by": [
+      "mechanicalgen",
+      "codegen",
+      "jig",
+      "rha-techno-capability"
+    ],
+    "rails": [
+      "duplex"
+    ],
+    "key": "luther:fcb786be3dc5a36bbcf6",
+    "aliases": [],
+    "relations": {
+      "mechanicalgen": "see also",
+      "jig": "see also",
+      "join": "see also",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
+    },
+    "revision": "868548ea818bfe514c85cb7c32e9e9be405a2eef207811c64649bde506ada2bb"
+  },
+  "previous": "06.json",
+  "next": "08.json",
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "code": {
+      "title": "codegen / README.md",
+      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
+      "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+    }
+  },
+  "links": {
+    "mechanicalgen": "../../topics/mechanicalgen.json",
+    "jig": "../../topics/jig.json",
+    "join": "../../topics/join.json",
+    "rha-techno-capability": "../../topics/rha-techno-capability.json"
+  }
+}

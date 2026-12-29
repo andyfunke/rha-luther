@@ -1,0 +1,49 @@
+{
+  "topic": {
+    "id": "expansion",
+    "title": "Expansion",
+    "section": "Patron operations",
+    "status": "Pinned procedure",
+    "definition": "Expose additional obligations, alternatives and conditions needed for sufficient coverage.",
+    "procedure": "Expand only along consequential dimensions. Record what changed in the account, the evidence and any unresolved dependency. A newly imagined condition is a proposal until authorized.",
+    "example": "A ticket sale succeeds, then a refund fails. Add an observation of the next balance to determine whether the failed refund mutated state.",
+    "sources": [
+      "hecate"
+    ],
+    "related": [
+      "hecate",
+      "admission",
+      "rha-techno-capability"
+    ],
+    "referenced_by": [
+      "cra",
+      "hecate",
+      "work-pair",
+      "rha-techno-capability"
+    ],
+    "rails": [
+      "construction"
+    ],
+    "patron": "hecate",
+    "key": "luther:e4bed4bfe6600f302493",
+    "aliases": [],
+    "relations": {
+      "hecate": "performed by",
+      "admission": "see also",
+      "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
+    },
+    "revision": "aabb9ff04c02e5a2d6f1e089061e2daf7dfbe3d15ebc33622902262b08e807cb"
+  },
+  "sources": {
+    "hecate": {
+      "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+      "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+    }
+  },
+  "links": {
+    "hecate": "hecate.json",
+    "admission": "admission.json",
+    "rha-techno-capability": "rha-techno-capability.json"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "topic": {
+    "id": "rha-techno-workshop",
+    "title": "The Engineering of Specifications",
+    "section": "Technological Charter",
+    "status": "Doctrine",
+    "definition": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
+    "procedure": "# The Engineering of Specifications\n\n## The specification as a commissioned artifact\n\nThe development of a specification is an engineering undertaking possessing its own inputs, transformations, decisions, dependencies, defects, observations and conditions of fulfillment.\n\nA specification may be commissioned, developed, examined, corrected, accepted and delivered independently of the implementation it subsequently authorizes.\n\nThe production of a satisfactory specification is therefore a first-class application of RHA.\n\nThis distinction is fundamental to the scope of the technology.\n\nAn intelligence supplied with a complete specification has already been furnished with the product of substantial engineering work.\n\nThe ability to generate an implementation from such a specification demonstrates a different capability from the ability to develop the specification itself.\n\nBoth capabilities are necessary to the complete application of RHA to software engineering.\n\n## Workshop\n\nWorkshop is the mode of development applicable to undertakings in which consequential decisions remain unsettled.\n\nThe commissioner may possess a desired effect without possessing a complete description of its means of realization.\n\nA candidate may possess a desirable property without having demonstrated that its realization is compatible with the other obligations of the undertaking.\n\nAn implementation may suggest an opportunity that requires reconsideration of the specification.\n\nWorkshop provides the circumstances under which these possibilities can be developed, compared, examined and submitted for acceptance.\n\n### Enumeration\n\nEnumeration establishes the population of subjects requiring consideration.\n\nDepending upon the undertaking, the population may include:\n\n- Actors and recipients.\n- Permissible inputs.\n- States and transitions.\n- Requirements and prohibitions.\n- Dependencies.\n- Environmental conditions.\n- Alternative interpretations.\n- Failure conditions.\n- Interactions between constituents.\n- Observable consequences.\n- Conditions of acceptance.\n\nThe purpose of enumeration is to make the relevant population available to subsequent operations.\n\nThe limits of the population must remain visible.\n\nA population cannot be treated as exhaustive solely because an intelligence has completed its enumeration.\n\n### Decomposition\n\nDecomposition identifies constituents through which an undertaking can be understood, assigned, developed or examined.\n\nEvery consequential decomposition introduces two responsibilities.\n\nThe individual constituents must be sufficient for their assigned duties.\n\nTheir composition must remain sufficient for the undertaking from which they were derived.\n\nThe second responsibility survives the successful completion of every individual constituent.\n\n### Expansion\n\nExpansion develops the implications of existing information.\n\nWhere multiple independent dimensions are present, their combinations may reveal conditions absent from the isolated examination of each dimension.\n\nFor example, a description of user permissions, document states and available operations may appear individually satisfactory while their combinations expose unauthorized behavior.\n\nWhere Cartesian expansion is applicable, the dimensions, permissible values, exclusions, resulting combinations and correspondence to their observations must be preserved.\n\nCounts establish the size of a population. Execution establishes which members were exercised. Examination establishes which obligations were verified. Residuals establish what remains open.\n\n### Reduction\n\nReduction seeks to eliminate unnecessary work while preserving the distinctions material to the undertaking.\n\nA reduction may consolidate equivalent cases, remove unsupported alternatives, exclude impossible combinations or determine that a particular operation has become unnecessary.\n\nThe justification of the reduction is itself consequential.\n\nAn unjustified reduction can remove the only case capable of exposing a defect.\n\n### Regression and recomposition\n\nRegression begins with a desired observation and investigates the conditions necessary to make that observation attainable.\n\nRecomposition investigates whether the available constituents and their relationships collectively produce that observation.\n\nThe two directions permit a comparison between what the existing undertaking can produce and what the intended undertaking requires.\n\nThe difference identifies work that may remain undiscovered when development proceeds in only one direction.\n\n## The three questions of development\n\nWorkshop is informed by three distinguishable questions.\n\n**Superlativity**\n\nDoes the proposed change advance the undertaking in a declared direction relative to its present condition?\n\n**Coherence**\n\nCan the proposed change and the obligations that must be preserved be realized together under the applicable conditions?\n\n**Convergence**\n\nHas the required effect occurred for the intended recipient under the approved conditions?\n\nThese questions possess different standards of evidence.\n\nA promising candidate may lack an established common realization.\n\nA coherent candidate may remain unimplemented.\n\nAn implemented candidate may fail to produce the required recipient effect.\n\nThe existence of these principles does not establish the existence of an executable operation for each principle.\n\n## Authority in specification development\n\nA logical operation may reveal an ambiguity, identify its consequences, construct alternatives or recommend a candidate.\n\nA consequential choice remains subject to the authority governing the commission.\n\nWhere two permissible interpretations produce materially different recipient effects, the engineering system must preserve the distinction until the applicable authority settles it or expressly delegates the decision.\n\nThe capacity to discover a decision and the authority to make that decision are separate.\n\n### Canonical relationships\n\n- Workshop `[luther:e81bbae572e7c2d27964]`\n- SpecGen `[luther:2d91dd0f918ec60da595]`\n- Superlativity `[luther:7eb24222e520bd7a8e01]`\n- Coherence `[luther:ce7418581d14ba2f9fdf]`\n- Convergence `[luther:ed2b1ed459b9a72b13c1]`\n",
+    "example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice.",
+    "sources": [
+      "rha-techno-workshop"
+    ],
+    "related": [
+      "workshop",
+      "specgen",
+      "superlativity",
+      "coherence",
+      "convergence",
+      "regress",
+      "admission",
+      "rha-techno-charter"
+    ],
+    "referenced_by": [
+      "rha-techno-charter",
+      "superlativity",
+      "coherence",
+      "convergence",
+      "workshop",
+      "specgen",
+      "regress",
+      "admission"
+    ],
+    "rails": [
+      "charter"
+    ],
+    "key": "luther:0eeb8a0fbf6e527bbab6",
+    "aliases": [],
+    "relations": {
+      "workshop": "develops",
+      "specgen": "develops",
+      "superlativity": "develops",
+      "coherence": "develops",
+      "convergence": "develops",
+      "regress": "develops",
+      "admission": "develops",
+      "rha-techno-charter": "charter"
+    },
+    "revision": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006"
+  },
+  "sources": {
+    "rha-techno-workshop": {
+      "title": "The Engineering of Specifications",
+      "url": "agent/charter/rha-techno-workshop.md",
+      "sha256": "93b55b45b9374cf786665a1c8f44f2e4b58f3e0feaefee60eaf13280ddbd5006"
+    }
+  },
+  "links": {
+    "workshop": "workshop.json",
+    "specgen": "specgen.json",
+    "superlativity": "superlativity.json",
+    "coherence": "coherence.json",
+    "convergence": "convergence.json",
+    "regress": "regress.json",
+    "admission": "admission.json",
+    "rha-techno-charter": "rha-techno-charter.json"
+  }
+}

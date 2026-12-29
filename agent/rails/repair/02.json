@@ -1,0 +1,85 @@
+{
+  "schema": "luther/1",
+  "rail": "repair",
+  "question": "What must stay true when a defect is fixed?",
+  "step": 2,
+  "total": 9,
+  "topic": {
+    "id": "healing",
+    "title": "Self-healing",
+    "section": "Generation and recovery",
+    "status": "Pinned procedure",
+    "definition": "A bounded cycle that preserves the original standard while correcting a supported discrepancy and checking the affected result again.",
+    "procedure": "Start from the central failure report. Route ordinary failures to the repair work. Escalate surviving faults for an evidence-based ruling, preserve the baseline and retest the changed owner, consumers and previously green neighbors. Return a hold if evidence cannot justify advancement.",
+    "example": "A Parking repair restored the cap but raised the rate. Partial requalification exposed the new defect. The bad candidate was rolled back. A separate successful trial returned the original delivered bytes.",
+    "sources": [
+      "schedule",
+      "recovery"
+    ],
+    "related": [
+      "ariadne",
+      "flash",
+      "rollback",
+      "tombstone",
+      "parking",
+      "oracle",
+      "rha-techno-continuation",
+      "rha-techno-fidelity"
+    ],
+    "referenced_by": [
+      "rha",
+      "recursion",
+      "horus",
+      "ariadne",
+      "oracle",
+      "flash",
+      "rollback",
+      "frozen",
+      "tombstone",
+      "parking",
+      "use-fix",
+      "rha-techno-continuation",
+      "rha-techno-fidelity"
+    ],
+    "rails": [
+      "repair"
+    ],
+    "key": "luther:ca046d285597fa83fbb6",
+    "aliases": [],
+    "relations": {
+      "ariadne": "see also",
+      "flash": "see also",
+      "rollback": "see also",
+      "tombstone": "see also",
+      "parking": "see also",
+      "oracle": "checks against",
+      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision.",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
+    },
+    "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
+  },
+  "previous": "01.json",
+  "next": "03.json",
+  "sources": {
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "recovery": {
+      "title": "constellation / recovery/README.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+      "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+    }
+  },
+  "links": {
+    "ariadne": "../../topics/ariadne.json",
+    "flash": "../../topics/flash.json",
+    "rollback": "../../topics/rollback.json",
+    "tombstone": "../../topics/tombstone.json",
+    "parking": "../../topics/parking.json",
+    "oracle": "../../topics/oracle.json",
+    "rha-techno-continuation": "../../topics/rha-techno-continuation.json",
+    "rha-techno-fidelity": "../../topics/rha-techno-fidelity.json"
+  }
+}

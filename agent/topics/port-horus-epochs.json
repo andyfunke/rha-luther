@@ -1,0 +1,76 @@
+{
+  "topic": {
+    "id": "port-horus-epochs",
+    "title": "horus.epochs",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Enumerate and provision epochs",
+    "procedure": "Derive stable source-node inventory independently, provision owned branch/worktree and caller for each eligible node; record expected graph.",
+    "example": "Input ports: commission, authority, root, expected_ports. Output ports: epoch.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-swarm-dispatch"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-admit",
+      "port-horus-port-contract"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "commission",
+        "authority",
+        "root",
+        "expected_ports"
+      ],
+      "outputs": [
+        "epoch"
+      ],
+      "actor": "horus",
+      "id": "horus.epochs"
+    },
+    "outputs": [
+      {
+        "from": "horus.epochs",
+        "emit": "epoch",
+        "to": "horus.swarm_dispatch",
+        "consume": "epoch",
+        "guard": "epoch_eligible",
+        "scope": "each_epoch",
+        "occurrence": 49,
+        "condition": "Current mandatory predecessor pins and branch ownership are admitted; no unresolved required approval or in-flight effect."
+      }
+    ],
+    "key": "luther:39c23f7c3635c210c3c6",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-swarm-dispatch": "supplies a port to"
+    },
+    "revision": "bab990e327297782c154a75db314f2cb2b7f7311092547b1f2f101d90228f9b0"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-swarm-dispatch": "port-horus-swarm-dispatch.json"
+  }
+}

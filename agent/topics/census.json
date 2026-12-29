@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "id": "census",
+    "title": "Population census",
+    "section": "Constructing Luther",
+    "status": "Luther method",
+    "definition": "A list of subjects the artifact owes its readers.",
+    "procedure": "Compare inherited IDs and commissioned paths with generated entries. Report extra subjects separately. Reopen whenever the boundary changes.",
+    "example": "A removed research branch can take its inbound links with it. Compare against the earlier list.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "independent",
+      "root-promise",
+      "enumerate",
+      "interactions"
+    ],
+    "referenced_by": [
+      "root-promise",
+      "independent",
+      "interactions"
+    ],
+    "rails": [],
+    "key": "luther:bb0ba6e31bbfdc88a33a",
+    "aliases": [],
+    "relations": {
+      "independent": "see also",
+      "root-promise": "see also",
+      "enumerate": "see also",
+      "interactions": "related subject"
+    },
+    "revision": "e69084e27b1fa9c2ab4958c29619fa9853634af288ac63d7486133d9299d789b"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "independent": "independent.json",
+    "root-promise": "root-promise.json",
+    "enumerate": "enumerate.json",
+    "interactions": "interactions.json"
+  }
+}

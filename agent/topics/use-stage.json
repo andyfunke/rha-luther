@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "id": "use-stage",
+    "title": "Stage a reporting migration",
+    "section": "Hypothetical use cases",
+    "status": "Hypothetical",
+    "definition": "A team must replace a report while keeping existing totals verifiable.",
+    "procedure": "Lovelace selects an attainable intermediate horizon. Compare old and new daily totals before switching monthly billing. Megistus checks each authorized output.",
+    "example": "A one-day discrepancy keeps the monthly switch open while the verified importer stays in use.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "ada",
+      "interpolate",
+      "horizon"
+    ],
+    "referenced_by": [
+      "work-pair"
+    ],
+    "rails": [
+      "workshop"
+    ],
+    "key": "luther:c7ab70304271c5f924da",
+    "aliases": [],
+    "relations": {
+      "ada": "see also",
+      "interpolate": "see also",
+      "horizon": "see also"
+    },
+    "revision": "39be4f99a55e89ede115d2d4ce27402a89d464c1d64c1d0d33f136f8b09d1f1f"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "ada": "ada.json",
+    "interpolate": "interpolate.json",
+    "horizon": "horizon.json"
+  }
+}

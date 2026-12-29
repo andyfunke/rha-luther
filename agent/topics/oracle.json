@@ -1,0 +1,55 @@
+{
+  "topic": {
+    "id": "oracle",
+    "title": "Oracle compiler",
+    "section": "Generation and recovery",
+    "status": "Pinned procedure",
+    "definition": "Reads compiler findings, groups related faults and prepares repairs supported by the available evidence.",
+    "procedure": "Apply a repair with no remaining rival, return alternatives for a bounded choice or return an unresolved function for implementation. Compile again and check the behavior after the edit.",
+    "example": "A nonexistent name can be a compiler-proven fault. Choosing between two legitimate pricing rules requires evidence outside the compiler.",
+    "sources": [
+      "oracle",
+      "lock"
+    ],
+    "related": [
+      "fit",
+      "healing",
+      "frozen"
+    ],
+    "referenced_by": [
+      "healing"
+    ],
+    "rails": [],
+    "module": {
+      "id": "oraclecompiler",
+      "repo": "andyfunke/oracle-compiler",
+      "commit": "3052c17a93e015ebda8159e620239a1fdfa383f6",
+      "entry": "references/patrons/oraclecompiler/README.md"
+    },
+    "key": "luther:28dfd87caff4b409eb5b",
+    "aliases": [],
+    "relations": {
+      "fit": "see also",
+      "healing": "see also",
+      "frozen": "see also"
+    },
+    "revision": "8c8e33c53127ae407b623c2dfe691ba9487c47ac4973d091662373fcf312b721"
+  },
+  "sources": {
+    "oracle": {
+      "title": "oraclecompiler / README.md",
+      "url": "https://github.com/andyfunke/oracle-compiler/blob/3052c17a93e015ebda8159e620239a1fdfa383f6/README.md",
+      "sha256": "48e744acf87e93e9cc528dd9ffa7e0dcc6ea1ecc33dc55231e3fa3096481f96a"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "fit": "fit.json",
+    "healing": "healing.json",
+    "frozen": "frozen.json"
+  }
+}

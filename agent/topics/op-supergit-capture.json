@@ -1,0 +1,57 @@
+{
+  "topic": {
+    "id": "op-supergit-capture",
+    "title": "supergit.capture",
+    "section": "Constellation operation register",
+    "status": "Supporting operation",
+    "definition": "Supergit stores the identity and lineage of work so a later reader can trace exactly which revision it consumed.",
+    "procedure": "At an applicable event, append the raw receipt and its references. Retain reciprocal links, the current snapshot and any invalidations. A stable key identifies the entry while its revision identifies the content. Preserve the original evidence when a correction changes what a reader must examine. Horus decides which work can proceed.",
+    "example": "The printer read fee revision A. A later correction creates revision B. The old receipt still describes A. Follow its reader link to request a fresh observation before crediting B.",
+    "sources": [
+      "schematic-Records",
+      "schematic-Bindings"
+    ],
+    "related": [
+      "supergit",
+      "receipt",
+      "evidence",
+      "port-horus-reopen",
+      "op-chiron-ledgers-record"
+    ],
+    "referenced_by": [
+      "op-chiron-ledgers-record"
+    ],
+    "rails": [],
+    "ports": {},
+    "outputs": [],
+    "key": "luther:c5f0f4ca23cafbbcf646",
+    "aliases": [],
+    "relations": {
+      "supergit": "related operation or subject",
+      "receipt": "related operation or subject",
+      "evidence": "related operation or subject",
+      "port-horus-reopen": "related operation or subject",
+      "op-chiron-ledgers-record": "related operation or subject"
+    },
+    "revision": "3d3c99d9f23c015f650b0585b9d25ea860269f07c3eeb26fb05229800223afb5"
+  },
+  "sources": {
+    "schematic-Records": {
+      "title": "Constellation / records.md",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/doctrine/records.md",
+      "sha256": "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b"
+    },
+    "schematic-Bindings": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
+    }
+  },
+  "links": {
+    "supergit": "supergit.json",
+    "receipt": "receipt.json",
+    "evidence": "evidence.json",
+    "port-horus-reopen": "port-horus-reopen.json",
+    "op-chiron-ledgers-record": "op-chiron-ledgers-record.json"
+  }
+}

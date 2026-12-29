@@ -1,0 +1,52 @@
+{
+  "topic": {
+    "id": "ledger",
+    "title": "Ledgers",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "Records of events, work and the observations made about that work. The pinned module retains the technical name chiron-ledgers.",
+    "procedure": "Keep identity and measurement boundaries intact. A supervisory record about an operation and the operation it describes should not both be counted as independent executions.",
+    "example": "A worker starts, returns and has its result accepted. Those are three observations of one invocation.",
+    "sources": [
+      "ledger",
+      "lock"
+    ],
+    "related": [
+      "receipt",
+      "telemetry"
+    ],
+    "referenced_by": [
+      "telemetry"
+    ],
+    "rails": [],
+    "module": {
+      "id": "chiron-ledgers",
+      "repo": "andyfunke/horus",
+      "commit": "46957049853a02d2de0da3470586bb647037a079",
+      "entry": "references/patrons/chiron-ledgers/PROCEDURE.md"
+    },
+    "key": "luther:52a18539bf0a974c7208",
+    "aliases": [],
+    "relations": {
+      "receipt": "see also",
+      "telemetry": "see also"
+    },
+    "revision": "1a859f8b7f85285f4d8292a1274db806f8fae58b97feb667a222a85bf2c5ab53"
+  },
+  "sources": {
+    "ledger": {
+      "title": "chiron-ledgers / utilities/chiron-ledgers/SKILL.md",
+      "url": "https://github.com/andyfunke/horus/blob/46957049853a02d2de0da3470586bb647037a079/utilities/chiron-ledgers/SKILL.md",
+      "sha256": "db0bdcd77087588a235caf4df4c8a6d6107eb8d38e6592db1c96362ec7843802"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "receipt": "receipt.json",
+    "telemetry": "telemetry.json"
+  }
+}

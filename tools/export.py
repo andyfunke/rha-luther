@@ -2,27 +2,6 @@
 from pathlib import Path
 import json, html, re
 from html import escape as esc
-def rail_chapter(source):
-    # Keep the non-script reader in the same occurrence order as the inspector.
-    rail=json.loads(source.split('const rail=',1)[1].splitlines()[0])
-    items,stages=rail['items'],rail['stages']
-    assert sorted(i for stage in stages for i in stage['ids']) == list(range(len(items)))
-    positions = rail['positions']
-    assert {p['address'] for p in positions if not p['passed']} == {addr for item in items for addr in item['addresses']}
-    assert all(0 <= j < len(items) and guard for item in items for j, guard in item['links'])
-    assert all(edge['guard'] in rail['guards'] for edge in rail['edges'])
-    parts=['<section id="patron-rail"><h3>Where the Patrons fire</h3>',
-           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation aba076f, code-first procedure.</p>',
-           '<p>Each feature has an independent suite. ROOT checks the complete product. Ada governs continuation throughout. The interactive Example view follows a two-feature commission.</p>']
-    for stage in stages:
-        parts.append('<h4>'+html.escape(stage['name'])+'</h4>')
-        for i in stage['ids']:
-            a={k:html.escape(v) for k,v in items[i].items() if isinstance(v,str)}
-            parts.append(f'<p><b>{a["actor"]} · {a["title"]}</b> · <code>{a["op"]}</code><br>'
-                         f'{a["from"]} → {a["input"]}<br>{a["step"]}<br>'
-                         f'{a["output"]} → {a["to"]}</p>')
-    return ''.join(parts)+'</section>'
-
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'tools/edition'
 PAGES = 'https://andyfunke.github.io/rha-luther/'
@@ -55,7 +34,7 @@ groups = {}
 for t in topics.values():
     group = {'Research register':'Representation','RHA family':'RHA family'}.get(t['section'], t['section'])
     groups.setdefault(group,[]).append(t)
-menu = ''.join(link('index.html#section-'+str(i),g) for i,g in enumerate(groups,1))
+menu = ''.join(link('definitions.html#section-'+str(i),g) for i,g in enumerate(groups,1))
 nav = '<a href="index.html">Main page</a><a href="glossary.html">Glossary</a><a href="master.html">Full text</a><a href="sources.html">Sources</a>'
 def page(title, body, script=True):
     js = '<script defer src="lookup.js"></script>' if script else ''
@@ -103,17 +82,55 @@ home="""<a class="entire" href="master.html"><strong>Entire wiki · One page</st
 <h2 id="wiki-contents">Contents</h2>"""
 for i,(name,group) in enumerate(groups.items(),1):
     home+=f'<section id="section-{i}"><h3>{esc(name)}</h3><ul class="toc">'+''.join('<li>'+entry(t)+'</li>' for t in group)+'</ul></section>'
-files['index.html']=page('RHA compendium',home)
+files['definitions.html']=page('RHA definitions',home)
+files['index.html']=(SRC/'front.html').read_text('utf8')
+companion=json.loads((SRC/'companion.json').read_bytes())
+invariants=list(companion)[:5]
+tools=list(companion)[5:]
+def article_list(keys):
+    return ' · '.join(link('article-'+key+'.html',companion[key][0]) for key in keys)
+def chapters(keys):
+    return ''.join(f'<section id="guide-{key}"><h2>{link("article-"+key+".html",companion[key][0])}</h2>{companion[key][1]}</section>' for key in keys)
+intro='<p>Apply these five operations to the same undertaking. They can recur in different orders as evidence changes.</p>'
+files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1>'+intro+article_list(invariants)+chapters(invariants))
+
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
 essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
-files['master.html']=page('Complete RHA compendium','<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins · <a href="https://rha.software/why-patrons">Why Patrons?</a> (<a href="#why-patrons">Read here</a>) · <a href="#patron-rail">Where the Patrons fire</a></p>'+''.join(map(definition,rows))+'<section id="why-patrons">'+essay+'</section>'+rail_chapter(files['patron-rail.html'])+'<p id="end-of-wiki">End of the compendium</p>',False)
-files['glossary.html']=files['alphabetical.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
+contents = ('<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins</p>'
+            '<ul><li><a href="#five-invariants">Five invariants</a> · '+article_list(invariants)+'</li>'
+            '<li><a href="#why-patrons">Why Patrons?</a> · <a href="why-patrons.html">Standalone article</a></li>'
+            '<li><a href="#tools">Tools</a> · '+article_list(tools)+'</li>'
+            '<li><a href="patron-rail.html">Interactive Patron rail</a></li></ul>')
+files['master.html']=page('Complete RHA compendium',contents+
+    '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
+    '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
+    '<h2>Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',False)
+files['glossary.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
 files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
 for r in rows:
     t=r['topic']
     files[article(t)]=page(t['title'],definition(r).replace('<h2 ','<h1 ').replace('</h2>','</h1>')+'<p>'+link('glossary.html','All definitions')+'</p>')
     data('agent/topics/'+t['id']+'.json',r)
+for key,(title,body) in companion.items():
+    name='article-'+key+'.html'
+    back=link('master.html#guide-'+key,'Read in the master page')
+    if key in topics:
+        files[name]=files[name].replace('</section>', '</section>'+body+'<p>'+back+'</p>',1)
+    else:
+        files[name]=page(title,'<h1>'+esc(title)+'</h1>'+body+'<p>'+back+'</p>')
+    if key in invariants:
+        files[name]=files[name].replace('</div><footer','<p>'+link('article-principles.html','Five invariants')+'</p></div><footer')
+# The main index covers the entire reading collection, including restored articles.
+alphabet = {}
+for path in ROOT.glob('article-*.html'):
+    text = files.get(path.name) or path.read_text('utf8')
+    title = re.search(r'<h1[^>]*>(.*?)</h1>',text,re.S)
+    if title:
+        alphabet[path.name] = html.unescape(re.sub('<[^>]*>', '', title[1]))
+alphabet['why-patrons.html']='Why Patrons?'
+files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1><ul class="toc">'+''.join(
+    '<li>'+link(url,title)+'</li>' for url,title in sorted(alphabet.items(),key=lambda item:item[1].casefold()))+'</ul>')
 data('agent/index.json',dict(schema='luther/definitions/1',entry='graph.json',topics={i:'topics/'+i+'.json' for i in topics}))
 data('agent/graph.json',dict(topics=topics))
 data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
@@ -121,6 +138,13 @@ data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries=
 files['luther-chat.html']=(SRC/'Luther.html').read_text('utf8')
 files['luther-chat.txt']=(SRC/'Luther.md').read_text('utf8')
 files['llms.txt']='# RHA Wiki\n\n[Full definitions and Patron guides]('+PAGES+'master.html)\n[Topic index]('+PAGES+'agent/index.json)\n'
+# Keep restored articles and search dependencies in a clean Pages build.
+for pattern in ('*.html','*.js','*.css','*.csv','agent/**/*','evidence/**/*'):
+    for path in ROOT.glob(pattern):
+        if path.is_file() and path.relative_to(ROOT).as_posix() not in files:
+            target=SITE/path.relative_to(ROOT)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_bytes(path.read_bytes())
 for name,s in files.items():
     for d in [ROOT,SITE]:
         path=d/name

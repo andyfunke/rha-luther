@@ -1,0 +1,40 @@
+{
+  "topic": {
+    "id": "linked",
+    "title": "Linked",
+    "section": "Constructing Luther",
+    "status": "Luther method",
+    "definition": "A reference identifies its destination and explains its use in context.",
+    "procedure": "Resolve the key, check the relation in the forward direction and expose the reverse lookup. Verify traversal from the reader’s entry point.",
+    "example": "A procedure names its Patron. The Patron lists the procedure. Reversing which one performs it changes the claim.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "occurrence",
+      "quipu"
+    ],
+    "referenced_by": [
+      "root-promise"
+    ],
+    "rails": [],
+    "key": "luther:74a61be33a64e2a82b8b",
+    "aliases": [],
+    "relations": {
+      "occurrence": "resolves",
+      "quipu": "see also"
+    },
+    "revision": "0580fdd35716c5fe69176b4876c535fc5d52dd277997e51e2c57e53d1d9c0b04"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "occurrence": "occurrence.json",
+    "quipu": "quipu.json"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "topic": {
+    "id": "tombstone",
+    "title": "Tombstone",
+    "section": "Verification",
+    "status": "Scoped exercise",
+    "definition": "A retained record of an obligation or failure that must remain visible across repair and requalification.",
+    "procedure": "Bind each unresolved item to its occurrence. Keep it pending until the applicable checks discharge it. An altered report cannot remove the obligation.",
+    "example": "The recovery trial tracks five affected checks. Partial improvement alone cannot clear all five.",
+    "sources": [
+      "recovery"
+    ],
+    "related": [
+      "rollback",
+      "healing"
+    ],
+    "referenced_by": [
+      "healing",
+      "rollback"
+    ],
+    "rails": [
+      "repair"
+    ],
+    "key": "luther:ef398aecbf33a7323160",
+    "aliases": [],
+    "relations": {
+      "rollback": "see also",
+      "healing": "see also"
+    },
+    "revision": "c08de8250696103101d0c612e40555dad0184cc3024e5c105b57aebbb9fdf7c4"
+  },
+  "sources": {
+    "recovery": {
+      "title": "constellation / recovery/README.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+      "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+    }
+  },
+  "links": {
+    "rollback": "rollback.json",
+    "healing": "healing.json"
+  }
+}

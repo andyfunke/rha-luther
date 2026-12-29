@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "id": "counterexample",
+    "title": "Counterexample",
+    "section": "Verification",
+    "status": "Doctrine",
+    "definition": "A permissible case where the premises hold but the conclusion fails.",
+    "procedure": "List the protected premises, a realizable input and the incompatible observed or required outcome. A broken premise invalidates the counterexample.",
+    "example": "If the claim concerns valid orders, an invalid negative page count alone cannot disprove it.",
+    "sources": [
+      "janus",
+      "doctrine"
+    ],
+    "related": [
+      "negative-janus",
+      "collision"
+    ],
+    "referenced_by": [
+      "negative-janus"
+    ],
+    "rails": [],
+    "key": "luther:00dd9323102df47ac400",
+    "aliases": [],
+    "relations": {
+      "negative-janus": "see also",
+      "collision": "see also"
+    },
+    "revision": "c226fff99a477e89caf41053c2c8762170975ab969c0829de2ca6352083d588a"
+  },
+  "sources": {
+    "janus": {
+      "title": "janus / skills/janus/SKILL.md",
+      "url": "https://github.com/andyfunke/janus/blob/fc68899c7bec3ebd21ea911a0a5c3ba883100f94/skills/janus/SKILL.md",
+      "sha256": "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
+    },
+    "doctrine": {
+      "title": "Daedalus · local doctrine / recipient distinction",
+      "url": null,
+      "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
+    }
+  },
+  "links": {
+    "negative-janus": "negative-janus.json",
+    "collision": "collision.json"
+  }
+}

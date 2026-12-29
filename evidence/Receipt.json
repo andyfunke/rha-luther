@@ -1,0 +1,529 @@
+{
+  "1 decoder": {
+    "input": [
+      "Hecate → Janus",
+      "Janus → Hecate",
+      "Hecate → Daedalus",
+      "Daedalus → Hecate",
+      "Janus → Daedalus",
+      "Daedalus → Janus"
+    ],
+    "unordered conflict": [
+      "Hecate → Janus",
+      "Janus → Hecate"
+    ],
+    "ordered result": {
+      "Hecate → Janus": [
+        "Hecate → Janus",
+        "Rival readings or a proposed reduction and the distinctions it must preserve",
+        "Compatible alternatives, common work, conditional work and a discriminating case"
+      ],
+      "Janus → Hecate": [
+        "Janus → Hecate",
+        "Surviving premises, defeated conjunctions, controls and open coverage",
+        "A reduced or expanded account of consequential distinctions with exclusions justified"
+      ],
+      "Hecate → Daedalus": [
+        "Hecate → Daedalus",
+        "A specific missing requirement, unnecessary restriction or broken join with its parent and preservation conditions",
+        "A candidate alteration and the immediate and downstream effects it predicts"
+      ],
+      "Daedalus → Hecate": [
+        "Daedalus → Hecate",
+        "Proposed nodes and joins, their alternatives, removal consequences and witnesses",
+        "Separate admission findings on each consequential claim and join, plus the residual"
+      ],
+      "Janus → Daedalus": [
+        "Janus → Daedalus",
+        "A counterexample or consequential difference between permissible worlds and any common support",
+        "A changed handoff or alternative decomposition that addresses the obstruction"
+      ],
+      "Daedalus → Janus": [
+        "Daedalus → Janus",
+        "A proposed path, its assumptions and a claim about a recipient",
+        "A meaningful rival or a world preserving the premises while defeating the claim, or an explicit unresolved search"
+      ]
+    }
+  },
+  "2 interactions": {
+    "input": {
+      "Hecate → Janus": {
+        "sender": "Hecate",
+        "recipient": "Janus"
+      },
+      "Janus → Hecate": {
+        "sender": "Janus",
+        "recipient": "Hecate"
+      },
+      "Hecate → Daedalus": {
+        "sender": "Hecate",
+        "recipient": "Daedalus"
+      },
+      "Daedalus → Hecate": {
+        "sender": "Daedalus",
+        "recipient": "Hecate"
+      },
+      "Janus → Daedalus": {
+        "sender": "Janus",
+        "recipient": "Daedalus"
+      },
+      "Daedalus → Janus": {
+        "sender": "Daedalus",
+        "recipient": "Janus"
+      }
+    },
+    "output": {
+      "Hecate → Janus": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Hecate",
+            "Janus"
+          ]
+        ]
+      ],
+      "Janus → Hecate": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Janus",
+            "Hecate"
+          ]
+        ]
+      ],
+      "Hecate → Daedalus": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Hecate",
+            "Daedalus"
+          ]
+        ]
+      ],
+      "Daedalus → Hecate": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Daedalus",
+            "Hecate"
+          ]
+        ]
+      ],
+      "Janus → Daedalus": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Janus",
+            "Daedalus"
+          ]
+        ]
+      ],
+      "Daedalus → Janus": [
+        [
+          [
+            "sender",
+            "recipient"
+          ],
+          [
+            "Daedalus",
+            "Janus"
+          ]
+        ]
+      ]
+    }
+  },
+  "3 reduce_cases": {
+    "input": {
+      "out / Hecate → Janus": "Hecate → Janus",
+      "in / Hecate → Janus": "Hecate → Janus",
+      "out / Janus → Hecate": "Janus → Hecate",
+      "in / Janus → Hecate": "Janus → Hecate",
+      "out / Hecate → Daedalus": "Hecate → Daedalus",
+      "in / Hecate → Daedalus": "Hecate → Daedalus",
+      "out / Daedalus → Hecate": "Daedalus → Hecate",
+      "in / Daedalus → Hecate": "Daedalus → Hecate",
+      "out / Janus → Daedalus": "Janus → Daedalus",
+      "in / Janus → Daedalus": "Janus → Daedalus",
+      "out / Daedalus → Janus": "Daedalus → Janus",
+      "in / Daedalus → Janus": "Daedalus → Janus"
+    },
+    "output": {
+      "out / Hecate → Janus": "out / Hecate → Janus",
+      "in / Hecate → Janus": "out / Hecate → Janus",
+      "out / Janus → Hecate": "out / Janus → Hecate",
+      "in / Janus → Hecate": "out / Janus → Hecate",
+      "out / Hecate → Daedalus": "out / Hecate → Daedalus",
+      "in / Hecate → Daedalus": "out / Hecate → Daedalus",
+      "out / Daedalus → Hecate": "out / Daedalus → Hecate",
+      "in / Daedalus → Hecate": "out / Daedalus → Hecate",
+      "out / Janus → Daedalus": "out / Janus → Daedalus",
+      "in / Janus → Daedalus": "out / Janus → Daedalus",
+      "out / Daedalus → Janus": "out / Daedalus → Janus",
+      "in / Daedalus → Janus": "out / Daedalus → Janus"
+    },
+    "unsafe collapse": [
+      "out / Hecate → Janus",
+      "out / Janus → Hecate"
+    ]
+  },
+  "4 minimum_suite": {
+    "required": [
+      [
+        "Hecate → Janus",
+        "direction"
+      ],
+      [
+        "Hecate → Janus",
+        "payload"
+      ],
+      [
+        "Hecate → Janus",
+        "return"
+      ],
+      [
+        "Janus → Hecate",
+        "direction"
+      ],
+      [
+        "Janus → Hecate",
+        "payload"
+      ],
+      [
+        "Janus → Hecate",
+        "return"
+      ],
+      [
+        "Hecate → Daedalus",
+        "direction"
+      ],
+      [
+        "Hecate → Daedalus",
+        "payload"
+      ],
+      [
+        "Hecate → Daedalus",
+        "return"
+      ],
+      [
+        "Daedalus → Hecate",
+        "direction"
+      ],
+      [
+        "Daedalus → Hecate",
+        "payload"
+      ],
+      [
+        "Daedalus → Hecate",
+        "return"
+      ],
+      [
+        "Janus → Daedalus",
+        "direction"
+      ],
+      [
+        "Janus → Daedalus",
+        "payload"
+      ],
+      [
+        "Janus → Daedalus",
+        "return"
+      ],
+      [
+        "Daedalus → Janus",
+        "direction"
+      ],
+      [
+        "Daedalus → Janus",
+        "payload"
+      ],
+      [
+        "Daedalus → Janus",
+        "return"
+      ]
+    ],
+    "candidate credits": {
+      "From Hecate": [
+        [
+          "Hecate → Janus",
+          "direction"
+        ],
+        [
+          "Hecate → Janus",
+          "payload"
+        ],
+        [
+          "Hecate → Janus",
+          "return"
+        ],
+        [
+          "Hecate → Daedalus",
+          "direction"
+        ],
+        [
+          "Hecate → Daedalus",
+          "payload"
+        ],
+        [
+          "Hecate → Daedalus",
+          "return"
+        ]
+      ],
+      "Hecate + Janus": [
+        [
+          "Hecate → Janus",
+          "direction"
+        ],
+        [
+          "Hecate → Janus",
+          "payload"
+        ],
+        [
+          "Hecate → Janus",
+          "return"
+        ],
+        [
+          "Janus → Hecate",
+          "direction"
+        ],
+        [
+          "Janus → Hecate",
+          "payload"
+        ],
+        [
+          "Janus → Hecate",
+          "return"
+        ]
+      ],
+      "From Janus": [
+        [
+          "Janus → Hecate",
+          "direction"
+        ],
+        [
+          "Janus → Hecate",
+          "payload"
+        ],
+        [
+          "Janus → Hecate",
+          "return"
+        ],
+        [
+          "Janus → Daedalus",
+          "direction"
+        ],
+        [
+          "Janus → Daedalus",
+          "payload"
+        ],
+        [
+          "Janus → Daedalus",
+          "return"
+        ]
+      ],
+      "Daedalus + Hecate": [
+        [
+          "Hecate → Daedalus",
+          "direction"
+        ],
+        [
+          "Hecate → Daedalus",
+          "payload"
+        ],
+        [
+          "Hecate → Daedalus",
+          "return"
+        ],
+        [
+          "Daedalus → Hecate",
+          "direction"
+        ],
+        [
+          "Daedalus → Hecate",
+          "payload"
+        ],
+        [
+          "Daedalus → Hecate",
+          "return"
+        ]
+      ],
+      "From Daedalus": [
+        [
+          "Daedalus → Hecate",
+          "direction"
+        ],
+        [
+          "Daedalus → Hecate",
+          "payload"
+        ],
+        [
+          "Daedalus → Hecate",
+          "return"
+        ],
+        [
+          "Daedalus → Janus",
+          "direction"
+        ],
+        [
+          "Daedalus → Janus",
+          "payload"
+        ],
+        [
+          "Daedalus → Janus",
+          "return"
+        ]
+      ],
+      "Daedalus + Janus": [
+        [
+          "Janus → Daedalus",
+          "direction"
+        ],
+        [
+          "Janus → Daedalus",
+          "payload"
+        ],
+        [
+          "Janus → Daedalus",
+          "return"
+        ],
+        [
+          "Daedalus → Janus",
+          "direction"
+        ],
+        [
+          "Daedalus → Janus",
+          "payload"
+        ],
+        [
+          "Daedalus → Janus",
+          "return"
+        ]
+      ]
+    },
+    "selected": [
+      "From Hecate",
+      "From Janus",
+      "From Daedalus"
+    ],
+    "equal alternative": [
+      "Hecate + Janus",
+      "Daedalus + Hecate",
+      "Daedalus + Janus"
+    ],
+    "index residual": [
+      [
+        "Hecate → Janus",
+        "payload"
+      ],
+      [
+        "Hecate → Janus",
+        "return"
+      ],
+      [
+        "Janus → Hecate",
+        "payload"
+      ],
+      [
+        "Janus → Hecate",
+        "return"
+      ],
+      [
+        "Hecate → Daedalus",
+        "payload"
+      ],
+      [
+        "Hecate → Daedalus",
+        "return"
+      ],
+      [
+        "Daedalus → Hecate",
+        "payload"
+      ],
+      [
+        "Daedalus → Hecate",
+        "return"
+      ],
+      [
+        "Janus → Daedalus",
+        "payload"
+      ],
+      [
+        "Janus → Daedalus",
+        "return"
+      ],
+      [
+        "Daedalus → Janus",
+        "payload"
+      ],
+      [
+        "Daedalus → Janus",
+        "return"
+      ]
+    ]
+  },
+  "Transfers.html": {
+    "sha256": "9185a53d0f634dadbe89d8aafe73469f8be91441274c24f89f8505485761330a",
+    "exact records": 6,
+    "return swap": "rejected",
+    "reverse order": "accepted"
+  },
+  "Transfers.json": {
+    "sha256": "870a0b1cfc1e32c2a8264cc4ce3b8e018b7695e795f4f568eb76137d172ab53e",
+    "exact records": 6,
+    "return swap": "rejected",
+    "reverse order": "accepted"
+  },
+  "5 fit": {
+    "observation 1": "Hecate → Janus",
+    "then add": "Hecate → Daedalus",
+    "behavior domain": [
+      "Hecate → Janus",
+      "Janus → Hecate",
+      "Hecate → Daedalus",
+      "Daedalus → Hecate",
+      "Janus → Daedalus",
+      "Daedalus → Janus"
+    ],
+    "first": [
+      "several",
+      [
+        [
+          "by direction"
+        ],
+        [
+          "by sender"
+        ]
+      ]
+    ],
+    "second": [
+      "one",
+      [
+        [
+          "by direction"
+        ]
+      ]
+    ]
+  },
+  "pins": {
+    "daedaelus_genesis_brainstorm.md": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13",
+    "constellation-lock.json": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43",
+    "archimedes.py": "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f",
+    "contract.json": "6a1586123e6948afc58ed701064611855f5c3defa3029b0ea47c4a369d7f888d",
+    "replay.py": "4745bcc4233421320c04bad6829e140cb84f48cf4aabe49c73094f1c350e5007"
+  },
+  "utc": "2026-12-26T14:18:35.850491+00:00"
+}

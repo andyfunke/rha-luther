@@ -1,0 +1,157 @@
+{
+  "topic": {
+    "id": "port-horus-born",
+    "title": "horus.born",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Born red, born green: two booleans read off the text",
+    "procedure": "After the English suite and again after its lowering: admit what should fail while nothing is built and would not pass while nothing is built. Nothing is run and no feature is made up. Turn the rest back to its writer once, with the reason. Then freeze the suite and list what is still open by name; an open sentence holds the release, not its feature.",
+    "example": "Input ports: epoch, authority, case_list, test_candidate, integration_tests. Output ports: frozen_tests, defect.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-megistus-plan",
+      "port-megistus-code",
+      "port-horus-epoch-join",
+      "port-horus-epoch-qualify",
+      "port-horus-root-join",
+      "port-horus-settle",
+      "port-horus-wire"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-hecate-enumerate",
+      "port-megistus-testgen",
+      "port-megistus-root-integration-testgen"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "epoch",
+        "authority",
+        "case_list",
+        "test_candidate",
+        "integration_tests"
+      ],
+      "outputs": [
+        "frozen_tests",
+        "defect"
+      ],
+      "actor": "horus",
+      "id": "horus.born"
+    },
+    "outputs": [
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "megistus.plan",
+        "consume": "frozen_tests",
+        "guard": "featuregen_required",
+        "scope": "same_epoch",
+        "occurrence": 6,
+        "condition": "Current exact Testgen is frozen and endpoint includes implementation."
+      },
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "megistus.code",
+        "consume": "frozen_tests",
+        "guard": "featuregen_required",
+        "scope": "same_epoch",
+        "occurrence": 7,
+        "condition": "Current exact Testgen is frozen and endpoint includes implementation."
+      },
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "horus.epoch_join",
+        "consume": "frozen_tests",
+        "guard": "featuregen_required",
+        "scope": "same_epoch",
+        "occurrence": 8,
+        "condition": "Current exact Testgen is frozen and endpoint includes implementation."
+      },
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "horus.epoch_qualify",
+        "consume": "frozen_tests",
+        "guard": "featuregen_required",
+        "scope": "same_epoch",
+        "occurrence": 9,
+        "condition": "Current exact Testgen is frozen and endpoint includes implementation."
+      },
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "horus.root_join",
+        "consume": "root_frozen_tests",
+        "guard": "root_testgen",
+        "scope": "parent_root",
+        "occurrence": 10,
+        "condition": "The frozen tests belong to the root scope."
+      },
+      {
+        "from": "horus.born",
+        "emit": "defect",
+        "to": "horus.settle",
+        "consume": "defects",
+        "guard": "defect_returned",
+        "scope": "affected_cut",
+        "occurrence": 24,
+        "condition": "An actual terminal or returned defect, missing observation, failed independent judgment or stale crossing exists."
+      },
+      {
+        "from": "horus.born",
+        "emit": "frozen_tests",
+        "to": "horus.wire",
+        "consume": "root_frozen_tests",
+        "guard": "root_testgen",
+        "scope": "parent_root",
+        "occurrence": 59,
+        "condition": "The frozen tests belong to the root scope."
+      }
+    ],
+    "key": "luther:0995c5ac9856a06bcf30",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-megistus-plan": "supplies a port to",
+      "port-megistus-code": "supplies a port to",
+      "port-horus-epoch-join": "supplies a port to",
+      "port-horus-epoch-qualify": "supplies a port to",
+      "port-horus-root-join": "supplies a port to",
+      "port-horus-settle": "supplies a port to",
+      "port-horus-wire": "supplies a port to"
+    },
+    "revision": "15113a8098a41512e48ce8e7b7c966e4b9daa5215db83efa00b4c077e0eae0d3"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-megistus-plan": "port-megistus-plan.json",
+    "port-megistus-code": "port-megistus-code.json",
+    "port-horus-epoch-join": "port-horus-epoch-join.json",
+    "port-horus-epoch-qualify": "port-horus-epoch-qualify.json",
+    "port-horus-root-join": "port-horus-root-join.json",
+    "port-horus-settle": "port-horus-settle.json",
+    "port-horus-wire": "port-horus-wire.json"
+  }
+}

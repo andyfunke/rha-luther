@@ -1,0 +1,123 @@
+{
+  "topic": {
+    "id": "port-horus-settle",
+    "title": "horus.settle",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Reconcile the reached dispatch cut",
+    "procedure": "Collect each reached attempt and independent healthy sibling; preserve unknown, blocked and failed dispositions; retain the population and current caller. The cut becomes eligible when no independent work remains uncollected at the relevant scope.",
+    "example": "Input ports: terminal_node_receipts, defects, current_evidence. Output ports: settled_cut, current_evidence.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-ariadne-audit",
+      "port-horus-partial"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-hecate-enumerate",
+      "port-megistus-testgen",
+      "port-horus-born",
+      "port-megistus-plan",
+      "port-megistus-code",
+      "port-horus-epoch-join",
+      "port-horus-epoch-qualify",
+      "port-janus-compare",
+      "port-horus-flash",
+      "port-horus-root-join",
+      "port-horus-port-contract",
+      "port-megistus-root-integration-testgen",
+      "port-horus-swarm-dispatch",
+      "port-horus-swarm-collect",
+      "port-horus-wire",
+      "port-megistus-wire-gate"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "terminal_node_receipts",
+        "defects",
+        "current_evidence"
+      ],
+      "outputs": [
+        "settled_cut",
+        "current_evidence"
+      ],
+      "actor": "horus",
+      "id": "horus.settle"
+    },
+    "outputs": [
+      {
+        "from": "horus.settle",
+        "emit": "settled_cut",
+        "to": "ariadne.audit",
+        "consume": "settled_cut",
+        "guard": "material_defect_or_gap",
+        "scope": "same_cut",
+        "occurrence": 32,
+        "condition": "The receipts or independently inspected suite contain a discrepancy, a missing read, an unknown, or a contrary success requiring causal diagnosis."
+      },
+      {
+        "from": "horus.settle",
+        "emit": "current_evidence",
+        "to": "ariadne.audit",
+        "consume": "current_evidence",
+        "guard": "material_defect_or_gap",
+        "scope": "same_cut",
+        "occurrence": 33,
+        "condition": "The receipts or independently inspected suite contain a discrepancy, a missing read, an unknown, or a contrary success requiring causal diagnosis."
+      },
+      {
+        "from": "horus.settle",
+        "emit": "settled_cut",
+        "to": "horus.partial",
+        "consume": "settled_cut",
+        "guard": "terminal_hold",
+        "scope": "run",
+        "occurrence": 34,
+        "condition": "No eligible productive operation remains under actual authority or capacity; return evidence and recoverable work."
+      },
+      {
+        "from": "horus.settle",
+        "emit": "current_evidence",
+        "to": "horus.partial",
+        "consume": "current_evidence",
+        "guard": "terminal_hold",
+        "scope": "run",
+        "occurrence": 35,
+        "condition": "No eligible productive operation remains under actual authority or capacity; return evidence and recoverable work."
+      }
+    ],
+    "key": "luther:216187c0c2afc1e62b44",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-ariadne-audit": "supplies a port to",
+      "port-horus-partial": "supplies a port to"
+    },
+    "revision": "7d2686db16c067158c7eb3a698aa046b76e00b89ce02cca20b7e82f0eb752957"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-ariadne-audit": "port-ariadne-audit.json",
+    "port-horus-partial": "port-horus-partial.json"
+  }
+}

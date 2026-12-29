@@ -1,0 +1,71 @@
+{
+  "schema": "luther/1",
+  "rail": "operator",
+  "question": "What does the operator supply and receive?",
+  "step": 10,
+  "total": 10,
+  "topic": {
+    "id": "delivery",
+    "title": "Delivery",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "Handoff of the exact qualified artifact to its intended destination with evidence that the recipient can use it.",
+    "procedure": "Verify identity, current checks, an independent witness and a recipient effect. Keep local construction, installation and external publication separate.",
+    "example": "A set of passing source files and a working installed copy are different achievements. Inspect the tested bytes at the actual destination.",
+    "sources": [
+      "schedule",
+      "wrapper"
+    ],
+    "related": [
+      "recipient",
+      "gate6",
+      "convergence",
+      "recovery-continuation",
+      "rha-techno-fidelity"
+    ],
+    "referenced_by": [
+      "factory",
+      "horus",
+      "codegen",
+      "recipient",
+      "gate6",
+      "recovery-continuation",
+      "rha-techno-fidelity"
+    ],
+    "rails": [
+      "repair",
+      "operator"
+    ],
+    "key": "luther:424454b36103390fcb4e",
+    "aliases": [],
+    "relations": {
+      "recipient": "see also",
+      "gate6": "see also",
+      "convergence": "see also",
+      "recovery-continuation": "related subject",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
+    },
+    "revision": "8e9a33fa15529a8861d826f7f2341e934b3993eb266e8be72f1e6bb843e3af0a"
+  },
+  "previous": "09.json",
+  "next": null,
+  "sources": {
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    },
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    }
+  },
+  "links": {
+    "recipient": "../../topics/recipient.json",
+    "gate6": "../../topics/gate6.json",
+    "convergence": "../../topics/convergence.json",
+    "recovery-continuation": "../../topics/recovery-continuation.json",
+    "rha-techno-fidelity": "../../topics/rha-techno-fidelity.json"
+  }
+}

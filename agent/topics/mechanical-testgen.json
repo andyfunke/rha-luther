@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "id": "mechanical-testgen",
+    "title": "Mechanical TestGen",
+    "section": "TestGen paths",
+    "status": "Component evidence",
+    "definition": "The pinned generator consumes structured rows and emits executable checks.",
+    "procedure": "Run cases, inventory and write. Inspect coverage, then execute the tests against the generated product.",
+    "example": "The 915 test results belong to the bounded component qualification. They cannot count Patron invocations.",
+    "sources": [
+      "tests",
+      "test"
+    ],
+    "related": [
+      "assay",
+      "row"
+    ],
+    "referenced_by": [
+      "testgen"
+    ],
+    "rails": [
+      "duplex"
+    ],
+    "key": "luther:f000b0c90571fdb7f573",
+    "aliases": [],
+    "relations": {
+      "assay": "see also",
+      "row": "see also"
+    },
+    "revision": "987f42afd2343cb42080b5f653ed8cc6d80e884d42fc84da4b52da76d8b5db80"
+  },
+  "sources": {
+    "tests": {
+      "title": "testgen / README.md",
+      "url": "https://github.com/andyfunke/testgen/blob/4fc3dd4974e0292bd7d015bd44fdc545569ab418/README.md",
+      "sha256": "d38bcc99e44e90c63d70f309a427cba37e804c5f19e8cd14b9b11b7ba049cbdc"
+    },
+    "test": {
+      "title": "recursive-test-battery / qualify.py",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/qualify.py",
+      "sha256": "01e4fc2394b32f711283104368982bb0df216b0fe3ae293759b7cc95280aa2a6"
+    }
+  },
+  "links": {
+    "assay": "assay.json",
+    "row": "row.json"
+  }
+}

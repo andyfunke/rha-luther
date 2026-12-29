@@ -1,0 +1,70 @@
+{
+  "schema": "luther/1",
+  "rail": "operator",
+  "question": "What does the operator supply and receive?",
+  "step": 6,
+  "total": 10,
+  "topic": {
+    "id": "order-conflict",
+    "title": "Instruction order and observed order",
+    "section": "Specification and comprehension",
+    "status": "Documented distinction",
+    "definition": "The wrapper describes feature TestGen before Build. The routing notes label their standard order code first. The Legis dispatch contract assigns the applicable positions to the compiled job.",
+    "procedure": "For a particular job, retain the admitted scope, compiled instructions, actual dispatch records and recipient reads. Identify the operation and epoch before comparing orders. If records are unavailable the observed order remains undetermined.",
+    "example": "A diagram showing two nodes connected establishes a dependency in that diagram. A timestamped read establishes which revision a particular recipient consumed.",
+    "sources": [
+      "wrapper",
+      "routing",
+      "schedule"
+    ],
+    "related": [
+      "legis",
+      "rail",
+      "receipt",
+      "source-rule"
+    ],
+    "referenced_by": [
+      "rail",
+      "legis",
+      "receipt",
+      "source-rule"
+    ],
+    "rails": [
+      "operator"
+    ],
+    "key": "luther:c4711a308dafe24b8f8f",
+    "aliases": [],
+    "relations": {
+      "legis": "see also",
+      "rail": "see also",
+      "receipt": "see also",
+      "source-rule": "see also"
+    },
+    "revision": "bf925173f5257c9b3ea9b1ec4de1eb9e647e528d6e4ea95bbd8cc187d9ceb3a7"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "wrapper": {
+      "title": "constellation / skills/chiron-constellation/SKILL.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+      "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "legis": "../../topics/legis.json",
+    "rail": "../../topics/rail.json",
+    "receipt": "../../topics/receipt.json",
+    "source-rule": "../../topics/source-rule.json"
+  }
+}

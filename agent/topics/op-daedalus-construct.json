@@ -1,0 +1,57 @@
+{
+  "topic": {
+    "id": "op-daedalus-construct",
+    "title": "daedalus.construct",
+    "section": "Constellation operation register",
+    "status": "Supporting operation",
+    "definition": "Daedalus works backward from the effect a recipient must observe and tests whether the available inputs can produce it.",
+    "procedure": "Try the direct path first. Record what is available, what is required, who receives it, how it travels and what observation could refute the proposal. When the path fails, describe the smallest alteration that could restore it. Return that alteration to Workshop for challenge by Janus. A draft still needs owner approval and a separate construction request.",
+    "example": "A receipt must show parked minutes. Two different stays can cost the same amount. If the printer receives only the fee, it cannot recover the minutes. Pass the measured duration to the printer and check the printed receipt.",
+    "sources": [
+      "schematic-Workshop",
+      "schematic-Bindings"
+    ],
+    "related": [
+      "workshop",
+      "daedalus",
+      "janus",
+      "op-archimedes-distinguish",
+      "specgen"
+    ],
+    "referenced_by": [
+      "op-archimedes-distinguish"
+    ],
+    "rails": [],
+    "ports": {},
+    "outputs": [],
+    "key": "luther:2dbeb5ad9fb3630297a5",
+    "aliases": [],
+    "relations": {
+      "workshop": "related operation or subject",
+      "daedalus": "related operation or subject",
+      "janus": "related operation or subject",
+      "op-archimedes-distinguish": "related operation or subject",
+      "specgen": "related operation or subject"
+    },
+    "revision": "230fd547f77375de9667752d536f7cec3ca17817cfa2c2cf6efc375aabeb8989"
+  },
+  "sources": {
+    "schematic-Workshop": {
+      "title": "Constellation / workshop.md",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/workshop.md",
+      "sha256": "04799d16f53c0055ee17b80bcd996faac2f2e392ec22b874c16812bb3f227fff"
+    },
+    "schematic-Bindings": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
+    }
+  },
+  "links": {
+    "workshop": "workshop.json",
+    "daedalus": "daedalus.json",
+    "janus": "janus.json",
+    "op-archimedes-distinguish": "op-archimedes-distinguish.json",
+    "specgen": "specgen.json"
+  }
+}

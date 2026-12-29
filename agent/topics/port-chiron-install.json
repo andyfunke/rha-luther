@@ -1,0 +1,71 @@
+{
+  "topic": {
+    "id": "port-chiron-install",
+    "title": "chiron.install",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Install the pinned universe",
+    "procedure": "Resolve and verify every selected module, compile the literal compendium, bind host actions, register rail and persist installation receipt.",
+    "example": "Input ports: package. Output ports: universe.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "constellation",
+      "rail",
+      "port-horus-admit"
+    ],
+    "referenced_by": [
+      "constellation"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "package"
+      ],
+      "outputs": [
+        "universe"
+      ],
+      "actor": "chiron-constellation",
+      "id": "chiron.install"
+    },
+    "outputs": [
+      {
+        "from": "chiron.install",
+        "emit": "universe",
+        "to": "horus.admit",
+        "consume": "universe",
+        "guard": "go_authorized",
+        "scope": "run",
+        "occurrence": 1,
+        "condition": "User supplied actual uberspec and authorized construction, with applicable grants."
+      }
+    ],
+    "key": "luther:1b2b97f6408c5e636921",
+    "aliases": [],
+    "relations": {
+      "constellation": "assigned to",
+      "rail": "declared in",
+      "port-horus-admit": "supplies a port to"
+    },
+    "revision": "1707feedd7aca3eca8b445c6b42152d45e60622fa646b3fba60b3b322d6244fa"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "constellation": "constellation.json",
+    "rail": "rail.json",
+    "port-horus-admit": "port-horus-admit.json"
+  }
+}

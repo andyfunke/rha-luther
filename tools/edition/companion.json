@@ -1,0 +1,34 @@
+{
+  "decompose": [
+    "Decomposition",
+    "<p>Separate a compound promise into individually addressable obligations while retaining their joint effect.</p><h3>Procedure</h3><p>Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.</p><h3>Example</h3><p>Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.</p>"
+  ],
+  "enumerate": [
+    "Enumeration",
+    "<p>Hecate makes consequential cases explicit within the authorized slice. The output is an addressable population that another procedure can consume.</p><h3>Procedure</h3><p>For a feature or ROOT, turn accepted obligations into numbered test sentences. Identify domain boundaries, refusals, interactions and conditions under which state must remain unchanged.</p><h3>Example</h3><p>An empty order, an odd final page and a Boolean presented as a page count exercise different obligations.</p>"
+  ],
+  "recursion": [
+    "Recursion",
+    "<p>Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.</p><h3>Procedure</h3><p>Bind the parent obligation and the new information sought. Reopen only the affected decisions. Stop on attainment, unchanged premise, missing authority or spent allowance.</p><h3>Example</h3><p>A failing test can reveal a bug in the observer. Qualify the observer, then rerun the original case against it.</p>"
+  ],
+  "boundary": [
+    "Demarcation",
+    "<p>Identify where a responsibility, authority, input or writable region begins and ends.</p><h3>Procedure</h3><p>Assign an owner and a permitted transformation to each affected scope. Protect neighboring obligations and the evidence used to judge the change.</p><h3>Example</h3><p>A repair worker may change the billing function. Editing its expected price would change the acceptance standard.</p>"
+  ],
+  "convergence": [
+    "Convergence",
+    "<p>The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.</p><h3>Procedure</h3><p>Bind the claim to an actual revision and observation. Check the result at its destination and trace it back to the source promise. Preserve any unmet duty even if the intermediate checks are green.</p><h3>Example</h3><p>Tests may establish a correct library while the installer loads an older copy. The library and the installed application have different convergence horizons.</p>"
+  ],
+  "loom": [
+    "Jacquard’s Loom",
+    "<p>Jacquard’s Loom is a desktop interface for commissioning and observing work in Constellation. It is still in development. The operator supplies a request and the files it applies to. Loom presents the current assignment, its authority and the evidence returned by the run.</p><p>For example, an operator can follow a proposed change from the request to its review. A record that an assignment was issued establishes intake. To verify delivery, the operator needs the returned artifact and evidence that it worked for the intended reader.</p><p>See <a href=\"article-jacquard.html\">Jacquard</a> and <a href=\"article-constellation.html\">Constellation</a>.</p>"
+  ],
+  "via": [
+    "Via Harness",
+    "<p>Via is a desktop chat application for Windows and Mac. A project groups instructions, files and conversations. The user can choose a hosted provider or a local model server and attach text, images or PDFs.</p><p>To compare two runs, give each conversation the same project files and question. Via reports time to first token, generation speed and token counts. Check the returned work separately to determine whether it fulfilled the request.</p><p><a href=\"https://github.com/andyfunke/via-harness/tree/main/chat\">Via desktop guide</a> · <a href=\"https://github.com/andyfunke/via-harness\">Via Harness repository</a></p>"
+  ],
+  "atlas-visualizer": [
+    "Atlas Visualizer",
+    "<p>Atlas draws a program as a radial map. Branches group related parts of the program. Select a knot to inspect the part it represents, then follow its connections to the parts that depend on it.</p><p>For example, if a display receives an incorrectly ordered list, follow the connection from the filter to the display. Compare the producer’s output with the value the display read. A connection in the source map locates the question. A recorded handoff can establish which value actually crossed it.</p><p><a href=\"https://atlas.staticdomains.app/\">Open Atlas Visualizer</a> · <a href=\"article-atlas.html\">Atlas and architectural reconstruction</a></p>"
+  ]
+}

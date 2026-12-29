@@ -1,0 +1,55 @@
+{
+  "topic": {
+    "id": "parking",
+    "title": "Parking repair",
+    "section": "Experiments",
+    "status": "Measured example",
+    "definition": "A bounded exercise with a deliberately seeded cap defect and two predesigned repair candidates.",
+    "procedure": "The correct fee is 150 cents per started half-hour, capped at 2,000 cents. The fault raises the cap to 2,001. A misleading repair fixes the cap while raising the unit rate to 151.",
+    "example": "At 1,000 minutes both repairs produce 2,000 cents. At 30 minutes the misleading repair charges 151. Rerunning the neighboring checks protects the original rate.",
+    "sources": [
+      "recovery",
+      "parking"
+    ],
+    "related": [
+      "healing",
+      "rollback",
+      "frozen"
+    ],
+    "referenced_by": [
+      "healing",
+      "flash",
+      "rollback",
+      "battery",
+      "use-fix"
+    ],
+    "rails": [
+      "repair"
+    ],
+    "key": "luther:da8b1d0f695b3c21e2b7",
+    "aliases": [],
+    "relations": {
+      "healing": "see also",
+      "rollback": "see also",
+      "frozen": "see also"
+    },
+    "revision": "e7fbfa18bedf55fbafa311746336e6be54a822bd8efec6ad222932b9feecdcfa"
+  },
+  "sources": {
+    "recovery": {
+      "title": "constellation / recovery/README.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+      "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+    },
+    "parking": {
+      "title": "recursive-test-battery / evidence/parking.json",
+      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/parking.json",
+      "sha256": "041199284fab4dd8068b3cb442e3e050d698f0ea3c357f19d2c625a39dfeedf2"
+    }
+  },
+  "links": {
+    "healing": "healing.json",
+    "rollback": "rollback.json",
+    "frozen": "frozen.json"
+  }
+}

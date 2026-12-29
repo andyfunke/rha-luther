@@ -1,0 +1,54 @@
+{
+  "schema": "luther/1",
+  "rail": "gates",
+  "question": "What would justify accepting this result?",
+  "step": 2,
+  "total": 9,
+  "topic": {
+    "id": "rubric-row",
+    "title": "Jacquard rubric",
+    "section": "Contracts and evidence",
+    "status": "Pinned procedure",
+    "definition": "One record per distinguishable duty. The rubric preserves what the owner authorized and how another reader could verify fulfillment.",
+    "procedure": "Keep identity, scope, dependencies, decision, positive case, adverse twin, invariant twin, witness, unresolved facts and return. Preserve shared constraints and explicit exclusions across rows.",
+    "example": "The phrase “keep the first occurrence” requires an ordering check. A deduplicated output in sorted order would satisfy a weaker promise.",
+    "sources": [
+      "rubric"
+    ],
+    "related": [
+      "jacquard",
+      "row",
+      "controls"
+    ],
+    "referenced_by": [
+      "jacquard",
+      "row"
+    ],
+    "rails": [
+      "gates"
+    ],
+    "patron": "jacquard",
+    "key": "luther:e081b04e8e666f9dadaf",
+    "aliases": [],
+    "relations": {
+      "jacquard": "performed by",
+      "row": "see also",
+      "controls": "see also"
+    },
+    "revision": "4d4a7ae155a0323e908ce0b80cf4d7cd2148cf5c5d833fc57e04f51312b98164"
+  },
+  "previous": "01.json",
+  "next": "03.json",
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    }
+  },
+  "links": {
+    "jacquard": "../../topics/jacquard.json",
+    "row": "../../topics/row.json",
+    "controls": "../../topics/controls.json"
+  }
+}

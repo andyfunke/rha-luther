@@ -1,0 +1,79 @@
+{
+  "schema": "luther/1",
+  "rail": "research",
+  "question": "Can representation remove work from a model?",
+  "step": 1,
+  "total": 10,
+  "topic": {
+    "id": "superlativity",
+    "title": "Superlativity",
+    "section": "Principles",
+    "status": "Doctrine",
+    "definition": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
+    "procedure": "Record the starting state, intended direction, proposed change and observable comparison. Separate predicted advantage from demonstrated advancement. Neither a precise magnitude nor an exhaustive population is required to propose a move.",
+    "example": "Two pages leave rounding up and down indistinguishable. Adding a three-page case improves discrimination. It says nothing yet about delivery.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "coherence",
+      "convergence",
+      "demerit",
+      "insertion",
+      "executable-table",
+      "bloom",
+      "superlative-generation",
+      "rha-techno-charter",
+      "rha-techno-workshop"
+    ],
+    "referenced_by": [
+      "coherence",
+      "demerit",
+      "density",
+      "insertion",
+      "inversion",
+      "executable-table",
+      "bloom",
+      "superlative-generation",
+      "rha-techno-charter",
+      "rha-techno-workshop"
+    ],
+    "rails": [
+      "research"
+    ],
+    "key": "luther:7eb24222e520bd7a8e01",
+    "aliases": [],
+    "relations": {
+      "coherence": "see also",
+      "convergence": "see also",
+      "demerit": "see also",
+      "insertion": "see also",
+      "executable-table": "related subject",
+      "bloom": "related subject",
+      "superlative-generation": "related subject",
+      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
+      "rha-techno-workshop": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it."
+    },
+    "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
+  },
+  "previous": null,
+  "next": "02.json",
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "coherence": "../../topics/coherence.json",
+    "convergence": "../../topics/convergence.json",
+    "demerit": "../../topics/demerit.json",
+    "insertion": "../../topics/insertion.json",
+    "executable-table": "../../topics/executable-table.json",
+    "bloom": "../../topics/bloom.json",
+    "superlative-generation": "../../topics/superlative-generation.json",
+    "rha-techno-charter": "../../topics/rha-techno-charter.json",
+    "rha-techno-workshop": "../../topics/rha-techno-workshop.json"
+  }
+}

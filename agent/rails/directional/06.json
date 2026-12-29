@@ -1,0 +1,162 @@
+{
+  "schema": "luther/1",
+  "rail": "directional",
+  "question": "Which question does each recipient answer?",
+  "step": 6,
+  "total": 8,
+  "topic": {
+    "id": "artifactgen",
+    "title": "ArtifactGen",
+    "section": "ArtifactGen and Archimedes",
+    "status": "Workshop method with a finite demonstration",
+    "definition": "ArtifactGen converts admitted informational duties into a selection of explanatory products. The Luther demonstration uses Archimedes to compare proposed sections before Megistus writes them.",
+    "procedure": "Specify the reader’s question and what a correct answer must distinguish. Enumerate admissible representations, state the obligations covered by each and examine whether a sufficient selection exists. Read the resulting artifact back through a separate consumer.",
+    "example": "Six directed exchanges require eighteen fields. An index gives the six directions. The remaining twelve fields describe what crosses and what the recipient produces.",
+    "sources": [
+      "luther",
+      "fit",
+      "genesis",
+      "demonstration"
+    ],
+    "related": [
+      "archimedes",
+      "decoder",
+      "interactions",
+      "reduce-cases",
+      "minimum-suite",
+      "fit",
+      "transfer-register",
+      "megistus",
+      "ada",
+      "artifact-credit",
+      "researchgen"
+    ],
+    "referenced_by": [
+      "megistus",
+      "ada",
+      "archimedes",
+      "mechanicalgen",
+      "fit",
+      "minimum-suite",
+      "decoder",
+      "interactions",
+      "reduce-cases",
+      "artifact-credit",
+      "transfer-register",
+      "researchgen"
+    ],
+    "rails": [
+      "artifacts",
+      "directional"
+    ],
+    "transfers": [
+      {
+        "sender": "hecate",
+        "recipient": "janus",
+        "input": "Rival readings or a proposed reduction and the distinctions it must preserve",
+        "result": "Compatible alternatives, common work, conditional work and a discriminating case",
+        "line": 62,
+        "source": "genesis",
+        "id": "genesis-62"
+      },
+      {
+        "sender": "janus",
+        "recipient": "hecate",
+        "input": "Surviving premises, defeated conjunctions, controls and open coverage",
+        "result": "A reduced or expanded account of consequential distinctions with exclusions justified",
+        "line": 63,
+        "source": "genesis",
+        "id": "genesis-63"
+      },
+      {
+        "sender": "hecate",
+        "recipient": "daedalus",
+        "input": "A specific missing requirement, unnecessary restriction or broken join with its parent and preservation conditions",
+        "result": "A candidate alteration and the immediate and downstream effects it predicts",
+        "line": 64,
+        "source": "genesis",
+        "id": "genesis-64"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "hecate",
+        "input": "Proposed nodes and joins, their alternatives, removal consequences and witnesses",
+        "result": "Separate admission findings on each consequential claim and join, plus the residual",
+        "line": 65,
+        "source": "genesis",
+        "id": "genesis-65"
+      },
+      {
+        "sender": "janus",
+        "recipient": "daedalus",
+        "input": "A counterexample or consequential difference between permissible worlds and any common support",
+        "result": "A changed handoff or alternative decomposition that addresses the obstruction",
+        "line": 66,
+        "source": "genesis",
+        "id": "genesis-66"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "janus",
+        "input": "A proposed path, its assumptions and a claim about a recipient",
+        "result": "A meaningful rival or a world preserving the premises while defeating the claim, or an explicit unresolved search",
+        "line": 67,
+        "source": "genesis",
+        "id": "genesis-67"
+      }
+    ],
+    "key": "luther:d6050e2e896c56100bbe",
+    "aliases": [],
+    "relations": {
+      "archimedes": "see also",
+      "decoder": "see also",
+      "interactions": "see also",
+      "reduce-cases": "see also",
+      "minimum-suite": "see also",
+      "fit": "see also",
+      "transfer-register": "see also",
+      "megistus": "see also",
+      "ada": "see also",
+      "artifact-credit": "see also",
+      "researchgen": "see also"
+    },
+    "revision": "7520c9e77f100ff39fa6524b7ada2b0ad09edf10a00861248220d0fd2e050642"
+  },
+  "previous": "05.json",
+  "next": "07.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    },
+    "fit": {
+      "title": "archimedes / archimedes.py",
+      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/archimedes.py",
+      "sha256": "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    },
+    "demonstration": {
+      "title": "Luther · six-transfer reconstruction",
+      "url": "evidence/Receipt.json",
+      "sha256": "2d8a2327fbd4a9209803d094db5b6ce591974d85fa666968a82ef56264a25ab0"
+    }
+  },
+  "links": {
+    "archimedes": "../../topics/archimedes.json",
+    "decoder": "../../topics/decoder.json",
+    "interactions": "../../topics/interactions.json",
+    "reduce-cases": "../../topics/reduce-cases.json",
+    "minimum-suite": "../../topics/minimum-suite.json",
+    "fit": "../../topics/fit.json",
+    "transfer-register": "../../topics/transfer-register.json",
+    "megistus": "../../topics/megistus.json",
+    "ada": "../../topics/ada.json",
+    "artifact-credit": "../../topics/artifact-credit.json",
+    "researchgen": "../../topics/researchgen.json"
+  }
+}

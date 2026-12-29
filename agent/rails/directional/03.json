@@ -1,0 +1,159 @@
+{
+  "schema": "luther/1",
+  "rail": "directional",
+  "question": "Which question does each recipient answer?",
+  "step": 3,
+  "total": 8,
+  "topic": {
+    "id": "janus",
+    "title": "Janus",
+    "section": "Patrons",
+    "status": "Pinned procedure",
+    "definition": "Compares materially different worlds under controlled shared assumptions. A world is a set of conditions with consequences for the decision.",
+    "procedure": "Freeze the common basis. Carry shared work once when valid across alternatives. Preserve the branch-specific evidence and the observation that would separate rivals.",
+    "example": "The tariff can be per page or per sheet. A one-page order cannot settle which interpretation matters. A three-page order can.",
+    "sources": [
+      "janus",
+      "night",
+      "genesis",
+      "lock"
+    ],
+    "related": [
+      "positive-janus",
+      "negative-janus",
+      "bitparallel",
+      "false-flag",
+      "harmonic",
+      "transfer-register",
+      "researchgen",
+      "hecate",
+      "daedalus",
+      "port-janus-compare",
+      "rha-techno-exchange"
+    ],
+    "referenced_by": [
+      "workshop",
+      "harmonic",
+      "false-flag",
+      "patron",
+      "hecate",
+      "daedalus",
+      "positive-janus",
+      "negative-janus",
+      "specgen",
+      "paired",
+      "bitparallel",
+      "use-stock",
+      "transfer-register",
+      "researchgen",
+      "port-janus-compare",
+      "rha-techno-exchange"
+    ],
+    "rails": [
+      "inquiry",
+      "directional"
+    ],
+    "operations": [
+      "positive-janus",
+      "negative-janus",
+      "false-flag"
+    ],
+    "transfers": [
+      {
+        "sender": "hecate",
+        "recipient": "janus",
+        "input": "Rival readings or a proposed reduction and the distinctions it must preserve",
+        "result": "Compatible alternatives, common work, conditional work and a discriminating case",
+        "line": 62,
+        "source": "genesis",
+        "id": "genesis-62"
+      },
+      {
+        "sender": "janus",
+        "recipient": "hecate",
+        "input": "Surviving premises, defeated conjunctions, controls and open coverage",
+        "result": "A reduced or expanded account of consequential distinctions with exclusions justified",
+        "line": 63,
+        "source": "genesis",
+        "id": "genesis-63"
+      },
+      {
+        "sender": "janus",
+        "recipient": "daedalus",
+        "input": "A counterexample or consequential difference between permissible worlds and any common support",
+        "result": "A changed handoff or alternative decomposition that addresses the obstruction",
+        "line": 66,
+        "source": "genesis",
+        "id": "genesis-66"
+      },
+      {
+        "sender": "daedalus",
+        "recipient": "janus",
+        "input": "A proposed path, its assumptions and a claim about a recipient",
+        "result": "A meaningful rival or a world preserving the premises while defeating the claim, or an explicit unresolved search",
+        "line": 67,
+        "source": "genesis",
+        "id": "genesis-67"
+      }
+    ],
+    "module": {
+      "id": "janus",
+      "repo": "andyfunke/janus",
+      "commit": "fc68899c7bec3ebd21ea911a0a5c3ba883100f94",
+      "entry": "references/patrons/janus/PROCEDURE.md"
+    },
+    "key": "luther:8d5f0291cf8976c025b6",
+    "aliases": [],
+    "relations": {
+      "positive-janus": "performs",
+      "negative-janus": "performs",
+      "bitparallel": "see also",
+      "false-flag": "performs",
+      "harmonic": "compares for",
+      "transfer-register": "related subject",
+      "researchgen": "related subject",
+      "hecate": "sends a workshop transfer to",
+      "daedalus": "sends a workshop transfer to",
+      "port-janus-compare": "assigned operation",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
+    },
+    "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
+  },
+  "previous": "02.json",
+  "next": "04.json",
+  "sources": {
+    "janus": {
+      "title": "janus / skills/janus/SKILL.md",
+      "url": "https://github.com/andyfunke/janus/blob/fc68899c7bec3ebd21ea911a0a5c3ba883100f94/skills/janus/SKILL.md",
+      "sha256": "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
+    },
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    },
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    },
+    "lock": {
+      "title": "Constellation / constellation-lock.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+      "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+    }
+  },
+  "links": {
+    "positive-janus": "../../topics/positive-janus.json",
+    "negative-janus": "../../topics/negative-janus.json",
+    "bitparallel": "../../topics/bitparallel.json",
+    "false-flag": "../../topics/false-flag.json",
+    "harmonic": "../../topics/harmonic.json",
+    "transfer-register": "../../topics/transfer-register.json",
+    "researchgen": "../../topics/researchgen.json",
+    "hecate": "../../topics/hecate.json",
+    "daedalus": "../../topics/daedalus.json",
+    "port-janus-compare": "../../topics/port-janus-compare.json",
+    "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
+  }
+}

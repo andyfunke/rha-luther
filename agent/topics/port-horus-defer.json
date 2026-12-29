@@ -1,0 +1,87 @@
+{
+  "topic": {
+    "id": "port-horus-defer",
+    "title": "horus.defer",
+    "section": "Constellation operation register",
+    "status": "Static contract",
+    "definition": "Wright Brothers deferral",
+    "procedure": "Persist exact caller, branch revision, owner, blocker, failed attempt and required reopening condition; keep independent duties eligible.",
+    "example": "Input ports: frame, blocker, current_evidence. Output ports: saved_continuation.",
+    "sources": [
+      "routing-data",
+      "routing"
+    ],
+    "related": [
+      "horus",
+      "rail",
+      "port-horus-resume",
+      "port-horus-partial"
+    ],
+    "referenced_by": [
+      "horus",
+      "port-horus-intervene"
+    ],
+    "rails": [],
+    "ports": {
+      "inputs": [
+        "frame",
+        "blocker",
+        "current_evidence"
+      ],
+      "outputs": [
+        "saved_continuation"
+      ],
+      "actor": "horus",
+      "id": "horus.defer"
+    },
+    "outputs": [
+      {
+        "from": "horus.defer",
+        "emit": "saved_continuation",
+        "to": "horus.resume",
+        "consume": "saved_continuation",
+        "guard": "changed_prerequisite_or_reconciled_effect",
+        "scope": "same_epoch",
+        "occurrence": 18,
+        "condition": "Named reopening condition is met, with current receipt or actual reconciliation of prior uncertainty."
+      },
+      {
+        "from": "horus.defer",
+        "emit": "saved_continuation",
+        "to": "horus.partial",
+        "consume": "saved_continuations_if_applicable",
+        "guard": "terminal_hold",
+        "scope": "run",
+        "occurrence": 36,
+        "condition": "No eligible productive operation remains under actual authority or capacity; return evidence and recoverable work."
+      }
+    ],
+    "key": "luther:9d08f74ccba5631e7856",
+    "aliases": [],
+    "relations": {
+      "horus": "assigned to",
+      "rail": "declared in",
+      "port-horus-resume": "supplies a port to",
+      "port-horus-partial": "supplies a port to"
+    },
+    "revision": "62fb45981f94044e660eb349a23c4ee8d2152e647bc8a07dd473db21310050f0"
+  },
+  "sources": {
+    "routing-data": {
+      "title": "Constellation / pantheon-rail.json",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
+      "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
+    },
+    "routing": {
+      "title": "Constellation / rail-execution.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
+      "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
+    }
+  },
+  "links": {
+    "horus": "horus.json",
+    "rail": "rail.json",
+    "port-horus-resume": "port-horus-resume.json",
+    "port-horus-partial": "port-horus-partial.json"
+  }
+}

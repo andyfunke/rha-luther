@@ -1,0 +1,54 @@
+{
+  "schema": "luther/1",
+  "rail": "representation",
+  "question": "Which decisions remain for the recipient?",
+  "step": 4,
+  "total": 10,
+  "topic": {
+    "id": "superlative-generation",
+    "title": "Superlative generation",
+    "section": "Research and development",
+    "status": "Workshop research",
+    "definition": "Generation can improve the conditions for a subsequent operation by making a consequential distinction available at the right position.",
+    "procedure": "Compare what the next recipient can accomplish before and after the proposed change. Keep the effect separate from changes in token length or representation size.",
+    "example": "An odd input distinguishes two candidate rounding rules. A shorter restatement of the even example would leave the decision open.",
+    "sources": [
+      "night"
+    ],
+    "related": [
+      "superlativity",
+      "semantic-compaction",
+      "density"
+    ],
+    "referenced_by": [
+      "superlativity",
+      "density",
+      "semantic-compaction"
+    ],
+    "rails": [
+      "representation"
+    ],
+    "key": "luther:4428e7d49e9c6e6823a7",
+    "aliases": [],
+    "relations": {
+      "superlativity": "see also",
+      "semantic-compaction": "see also",
+      "density": "see also"
+    },
+    "revision": "711162f2974f7672e9fd2d18607182f3856b052d0f5189aa2d0df8bebd915ca1"
+  },
+  "previous": "03.json",
+  "next": "05.json",
+  "sources": {
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "superlativity": "../../topics/superlativity.json",
+    "semantic-compaction": "../../topics/semantic-compaction.json",
+    "density": "../../topics/density.json"
+  }
+}

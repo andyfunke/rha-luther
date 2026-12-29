@@ -1,0 +1,50 @@
+{
+  "schema": "luther/1",
+  "rail": "direction",
+  "question": "Does reversing a failure give us a better direction?",
+  "step": 7,
+  "total": 8,
+  "topic": {
+    "id": "limits",
+    "title": "Limits of self-generation",
+    "section": "Constructing Luther",
+    "status": "Design doctrine",
+    "definition": "Structure can establish the need for a choice while leaving its value open.",
+    "procedure": "Stop at missing authority, unsupported facts or an unchanged discrepancy. Ask for the smallest decision that changes an outcome.",
+    "example": "The billing example establishes that the charging unit matters. Only an authorized rule can choose it.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "authority",
+      "specgen"
+    ],
+    "referenced_by": [
+      "independent",
+      "self-generation"
+    ],
+    "rails": [
+      "direction"
+    ],
+    "key": "luther:ab801062445df517ef84",
+    "aliases": [],
+    "relations": {
+      "authority": "see also",
+      "specgen": "see also"
+    },
+    "revision": "1528c80218df8b92c2c9c1f247b597fef78b087916a718393d26a666d1424b1e"
+  },
+  "previous": "06.json",
+  "next": "08.json",
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "authority": "../../topics/authority.json",
+    "specgen": "../../topics/specgen.json"
+  }
+}

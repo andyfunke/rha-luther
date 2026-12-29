@@ -1,0 +1,81 @@
+{
+  "schema": "luther/1",
+  "rail": "construction",
+  "question": "What does a fully linked compendium require?",
+  "step": 12,
+  "total": 14,
+  "topic": {
+    "id": "quipu",
+    "title": "Quipu",
+    "section": "Research register",
+    "status": "Doctrine",
+    "definition": "A way to address the same object from several relationships. Identity stays stable while a reference locates a particular revision or syntax position.",
+    "procedure": "Use the logical key and a pointer to the relevant position. Keep distinct occurrences when one object appears in several consumers. A radial display is an optional view of those relations.",
+    "example": "A requirement can appear under a Patron, a test and a repair epoch. Editing its definition once should update navigation from all three.",
+    "sources": [
+      "genesis",
+      "night"
+    ],
+    "related": [
+      "supergit",
+      "notation",
+      "occurrence",
+      "reduce-cases",
+      "transfer-register",
+      "atlas",
+      "rha-techno-exchange"
+    ],
+    "referenced_by": [
+      "daedalus",
+      "obviate",
+      "supergit",
+      "linked",
+      "occurrence",
+      "correspondence",
+      "reduce-cases",
+      "transfer-register",
+      "atlas",
+      "rha-techno-exchange"
+    ],
+    "rails": [
+      "research",
+      "construction",
+      "representation"
+    ],
+    "key": "luther:3ddec6bc86af3507d3ca",
+    "aliases": [],
+    "relations": {
+      "supergit": "see also",
+      "notation": "see also",
+      "occurrence": "locates",
+      "reduce-cases": "related subject",
+      "transfer-register": "related subject",
+      "atlas": "related subject",
+      "rha-techno-exchange": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty."
+    },
+    "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+  },
+  "previous": "11.json",
+  "next": "13.json",
+  "sources": {
+    "genesis": {
+      "title": "Daedalus Genesis brainstorm · workshop and factory",
+      "url": null,
+      "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+    },
+    "night": {
+      "title": "Patron Night Research · retained register",
+      "url": null,
+      "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+    }
+  },
+  "links": {
+    "supergit": "../../topics/supergit.json",
+    "notation": "../../topics/notation.json",
+    "occurrence": "../../topics/occurrence.json",
+    "reduce-cases": "../../topics/reduce-cases.json",
+    "transfer-register": "../../topics/transfer-register.json",
+    "atlas": "../../topics/atlas.json",
+    "rha-techno-exchange": "../../topics/rha-techno-exchange.json"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "luther/1",
+  "rail": "tests",
+  "question": "How does a sentence become a test?",
+  "step": 7,
+  "total": 12,
+  "topic": {
+    "id": "lower",
+    "title": "Lowering",
+    "section": "Patron operations",
+    "status": "Pinned procedure",
+    "definition": "Translate a high-level obligation into specific duties, executable checks or code while retaining the relation to its parent.",
+    "procedure": "Keep conditions, order, exclusions and multiplicity. Give each test a source identity and freeze expectations before candidate implementation. Each translation has a recipient.",
+    "example": "“Charge for physical sheets” becomes a rounding operation, a rate and the required composition. Two independent functions alone omit the last duty.",
+    "sources": [
+      "megistus",
+      "schedule"
+    ],
+    "related": [
+      "megistus",
+      "upward",
+      "root"
+    ],
+    "referenced_by": [
+      "megistus",
+      "testgen",
+      "actor-testgen",
+      "work-pair"
+    ],
+    "rails": [
+      "tests",
+      "construction"
+    ],
+    "patron": "megistus",
+    "key": "luther:0cfc64677fcd9a5f918e",
+    "aliases": [],
+    "relations": {
+      "megistus": "performed by",
+      "upward": "see also",
+      "root": "see also"
+    },
+    "revision": "d1844b4cf81dac72a3146448c0fc9d3a78f60ecb2f5f20ae0b4d05d109c91614"
+  },
+  "previous": "06.json",
+  "next": "08.json",
+  "sources": {
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "schedule": {
+      "title": "constellation / skills/horus/references/legis.md",
+      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+      "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+    }
+  },
+  "links": {
+    "megistus": "../../topics/megistus.json",
+    "upward": "../../topics/upward.json",
+    "root": "../../topics/root.json"
+  }
+}

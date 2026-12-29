@@ -1,0 +1,62 @@
+{
+  "schema": "luther/1",
+  "rail": "repair",
+  "question": "What must stay true when a defect is fixed?",
+  "step": 8,
+  "total": 9,
+  "topic": {
+    "id": "gate6",
+    "title": "G6 · Closure",
+    "section": "Verification",
+    "status": "Doctrine",
+    "definition": "Are all applicable duties settled together on the current revision with exclusions justified and unresolved obligations preserved?",
+    "procedure": "Reconcile the declared population and actual findings in both directions. A stale witness, untested crossing or unsupported exemption prevents full closure.",
+    "example": "Ninety-nine verified rows and one unobserved mandatory recipient still leave release open.",
+    "sources": [
+      "megistus",
+      "rubric"
+    ],
+    "related": [
+      "gates",
+      "open",
+      "delivery"
+    ],
+    "referenced_by": [
+      "convergence",
+      "delivery",
+      "gates",
+      "open"
+    ],
+    "rails": [
+      "repair",
+      "gates"
+    ],
+    "key": "luther:36d0efdc4e553d85ed12",
+    "aliases": [],
+    "relations": {
+      "gates": "see also",
+      "open": "see also",
+      "delivery": "see also"
+    },
+    "revision": "e481cb3cb0ef48347ac92e376280fd3045b2e0b907556dae7d71ad25957ab677"
+  },
+  "previous": "07.json",
+  "next": "09.json",
+  "sources": {
+    "megistus": {
+      "title": "trismegistus / skills/trismegistus/SKILL.md",
+      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+      "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+    },
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    }
+  },
+  "links": {
+    "gates": "../../topics/gates.json",
+    "open": "../../topics/open.json",
+    "delivery": "../../topics/delivery.json"
+  }
+}

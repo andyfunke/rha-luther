@@ -1,0 +1,63 @@
+{
+  "schema": "luther/1",
+  "rail": "design",
+  "question": "When can no algorithm make the right decision?",
+  "step": 7,
+  "total": 8,
+  "topic": {
+    "id": "challenge",
+    "title": "Challenge the join",
+    "section": "Patron operations",
+    "status": "Design procedure",
+    "definition": "Attempt to violate the parent result while keeping the easy local observations unchanged. Also preserve a harmless variation.",
+    "procedure": "Compare the expected effect with what actually reached the dependent. Keep verified constituents at compatible revisions. Reopen only the remaining obstruction and its dependent checks.",
+    "example": "A correct module and a stale connection can coexist. Inspect the caller’s argument and the invoice separately.",
+    "sources": [
+      "daedalus",
+      "doctrine"
+    ],
+    "related": [
+      "daedalus",
+      "controls",
+      "join"
+    ],
+    "referenced_by": [
+      "daedalus",
+      "negative-janus",
+      "negative",
+      "wiring",
+      "recovery-test"
+    ],
+    "rails": [
+      "design"
+    ],
+    "patron": "daedalus",
+    "key": "luther:bbfdb0929d24804538dc",
+    "aliases": [],
+    "relations": {
+      "daedalus": "performed by",
+      "controls": "see also",
+      "join": "see also"
+    },
+    "revision": "14afa791121c8d0e2129e683005b336245b4f34bf757fc3cd2dec5e8f407793b"
+  },
+  "previous": "06.json",
+  "next": "08.json",
+  "sources": {
+    "daedalus": {
+      "title": "Daedalus · local skill / Execute",
+      "url": null,
+      "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+    },
+    "doctrine": {
+      "title": "Daedalus · local doctrine / recipient distinction",
+      "url": null,
+      "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
+    }
+  },
+  "links": {
+    "daedalus": "../../topics/daedalus.json",
+    "controls": "../../topics/controls.json",
+    "join": "../../topics/join.json"
+  }
+}

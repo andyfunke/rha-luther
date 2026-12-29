@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "id": "obligation",
+    "title": "Obligation",
+    "section": "Contracts and evidence",
+    "status": "Doctrine",
+    "definition": "An identifiable duty whose satisfaction can be examined at a particular occurrence. One sentence can carry several duties.",
+    "procedure": "Name what must happen, where, in what order, how often and what must remain unchanged. Keep the owner’s wording separate from the proposed means.",
+    "example": "Refusing an invalid refund and preserving the balance after that refusal are two observable obligations.",
+    "sources": [
+      "rubric"
+    ],
+    "related": [
+      "contract",
+      "controls",
+      "rha-techno-fidelity"
+    ],
+    "referenced_by": [
+      "contract",
+      "assembly",
+      "rha-techno-fidelity"
+    ],
+    "rails": [
+      "duplex"
+    ],
+    "key": "luther:2e94c2f3b3777afe98bb",
+    "aliases": [],
+    "relations": {
+      "contract": "see also",
+      "controls": "see also",
+      "rha-techno-fidelity": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient."
+    },
+    "revision": "ac9fedc285a6c469f0effe6588f37b872f3cb30a5e2c33cef9c8e74bd0c94e0e"
+  },
+  "sources": {
+    "rubric": {
+      "title": "jacquard / skills/jacquard/SKILL.md",
+      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+      "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+    }
+  },
+  "links": {
+    "contract": "contract.json",
+    "controls": "controls.json",
+    "rha-techno-fidelity": "rha-techno-fidelity.json"
+  }
+}

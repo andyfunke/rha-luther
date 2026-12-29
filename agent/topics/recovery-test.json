@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "id": "recovery-test",
+    "title": "Recovery test",
+    "section": "Constructing Luther",
+    "status": "Proposed study",
+    "definition": "Can someone reconstruct a procedure from published entries alone?",
+    "procedure": "Hide the author’s explanation. Give a new reader the packet, inputs and a defective result. Require the correct intervention, endpoint and remaining uncertainty.",
+    "example": "Ask why an odd page count exposes the bad billing connection. A reader who only names the two functions has missed the join.",
+    "sources": [
+      "luther"
+    ],
+    "related": [
+      "challenge",
+      "reconstruction",
+      "wiring",
+      "artifact-credit"
+    ],
+    "referenced_by": [
+      "root-promise",
+      "sufficiency",
+      "artifact-credit"
+    ],
+    "rails": [
+      "construction",
+      "artifacts"
+    ],
+    "key": "luther:a14c6c2bef8dbd40bcdb",
+    "aliases": [],
+    "relations": {
+      "challenge": "see also",
+      "reconstruction": "see also",
+      "wiring": "see also",
+      "artifact-credit": "related subject"
+    },
+    "revision": "c6c507a3794f099bb7170268b30c79c1274c73418d3e0eace7655a94d0bac620"
+  },
+  "sources": {
+    "luther": {
+      "title": "Luther workshop · design discussion and illustrative cases",
+      "url": null,
+      "sha256": null
+    }
+  },
+  "links": {
+    "challenge": "challenge.json",
+    "reconstruction": "reconstruction.json",
+    "wiring": "wiring.json",
+    "artifact-credit": "artifact-credit.json"
+  }
+}
