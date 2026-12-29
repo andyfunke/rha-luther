@@ -121,8 +121,21 @@ start = front.index('<section id="read-with-ai"')
 welcome = front[start:front.index('</script>', start)+len('</script>')]
 welcome = welcome.replace('href="#wiki-contents"', 'href="#five-invariants"')
 welcome = welcome.replace('href="master.html"', 'href="#five-invariants"')
+files['luther-chat.txt'] = (SRC/'Luther.md').read_text('utf8')
+instructions = (
+    '<details id="luther-instructions"><summary>Luther — Complete Agent Instructions</summary>'
+    '<div class="actions"><button hidden data-copy="luther-document">Copy complete instructions</button>'
+    '<a download="Luther.md" href="luther-chat.txt">Download Luther.md</a></div>'
+    '<pre id="luther-document">'+esc(files['luther-chat.txt'], quote=False)+'</pre></details>'
+)
+assert welcome.count('<details open id="independent-review">') == 1
+welcome = welcome.replace('<details open id="independent-review">', instructions+'<details open id="independent-review">')
 style = (SRC/'welcome.css').read_text('utf8').strip()
 assert style in front
+style += """
+#luther-instructions{margin:1em 0}
+#luther-document{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1em;border:1px solid #a2a9b1;font:14px/1.55 monospace}
+"""
 contents = contents.replace('<ul>', '<ul><li><a href="#read-with-ai">Use Luther with your own AI · Prompts and installation</a></li>', 1)
 files['master.html']=page('Complete RHA compendium',contents+welcome+
     '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
@@ -165,7 +178,6 @@ data('agent/graph.json',dict(topics=topics))
 data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
 data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}))
 files['luther-chat.html']=(SRC/'Luther.html').read_text('utf8')
-files['luther-chat.txt']=(SRC/'Luther.md').read_text('utf8')
 files['llms.txt']='# RHA Wiki\n\n[Full definitions and Patron guides]('+PAGES+'master.html)\n[Topic index]('+PAGES+'agent/index.json)\n'
 # Keep restored articles and search dependencies in a clean Pages build.
 for pattern in ('*.html','*.js','*.css','*.csv','agent/**/*','evidence/**/*'):
