@@ -1,0 +1,477 @@
+{
+  "entries": {
+    "washing-machine-cycle": {
+      "title": "Washing machine cycle",
+      "definition": "A repair loop in which each run stops at a symptom, prompting a local fix and another run while the undertaking stalls or regresses.",
+      "aliases": [
+        "Washing machine cycling"
+      ]
+    },
+    "hashkey": {
+      "title": "Hashkey",
+      "definition": "A lookup key that lets a reader return to an identified unit of work and follow its relationships through a change.",
+      "aliases": [
+        "Hashkey doctrine"
+      ]
+    },
+    "collision": {
+      "title": "Collision",
+      "definition": "In adjudication, a collision occurs when comparable readings of the same claim conflict.",
+      "aliases": []
+    },
+    "informance": {
+      "title": "Informance",
+      "definition": "The evidence, context or prior judgments supplied to an intelligence to shape a particular decision.",
+      "aliases": [
+        "Prompt informance"
+      ]
+    },
+    "handshake-receipt": {
+      "title": "Handshake Receipt",
+      "definition": "A record of a particular exchange between a caller and a recipient at an input or output boundary.",
+      "aliases": []
+    },
+    "demerit": {
+      "title": "Demerit",
+      "definition": "A judgment of the direction or degree of a candidate’s error that helps identify a correction.",
+      "aliases": []
+    },
+    "oneshot": {
+      "title": "OneShot",
+      "definition": "In OneShot mode, the rail takes a premise through specification generation, construction and delivery.",
+      "aliases": [
+        "One-shot"
+      ]
+    },
+    "chiron": {
+      "title": "Chiron",
+      "definition": "Chiron names the wrapper that brings Constellation’s registered procedures together.",
+      "aliases": [
+        "Chiron Constellation"
+      ]
+    },
+    "wrappers": {
+      "title": "Wrappers",
+      "definition": "Interfaces that connect a caller to an underlying system by supplying the controls, files or execution environment it needs.",
+      "aliases": [
+        "Wrapper"
+      ]
+    }
+  },
+  "notes": {
+    "rha": "A test suite can pass against a mistaken interpretation, so trace the expected result back to the request before treating the suite as decisive.",
+    "constellation": "When an agent receives approved Jacquard rows, the package tells it how to carry those obligations through generation, checking and recovery.",
+    "superlativity": "Two proposals can both shorten a wait even when the evidence cannot yet tell us which saves more time.",
+    "coherence": "A faster plan fails this test if two operators must each have exclusive use of the same machine at the same moment. A general procedure for deciding Coherence remains an open research question.",
+    "convergence": "The three principles and the five invariants share one test of Convergence. After the parts were joined, did the intended recipient obtain the promised result under the agreed conditions, with protected obligations intact?",
+    "horizon": "A corrected library can advance to installer testing. Shipment still requires evidence that the installed application loads the intended version and delivers the correction to its user.",
+    "recursion": "If repeating a check would supply no new evidence, return the unresolved question to the caller with the reason it remains open.",
+    "harmonic": "In Atlas, Construction is a view derived from Artifact. Change the arrangement and check whether the recurring relationship still helps the recipient achieve the intended result.",
+    "exo": "If an opponent would have called a smaller bet against a winning hand, forcing a fold wins the pot while collecting fewer chips.",
+    "quipu": "Two views can point to the same source task. Moving one pointer within a view leaves the task and its other references intact.",
+    "jacquard": "For a promise to accept orders “through Friday,” keep the original words alongside the required outcome that an order placed on Friday is accepted.",
+    "patron": "The Patron owes a return to the calling role. A spell is a particular operation the Patron can invoke.",
+    "ada": "Ada can direct a read-only reviewer to collect evidence and return it to the editor authorized to make the correction.",
+    "archimedes": "Thursday orders tell us little about whether a Friday cutoff includes Friday. A Friday order distinguishes the two rules.",
+    "ariadne": "For an incorrect total, reconstruct the exchanges in execution order to find the earliest supported mismatch. A missing record leaves a gap in that trace.",
+    "daedalus": "Working backward from a clerk’s routing decision can reveal that the order form needs a destination field.",
+    "hecate": "A missed exception can require a new test. Two existing tests can be combined only if the result preserves every required distinction and its evidence.",
+    "horus": "While one task waits for an input, Horus can dispatch independent work and keep the dependent task blocked until the input arrives.",
+    "janus": "When both routes require a destination check, retain that duty whichever route survives. Keep the evidence for choosing between routes separate.",
+    "megistus": "A test that rejects Friday orders should lead back to wording that actually excludes Friday. If the rule includes Friday, the test itself needs repair.",
+    "parallax": "Ada can observe a passing test while a customer still receives the overcharge the repair was meant to remove.",
+    "supergit": "When a rule changes, follow its recorded dependents to find which earlier test results need another look.",
+    "legis": "A schedule can require a return before the next step begins. Only the run can show whether the caller received it.",
+    "workshop": "If two readings of a deadline imply different programs, Workshop is where the owner can settle which result to commission.",
+    "specgen": "The same submission may arrive on Friday at the receiving office and Saturday at the sender’s. Record which office’s clock controls the deadline.",
+    "testgen": "Derive the expected cutoff from the approved rule before inspecting the code, or the test may repeat the very error it should catch.",
+    "codegen": "When a row includes Friday, CodeGen can emit the inclusive comparison. Megistus checks whether the comparison preserves that promise.",
+    "mechanicalgen": "If the row leaves inclusion unsettled, generate only the determined structure and return the open choice to the caller.",
+    "healing": "After a change restores saving, reopen the saved file to check whether the repair also preserved reading.",
+    "decompose": "Saving and reopening can each pass an isolated test while one component writes a format the other cannot read.",
+    "enumerate": "For a deadline, compare arrivals before, exactly at and after the cutoff while keeping the rest of the order fixed.",
+    "boundary": "A reviewer may identify a faulty line while only the assigned editor has authority to change it.",
+    "washing-machine-cycle": "If each restart reveals another failure, collect the failures across a full run and check whether they share a cause before choosing the next patch.",
+    "hashkey": "To reconstruct a decision after an edit, follow the key to the preserved revision that informed the decision.",
+    "collision": "If two runners assign a firm to incompatible categories, check the evidence behind each answer. A missing reading is a separate gap. In design, a collision can also arise when two cases look identical to a decision maker but require different actions.",
+    "informance": "Seeing the first reviewer’s answer can help resolve a disagreement, but the second reviewer can no longer make a reading blind to that answer.",
+    "handshake-receipt": "Check the caller’s record to see whether the return arrived, then trace the decision or action that used it.",
+    "demerit": "Ten minutes early and ten minutes late suggest opposite adjustments. Whether either arrival is acceptable depends on the allowed window.",
+    "oneshot": "Starting with approved Jacquard rows tests the work after SpecGen and leaves the generation of the specification untested.",
+    "chiron": "Horus dispatches work among those participants inside the boundary Chiron defines.",
+    "wrappers": "Loom can let someone select a specification. Constellation determines which procedures act on it."
+  },
+  "abilities": {
+    "ada": [
+      [
+        "Interpolate",
+        "Connect the caller’s present situation to a permitted next move. Bind fixes the caller and terms, Order resolves prerequisites, and Select chooses what to do for each outcome."
+      ],
+      [
+        "Parallax",
+        "Compare the gain at the current step with the gain at the destination. A local success with no downstream change calls for tracing the missing handoff."
+      ],
+      [
+        "Flow and Trough",
+        "Sustained Flow requires a dependent to use an advance and both horizons to advance again. A Trough requires repeated nonadvance under equivalent conditions with a different eligible move still untried. Missing observations establish neither state. Local Flow can coexist with failure of the overall goal."
+      ],
+      [
+        "Decide whether to speak",
+        "Block unsafe work first and reconcile uncertain effects before any retry. Otherwise offer one useful move or stay silent. Record the decision and check whether the worker used it."
+      ],
+      [
+        "Decision receipts",
+        "Record the alternatives, prediction and reason for the choice. Check afterward what the receiving worker actually did."
+      ],
+      [
+        "Recover the recipient",
+        "Send a known valid and a known invalid case through the same reader. If it cannot distinguish them, investigate the reader first."
+      ],
+      [
+        "Recover the agent’s direct solution",
+        "Remove accumulated attempts while retaining the contract, constraints and counterevidence. Ask for a fresh solution to the remaining gap."
+      ],
+      [
+        "Compose the return program",
+        "Specify the next move for each possible return. At a stalled Megistus handoff, resume the original obligation with the new evidence."
+      ]
+    ],
+    "hecate": [
+      [
+        "Recompose",
+        "Start with the finished result and rebuild the whole by feature. Keep qualifications and competing readings beside the decisions they affect before applying any sieve. This standalone use comes from the owner’s invocation grammar."
+      ],
+      [
+        "Admit a charter",
+        "Name the intended result, scope, protected behavior and allowed transformations. Choose the mode and the reasoning operations needed for that scope."
+      ],
+      [
+        "Three tiers",
+        "Expansion runs the five invariants in order, selects relevant inference layers and checks admission and exhaustion. In reduction, the invariants govern each authorized transformation, followed by checks of preservation and strict cost improvement."
+      ],
+      [
+        "Expand and enumerate",
+        "Expose consequential cases and relationships until another pass adds none within scope. Use research, logical inference, interpolation, evaluation, adjudication and synthesis where they contribute."
+      ],
+      [
+        "Shared protocol",
+        "Preserve the original inputs and their keys. Record each operation, its evidence, relevant exclusions, unresolved cases and the reason to stop."
+      ],
+      [
+        "Reduce",
+        "With authorization, compare alternatives under the same preservation contract. Accept a reduction only if it lowers the declared cost and preserves every required distinction."
+      ],
+      [
+        "Elimination",
+        "Remove a candidate and test what is lost. Check combined removals because two individually dispensable cases can cover one another."
+      ],
+      [
+        "Consolidation",
+        "Combine overlapping cases only when the shared form preserves the consequences of both. Recheck what can now be removed."
+      ],
+      [
+        "Reconstruction",
+        "Recover the obligations independently of the present design. Compare a new arrangement against the same tests and cost measure."
+      ],
+      [
+        "Admission and closure",
+        "Apply necessity, sufficiency, discrimination, composition, reconstruction and closure to each consequential part and the whole. Record nullity only when absence of meaning is demonstrated, and report the limits of the search."
+      ],
+      [
+        "Hecate ^ v",
+        "Expand, then contract the same subject. The second pass must preserve the cases that made the first pass necessary."
+      ],
+      [
+        "Horus build rule",
+        "During the pinned build, Hecate supplies one bounded TestGen enumeration per feature and one for the root. This call does not repeat, reduce, judge or converge the list."
+      ]
+    ],
+    "megistus": [
+      [
+        "Megistus calibrate (standalone)",
+        "Trace the requested effect back to the first defective or missing handoff. Write one executable line per affected feature or node, naming the outcome and deciding check. This spell belongs to the standalone skill and is not listed as a separate action in the pinned build."
+      ],
+      [
+        "TestGen",
+        "Freeze expectations, lawful variants, exclusions and an independent way to judge the result before generating the candidate. Try to construct a case where each part passes but their combination fails."
+      ],
+      [
+        "Lower",
+        "Carry a promise through tests, pseudocode and implementation to the requested endpoint. Keep the connection from each step back to its parent obligation."
+      ],
+      [
+        "Execute",
+        "Carry out the assigned change within its authorized boundary. Return what the actual caller observed and leave untested cases open."
+      ],
+      [
+        "Megistus ^ v",
+        "Repair in both directions. Trace a failed observation upward to the responsible premise, then lower the correction through every dependent it changes."
+      ],
+      [
+        "Converge",
+        "Repeat the affected checks at the destination, including the join between features. The shorthand >< requests repetition until the target is met, subject to the available authority and budget."
+      ],
+      [
+        "Recover convergence",
+        "Return an ordinary counterexample to the responsible layer. On a stalled crossing, Horus and Ada recover the saved caller. Require independent judgment of the feature and its integration before release."
+      ],
+      [
+        "Judgment states",
+        "OPEN awaits examination. MISSING_EVIDENCE lacks a deciding observation. STALE requires a fresh check. PASS and FAIL record the supported result. Retiring an empty obligation requires evidence and a retained record of the removal."
+      ]
+    ],
+    "janus": [
+      [
+        "Frame",
+        "Fix the question, recipient, scope and shared assumptions. State what would count as a decisive observation."
+      ],
+      [
+        "Fork",
+        "Give each materially different premise its own world. Retain compatible combinations when they change the work."
+      ],
+      [
+        "Project",
+        "Derive what each world requires and what it predicts. Two rivals may require the same immediate operation."
+      ],
+      [
+        "Contest",
+        "Group the rivals by what each predicts for a proposed check. Keep unknown predictions separate and look for a check on which the rivals disagree."
+      ],
+      [
+        "Share",
+        "Reuse a finding only where its assumptions, evidence and revision still apply. Count a repeated origin once."
+      ],
+      [
+        "Reconcile",
+        "Compare predictions with qualified observations. A contradiction defeats only the combination of premises that required the opposite result. Survival alone proves nothing."
+      ],
+      [
+        "Intersect",
+        "With closed, consistent coverage and at least one survivor, retain the common duties. Preserve direct obligations, exclusions and conditional work. Janus advises the caller and grants no permission to build."
+      ],
+      [
+        "Probe",
+        "Choose an observation that would distinguish the remaining rivals. If none is available, report the unresolved choice."
+      ],
+      [
+        "Bloom",
+        "Refine a live world at a new distinction while preserving its parent conditions and siblings. Name cases the refinement leaves uncovered."
+      ],
+      [
+        "Reopen",
+        "Withdraw a premise or receipt and restore alternatives defeated solely by it. Recheck dependent conclusions before using them again."
+      ],
+      [
+        "Positive and Negative Janus in Workshop",
+        "Develop a plausible alternative, then seek a case where its premises hold and its predicted consequence fails. Keep the counterexample available to the caller."
+      ],
+      [
+        "Opus Facio 1.2",
+        "Compare supplied worlds and observations in a bounded packet. Return the survivors, common duties, conditional work and any deciding check."
+      ],
+      [
+        "Shared run",
+        "Run executable rivals together until their states diverge. Rejoin branches when they reach the same state again."
+      ],
+      [
+        "Sieve",
+        "Searches share the surviving rivals. An observation that rules out a rival in one search eliminates it across the set."
+      ],
+      [
+        "Enclose and prove",
+        "Enclose follows a shared search until each rival has a witness or agrees across the named states. Prove can strengthen that agreement to all inputs or expose a further distinguishing run."
+      ],
+      [
+        "Comparison outcomes",
+        "A witness separates rivals (told), all inputs give the same answer (proven), or the named state classes agree (same). Only unresolved comparison (open) holds release at this check."
+      ]
+    ],
+    "archimedes": [
+      [
+        "Decoder",
+        "Map observations to required answers. If identical observations demand different answers, return the conflicting pair."
+      ],
+      [
+        "Interactions",
+        "List which combinations of factors each feasible experiment exercises. Use the gaps to find interactions no test reaches."
+      ],
+      [
+        "Reduce cases",
+        "Keep a representative only where the obligations and every supplied model’s verdict agree across the class."
+      ],
+      [
+        "Minimum suite",
+        "Find the smallest number of experiments covering the frozen requirements under equal cost. The search is limited to the supplied finite inventory."
+      ],
+      [
+        "Fit",
+        "Keep each proposed answer compatible with the evidence. Report all survivors when several remain."
+      ]
+    ],
+    "ariadne": [
+      [
+        "Ruling",
+        "Identify the state, first divergence, status of the relevant checks, fault class and approval point. Send the evidence to the owner of the affected epoch."
+      ],
+      [
+        "The gate before Horus",
+        "Inspect a disputed or changed gate before the supervisor resumes. Identify what the witnesses establish and leave the repair to its owner."
+      ]
+    ],
+    "daedalus": [
+      [
+        "Negative Construction",
+        "Try to reach the intended result with what the recipient can already see, remember or retrieve. Stop if direct use or a reference suffices."
+      ],
+      [
+        "Regress",
+        "Work backward one attainable result at a time. Locate the information, authority or capability missing from the previous step."
+      ],
+      [
+        "Generate the alteration",
+        "Change the smallest responsible part of the design. Challenge the join with a case that would have failed under the old arrangement."
+      ],
+      [
+        "Deliver",
+        "Return the revised route and its deciding observation, or identify the obstruction that still prevents passage."
+      ]
+    ],
+    "jacquard": [
+      [
+        "Recover authority",
+        "Separate the requested result from choices left to the builder. Preserve the owner’s qualifications when splitting a request into rows."
+      ],
+      [
+        "Make and carry the rubric",
+        "Set the criteria before inspecting the candidate. Follow each criterion into the work and each consequential action back to its authority."
+      ],
+      [
+        "Return the finding",
+        "Identify the row, expected effect, observation and remaining discrepancy. Give the caller enough information to reopen the right duty."
+      ]
+    ],
+    "horus": [
+      [
+        "Admit the commission",
+        "Bind the approved work, execution conditions and release criteria to this run. Resolve missing authority before dispatch."
+      ],
+      [
+        "Operate the spool",
+        "Divide the work into epochs, dispatch ready steps and match each return to its waiting caller. Defer blocked work without losing its place."
+      ],
+      [
+        "Compose and heal",
+        "Join the generated work and examine failures against the original criteria. Send a bounded correction through the affected checks."
+      ],
+      [
+        "Swarm delivery and wiring",
+        "Assign independent work to separate workers. At integration, test the exchanges between their outputs as well as the outputs themselves."
+      ],
+      [
+        "Close the round",
+        "Check what reached the recipient. Keep an unfinished occurrence attached to its original caller until it is resolved or explicitly held."
+      ]
+    ],
+    "supergit": [
+      [
+        "Capture and position",
+        "Preserve the original input and bind each address to its revision and position. A later change remains traceable to the earlier object."
+      ],
+      [
+        "Correspondence",
+        "Follow a requirement into its implementation and trace a changed implementation back to what authorized it."
+      ],
+      [
+        "Scan and trace",
+        "Locate revisions and receipts for a changed object. Compare the affected readers with those that depended on the old state."
+      ],
+      [
+        "Selective recheck",
+        "Reopen the work whose evidence changed. If the dependency map is incomplete, widen the check before trusting an earlier result."
+      ],
+      [
+        "Patch approval and commit lookup",
+        "Freeze the permitted change and verify the exact tested result. Recover the recorded contract from the commit when reviewing it later."
+      ]
+    ],
+    "legis": [
+      [
+        "Admit and compile",
+        "Check the work population and turn its dependencies into an ordered program. Include the conditions under which a failed step returns for healing."
+      ]
+    ],
+    "specgen": [
+      [
+        "Workshop tickets",
+        "Identify the next unresolved decision and give the worker the relevant evidence. Reconcile its return with the other rows before settling the specification."
+      ]
+    ],
+    "testgen": [
+      [
+        "Feature tests",
+        "Translate a row into cases that expose both acceptable and unacceptable behavior. Keep a whole-system check where features interact."
+      ]
+    ],
+    "codegen": [
+      [
+        "Feature code",
+        "Write the determined parts from approved rows. Return unresolved choices to the caller instead of silently choosing behavior."
+      ]
+    ],
+    "healing": [
+      [
+        "Compiler diagnostics and repair",
+        "Compile the affected feature and group related diagnostics. Use the location and the governing obligation to propose a correction, then repeat the behavioral check."
+      ]
+    ],
+    "chiron": [
+      [
+        "Execution ledgers",
+        "Initialize the run record, record exchanges and examine coverage and overhead. Missing observations leave the corresponding activity unverified."
+      ]
+    ],
+    "patron": [
+      [
+        "Roles and spells",
+        "The caller gives a Patron a job and receives its result. Ada’s Parallax is a spell. Bind, Order and Select are parts of her decision procedure. Combining operations for a particular job does not make the combination a new dictionary entry."
+      ]
+    ]
+  },
+  "modules": {
+    "ada": "lovelace",
+    "daedalus": "daedalus",
+    "archimedes": "archimedes",
+    "ariadne": "ariadne",
+    "janus": "janus",
+    "hecate": "triple-hecate",
+    "megistus": "trismegistus",
+    "horus": "horus",
+    "chiron": "chiron-ledgers",
+    "jacquard": "jacquard",
+    "legis": "legis",
+    "testgen": "testgen",
+    "codegen": "codegen",
+    "specgen": "specgen",
+    "supergit": "supergit",
+    "healing": "oraclecompiler"
+  },
+  "references": {
+    "chiron-ledgers": "https://github.com/andyfunke/horus/tree/46957049853a02d2de0da3470586bb647037a079",
+    "horus": "https://github.com/andyfunke/horus/tree/80813ea3f6705197e3c248b7c2582172a204e83d",
+    "jacquard": "https://github.com/andyfunke/jacquard/tree/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed",
+    "janus": "https://github.com/andyfunke/janus/tree/5f4f0ba0a008d8f113f38ae7d66c4ad3b77ff3b1",
+    "lovelace": "https://github.com/andyfunke/lovelace/tree/d4969169c5fc6113706b7add98289396d0b42083",
+    "supergit": "https://github.com/andyfunke/supergit/tree/fe0e965351efcf8777651894783e77f3f55f4c85",
+    "triple-hecate": "https://github.com/andyfunke/triple-hecate/tree/e4b0f8324d500c771400379dad6e273ff06974c6",
+    "trismegistus": "https://github.com/andyfunke/trismegistus/tree/1edc943df33cb28ff9147183e79ea727198ddf48",
+    "legis": "https://github.com/andyfunke/Legis/tree/521293b8323907ac6a57470984561ccf6411cf9c",
+    "ariadne": "https://github.com/andyfunke/ariadne/tree/33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0",
+    "archimedes": "https://github.com/andyfunke/archimedes/tree/678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+    "testgen": "https://github.com/andyfunke/testgen/tree/4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+    "codegen": "https://github.com/andyfunke/codegen/tree/0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+    "oraclecompiler": "https://github.com/andyfunke/oracle-compiler/tree/3052c17a93e015ebda8159e620239a1fdfa383f6",
+    "daedalus": "https://github.com/andyfunke/daedalus/tree/d0b58a2d147845c3d8c58bbcdb6da13e773423c9",
+    "specgen": "https://github.com/andyfunke/specgen/tree/ac1d54a3cd55062caf2b9639bdddb9c19d540a27"
+  },
+  "calibrate": "https://github.com/andyfunke/trismegistus/blob/5d6696409c3e6c9725dc4444979ad9da62865b7c/skills/trismegistus/SKILL.md#L10"
+}

@@ -1,6 +1,6 @@
 {
   "document": "master.html",
-  "count": 29,
+  "count": 41,
   "entries": {
     "luther:39602d818b9949c2d05a": {
       "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
@@ -175,6 +175,78 @@
       "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
       "source": "article-healing.html",
       "basis": "Original definition"
+    },
+    "luther:776a63b9882fd7ac117e": {
+      "pin": "luther:776a63b9882fd7ac117e@803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+      "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a",
+      "source": "article-decompose.html",
+      "basis": "Reading edition"
+    },
+    "luther:32ccfcefbf0538613cd0": {
+      "pin": "luther:32ccfcefbf0538613cd0@822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+      "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b",
+      "source": "article-enumerate.html",
+      "basis": "Reading edition"
+    },
+    "luther:f33131875db8a8963689": {
+      "pin": "luther:f33131875db8a8963689@54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
+      "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18",
+      "source": "article-boundary.html",
+      "basis": "Reading edition"
+    },
+    "luther:0f2e329c6a7b8f4811a4": {
+      "pin": "luther:0f2e329c6a7b8f4811a4@7afd15357184acde95a7263d84c8446096b59c41e742dde5c289eefa3f486da6",
+      "revision": "7afd15357184acde95a7263d84c8446096b59c41e742dde5c289eefa3f486da6",
+      "source": "glossary.html#article-washing-machine-cycle",
+      "basis": "Reading edition"
+    },
+    "luther:0b89d974f7e5738aed42": {
+      "pin": "luther:0b89d974f7e5738aed42@fc862267e03e62a31e1295144705cc94a9b341c7409e09829615a21960d301bb",
+      "revision": "fc862267e03e62a31e1295144705cc94a9b341c7409e09829615a21960d301bb",
+      "source": "glossary.html#article-hashkey",
+      "basis": "Reading edition"
+    },
+    "luther:fb1ee1098c0661397785": {
+      "pin": "luther:fb1ee1098c0661397785@6db36a067b8e314e807d85bcfb7c8425190d6708e045dfcc70433ce600f5bf47",
+      "revision": "6db36a067b8e314e807d85bcfb7c8425190d6708e045dfcc70433ce600f5bf47",
+      "source": "glossary.html#article-collision",
+      "basis": "Reading edition"
+    },
+    "luther:701bdf592d772bbdf26c": {
+      "pin": "luther:701bdf592d772bbdf26c@31bfa1659e33858708b10ad66b59de8a2ebc0c8ae9509d49328754ef7ef4df4d",
+      "revision": "31bfa1659e33858708b10ad66b59de8a2ebc0c8ae9509d49328754ef7ef4df4d",
+      "source": "glossary.html#article-informance",
+      "basis": "Reading edition"
+    },
+    "luther:bcec70b17f65e3b67eaf": {
+      "pin": "luther:bcec70b17f65e3b67eaf@a00acc37999ec1d0dcb40541a120fb36aa185c6ba5e2a4634a3d2d9018343f71",
+      "revision": "a00acc37999ec1d0dcb40541a120fb36aa185c6ba5e2a4634a3d2d9018343f71",
+      "source": "glossary.html#article-handshake-receipt",
+      "basis": "Reading edition"
+    },
+    "luther:85a7836fcc11867620cb": {
+      "pin": "luther:85a7836fcc11867620cb@7113f6f9dd510f57651f31c70a1496d8e5892cce4df2981c84e367fd558be5b0",
+      "revision": "7113f6f9dd510f57651f31c70a1496d8e5892cce4df2981c84e367fd558be5b0",
+      "source": "glossary.html#article-demerit",
+      "basis": "Reading edition"
+    },
+    "luther:1bf9b593de05ac6793c8": {
+      "pin": "luther:1bf9b593de05ac6793c8@7c05e3795916d366b0dd9603bb6a33785ebc73dcf1119fd3e89a200d2955aea3",
+      "revision": "7c05e3795916d366b0dd9603bb6a33785ebc73dcf1119fd3e89a200d2955aea3",
+      "source": "glossary.html#article-oneshot",
+      "basis": "Reading edition"
+    },
+    "luther:ceada39b4a242ab58567": {
+      "pin": "luther:ceada39b4a242ab58567@563c7256a6bd56e43dc2444ec1c0b0634afa37d9d795b09c28afc0e950b413c9",
+      "revision": "563c7256a6bd56e43dc2444ec1c0b0634afa37d9d795b09c28afc0e950b413c9",
+      "source": "glossary.html#article-chiron",
+      "basis": "Reading edition"
+    },
+    "luther:1e38836dbc5d1a86efb1": {
+      "pin": "luther:1e38836dbc5d1a86efb1@bc97a81788bc6dd74da72b2a0588e88d2c65d100ac1befc886dcb226a6f33a65",
+      "revision": "bc97a81788bc6dd74da72b2a0588e88d2c65d100ac1befc886dcb226a6f33a65",
+      "source": "glossary.html#article-wrappers",
+      "basis": "Reading edition"
     }
   }
 }

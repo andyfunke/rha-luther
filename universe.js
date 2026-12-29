@@ -1,13 +1,17 @@
 const byId = id => document.getElementById(id);
 const form=byId('lookup'), field=byId('keyword'), menu=byId('matches');
 if(form){
- const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ const normalize=s=>s.toLowerCase().replace(/[^a-z0-9^<>]+/g,' ').trim();
  function preview(){
   const q=normalize(field.value);
   menu.replaceChildren();
   if(!q)return;
   const words=q.split(' ');
   const rank=([title,path,kind,body])=>{
+   if(/[<>^]/.test(q)){
+    const pattern=q.replace(/\s/g,'');
+    return (title+' '+body).toLowerCase().replace(/\s/g,'').includes(pattern)?0:4;
+   }
    const name=normalize(title);
    if(name===q)return 0;
    if(name.startsWith(q))return 1;

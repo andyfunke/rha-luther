@@ -34,6 +34,34 @@
     "testgen": "topics/testgen.json",
     "codegen": "topics/codegen.json",
     "mechanicalgen": "topics/mechanicalgen.json",
-    "healing": "topics/healing.json"
+    "healing": "topics/healing.json",
+    "decompose": "topics/decompose.json",
+    "enumerate": "topics/enumerate.json",
+    "boundary": "topics/boundary.json"
+  },
+  "reading_paths": {
+    "principles": [
+      "superlativity",
+      "coherence",
+      "convergence"
+    ],
+    "invariants": [
+      "decompose",
+      "enumerate",
+      "recursion",
+      "boundary",
+      "convergence"
+    ]
+  },
+  "supplement": {
+    "washing-machine-cycle": "glossary.html#article-washing-machine-cycle",
+    "hashkey": "glossary.html#article-hashkey",
+    "collision": "glossary.html#article-collision",
+    "informance": "glossary.html#article-informance",
+    "handshake-receipt": "glossary.html#article-handshake-receipt",
+    "demerit": "glossary.html#article-demerit",
+    "oneshot": "glossary.html#article-oneshot",
+    "chiron": "glossary.html#article-chiron",
+    "wrappers": "glossary.html#article-wrappers"
   }
 }

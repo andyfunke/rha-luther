@@ -1,6 +1,6 @@
 """Export the approved definition edition. Only the explicit catalogue feeds readers."""
 from pathlib import Path
-import json, html, re
+import json, html, re, hashlib
 from html import escape as esc
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'tools/edition'
@@ -13,6 +13,40 @@ def pin(t):
     return t['key']+'@'+t['revision']
 assert len({pin(t) for t in topics.values()}) == len(rows)
 files = {}
+reading=json.loads((SRC/'reading.json').read_bytes())
+companion=json.loads((SRC/'companion.json').read_bytes())
+invariants=['decompose','enumerate','recursion','boundary','convergence']
+principles=['superlativity','coherence','convergence']
+assert list(companion)[:5]==invariants
+tools=list(companion)[5:]
+original_ids=set(topics)
+additional=reading['entries']
+def digest(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+
+# Shared invariants have one definition. The companion supplies the worked material.
+examples={}
+for key in invariants:
+    title,examples[key]=companion[key]
+    if key not in topics:
+        record=json.loads((ROOT/'agent/topics'/(key+'.json')).read_bytes())
+        topics[key]=record['topic']
+        if key=='enumerate' and topics[key]['title']=='Enumerate':
+            topics[key]['title']=title
+        rows.append(record)
+    assert topics[key]['title']==title and topics[key]['id']==key
+for key,item in additional.items():
+    assert key not in topics
+    section='Working vocabulary'
+    topic=dict(item,id=key,section=section,key='luther:'+digest(['reading',key])[:20],
+               revision=digest(item),sources=['edition'],status='Reading edition')
+    topics[key]=topic
+    rows.append(dict(topic=topic,sources={'edition':dict(title='Luther · owner-selected terminology')}))
+assert set(reading['notes'])==set(topics)
+assert set(reading['modules'].values())==set(reading['references'])
+assert set(reading['abilities'])==set(reading['modules'])|{'patron'}
+assert len({pin(t) for t in topics.values()})==len(topics)
+
 revision = '2da866eb1b0df76ece071674b0a73a9321d89b6f'
 package = 'https://github.com/andyfunke/constellation/tree/'+revision
 source_root = package.replace('/tree/', '/blob/')+'/'
@@ -28,15 +62,35 @@ def data(name, obj):
 def link(url, title):
     return f'<a href="{esc(url)}">{esc(title)}</a>'
 def article(t):
+    if t['id'] in additional:
+        return 'glossary.html#article-'+t['id']
     return 'article-'+t['id']+'.html'
 def entry(t):
     return link(article(t),t['title'])
 def source(v):
     title = link(v['url'],v['title']) if v.get('url') else esc(v['title'])
     return title + (' · <code>'+esc(v['sha256'])+'</code>' if v.get('sha256') else '')
+def ability_list(key):
+    pairs=reading['abilities'].get(key,[])
+    if not pairs:
+        return ''
+    info='<h3>Spells and abilities</h3>' if key=='patron' else '<h3>Operations and usage</h3>'
+    info+='<dl>'+''.join('<dt><strong>'+esc(title)+'</strong></dt><dd>'+esc(body)+'</dd>' for title,body in pairs)+'</dl>'
+    if key in reading['modules']:
+        module=reading['modules'][key]
+        info+='<p class="meta">'+link(reading['references'][module],module+' · registered source')+'</p>'
+    if key=='megistus':
+        info+='<p class="meta">'+link(reading['calibrate'],'Standalone calibration instructions')+'</p>'
+    return info
+
 def definition(r):
     t = r['topic']
-    extra = r.get('article','')
+    key=t['id']
+    extra = '<p>'+esc(reading['notes'][key])+'</p>'+examples.get(key,'')+ability_list(key)+r.get('article','')
+    if key in invariants:
+        extra='<span id="guide-'+key+'"></span>'+extra
+    if key=='patron':
+        extra+='<p>'+link('master.html#abilities','Explore the Patron reference')+'</p>'
     if t['id']=='constellation':
         extra += edition
     if t['id']=='ada':
@@ -58,7 +112,7 @@ for t in topics.values():
 menu = ''.join(link('definitions.html#section-'+str(i),g) for i,g in enumerate(groups,1))
 nav = '<a href="index.html">Main page</a><a href="glossary.html">Glossary</a><a href="master.html">Full text</a><a href="sources.html">Sources</a>'
 def page(title, body, script=True):
-    js = '<script defer src="lookup.js?v=core29"></script>' if script else ''
+    js = '<script defer src="lookup.js?v=reading1"></script>' if script else ''
     search = '<form id="lookup" role="search" action="glossary.html"><input name="q" type="search" aria-label="Search definitions" placeholder="Search the RHA wiki" autocomplete="off" id="keyword"><button>Search</button><div id="matches" aria-live="polite"></div></form>' if script else ''
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} · RHA Wiki</title>
@@ -77,10 +131,11 @@ files['universe.css']=(SRC/'site.css').read_text('utf8')+"""
 """
 lookup_script="""const q=document.querySelector('#keyword'),out=document.querySelector('#matches')
 function update(){
- const term=q.value.toLowerCase().trim()
+ const normalize=value=>value.toLowerCase().trim().replace(/\\s*([\\^<>])\\s*/g,'$1')
+ const term=normalize(q.value)
  out.replaceChildren()
  if(!term)return
- const hits=subjects.filter(t=>[t.title,...t.aliases,t.definition].some(v=>v.toLowerCase().includes(term)))
+ const hits=subjects.filter(t=>[t.title,...t.aliases,t.definition].some(v=>normalize(v).includes(term)))
  hits.sort((a,b)=>Number(b.title.toLowerCase().startsWith(term))-Number(a.title.toLowerCase().startsWith(term)))
  for(const t of hits){const a=document.createElement('a');a.href=t.href;a.textContent=t.title;out.append(a)}
  if(!hits.length)out.textContent='No matching definition'
@@ -102,17 +157,26 @@ home="""<a class="entire" href="master.html"><strong>Entire wiki · One page</st
 <h2 id="wiki-contents">Contents</h2>"""
 for i,(name,group) in enumerate(groups.items(),1):
     home+=f'<section id="section-{i}"><h3>{esc(name)}</h3><ul class="toc">'+''.join('<li>'+entry(t)+'</li>' for t in group)+'</ul></section>'
-files['definitions.html']=page('RHA definitions',home)
+
 files['index.html']=(SRC/'front.html').read_text('utf8')
-companion=json.loads((SRC/'companion.json').read_bytes())
-invariants=list(companion)[:5]
-tools=list(companion)[5:]
 def article_list(keys):
     return ' · '.join(link('article-'+key+'.html',companion[key][0]) for key in keys)
 def chapters(keys):
     return ''.join(f'<section id="guide-{key}"><h2>{link("article-"+key+".html",companion[key][0])}</h2>{companion[key][1]}</section>' for key in keys)
-intro='<p>Apply these five operations to the same undertaking. They can recur in different orders as evidence changes.</p>'
-files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1>'+intro+article_list(invariants)+chapters(invariants))
+def reading_paths(master):
+    def links(keys):
+        return ' · '.join(link('#article-'+key if master else article(topics[key]),topics[key]['title']) for key in keys)
+    return ('<section id="three-principles"><h2>Three principles</h2><p>'+links(principles)+'</p>'
+            '<p>Does the proposal improve the present situation? Can its obligations hold together? Did the intended result reach its recipient?</p></section>'
+            '<section id="five-invariants"><h2>Five invariants</h2><p>'+links(invariants)+'</p>'
+            '<p>Separate the duties, enumerate the cases, revisit unresolved parts, mark their boundaries and check the assembled result.</p></section>'
+            '<section id="abilities"><h2>Patron spells and abilities</h2><p>Choose a role to see its operations. The shorthand depends on the Patron. '
+            +link('#article-hecate' if master else 'article-hecate.html','Hecate ^ v')+' expands then contracts. '
+            +link('#article-megistus' if master else 'article-megistus.html','Megistus ^ v')+' repairs in both directions. Add &gt;&lt; to request iteration to convergence.</p><p>'
+            +links(reading['abilities'])+'</p></section>')
+files['definitions.html']=page('RHA definitions',home.replace('<h2 id="wiki-contents">',reading_paths(False)+'<h2 id="wiki-contents">'))
+files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1>'+reading_paths(False)+
+    ''.join('<h3>'+entry(topics[k])+'</h3><p>'+esc(topics[k]['definition'])+'</p>'+examples[k] for k in invariants if k!='convergence'))
 
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
 assert f"const rev='{revision}'" in files['patron-rail.html']
@@ -120,8 +184,8 @@ essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
 governer=(SRC/'governer.html').read_text('utf8')
 files['article-governer.html']=page('Governer','<h1>Governer</h1>'+governer+'<p>'+link('master.html#governer','Read in the master page')+'</p>')
-contents = ('<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins</p>'
-            '<ul><li><a href="#five-invariants">Five invariants</a> · '+article_list(invariants)+'</li>'
+contents = ('<h1>Recursive Healing Algorithm</h1><p>41 definitions · 29 original entries, 3 further invariants and 9 new terms</p>'
+            '<ul><li><a href="#three-principles">Three principles</a> · <a href="#five-invariants">Five invariants</a> · <a href="#abilities">Patron spells and abilities</a></li>'
             '<li><a href="#why-patrons">Why Patrons?</a> · <a href="why-patrons.html">Standalone article</a></li>'
             '<li><a href="#governer">Governer</a> · <a href="article-control-theory.html">Control theory</a> · <a href="#article-ada">Ada Lovelace</a></li>'
             '<li><a href="#tools">Tools</a> · '+article_list(tools)+'</li>'
@@ -150,7 +214,7 @@ style += """
 contents = contents.replace('<ul>', '<ul><li><a href="#read-with-ai">Use Luther with your own AI · Prompts and installation</a></li>', 1)
 contents = contents.replace('<li><a href="patron-rail.html">', '<li><a href="#article-constellation">Constellation · '+revision[:7]+'</a> · <a href="patron-rail.html">')
 files['master.html']=page('Complete RHA compendium',contents+welcome+
-    '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
+    reading_paths(True)+
     '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
     '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
     '<h2>Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',False)
@@ -161,19 +225,21 @@ files['glossary.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r)
 files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
 for r in rows:
     t=r['topic']
+    if t["id"] in additional:
+        continue
     files[article(t)]=page(t['title'],definition(r).replace('<h2 ','<h1 ').replace('</h2>','</h1>')+'<p>'+link('glossary.html','All definitions')+'</p>')
-    data('agent/topics/'+t['id']+'.json',r)
+    if t['id'] in original_ids:
+        data('agent/topics/'+t['id']+'.json',r)
 data('agent/topics/constellation.json',dict(next(r for r in rows if r['topic']['id']=='constellation'),
      published_edition=dict(revision=revision, package=package, rail='patron-rail.html', body=edition)))
 for key,(title,body) in companion.items():
     name='article-'+key+'.html'
     back=link('master.html#guide-'+key,'Read in the master page')
-    if key in topics:
-        files[name]=files[name].replace('</section>', '</section>'+body+'<p>'+back+'</p>',1)
-    else:
-        files[name]=page(title,'<h1>'+esc(title)+'</h1>'+body+'<p>'+back+'</p>')
     if key in invariants:
         files[name]=files[name].replace('</div><footer','<p>'+link('article-principles.html','Five invariants')+'</p></div><footer')
+    else:
+        files[name]=page(title,'<h1>'+esc(title)+'</h1>'+body+'<p>'+back+'</p>')
+
 data('agent/topics/governer.json',dict(title='Governer',article='article-governer.html',master='master.html#governer',
     related=['article-control-theory.html','article-ada.html','article-governor.html'],body=governer))
 data('agent/graph.json',dict(topics=topics))
@@ -186,18 +252,26 @@ def add_term(title, description, href, status, aliases=()):
 for t in topics.values():
     extra={'patron':['Patrons','agent aliases'],'hecate':['Hecate'],'testgen':['Mechanical TestGen'],
            'codegen':['Mechanical CodeGen'],'healing':['Self Healing'],'rha':['Recursive Healing Algorithm']}.get(t['id'],[])
-    add_term(t['title'],t['definition'],article(t),'Definition',t['aliases']+extra)
-for key in invariants:
-    name,body=companion[key]
-    if key not in topics:
-        add_term(name,html.unescape(re.sub('<[^>]*>','',body.split('</p>')[0])),'article-'+key+'.html','Invariant')
+    k=t['id']
+    names=[a for a,b in reading['abilities'].get(k,[])]
+    owner={'ada':'Ada','hecate':'Hecate','megistus':'Megistus'}.get(k,t['title'])
+    names.extend(owner+' '+name for name in tuple(names) if not name.startswith(owner))
+    if k=='hecate':
+        names+=['Hecate Recompose','Hecate ^v','^ v','^v','^v><','^ v ><','Hecate ^v><','Hecate ^ v ><']
+    if k=='megistus':
+        names+=['Megistus','Megistus ^v','^ v','^v','><','^v><','^ v ><','Megistus ^v><','Megistus ^ v ><']
+    if k=='patron':
+        names+=['Patron roles','Patron spells and abilities']
+    add_term(t['title'],t['definition'],article(t),'Definition',list(dict.fromkeys(t['aliases']+extra+names)))
 add_term('Why Patrons?', 'How the defining act of a Patron explains a procedure.', 'why-patrons.html','Guide')
 assert len({t['title'].casefold() for t in terms})==len(terms)
 def ordered(seq):
     return sorted(seq,key=lambda x:x['title'].casefold())
-home_groups={'Core definitions':[entry(t) for t in ordered(topics.values())],
+home_groups={'Core definitions':[entry(t) for t in ordered(topics.values()) if t['id'] in original_ids],
+    'Three principles':[entry(topics[k]) for k in principles],
+    'Working vocabulary':[entry(topics[k]) for k in additional],
     'Five invariants':[link('article-principles.html','Five invariants')]+[link('article-'+k+'.html',companion[k][0]) for k in invariants],
-    'Patron guides':[link('why-patrons.html','Why Patrons?'),link('patron-rail.html','Patron rail'),link('article-governer.html','Governer')],
+    'Patron guides':[link('master.html#abilities','Patron spells and abilities'),link('why-patrons.html','Why Patrons?'),link('patron-rail.html','Patron rail'),link('article-governer.html','Governer')],
     'Tools':[link('article-'+k+'.html',companion[k][0]) for k in tools]}
 sidenav=sections=''
 for i,(g,links) in enumerate(home_groups.items(),1):
@@ -205,7 +279,7 @@ for i,(g,links) in enumerate(home_groups.items(),1):
     sidenav+=link('#'+anchor,g)
     sections+=f'<h2 id="{anchor}">{esc(g)}</h2><p>'+' · '.join(links)+'</p>'
 # Retain incoming fragment links from the earlier navigation.
-old_ids=['section-4']+['section-'+str(i) for i in range(len(home_groups)+1,18)]
+old_ids=['section-'+str(list(home_groups).index('Tools')+1)]+['section-'+str(i) for i in range(len(home_groups)+1,18)]
 jump=' · '.join(link('#'+('tools' if g=='Tools' else 'section-'+str(i)),g) for i,g in enumerate(home_groups,1))
 files['index.html']=front.replace('<!-- subject navigation -->',sidenav).replace('<!-- subject list -->',
     ''.join(f'<span id="{i}"></span>' for i in old_ids)+'<p>'+jump+'</p>'+sections)
@@ -217,9 +291,9 @@ files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1
     '<li>'+link(t['href'],t['title'])+'</li>' for t in ordered(terms))+'</ul>')
 files['lookup.js']='const subjects='+json.dumps(terms,ensure_ascii=False)+';\n'+lookup_script
 files['catalog.js']='const catalog='+json.dumps([[t['title'],t['href'],t['status'],' '.join(t['aliases']+[t['definition']])] for t in terms],ensure_ascii=False)+';\n'
-data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
-data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics}))
-original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}
+data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t),url=article(t),explanation=reading['notes'][t['id']],abilities=reading['abilities'].get(t['id'],[])) for t in topics.values()])
+data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics if i not in additional},reading_paths=dict(principles=principles,invariants=invariants),supplement={i:article(topics[i]) for i in additional}))
+original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition' if t['id'] in original_ids else 'Reading edition') for t in topics.values()}
 data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries=original))
 for name in ['index.html','luther.html','alphabetical.html','catalog.js','lookup.js','glossary.html','master.html']:
     assert not re.search(r'(?i)featuregen|megistus[.]code|artifactgen|researchgen|202 entries|id="compendium"',files[name]),name

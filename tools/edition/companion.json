@@ -1,23 +1,23 @@
 {
   "decompose": [
     "Decomposition",
-    "<p>Separate a compound promise into individually addressable obligations while retaining their joint effect.</p><h3>Procedure</h3><p>Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.</p><h3>Example</h3><p>Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.</p>"
+    "<h3>Procedure</h3><p>Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.</p><h3>Example</h3><p>Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.</p>"
   ],
   "enumerate": [
     "Enumeration",
-    "<p>Hecate makes consequential cases explicit within the authorized slice. The output is an addressable population that another procedure can consume.</p><h3>Procedure</h3><p>For a feature or ROOT, turn accepted obligations into numbered test sentences. Identify domain boundaries, refusals, interactions and conditions under which state must remain unchanged.</p><h3>Example</h3><p>An empty order, an odd final page and a Boolean presented as a page count exercise different obligations.</p>"
+    "<h3>Procedure</h3><p>For a feature or ROOT, turn accepted obligations into numbered test sentences. Identify domain boundaries, refusals, interactions and conditions under which state must remain unchanged.</p><h3>Example</h3><p>An empty order, an odd final page and a Boolean presented as a page count exercise different obligations.</p>"
   ],
   "recursion": [
     "Recursion",
-    "<p>Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.</p><h3>Procedure</h3><p>Bind the parent obligation and the new information sought. Reopen only the affected decisions. Stop on attainment, unchanged premise, missing authority or spent allowance.</p><h3>Example</h3><p>A failing test can reveal a bug in the observer. Qualify the observer, then rerun the original case against it.</p>"
+    "<h3>Procedure</h3><p>Bind the parent obligation and the new information sought. Reopen only the affected decisions. Stop on attainment, unchanged premise, missing authority or spent allowance.</p><h3>Example</h3><p>A failing test can reveal a bug in the observer. Qualify the observer, then rerun the original case against it.</p>"
   ],
   "boundary": [
     "Demarcation",
-    "<p>Identify where a responsibility, authority, input or writable region begins and ends.</p><h3>Procedure</h3><p>Assign an owner and a permitted transformation to each affected scope. Protect neighboring obligations and the evidence used to judge the change.</p><h3>Example</h3><p>A repair worker may change the billing function. Editing its expected price would change the acceptance standard.</p>"
+    "<h3>Procedure</h3><p>Assign an owner and a permitted transformation to each affected scope. Protect neighboring obligations and the evidence used to judge the change.</p><h3>Example</h3><p>A repair worker may change the billing function. Editing its expected price would change the acceptance standard.</p>"
   ],
   "convergence": [
     "Convergence",
-    "<p>The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.</p><h3>Procedure</h3><p>Bind the claim to an actual revision and observation. Check the result at its destination and trace it back to the source promise. Preserve any unmet duty even if the intermediate checks are green.</p><h3>Example</h3><p>Tests may establish a correct library while the installer loads an older copy. The library and the installed application have different convergence horizons.</p>"
+    "<h3>Procedure</h3><p>Bind the claim to an actual revision and observation. Check the result at its destination and trace it back to the source promise. Preserve any unmet duty even if the intermediate checks are green.</p><h3>Example</h3><p>Tests may establish a correct library while the installer loads an older copy. The library and the installed application have different convergence horizons.</p>"
   ],
   "loom": [
     "Jacquard’s Loom",

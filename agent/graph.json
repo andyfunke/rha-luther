@@ -423,6 +423,240 @@
       ],
       "aliases": [],
       "status": "Pinned procedure"
+    },
+    "decompose": {
+      "id": "decompose",
+      "title": "Decomposition",
+      "section": "Principles",
+      "status": "Doctrine",
+      "definition": "Separate a compound promise into individually addressable obligations while retaining their joint effect.",
+      "procedure": "Identify the result, its producers, its readers and the conditions which must remain shared. Keep a root check that survives the split.",
+      "example": "Sheet count and billing can be built independently. The conversion from pages to sheets remains an obligation of their composition.",
+      "sources": [
+        "portfolio"
+      ],
+      "related": [
+        "jacquard",
+        "contract",
+        "root",
+        "rha-techno-charter"
+      ],
+      "referenced_by": [
+        "principles",
+        "rha-techno-charter"
+      ],
+      "rails": [],
+      "key": "luther:776a63b9882fd7ac117e",
+      "aliases": [],
+      "relations": {
+        "jacquard": "see also",
+        "contract": "see also",
+        "root": "see also",
+        "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
+      },
+      "revision": "803bc7142e955ff63901f420e7ebaa8b32fac7d57fcc24a86f182d45f54a193a"
+    },
+    "enumerate": {
+      "id": "enumerate",
+      "title": "Enumeration",
+      "section": "Patron operations",
+      "status": "Pinned procedure",
+      "definition": "Hecate makes consequential cases explicit within the authorized slice. The output is an addressable population that another procedure can consume.",
+      "procedure": "For a feature or ROOT, turn accepted obligations into numbered test sentences. Identify domain boundaries, refusals, interactions and conditions under which state must remain unchanged.",
+      "example": "An empty order, an odd final page and a Boolean presented as a page count exercise different obligations.",
+      "sources": [
+        "hecate",
+        "schedule"
+      ],
+      "related": [
+        "hecate",
+        "testgen",
+        "controls",
+        "rha-techno-capability"
+      ],
+      "referenced_by": [
+        "principles",
+        "hecate",
+        "testgen",
+        "census",
+        "actor-testgen",
+        "rha-techno-capability"
+      ],
+      "rails": [
+        "tests"
+      ],
+      "patron": "hecate",
+      "key": "luther:32ccfcefbf0538613cd0",
+      "aliases": [],
+      "relations": {
+        "hecate": "performed by",
+        "testgen": "see also",
+        "controls": "see also",
+        "rha-techno-capability": "Separate inference from the work of selecting, preserving and checking each assignment."
+      },
+      "revision": "822f8917563aae42f465a231204bb380e0c0a73d32c46cd6b28ba28e903fc17b"
+    },
+    "boundary": {
+      "id": "boundary",
+      "title": "Demarcation",
+      "section": "Principles",
+      "status": "Doctrine",
+      "definition": "Identify where a responsibility, authority, input or writable region begins and ends.",
+      "procedure": "Assign an owner and a permitted transformation to each affected scope. Protect neighboring obligations and the evidence used to judge the change.",
+      "example": "A repair worker may change the billing function. Editing its expected price would change the acceptance standard.",
+      "sources": [
+        "portfolio"
+      ],
+      "related": [
+        "epoch",
+        "frozen",
+        "ariadne",
+        "rha-techno-charter"
+      ],
+      "referenced_by": [
+        "principles",
+        "epoch",
+        "rha-techno-charter"
+      ],
+      "rails": [],
+      "key": "luther:f33131875db8a8963689",
+      "aliases": [],
+      "relations": {
+        "epoch": "see also",
+        "frozen": "see also",
+        "ariadne": "see also",
+        "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence."
+      },
+      "revision": "54f8048a428cf18a8d86ceb8ad068aca116af4f8907bf1387e248016e48e9e18"
+    },
+    "washing-machine-cycle": {
+      "title": "Washing machine cycle",
+      "definition": "A repair loop in which each run stops at a symptom, prompting a local fix and another run while the undertaking stalls or regresses.",
+      "aliases": [
+        "Washing machine cycling"
+      ],
+      "id": "washing-machine-cycle",
+      "section": "Working vocabulary",
+      "key": "luther:0f2e329c6a7b8f4811a4",
+      "revision": "7afd15357184acde95a7263d84c8446096b59c41e742dde5c289eefa3f486da6",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "hashkey": {
+      "title": "Hashkey",
+      "definition": "A lookup key that lets a reader return to an identified unit of work and follow its relationships through a change.",
+      "aliases": [
+        "Hashkey doctrine"
+      ],
+      "id": "hashkey",
+      "section": "Working vocabulary",
+      "key": "luther:0b89d974f7e5738aed42",
+      "revision": "fc862267e03e62a31e1295144705cc94a9b341c7409e09829615a21960d301bb",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "collision": {
+      "title": "Collision",
+      "definition": "In adjudication, a collision occurs when comparable readings of the same claim conflict.",
+      "aliases": [],
+      "id": "collision",
+      "section": "Working vocabulary",
+      "key": "luther:fb1ee1098c0661397785",
+      "revision": "6db36a067b8e314e807d85bcfb7c8425190d6708e045dfcc70433ce600f5bf47",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "informance": {
+      "title": "Informance",
+      "definition": "The evidence, context or prior judgments supplied to an intelligence to shape a particular decision.",
+      "aliases": [
+        "Prompt informance"
+      ],
+      "id": "informance",
+      "section": "Working vocabulary",
+      "key": "luther:701bdf592d772bbdf26c",
+      "revision": "31bfa1659e33858708b10ad66b59de8a2ebc0c8ae9509d49328754ef7ef4df4d",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "handshake-receipt": {
+      "title": "Handshake Receipt",
+      "definition": "A record of a particular exchange between a caller and a recipient at an input or output boundary.",
+      "aliases": [],
+      "id": "handshake-receipt",
+      "section": "Working vocabulary",
+      "key": "luther:bcec70b17f65e3b67eaf",
+      "revision": "a00acc37999ec1d0dcb40541a120fb36aa185c6ba5e2a4634a3d2d9018343f71",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "demerit": {
+      "title": "Demerit",
+      "definition": "A judgment of the direction or degree of a candidate’s error that helps identify a correction.",
+      "aliases": [],
+      "id": "demerit",
+      "section": "Working vocabulary",
+      "key": "luther:85a7836fcc11867620cb",
+      "revision": "7113f6f9dd510f57651f31c70a1496d8e5892cce4df2981c84e367fd558be5b0",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "oneshot": {
+      "title": "OneShot",
+      "definition": "In OneShot mode, the rail takes a premise through specification generation, construction and delivery.",
+      "aliases": [
+        "One-shot"
+      ],
+      "id": "oneshot",
+      "section": "Working vocabulary",
+      "key": "luther:1bf9b593de05ac6793c8",
+      "revision": "7c05e3795916d366b0dd9603bb6a33785ebc73dcf1119fd3e89a200d2955aea3",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "chiron": {
+      "title": "Chiron",
+      "definition": "Chiron names the wrapper that brings Constellation’s registered procedures together.",
+      "aliases": [
+        "Chiron Constellation"
+      ],
+      "id": "chiron",
+      "section": "Working vocabulary",
+      "key": "luther:ceada39b4a242ab58567",
+      "revision": "563c7256a6bd56e43dc2444ec1c0b0634afa37d9d795b09c28afc0e950b413c9",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
+    },
+    "wrappers": {
+      "title": "Wrappers",
+      "definition": "Interfaces that connect a caller to an underlying system by supplying the controls, files or execution environment it needs.",
+      "aliases": [
+        "Wrapper"
+      ],
+      "id": "wrappers",
+      "section": "Working vocabulary",
+      "key": "luther:1e38836dbc5d1a86efb1",
+      "revision": "bc97a81788bc6dd74da72b2a0588e88d2c65d100ac1befc886dcb226a6f33a65",
+      "sources": [
+        "edition"
+      ],
+      "status": "Reading edition"
     }
   }
 }

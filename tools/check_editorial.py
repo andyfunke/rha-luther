@@ -55,7 +55,8 @@ class Tests(unittest.TestCase):
         entries=e.census()
         core = e.sg.parse((e.ROOT/"tools/edition/core.json").read_bytes())
         self.assertEqual(set(entries), {r["topic"]["id"] for r in core} |
-                         {"decompose", "enumerate", "boundary"})
+                         {"decompose", "enumerate", "boundary"} |
+                         set(e.sg.parse((e.ROOT/"tools/edition/reading.json").read_bytes())["entries"]))
         for record in entries.values():
             state,replies=simulate(record)
             self.assertEqual(state["status"],"UNVERIFIED")
