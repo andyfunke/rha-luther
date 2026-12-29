@@ -526,5 +526,273 @@
   "boundary": {
     "pin": "luther:190f0a85ab0f8d0f74bb@f978637e194d5467a79799a4f4a6772b3e7d1555ad10d7954ffde785a8d73888",
     "text": "A reviewer may identify the line that needs correction while the right to alter it belongs to another worker."
+  },
+  "jacquard-spec": {
+    "pin": "luther:fa3720dc6a334dfd3557@dbf7583a56a5a809359794b9e4e3d8341e6a5014e89434a2cb18c10c49aa9651",
+    "text": "For a delivery row, name the receiving desk and specify what the clerk there must be able to retrieve."
+  },
+  "mechanical-composition": {
+    "pin": "luther:e77d48b80f9475dca1d2@36561006dfdddde22e60797efd2994b1386e67c26b7d7333378faf1ec9f602db",
+    "text": "When two outputs could supply the same input, the specification needs a way to choose between them before assembly can proceed mechanically."
+  },
+  "mechanical-textgen": {
+    "pin": "luther:ed6637e9c253ffc99f0b@a66c0b06f3bf897f64f14a413fbb740fe73d0cb599ee1df9fc15332ce3dfb598",
+    "text": "In a form letter, count the fixed wording, inserted field values and model-written passages separately."
+  },
+  "grammargen": {
+    "pin": "luther:57bfd10dac832754b5f2@369b4120d5157f8f12e9c13c529293b6b48ee5d99b1f6416af437d8f512cd9a4",
+    "text": "A date grammar could vary the day around a deadline while keeping the rest of the order fixed."
+  },
+  "execgen": {
+    "pin": "luther:07aa6fbeca9e96879112@f4fe391a624e9ed74a8c467965ce60511ae6b9ac89fc500cd0061068b6f128e0",
+    "text": "Compare the inputs in each account, especially whether the operation starts with a planned step or with a failure that has already occurred."
+  },
+  "loomgen": {
+    "pin": "luther:18c1b3639f17cbce636c@13a38ef4e342f8d79f163a86b3403b5219d53b60fb0add829e38391806624f2c",
+    "text": "After replacing a faulty step, feed its new result to the next retained step to check that the two still fit."
+  },
+  "genesis": {
+    "pin": "luther:6a5516f423714e478508@0b9ee85d8f18e44abbb71dca413c09e9c1a56016cd132493b169533415861d08",
+    "text": "Keep the first build available for comparison so a successful repair can be distinguished from what the initial attempt achieved."
+  },
+  "genesis-runner": {
+    "pin": "luther:5ad003da62c49883309f@42242319331703349934d47d0d04115ae24598a2e10205ec320db354c6b32be3",
+    "text": "A later worker can start at its assigned node if the first traversal has already placed the relevant Jacquard rows there."
+  },
+  "quipu-runner": {
+    "pin": "luther:cdcd045eea0fbc1abf04@b937b220d589bbcb235ce1bfcb95f52bb9a5b4f693ae3500ab6d6a1b5acab020",
+    "text": "A local check can follow a reference to a shared requirement and return its finding to the stage that requested it."
+  },
+  "epochal-slice": {
+    "pin": "luther:fef03942b2b2862cfa9f@78fb03a3246a45f9bb2886e800e5fe8fb3ead763c66f5ef0f3b842ab869d5dbf",
+    "text": "Where Jacquard already marks the stage, that same boundary can tell a later worker which rows to read."
+  },
+  "horizontal-interpellation": {
+    "pin": "luther:ffac6c52aded044b128e@942df32b60de5d4034d2d393d274d5709fa43f80ae674a70bb8276198b15d83d",
+    "text": "A check on a field can reach across to its use in a distant calculation before returning to the original field."
+  },
+  "destructive-consumption": {
+    "pin": "luther:6248162992ce888a7b6a@a73e317488b3faaee5cee2552f4b498b04052c506ef2429d4ad91a4511be521f",
+    "text": "A worker should still be able to trace a placed slice back to its source after the input queue advances."
+  },
+  "asynchronous-dispatch-cascade": {
+    "pin": "luther:b9c275f0f0c9f166d656@099f951b63f3b327ff41b60defeec26eecf7a1eca8ce5c52b9ee03520143e6cf",
+    "text": "Two consumers of different inputs can start at different times, while a third that needs both must wait for the later return."
+  },
+  "imminent-i-o-pipeline": {
+    "pin": "luther:ed3e13fdcee10b2c7d22@45b279f780011725b6914a68d01233b6a1f417a28867839f24883733c4af6a18",
+    "text": "If the next output is a comparison, the buffer must still supply the values and the rule for comparing them."
+  },
+  "bidirectional-document-traversal": {
+    "pin": "luther:3cb00f9443b25baaf4c9@75b13bd29e1fcd55800e472b54a6c81bb80143c86777b0f1653194259b4e2c46",
+    "text": "The forward reader may find a value in seconds where the backward reader needs a value in minutes, exposing a missing conversion."
+  },
+  "blind-runner": {
+    "pin": "luther:fa4bdc13370c5403c908@0497f7afe7ff149e3d9c79be1e5a572d4208ad979bc611115ed0c78e96b01d15",
+    "text": "A correct price written into the tax field points to a placement error even if the worker computed the price exactly."
+  },
+  "piston-flood": {
+    "pin": "luther:56ab4e12fa0f6f1fbad2@c44bba88d16d84b358c2dccfc8680e435d8588568d315066ab268246e8207632",
+    "text": "Time the repairs caused by omitted context alongside the time saved by sending smaller inputs."
+  },
+  "ascending-hash": {
+    "pin": "luther:ff0d4d9aff769d91f97d@f43964c81bc75b40c681036d022c993a7b2e368e0303a9ce9aa6bb370b639bba",
+    "text": "A correct result without a usable pointer can leave the next worker unable to find its starting position."
+  },
+  "informance": {
+    "pin": "luther:620b6bd3885c3cfed6d3@2c44f5a81e15d0d78a0ee42931071f95207d3b062a16398e85c89d1e2133d1bc",
+    "text": "A compiler diagnostic can tell the repair worker what failed while a revision and line reference show where to look."
+  },
+  "spool": {
+    "pin": "luther:969e8b0626f50afbd8e8@3a8e6c894e14b5d0051e273f14699641fcc29c96c62cc3a1a7b251f3cce00a44",
+    "text": "Two runs can follow the same spool while their shuttles occupy different stages."
+  },
+  "birdbox": {
+    "pin": "luther:cc899228380f3bb45566@196088e1ffbdfb7b61dc0926f1e077d7bba353e4fb0f48f9869e34f851d4ff4d",
+    "text": "Matching each request to its return would show which calls were still outstanding when another worker started."
+  },
+  "canary": {
+    "pin": "luther:87821912ba620a1471ad@8c33a251f872de32e85cb2eb1e68b77ed50bc58954061262cb8bd3bc2449a5d6",
+    "text": "When a signal is missing, check whether the observer was active before concluding that the operation was skipped."
+  },
+  "interpolated-canary-drops": {
+    "pin": "luther:7789599c36d801aea93f@c51256c4901245ac3136bcbcddb39b1abc5b49c8589b9386f05733fd6d3b8695",
+    "text": "Place a probe between conversion and storage to tell whether a value was already wrong before it was saved."
+  },
+  "tombstone": {
+    "pin": "luther:3248cca38e27eeeabc81@972e007c52129eebfabdf830a15c1c5c1d9072bacf0966221967edeb970a35eb",
+    "text": "A later patch may move the affected node, so start with the revision on which the failure was recorded."
+  },
+  "blooming-algorithm": {
+    "pin": "luther:dd3c680a7dc7a8378bc1@6dd6c0c76f7f6a4928e056f6ccfdeed1280c1e84a5b55f12a8b02e5779210205",
+    "text": "For a wrong total, follow the inputs that contributed to it and the callers that used it to locate the first broken obligation."
+  },
+  "compiler-oracle": {
+    "pin": "luther:bfe620a3f39e2d8c4db5@3fa61a4209c026cd73613cb843de16f64b5998a1a8605943e0543db20da234de",
+    "text": "A compiler can accept a comparison that uses the wrong cutoff, leaving a boundary test to expose the error."
+  },
+  "flash-heal": {
+    "pin": "luther:2045ce19df75d87f9048@623b73858db1b8f362d2afb55bb069ac4725d2d2bef0b6ba1f600a4b9205657b",
+    "text": "Give the worker the exact diagnostic, its location and the rule the corrected code must satisfy."
+  },
+  "spot-heal": {
+    "pin": "luther:ed8c7b11d6288c5d30d1@ee6979263fc0436aa46048c702e6f0d1d4fd29354f8d255503911e767b4cd0a5",
+    "text": "A one-line change to a shared rounding rule can require new checks of every invoice total that uses it."
+  },
+  "liminal-crossing": {
+    "pin": "luther:0e16621a418c50be7fc6@68b162cc0e344486082a13466cb5a41fe4a72b292c7149b3bbf2f5ce42961e22",
+    "text": "A report may be complete on the producer’s machine while the intended reader still cannot open it."
+  },
+  "rail-desync": {
+    "pin": "luther:34e07499d6a389558bb8@0e731f0557479d76fe89d80260461e18d64afe4d6a110e9e57b79801a2ce2598",
+    "text": "Compare the time the caller needed the value with the time the return became available to that caller."
+  },
+  "narrator": {
+    "pin": "luther:3240d66f7b7d2d0267ad@c0062970e4654063943ecbb1326556ff01bf3256e0247245010266471c6ff327",
+    "text": "Run the same job with narration on and off and compare the recorded operations and their results."
+  },
+  "handshake-receipt": {
+    "pin": "luther:f7be03d36d09b110f8f7@b26725985226702f6db33bf3e0895eac675c4b5cdc08ccade670146e3c289219",
+    "text": "Look for the first downstream decision that depends on the returned value and check which value it actually used."
+  },
+  "recipient-effect": {
+    "pin": "luther:04f6ad6080a32f4aebe7@537db20edb1dcc3269933abacb39bd097b22c665cb35ecc1494f8ce58f6ad8bf",
+    "text": "For a troubleshooting guide, ask the reader to use it to choose the next check for an actual failure."
+  },
+  "healing-ledger": {
+    "pin": "luther:09ebf66bda2091f3cd02@cadc842df8f9f2232094b6a9b9afc8341fce7251a1c4c4c466d5e2e7c552a245",
+    "text": "Two runs with the same number of corrections can differ sharply in time, model calls and tokens consumed per stage."
+  },
+  "zero-coaching": {
+    "pin": "luther:05f3bc3a2f9dc3e5e88b@3159b996dd3cf0dc45a373e08e7aaa77f546c5e7181d644159cfe5e94247b85c",
+    "text": "Clarifying the parking fee supplies a business rule. Telling the agent which procedure to invoke supplies coaching."
+  },
+  "frontier-versus-local-load-balancing": {
+    "pin": "luther:3840522b827f62d2fcba@e0b9c79b6b980cb61e78c156a891c7750a743e20bdc12dc86b16911b2d97b20d",
+    "text": "Compare the cost of handing off a small calculation with the time saved by having a local model perform it."
+  },
+  "luna-swarm": {
+    "pin": "luther:bfa8100f8edf8f29f761@cda8b5d4c4bbf9bbdefd293182d3073eb917799cafa8a6129e874e7932b9ef1b",
+    "text": "If two workers return the same feature and neither covers a third assignment, the supervisor still has an open obligation."
+  },
+  "rra": {
+    "pin": "luther:53fc4457dc3a92033eef@7657346ff19cdac10df5ec4bc13325c4cdaac10369420cc3220f2b9643fccbc0",
+    "text": "For a disputed classification, identify which missing fact could change the category and revisit the classification when that fact arrives."
+  },
+  "rha-classic": {
+    "pin": "luther:dee5afdeffc220858964@20f9528ba0200499aca3c12ff80836b7f5ac5d772cb095b9eed71528191ad187",
+    "text": "A record of an attempt to build RHA Prime with RHA-Lite needs to distinguish the intended product from the system doing the building."
+  },
+  "jacquard-s-loom": {
+    "pin": "luther:e185cdc1171dc7e97dc3@ce0253f832b8767967f0c94d0e3bcfe57d96a80e044d91e47dbff9cc00a53fb4",
+    "text": "A working desktop interface can show a specification before the construction path behind that interface has been verified."
+  },
+  "one-shot-factory": {
+    "pin": "luther:1825c73fd12b1f6e05d6@a6addbd073a6931ff9b863d58d7ecf866aa77d380b0e2d590bf0690c0603dbde",
+    "text": "If two plausible readings of a deadline would produce different programs, settle that choice before asking the factory to build."
+  },
+  "via-harness": {
+    "pin": "luther:826df85a5a56e3e71e32@f2f4a9cef66e9cc140cb05e77192a4b762c03c8c12ff972e1c4edaac51c6bbda",
+    "text": "For a requested executable, the user should be able to take the returned file and run it in the intended environment."
+  },
+  "luther": {
+    "pin": "luther:bcd7442677ec5c126c0b@4972cc53b3245c4f15ecabf74bddd3562824a056abe3cb7ca5aa9247ce896398",
+    "text": "Ask Luther which distinction explains a failure in an existing project, then take an approved construction task to Constellation."
+  },
+  "categorical-sieve": {
+    "pin": "luther:1e97257fce58651316bd@21536efd797d3af3300f16d82adc7a809dae5a6da8d1d72d8b9cfe0ffe58a7c0",
+    "text": "A question such as “Why did the tests pass when the result was wrong?” can lead through verification to Recipient effect."
+  },
+  "deterministic-sieve": {
+    "pin": "luther:1ce537181e119d0677bf@13c87b7b2ac474fcf9c398c62a3618bc3cabb37c09835bc1f4493de13c39dd9d",
+    "text": "Keep the selected passage fixed while changing the order of the nearby entries to see whether the answer depends on presentation."
+  },
+  "routing-subjectivity": {
+    "pin": "luther:135c3429f945c5f9fd29@4b279177d93b7733908ccaa2a4da817b79ac5d4e1c67c326aa794b2cca47bdea",
+    "text": "Give two readers the same passage under different headings and compare which rule each applies to the same problem."
+  },
+  "context-corruption": {
+    "pin": "luther:8e711e6693aee6c15b97@712f29610f57cf4a459a53024435239ef8e6817758f208d279d76e01fb9f32d0",
+    "text": "A summary that quotes a deadline but omits its exception can reverse the answer for an order placed on a holiday."
+  },
+  "lightboard": {
+    "pin": "luther:37b8c6585c13cdef478b@90805b8cb6a7cce151846ce45678ecaf0090986a1cc57f040c175a960235265d",
+    "text": "Each Constellation instance keeps its own record so a return from one run cannot silently stand in for another’s."
+  },
+  "benchwork": {
+    "pin": "luther:8cccc05b99ea3652d0b0@2af0c44578ecb3e12794b2999472923c020f94377dfcba6142ed38e40bf4e42c",
+    "text": "Keep the commission and Constellation version fixed when comparing how two worker assignments affect repair time."
+  },
+  "parking": {
+    "pin": "luther:fda43b404f0f3bc89b0b@2b7cc23214295d2faddc91f12c865b9b8a77cc39b7bd147f4f798f6573e604b9",
+    "text": "A repair demonstrated on a second parking application leaves open whether the first application recovered."
+  },
+  "ornith": {
+    "pin": "luther:26b8c40dc053f10f039e@b3b0b6004f05be2884ee2f738c99c9e35f8eeef7c7ee9de4f3091f8a7e7627db",
+    "text": "Compare the first question where two traces disagree and inspect the evidence available at that point."
+  },
+  "rhsa": {
+    "pin": "luther:4679d96de3f8139ccc2e@21bdf4cfb8c3e6cacf1343eb189702aece17390896ae2b0feff77edd517dbf0c",
+    "text": "Runners can agree and still leave a case underspecified if none supplies the evidence needed to decide it."
+  },
+  "rhsa-sa": {
+    "pin": "luther:0701235a402dc9ccfe6a@88ef86c357b50da867b990daf29a52531cdc0f97242d1377b2d5c1cb032ce626",
+    "text": "A batch can start and shut down every worker correctly while leaving individual firms unclassified."
+  },
+  "rhsa-mini": {
+    "pin": "luther:809c0a95ddb3ef229bce@e34821e5cd5d9335f3ee954fc47f43beaf365303162b6e669500abb6aa08ea47",
+    "text": "A useful trial lets a local investigation remain open while the next stage begins work that does not depend on its answer."
+  },
+  "vcproof": {
+    "pin": "luther:7339010055fd1d791846@99e77ff4e30bc290b03a2c79325661edffa63473fe00c54097258ddce2c46938",
+    "text": "A venture fund’s investment criteria and a law firm’s intake requirements call for different evidence even when both appear on a contact page."
+  },
+  "nexus": {
+    "pin": "luther:71677b9ac78d471f2040@5fb48e6cf445d2daaebade6a57a2ab6204f938addf662595eba8c33a9fb5a645",
+    "text": "For a disputed address, Nexus can bring together the firm, the claimed address and the passage offered as evidence of ownership."
+  },
+  "superrunner": {
+    "pin": "luther:900ba0a9123fd53222ba@a43d747aae1ab46c80083f0ef5d53468077a05cae4902c1718de00b87ba3c5a5",
+    "text": "A coordinating runner can decide which worker receives a dispute while leaving the individual search to that worker."
+  },
+  "cascading-multi-runner-collision-resolution-matrix": {
+    "pin": "luther:748f817c1159dbb54e39@a65ca4b67662abc684fe2e8bb5f6fee433e5bb508acc3b35a17949cadd7b22bf",
+    "text": "Two classifications disagree only if the runners were judging the same subject under the same category and conditions."
+  },
+  "contraloop": {
+    "pin": "luther:ad9ade74036dbc0e1480@9079437a6f664ed81c4fc998637b37df101fbd0ca7837255ff9bd9f6aada4c14",
+    "text": "A local loop can resolve one disputed address while the wider review asks whether the same extraction error affected other firms."
+  },
+  "adjudication-superloop": {
+    "pin": "luther:af30e4bfa4ba4c7eaf2d@b2850e358eef093df7795c39b9e2f002dd68fdde187c9173a9f274a68b784f6e",
+    "text": "A dispute about the first firm can enter review while another runner is still gathering evidence about the tenth."
+  },
+  "blind-and-informed-metaloop": {
+    "pin": "luther:268283fef411bace6b02@7ec8bd855b2cb5739e7a0674909b6d72593681361281982ee53d433763f5d02e",
+    "text": "If the second reading changes a classification, identify the added passage that made the difference and check its relevance."
+  },
+  "adjudication-queue": {
+    "pin": "luther:2924c4b4ba4419060be7@bcf778a90e470010cf9c83a86aab5c914d5c527f92e3ae1dec7a6a6e3296f97a",
+    "text": "A missing quotation may call for another retrieval, while two supported readings of the same passage may require judgment."
+  },
+  "evidence-locker": {
+    "pin": "luther:437154466c4f439653d7@680d2375535dcc35de7c707a719d193b86f8d3662c1e43162830484cadeb3ef9",
+    "text": "If a cited passage cannot be found verbatim in the frozen source, reject the citation and keep a record of the failed check."
+  },
+  "interpreter": {
+    "pin": "luther:a3060de2e3edbb98dd34@54040ae3263f430fa3d839958f494e4cf4217d158f8c292c3b9eb4f1aed6ee4e",
+    "text": "A fixed check can locate an address in a passage while the interpreter still has to decide whether it belongs to the firm or a client."
+  },
+  "dirty-tile": {
+    "pin": "luther:17a2e188f85412f6c008@c01767e3b204104270accb5f1b9d959111a3ed2bd9c2785f7b65b22ca14920b6",
+    "text": "When one runner adds evidence for a single firm, a trial could compare the affected cells with a full recomputation to check which work can safely be skipped."
+  },
+  "rcia": {
+    "pin": "luther:51ab5ca4edb993704ef8@c1ab92bfa36942f7345e73b8953d1bf758e43b5b7615de7a4e554fde083e94ad",
+    "text": "Line up the expected operations with the signals actually recorded to find the first point where the two sequences diverge."
+  },
+  "autoloop": {
+    "pin": "luther:6a31846d85b23abf3b72@d5ff357e565fed18bda3f4f17b2df4e62e5338752cdc797c230e034f38f351b9",
+    "text": "A later epoch can begin when its required inputs are ready even if unrelated investigations remain open."
   }
 }
