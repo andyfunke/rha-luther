@@ -115,11 +115,23 @@ contents = ('<h1>Recursive Healing Algorithm</h1><p>29 definitions with their or
             '<li><a href="#governer">Governer</a> · <a href="article-control-theory.html">Control theory</a> · <a href="#article-ada">Ada Lovelace</a></li>'
             '<li><a href="#tools">Tools</a> · '+article_list(tools)+'</li>'
             '<li><a href="patron-rail.html">Interactive Patron rail</a></li></ul>')
-files['master.html']=page('Complete RHA compendium',contents+
+# Reuse the published homepage's instructions, copy controls and fallback.
+front = files['index.html']
+start = front.index('<section id="read-with-ai"')
+welcome = front[start:front.index('</script>', start)+len('</script>')]
+welcome = welcome.replace('href="#wiki-contents"', 'href="#five-invariants"')
+welcome = welcome.replace('href="master.html"', 'href="#five-invariants"')
+style = (SRC/'welcome.css').read_text('utf8').strip()
+assert style in front
+contents = contents.replace('<ul>', '<ul><li><a href="#read-with-ai">Use Luther with your own AI · Prompts and installation</a></li>', 1)
+files['master.html']=page('Complete RHA compendium',contents+welcome+
     '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
     '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
     '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
     '<h2>Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',False)
+files['master.html'] = files['master.html'].replace('</head>', '<style>'+style+'</style></head>', 1)
+for target in re.findall(r'data-copy="([^"]+)"', welcome):
+    assert files['master.html'].count(f'id="{target}"') == 1, target
 files['glossary.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
 files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
 for r in rows:
