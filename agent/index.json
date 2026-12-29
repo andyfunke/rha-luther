@@ -1,4 +1,7 @@
 {
+  "companions": {
+    "governer": "topics/governer.json"
+  },
   "schema": "luther/definitions/1",
   "entry": "graph.json",
   "topics": {

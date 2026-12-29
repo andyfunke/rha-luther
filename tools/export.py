@@ -27,6 +27,8 @@ def source(v):
 def definition(r):
     t = r['topic']
     extra = r.get('article','')
+    if t['id']=='ada':
+        extra += '<p><a href="article-governer.html">Governer</a> binds Ada’s choice to the current caller and permitted actions. See <a href="article-control-theory.html">Control theory</a> for how the returned evidence affects the next decision.</p>'
     if t['id']=='parallax':
         extra += '<p>Compare <a href="article-exo.html">Exoconvergence</a> to see how winning a hand can still leave value on the table.</p>'
     if 'previous' in r:
@@ -62,6 +64,7 @@ files['universe.css']=(SRC/'site.css').read_text('utf8')+"""
 .copy .toc{columns:2 220px}.toc li{break-inside:avoid}section{scroll-margin-top:20px}
 """
 files['lookup.js']='const subjects='+json.dumps(list(topics.values()),ensure_ascii=False)+""";
+subjects.push({id:'governer',title:'Governer',aliases:['Ada','control theory'],definition:'Binds a continuation decision to the current caller.'})
 const q=document.querySelector('#keyword'),out=document.querySelector('#matches')
 function update(){
  const term=q.value.toLowerCase().trim()
@@ -104,14 +107,18 @@ files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
 essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
+governer=(SRC/'governer.html').read_text('utf8')
+files['article-governer.html']=page('Governer','<h1>Governer</h1>'+governer+'<p>'+link('master.html#governer','Read in the master page')+'</p>')
 contents = ('<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins</p>'
             '<ul><li><a href="#five-invariants">Five invariants</a> · '+article_list(invariants)+'</li>'
             '<li><a href="#why-patrons">Why Patrons?</a> · <a href="why-patrons.html">Standalone article</a></li>'
+            '<li><a href="#governer">Governer</a> · <a href="article-control-theory.html">Control theory</a> · <a href="#article-ada">Ada Lovelace</a></li>'
             '<li><a href="#tools">Tools</a> · '+article_list(tools)+'</li>'
             '<li><a href="patron-rail.html">Interactive Patron rail</a></li></ul>')
 files['master.html']=page('Complete RHA compendium',contents+
     '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
     '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
+    '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
     '<h2>Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',False)
 files['glossary.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
 files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
@@ -135,10 +142,13 @@ for path in ROOT.glob('article-*.html'):
     title = re.search(r'<h1[^>]*>(.*?)</h1>',text,re.S)
     if title:
         alphabet[path.name] = html.unescape(re.sub('<[^>]*>', '', title[1]))
+alphabet['article-governer.html']='Governer'
 alphabet['why-patrons.html']='Why Patrons?'
 files['alphabetical.html']=page('Alphabetical index','<h1>Alphabetical index</h1><ul class="toc">'+''.join(
     '<li>'+link(url,title)+'</li>' for url,title in sorted(alphabet.items(),key=lambda item:item[1].casefold()))+'</ul>')
-data('agent/index.json',dict(schema='luther/definitions/1',entry='graph.json',topics={i:'topics/'+i+'.json' for i in topics}))
+data('agent/topics/governer.json',dict(title='Governer',article='article-governer.html',master='master.html#governer',
+    related=['article-control-theory.html','article-ada.html','article-governor.html'],body=governer))
+data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',topics={i:'topics/'+i+'.json' for i in topics}))
 data('agent/graph.json',dict(topics=topics))
 data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
 data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}))
