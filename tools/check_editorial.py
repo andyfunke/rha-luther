@@ -53,10 +53,12 @@ def simulate(r, mutate=lambda req,result:None):
 class Tests(unittest.TestCase):
     def test_census(self):
         entries=e.census()
-        self.assertEqual(len(entries),199)
+        core = e.sg.parse((e.ROOT/"tools/edition/core.json").read_bytes())
+        self.assertEqual(set(entries), {r["topic"]["id"] for r in core} |
+                         {"decompose", "enumerate", "boundary"})
         for record in entries.values():
             state,replies=simulate(record)
-            self.assertEqual(state["status"],"REVIEW")
+            self.assertEqual(state["status"],"UNVERIFIED")
             self.assertEqual(list(state["candidate"]),["common"])
             self.assertEqual(state["janus"]["conditional"]["left"],["extra"])
             self.assertEqual(state["probe"]["check"],"test")
@@ -88,6 +90,15 @@ class Tests(unittest.TestCase):
             state,_=simulate(record,change)
             self.assertEqual(state["status"],"HOLD",issue)
             self.assertNotIn("candidate",state)
+
+    def test_prefabricated_reduction(self):
+        line = "A sentence prepared in advance."
+        draft = "For the reader considering RHA, the following detail matters. " + line
+        with self.assertRaisesRegex(ValueError, "prefabricated"):
+            result = reply(dict(phase="hecate.reduce", operations=e.REDUCTIONS,
+                                context={"node":"right", "premises":{"needs":["common"]}}))
+            result["reduced"] = line
+            e.check_result("hecate.reduce", result, {"hecate.enumerate":{"draft":draft}}, ["common"], {"s":{}})
 
     def test_reopen(self):
         def qualify(req,res):

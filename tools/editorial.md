@@ -61,9 +61,34 @@ load unreviewed generation as a verified observation.
 6. Only identical prose for shared steps enters joint.converge. Examine the
    composed text against the original tests, its affected readers, siblings
    and an unchanged control. Reissue affected frames on changed dependencies.
-   REVIEW is a private candidate for editorial review. It never changes the
+   UNVERIFIED is a private candidate for editorial review. It never changes the
    published source. OPEN and HOLD are unfinished. Run the ordinary publication
    workflow separately for approved content.
 
 The test harness uses synthetic evidence and judgments. It exercises orchestration
 and rejection paths only. It is never imported by the runner.
+
+## Restart after the withdrawn edition
+
+The four illustration commits ending at 366be7e have no admissible review
+receipts. Keep their inputs and generated answers out of new workspaces.
+The inventory separates pinned definitions, supplementary invariant entries
+and guides. Adding a subject requires its own scope decision.
+
+1. Record the original passage, the question it leaves unanswered and the
+   exact owner messages, including corrections and counterevidence. Distinguish
+   an owner statement from quoted model output. Hold missing evidence.
+2. Before drafting, freeze a reader task, expected answer, plausible wrong
+   answer and unchanged control. Preserve that version separately. Explain why
+   each alternative matters. Count a single world as a direct duty, never as
+   a comparison between rivals.
+3. Keep the actual first draft. Preserve failed attempts and unresolved
+   alternatives. If no shorter equivalent is found, report no reduction.
+   Retain the actual lowered text and test it in the assembled page.
+4. Give a separate reviewer the evidence and reader task without the author's
+   verdict. Record what the reviewer recovered, what failed when the decisive
+   premise was withdrawn, and what stayed invariant. Judge each Hecate gate
+   for the claim and join from those observations. Leave missing reviews open.
+5. Separate source coverage, host returns, rival comparisons, reader results,
+   editorial acceptance and live publication in every report. Never derive
+   approval from a receipt count. Publish only individually accepted changes.

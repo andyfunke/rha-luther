@@ -94,6 +94,9 @@ def check_result(phase, result, previous, steps, sources):
     if phase == "hecate.reduce":
         draft = previous["hecate.enumerate"]["draft"]
         reduced = result["reduced"]
+        require(not (draft.startswith("For the reader considering ") and
+                     draft.endswith("the following detail matters. "+reduced)),
+                "rejected prefabricated reduction")
         require(reduced == draft or len(reduced.split()) < len(draft.split()), "no strict improvement")
     if phase in ("hecate.enumerate", "hecate.reduce") or phase.endswith(".converge"):
         subjects = set(steps) | {"@join"}
@@ -215,7 +218,7 @@ def advance(janus, record, answers, protocols):
         except (KeyError,TypeError,ValueError) as err:
             state.update(status="HOLD", reason=str(err))
         else:
-            state.update(status="REVIEW", candidate=merged, composed=composed)
+            state.update(status="UNVERIFIED", candidate=merged, composed=composed)
     return state
 
 
@@ -247,6 +250,8 @@ if __name__ == "__main__":
     replies = sg.parse(answer_file.read_bytes()) if answer_file.exists() else {}
     require(isinstance(replies, dict), "answers must be keyed by request digest")
     states = run(args.janus, replies)
+    used = {r["ticket"] for s in states.values() for r in s["receipts"]}
+    require(not (set(replies) - used), "unused or stale answers; isolate prior runs before replay")
     digest = sg.revision(states)
     snapshot = work/(digest+".json")
     if not snapshot.exists():
@@ -256,3 +261,8 @@ if __name__ == "__main__":
     from collections import Counter
     print(Counter(x["status"] for x in states.values()))
     print(Counter(p["phase"] for x in states.values() for p in x["pending"]))
+    print("Host returns by phase (content and provenance unverified):",
+          Counter(r["phase"] for s in states.values() for r in s["receipts"]))
+    print("Janus frames by world count:", Counter(len(s["branches"]) for s in states.values()
+                                                   if "branches" in s))
+    print("This runner cannot grant editorial approval.")
