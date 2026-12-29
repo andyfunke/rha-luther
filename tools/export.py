@@ -13,6 +13,16 @@ def pin(t):
     return t['key']+'@'+t['revision']
 assert len({pin(t) for t in topics.values()}) == len(rows)
 files = {}
+revision = '2da866eb1b0df76ece071674b0a73a9321d89b6f'
+package = 'https://github.com/andyfunke/constellation/tree/'+revision
+source_root = package.replace('/tree/', '/blob/')+'/'
+refs = source_root+'skills/chiron-constellation/references/'
+edition = f"""<div class="constellation-release">
+<p><strong>Published edition · <a href="{package}">{revision[:7]}</a></strong> · <a href="patron-rail.html">Explore the Patron rail</a></p>
+<p><a href="{refs}workshop.md">Workshop</a> starts with Daedalus asking whether the requested result is already attainable. Janus challenges alternatives, Hecate identifies missing cases and Megistus turns retained requirements into rules and examples. Janus checks the final draft against feature and ROOT coverage. The owner decides whether to proceed.</p>
+<p>For a new local Python application, <a href="{source_root}recovery/Genesis.md">Genesis</a> takes the approval, the exact draft’s SHA-256 and feature cards that cover every approved rule. It prepares the Legis plan and binds Horus to supervise construction, examination, recovery and delivery. Other runtimes need a compatible <a href="{refs}host-binding.md">host binding</a>.</p>
+<p><a href="{refs}workshop.md#optional-transport">Luna</a> can supply a fresh read-only turn for each Workshop request. <a href="{refs}lightboard.md">Lightboard</a> can record activity in a separate journal. Both are optional.</p>
+</div>"""
 def data(name, obj):
     files[name] = json.dumps(obj, ensure_ascii=False, indent=2)+'\n'
 def link(url, title):
@@ -27,6 +37,8 @@ def source(v):
 def definition(r):
     t = r['topic']
     extra = r.get('article','')
+    if t['id']=='constellation':
+        extra += edition
     if t['id']=='ada':
         extra += '<p><a href="article-governer.html">Governer</a> binds Ada’s choice to the current caller and permitted actions. See <a href="article-control-theory.html">Control theory</a> for how the returned evidence affects the next decision.</p>'
     if t['id']=='parallax':
@@ -103,6 +115,7 @@ intro='<p>Apply these five operations to the same undertaking. They can recur in
 files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1>'+intro+article_list(invariants)+chapters(invariants))
 
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
+assert f"const rev='{revision}'" in files['patron-rail.html']
 essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
 governer=(SRC/'governer.html').read_text('utf8')
@@ -135,6 +148,7 @@ style += """
 #luther-document{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1em;border:1px solid #a2a9b1;font:14px/1.55 monospace}
 """
 contents = contents.replace('<ul>', '<ul><li><a href="#read-with-ai">Use Luther with your own AI · Prompts and installation</a></li>', 1)
+contents = contents.replace('<li><a href="patron-rail.html">', '<li><a href="#article-constellation">Constellation · '+revision[:7]+'</a> · <a href="patron-rail.html">')
 files['master.html']=page('Complete RHA compendium',contents+welcome+
     '<section id="five-invariants"><h2><a href="article-principles.html">Five invariants</a></h2>'+intro+chapters(invariants)+'</section>'+
     '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
@@ -149,6 +163,8 @@ for r in rows:
     t=r['topic']
     files[article(t)]=page(t['title'],definition(r).replace('<h2 ','<h1 ').replace('</h2>','</h1>')+'<p>'+link('glossary.html','All definitions')+'</p>')
     data('agent/topics/'+t['id']+'.json',r)
+data('agent/topics/constellation.json',dict(next(r for r in rows if r['topic']['id']=='constellation'),
+     published_edition=dict(revision=revision, package=package, rail='patron-rail.html', body=edition)))
 for key,(title,body) in companion.items():
     name='article-'+key+'.html'
     back=link('master.html#guide-'+key,'Read in the master page')
