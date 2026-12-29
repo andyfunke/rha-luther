@@ -6,7 +6,7 @@ from collections import Counter
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 SRC=ROOT/'tools/edition'
-PAGES='https://andyfunke.github.io/rha-luther/'
+PAGES='https://andyfunke.github.io/rha-wiki/'
 origins={'pages':PAGES,'cloud':'https://rha.software/','static':'https://rha-luther.staticdomains.app/'}
 def read(name):return (SRC/name).read_text('utf8')
 def records(name):return [json.loads(x) for x in read(name+'.jsonl').splitlines()]

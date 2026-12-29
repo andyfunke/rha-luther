@@ -127,7 +127,7 @@
   },
   {
     "topic": "ada",
-    "term": "Ada Lovelace",
+    "term": "Lovelace",
     "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
     "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
     "url": "article-ada.html",
@@ -405,7 +405,7 @@
   },
   {
     "topic": "megistus",
-    "term": "Trismegistus",
+    "term": "Megistus",
     "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
     "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
     "url": "article-megistus.html",

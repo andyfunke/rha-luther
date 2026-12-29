@@ -1,0 +1,196 @@
+{
+  "aliases": {
+    "ada": [
+      "Ada",
+      "Lovelace"
+    ],
+    "archimedes": [
+      "Archimedes"
+    ],
+    "ariadne": [
+      "Ariadne"
+    ],
+    "codegen": [
+      "CodeGen"
+    ],
+    "coherence": [
+      "Coherence"
+    ],
+    "constellation": [
+      "Constellation"
+    ],
+    "convergence": [
+      "Convergence"
+    ],
+    "daedalus": [
+      "Daedalus"
+    ],
+    "exo": [
+      "Exoconvergence"
+    ],
+    "harmonic": [
+      "Harmonic"
+    ],
+    "healing": [
+      "self-healing",
+      "healing"
+    ],
+    "hecate": [
+      "Hecate"
+    ],
+    "horizon": [
+      "convergence horizon"
+    ],
+    "horus": [
+      "Horus"
+    ],
+    "jacquard": [
+      "Jacquard"
+    ],
+    "janus": [
+      "Janus"
+    ],
+    "legis": [
+      "Legis"
+    ],
+    "mechanicalgen": [
+      "MechanicalGen"
+    ],
+    "megistus": [
+      "Megistus",
+      "Trismegistus"
+    ],
+    "parallax": [
+      "Parallax"
+    ],
+    "patron": [
+      "Patron"
+    ],
+    "quipu": [
+      "Quipu"
+    ],
+    "recursion": [
+      "Recursion"
+    ],
+    "rha": [
+      "RHA"
+    ],
+    "specgen": [
+      "SpecGen"
+    ],
+    "supergit": [
+      "Supergit"
+    ],
+    "superlativity": [
+      "Superlativity"
+    ],
+    "testgen": [
+      "TestGen"
+    ],
+    "workshop": [
+      "Workshop"
+    ]
+  },
+  "definitions": {
+    "ada": {
+      "needs": []
+    },
+    "archimedes": {
+      "needs": []
+    },
+    "ariadne": {
+      "needs": []
+    },
+    "codegen": {
+      "needs": [
+        "megistus"
+      ]
+    },
+    "coherence": {
+      "needs": []
+    },
+    "constellation": {
+      "needs": [
+        "jacquard",
+        "patron",
+        "rha"
+      ]
+    },
+    "convergence": {
+      "needs": []
+    },
+    "daedalus": {
+      "needs": []
+    },
+    "exo": {
+      "needs": []
+    },
+    "harmonic": {
+      "needs": []
+    },
+    "healing": {
+      "needs": []
+    },
+    "hecate": {
+      "needs": []
+    },
+    "horizon": {
+      "needs": []
+    },
+    "horus": {
+      "needs": []
+    },
+    "jacquard": {
+      "needs": []
+    },
+    "janus": {
+      "needs": []
+    },
+    "legis": {
+      "needs": []
+    },
+    "mechanicalgen": {
+      "needs": []
+    },
+    "megistus": {
+      "needs": []
+    },
+    "parallax": {
+      "needs": [
+        "ada",
+        "testgen"
+      ]
+    },
+    "patron": {
+      "needs": []
+    },
+    "quipu": {
+      "needs": []
+    },
+    "recursion": {
+      "needs": []
+    },
+    "rha": {
+      "needs": [
+        "healing"
+      ]
+    },
+    "specgen": {
+      "needs": [
+        "jacquard"
+      ]
+    },
+    "supergit": {
+      "needs": []
+    },
+    "superlativity": {
+      "needs": []
+    },
+    "testgen": {
+      "needs": []
+    },
+    "workshop": {
+      "needs": []
+    }
+  }
+}
