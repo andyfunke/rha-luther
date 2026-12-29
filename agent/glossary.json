@@ -3,13 +3,15 @@
     "topic": "rha",
     "term": "RHA",
     "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
-    "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
+    "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+    "exposition": "A program can pass every test written for a mistaken interpretation, so the check must reach back to the original request."
   },
   {
     "topic": "constellation",
     "term": "Constellation",
     "definition": "The RHA package a compatible agent loads to coordinate software construction. A Patron packages a sequence of actions a user might otherwise prompt one at a time.",
-    "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+    "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+    "exposition": "A reader can use Luther to understand a Jacquard row, then give the approved specification to an agent running Constellation."
   },
   {
     "topic": "superlativity",
@@ -57,7 +59,8 @@
     "topic": "exo",
     "term": "Exoconvergence",
     "definition": "Exoconvergence is the divergence between attaining an imminent objective and advancing the overall objective it serves. Success at one horizon can coexist with a missed opportunity or a loss at the other.",
-    "pin": "luther:f9d1d84faa966c770f19@9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe"
+    "pin": "luther:f9d1d84faa966c770f19@9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe",
+    "exposition": "A False Flag concerns what the win proves about the strategy. Exoconvergence asks how much more another available play could have achieved."
   },
   {
     "topic": "quipu",
@@ -70,115 +73,134 @@
     "topic": "jacquard",
     "term": "Jacquard",
     "definition": "Keeper of the authorized pattern. Each independently repairable duty remains traceable to what the owner asked for and to what the recipient must distinguish.",
-    "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
+    "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+    "exposition": "For a promise to route a parcel correctly, trace the destination from the order to the clerk who must choose a route."
   },
   {
     "topic": "patron",
     "term": "Patron",
     "definition": "An agent alias for a compound procedure. The name carries an operating role, an input, permitted actions and a return to another role.",
-    "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
+    "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
+    "exposition": "Janus faces both ways, so a reader encountering Janus at a decision should look for the alternatives under comparison."
   },
   {
     "topic": "ada",
     "term": "Ada Lovelace",
     "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
-    "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
+    "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+    "exposition": "If a worker may inspect a failure but lacks permission to edit, Ada can select a diagnostic step within that authority."
   },
   {
     "topic": "archimedes",
     "term": "Archimedes",
     "definition": "Archimedes examines whether available observations distinguish required outcomes. His finite procedures can expose indistinguishable cases, identify sufficient representatives and select a smallest collection covering declared obligations.",
-    "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b"
+    "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+    "exposition": "When two rules agree on ordinary orders, Archimedes can look for the boundary order on which they give different answers."
   },
   {
     "topic": "ariadne",
     "term": "Ariadne",
     "definition": "Read-only fault auditor. Ariadne identifies the first supported divergence and the epoch that owns it from witnesses for one run, revision and attempt.",
-    "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
+    "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
+    "exposition": "If a report displays the wrong total, follow the recorded values back to the first handoff where the expected and received amounts diverge."
   },
   {
     "topic": "daedalus",
     "term": "Daedalus",
     "definition": "Generates an architectural alteration when a recipient cannot attain a required effect with its available information, authority or capability. The standalone battery exercises a finite part of this procedure.",
-    "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+    "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+    "exposition": "Working backward from a clerk’s routing decision can reveal that the order form never collected a destination."
   },
   {
     "topic": "hecate",
     "term": "Triple Hecate",
     "definition": "Hecate determines which constituents and relationships matter for one subject. Expansion asks what is missing. Reduction asks what can be removed under a preservation contract.",
-    "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
+    "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+    "exposition": "Two examples may collapse into one when they test the same distinction, while a single overlooked exception can require a new case."
   },
   {
     "topic": "horus",
     "term": "Horus",
     "definition": "Supervisor of the commissioned run. Horus controls the work queue, dispatches ready operations, receives returns, joins branches and governs release.",
-    "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861"
+    "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+    "exposition": "If one worker awaits an input, Horus can dispatch an independent task and keep the dependent task pending."
   },
   {
     "topic": "janus",
     "term": "Janus",
     "definition": "Compares materially different worlds under controlled shared assumptions. A world is a set of conditions with consequences for the decision.",
-    "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
+    "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+    "exposition": "A useful comparison identifies a case in which the alternatives predict different results and a way to observe which result occurs."
   },
   {
     "topic": "megistus",
     "term": "Trismegistus",
     "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
-    "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d"
+    "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+    "exposition": "Starting from a test that rejects a late order, trace the deadline it enforces back to the exact wording that authorized it."
   },
   {
     "topic": "parallax",
     "term": "Parallax",
     "definition": "Compares advancement across observation points. In TestGen it also checks correspondence between retained sentences and admitted tests.",
-    "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+    "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+    "exposition": "Ada uses Parallax to ask both what the immediate move gained and how that gain changed the prospects of the whole undertaking."
   },
   {
     "topic": "supergit",
     "term": "Supergit",
     "definition": "Tracks logical identities, concrete revisions and correspondence between the objects and evidence in a job.",
-    "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
+    "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
+    "exposition": "Before reusing a test result, check which revision of the requirement the test exercised and whether the edit changed its meaning."
   },
   {
     "topic": "legis",
     "term": "Legis",
     "definition": "Compiles the authorized work population into ordered instructions, dependencies, gates and conditional returns. It does not itself supply a host for every instruction.",
-    "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+    "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+    "exposition": "A plan can place TestGen before CodeGen while the run still needs evidence that the required test output reached the next step."
   },
   {
     "topic": "workshop",
     "term": "Workshop",
     "definition": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
-    "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+    "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
+    "exposition": "When two interpretations of a request would produce different behavior, compare their consequences before committing either one to the build."
   },
   {
     "topic": "specgen",
     "term": "SpecGen",
     "definition": "Turn a request into executable Jacquard rows. Surface an ambiguity wherever different reasonable interpretations lead to different recipient effects.",
-    "pin": "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
+    "pin": "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+    "exposition": "If orders are accepted “through Friday,” an order placed Friday afternoon can reveal whether the rule includes that day."
   },
   {
     "topic": "testgen",
     "term": "TestGen",
     "definition": "Translate obligations into observations that can reject consequentially wrong results. The actor procedure and the deterministic engine have distinct execution records.",
-    "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
+    "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+    "exposition": "A Thursday order tells little about a Friday cutoff. A Friday order can separate an inclusive deadline from an exclusive one."
   },
   {
     "topic": "codegen",
     "term": "CodeGen",
     "definition": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
-    "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+    "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+    "exposition": "CodeGen names the work of generating code, while Megistus names the Patron concerned with correspondence between a promise and its implementation."
   },
   {
     "topic": "mechanicalgen",
     "term": "MechanicalGen",
     "definition": "MechanicalGen is the family of procedures that can write the determined parts directly and return the remaining decisions explicitly.",
-    "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
+    "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+    "exposition": "A rule can supply the structure of a comparison even while the choice between an inclusive and an exclusive cutoff remains open."
   },
   {
     "topic": "healing",
     "term": "Self-healing",
     "definition": "A bounded cycle that preserves the original standard while correcting a supported discrepancy and checking the affected result again.",
-    "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
+    "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+    "exposition": "A change that restores saving can still break reopening, so repeat the full save and reopen sequence after the repair."
   },
   {
     "topic": "directional-correctness",
@@ -906,7 +928,8 @@
     "definition": "A short explanation that connects a figure’s defining act to the computational task it represents. Daedalus designed a traversable labyrinth, so the explanation begins with the required passage.",
     "pin": "luther:14023592f2e307ec4f7d@da8d2bf07e647e66d19a995f7846a4f8ee245a3721acf9da874a47c9085cb61c",
     "status": "Glossary",
-    "url": "glossary.html#term-patron-syllogism"
+    "url": "glossary.html#term-patron-syllogism",
+    "exposition": "“As above, so below” gives Megistus a two-way test. Each promise should lead to an executable duty, and each duty should lead back to its promise."
   },
   {
     "topic": "recompose",
@@ -914,7 +937,8 @@
     "definition": "Rebuild a whole from the parts and relationships that must survive a change. The proposal treats this as a distinct move after analysis.",
     "pin": "luther:c54e1648582ce8068d29@f47b3a325c9954411d17085853875eb2bc46ed7e86ab8db44449f633e74acf8d",
     "status": "Research",
-    "url": "glossary.html#term-recompose"
+    "url": "glossary.html#term-recompose",
+    "exposition": "When rebuilding a proposal by feature, keep unresolved alternatives beside the decision they affect so a later review can compare them."
   },
   {
     "topic": "positive-janus",
@@ -922,7 +946,8 @@
     "definition": "Positive Janus develops a reasonable alternative. Negative Janus seeks a case where the premise holds but the proposed consequence fails.",
     "pin": "luther:53b23a5b5953e7db208c@de6806cf9d6754f2ba9ee0a1aba6aa88a308f4435bc166d34c7c00a3d24aa198",
     "status": "Glossary",
-    "url": "glossary.html#term-positive-janus"
+    "url": "glossary.html#term-positive-janus",
+    "exposition": "For a proposed guarantee that every saved order can reopen, try a valid order that saves successfully and fails on reload."
   },
   {
     "topic": "janus-bit-parallelism",
@@ -930,7 +955,8 @@
     "definition": "A research proposal to represent alternatives together so one operation can compare several worlds at once.",
     "pin": "luther:658c7b541291e424a7b8@274734caecfa452e284c68d5f9fdfe571ae0c763cd572ee80bcc5af781a22690",
     "status": "Research",
-    "url": "glossary.html#term-janus-bit-parallelism"
+    "url": "glossary.html#term-janus-bit-parallelism",
+    "exposition": "A comparison across several worlds would still need to show which particular worlds a new observation ruled out."
   },
   {
     "topic": "cascading-universes",
@@ -938,7 +964,8 @@
     "definition": "Alternative worlds inherit common premises and branch where assumptions differ. Shared work can be retained across the branches.",
     "pin": "luther:39b247913c68d6b9a4fb@bd361b1a892521373579d44fc49537fab4e6b51b1b36938f893d6e270b5374d2",
     "status": "Research",
-    "url": "glossary.html#term-cascading-universes"
+    "url": "glossary.html#term-cascading-universes",
+    "exposition": "A measurement made before the split can serve both branches if neither changes the conditions on which it depends."
   },
   {
     "topic": "falsification",
@@ -946,7 +973,8 @@
     "definition": "A counterexample satisfies the premise while contradicting the claimed result. Finding one falsifies a universal claim.",
     "pin": "luther:09ff73cf64ef2bac93c2@f2516bdf1de28b81092986cb6df99321285e20398e27372eab0f9f3a422c4625",
     "status": "Glossary",
-    "url": "glossary.html#term-falsification"
+    "url": "glossary.html#term-falsification",
+    "exposition": "A rejected invalid order says nothing about a promise to accept every valid order."
   },
   {
     "topic": "opus-facio",
@@ -954,7 +982,8 @@
     "definition": "The Janus method for comparing supplied alternatives, identifying what survives across them and asking which observation would distinguish those still in contention.",
     "pin": "luther:d864e3d56d6e7a8c6596@dbd14dc5bd9666573f26957cde1eb69e98dfcd42eee536a07f0319c9b623265d",
     "status": "Glossary",
-    "url": "glossary.html#term-opus-facio"
+    "url": "glossary.html#term-opus-facio",
+    "exposition": "Two routes may both require a destination check, so that check can survive even while the route remains undecided."
   },
   {
     "topic": "labyrinth",
@@ -962,7 +991,8 @@
     "definition": "A design problem in which the path through a system matters as much as its destination. It also names the proposed Loom Notation construction exercise.",
     "pin": "luther:7d7a5219cce5b7c49f8a@6b5ce3c0ba3b257211e087af23a3674876ef8714afd3d304f5d4088fd5f0810d",
     "status": "Glossary",
-    "url": "glossary.html#term-labyrinth"
+    "url": "glossary.html#term-labyrinth",
+    "exposition": "A maze can have an exit yet give a traveler at a fork no clue which turn leads there."
   },
   {
     "topic": "altgen",
@@ -970,7 +1000,8 @@
     "definition": "Exploratory names for generating alternative designs under architectural constraints. The comparison asks which design makes the required outcome attainable.",
     "pin": "luther:5bb74c1de68a6d933357@86c47e2131726164ba0c7d5cd23b8b4c097faddf9af08ffab39728db7bb6bf5a",
     "status": "Research",
-    "url": "glossary.html#term-altgen"
+    "url": "glossary.html#term-altgen",
+    "exposition": "Compare a form that collects the destination up front with a process that asks the clerk to look it up before routing."
   },
   {
     "topic": "interpolate",
@@ -978,7 +1009,8 @@
     "definition": "Fit a decision between the evidence already available and the next permitted move. In instrumentation, interpolation also describes placing observations along a runner’s path.",
     "pin": "luther:04f080f721ed95f77cb9@8d86f85cd6a8e09733615b1c4dcb4ece377435e9047ed3abf82192ad8dc7b816",
     "status": "Research",
-    "url": "glossary.html#term-interpolate"
+    "url": "glossary.html#term-interpolate",
+    "exposition": "Ada connects a returned observation to a decision by checking who is waiting, which prerequisites hold and what that caller may do next."
   },
   {
     "topic": "bind",
@@ -986,7 +1018,8 @@
     "definition": "Bind fixes the caller, authority and operands. Order establishes prerequisites. Select chooses a permitted continuation in light of the observation.",
     "pin": "luther:48ff5406bdd9045a92fd@43a566cf4e7fbacf3d6e12464036fa9dd5498f16380b4b1d1c57842bdbc31226",
     "status": "Glossary",
-    "url": "glossary.html#term-bind"
+    "url": "glossary.html#term-bind",
+    "exposition": "The same failed check may let an editor correct a value while a read-only reviewer can only report it."
   },
   {
     "topic": "governer",
@@ -994,7 +1027,8 @@
     "definition": "Governer binds a decision to a caller and its permitted actions. Like a governor in a feedback system, it uses information returned by the process to regulate what happens next.",
     "pin": "luther:e9447c69a2e2b8e9e6d9@2a28084d8ae2f4275c0c53fcc1b5b1ebd8f07094a26a8d98a4e802dd16aed73b",
     "status": "Glossary",
-    "url": "glossary.html#term-governer"
+    "url": "glossary.html#term-governer",
+    "exposition": "A recommendation to edit a file still has to reach a caller authorized to change that file."
   },
   {
     "topic": "ada-rescue",
@@ -1002,7 +1036,8 @@
     "definition": "A proposed intervention when a current approach stalls. Reassess which alternatives are permitted and return a usable next move to the suspended work.",
     "pin": "luther:06fc9aa9e9bbd88eedbd@9d965946d13fcaf7e2a9ac8171f3703d867a205964e975d756ab18f9d285c708",
     "status": "Research",
-    "url": "glossary.html#term-ada-rescue"
+    "url": "glossary.html#term-ada-rescue",
+    "exposition": "For a single broken save operation, the useful next move may be to send its failure record back to the worker responsible for persistence."
   },
   {
     "topic": "polaris",
@@ -1010,7 +1045,8 @@
     "definition": "A shared destination for comparing possible continuations. It keeps the intended outcome in view when a route or the intelligence doing the work changes.",
     "pin": "luther:7e2bb2e70d75cefa054d@2a29dab23b56bf87a7798007a7cf3483847a2ad31553b66f4d252a7a2c39bffa",
     "status": "Research",
-    "url": "glossary.html#term-polaris"
+    "url": "glossary.html#term-polaris",
+    "exposition": "If a second worker takes over a repair, judge both attempts by the same behavior the user needs to recover."
   },
   {
     "topic": "chiron",
@@ -1018,7 +1054,8 @@
     "definition": "The wrapper that brings the Constellation modules together. Chiron Constellation is an earlier name for the package.",
     "pin": "luther:e4e0bf6842048d1395b4@8e891b88061cca3645e620fa23c49323dde4f4a59a7879b663f910ca20b74447",
     "status": "Glossary",
-    "url": "glossary.html#term-chiron"
+    "url": "glossary.html#term-chiron",
+    "exposition": "A diagram can place Chiron around the participating modules to show which procedures belong to the same package."
   },
   {
     "topic": "reaper",
@@ -1026,7 +1063,8 @@
     "definition": "A diagnostic procedure that examines a settled collection of failures, proposes a correction and checks that proposal against the evidence.",
     "pin": "luther:96377ac7afcfc2ee69a9@9926f3af069ae4eea648a4070e77257f1913127ae6c3466d17bb425d32f3bf9a",
     "status": "Glossary",
-    "url": "glossary.html#term-reaper"
+    "url": "glossary.html#term-reaper",
+    "exposition": "When following an older Reaper reference into the Patron rail, look to Ariadne for the fault trace."
   },
   {
     "topic": "inquisitor",
@@ -1034,7 +1072,8 @@
     "definition": "A proposed way to enumerate unresolved defects and investigate each possible explanation before another repair attempt.",
     "pin": "luther:13d8e4c33f7d64d4bbb2@40d9382b4c7d0599731b4b92014218db08f3e31c983464ccefdb1b1957b945a1",
     "status": "Research",
-    "url": "glossary.html#term-inquisitor"
+    "url": "glossary.html#term-inquisitor",
+    "exposition": "If the input already contains the wrong total, an investigation can set aside the theory that display formatting alone caused the error."
   },
   {
     "topic": "thoth",
@@ -1042,7 +1081,8 @@
     "definition": "Two proposed figures for bidirectional work. Thoth was associated with compiling and recovering language. Ouroboros was considered for the image of a cycle returning to its starting point.",
     "pin": "luther:c001ea0040d1d0c53d54@7e4af252084a33488a2a742fc699d6c841f95da4cbc500900fda22d4acb04f6a",
     "status": "Research",
-    "url": "glossary.html#term-thoth"
+    "url": "glossary.html#term-thoth",
+    "exposition": "A test for Thoth would compile a rule and then recover its meaning from the compiled form to see which distinctions survived."
   },
   {
     "topic": "umbrallax",
@@ -1050,7 +1090,8 @@
     "definition": "Vary one relationship and watch which expected effects disappear or return across a population. Use that shift to predict which hidden condition matters in a new case.",
     "pin": "luther:0f2b1eab333df40b92fd@a27ed8aaafcdfa4740cc723499fc3c80eb041fafa792831c03122438bea9bd8c",
     "status": "Research",
-    "url": "glossary.html#term-umbrallax"
+    "url": "glossary.html#term-umbrallax",
+    "exposition": "Use the earlier cases to predict which effect will disappear in a fresh case, then change the suspected condition and check the prediction."
   },
   {
     "topic": "patron-rail",
@@ -1058,7 +1099,8 @@
     "definition": "The rail orders the work. A handshake identifies the caller, what it passes, who receives it and the return the caller expects.",
     "pin": "luther:a47a0d42aea001714963@2f03b8051ba3423ea5d456ec5a0cc7056b4d0d6936ae0d149339c0c4dd7df94e",
     "status": "Glossary",
-    "url": "glossary.html#term-patron-rail"
+    "url": "glossary.html#term-patron-rail",
+    "exposition": "If the next stage waits indefinitely, look for the requested return and then for the caller’s first use of it."
   },
   {
     "topic": "jacquard-spec",

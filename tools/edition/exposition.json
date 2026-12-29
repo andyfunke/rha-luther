@@ -346,5 +346,185 @@
   "ganymede": {
     "pin": "luther:e80dccd791823928156c@488db8dabb273e715de236903bd9600ddffbf666531f62d4ab0b8c92a170fa79",
     "text": "A fresh input helps distinguish work done after disconnection from a result the page could have prepared while online."
+  },
+  "rha": {
+    "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+    "text": "A program can pass every test written for a mistaken interpretation, so the check must reach back to the original request."
+  },
+  "constellation": {
+    "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+    "text": "A reader can use Luther to understand a Jacquard row, then give the approved specification to an agent running Constellation."
+  },
+  "exo": {
+    "pin": "luther:f9d1d84faa966c770f19@9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe",
+    "text": "A False Flag concerns what the win proves about the strategy. Exoconvergence asks how much more another available play could have achieved."
+  },
+  "jacquard": {
+    "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+    "text": "For a promise to route a parcel correctly, trace the destination from the order to the clerk who must choose a route."
+  },
+  "patron": {
+    "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
+    "text": "Janus faces both ways, so a reader encountering Janus at a decision should look for the alternatives under comparison."
+  },
+  "ada": {
+    "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+    "text": "If a worker may inspect a failure but lacks permission to edit, Ada can select a diagnostic step within that authority."
+  },
+  "archimedes": {
+    "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+    "text": "When two rules agree on ordinary orders, Archimedes can look for the boundary order on which they give different answers."
+  },
+  "ariadne": {
+    "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
+    "text": "If a report displays the wrong total, follow the recorded values back to the first handoff where the expected and received amounts diverge."
+  },
+  "daedalus": {
+    "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+    "text": "Working backward from a clerk’s routing decision can reveal that the order form never collected a destination."
+  },
+  "hecate": {
+    "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+    "text": "Two examples may collapse into one when they test the same distinction, while a single overlooked exception can require a new case."
+  },
+  "horus": {
+    "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+    "text": "If one worker awaits an input, Horus can dispatch an independent task and keep the dependent task pending."
+  },
+  "janus": {
+    "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+    "text": "A useful comparison identifies a case in which the alternatives predict different results and a way to observe which result occurs."
+  },
+  "megistus": {
+    "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+    "text": "Starting from a test that rejects a late order, trace the deadline it enforces back to the exact wording that authorized it."
+  },
+  "parallax": {
+    "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+    "text": "Ada uses Parallax to ask both what the immediate move gained and how that gain changed the prospects of the whole undertaking."
+  },
+  "supergit": {
+    "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
+    "text": "Before reusing a test result, check which revision of the requirement the test exercised and whether the edit changed its meaning."
+  },
+  "legis": {
+    "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+    "text": "A plan can place TestGen before CodeGen while the run still needs evidence that the required test output reached the next step."
+  },
+  "workshop": {
+    "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
+    "text": "When two interpretations of a request would produce different behavior, compare their consequences before committing either one to the build."
+  },
+  "specgen": {
+    "pin": "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+    "text": "If orders are accepted “through Friday,” an order placed Friday afternoon can reveal whether the rule includes that day."
+  },
+  "testgen": {
+    "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+    "text": "A Thursday order tells little about a Friday cutoff. A Friday order can separate an inclusive deadline from an exclusive one."
+  },
+  "codegen": {
+    "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+    "text": "CodeGen names the work of generating code, while Megistus names the Patron concerned with correspondence between a promise and its implementation."
+  },
+  "mechanicalgen": {
+    "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+    "text": "A rule can supply the structure of a comparison even while the choice between an inclusive and an exclusive cutoff remains open."
+  },
+  "healing": {
+    "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+    "text": "A change that restores saving can still break reopening, so repeat the full save and reopen sequence after the repair."
+  },
+  "patron-syllogism": {
+    "pin": "luther:14023592f2e307ec4f7d@da8d2bf07e647e66d19a995f7846a4f8ee245a3721acf9da874a47c9085cb61c",
+    "text": "“As above, so below” gives Megistus a two-way test. Each promise should lead to an executable duty, and each duty should lead back to its promise."
+  },
+  "recompose": {
+    "pin": "luther:c54e1648582ce8068d29@f47b3a325c9954411d17085853875eb2bc46ed7e86ab8db44449f633e74acf8d",
+    "text": "When rebuilding a proposal by feature, keep unresolved alternatives beside the decision they affect so a later review can compare them."
+  },
+  "positive-janus": {
+    "pin": "luther:53b23a5b5953e7db208c@de6806cf9d6754f2ba9ee0a1aba6aa88a308f4435bc166d34c7c00a3d24aa198",
+    "text": "For a proposed guarantee that every saved order can reopen, try a valid order that saves successfully and fails on reload."
+  },
+  "janus-bit-parallelism": {
+    "pin": "luther:658c7b541291e424a7b8@274734caecfa452e284c68d5f9fdfe571ae0c763cd572ee80bcc5af781a22690",
+    "text": "A comparison across several worlds would still need to show which particular worlds a new observation ruled out."
+  },
+  "cascading-universes": {
+    "pin": "luther:39b247913c68d6b9a4fb@bd361b1a892521373579d44fc49537fab4e6b51b1b36938f893d6e270b5374d2",
+    "text": "A measurement made before the split can serve both branches if neither changes the conditions on which it depends."
+  },
+  "falsification": {
+    "pin": "luther:09ff73cf64ef2bac93c2@f2516bdf1de28b81092986cb6df99321285e20398e27372eab0f9f3a422c4625",
+    "text": "A rejected invalid order says nothing about a promise to accept every valid order."
+  },
+  "opus-facio": {
+    "pin": "luther:d864e3d56d6e7a8c6596@dbd14dc5bd9666573f26957cde1eb69e98dfcd42eee536a07f0319c9b623265d",
+    "text": "Two routes may both require a destination check, so that check can survive even while the route remains undecided."
+  },
+  "labyrinth": {
+    "pin": "luther:7d7a5219cce5b7c49f8a@6b5ce3c0ba3b257211e087af23a3674876ef8714afd3d304f5d4088fd5f0810d",
+    "text": "A maze can have an exit yet give a traveler at a fork no clue which turn leads there."
+  },
+  "altgen": {
+    "pin": "luther:5bb74c1de68a6d933357@86c47e2131726164ba0c7d5cd23b8b4c097faddf9af08ffab39728db7bb6bf5a",
+    "text": "Compare a form that collects the destination up front with a process that asks the clerk to look it up before routing."
+  },
+  "interpolate": {
+    "pin": "luther:04f080f721ed95f77cb9@8d86f85cd6a8e09733615b1c4dcb4ece377435e9047ed3abf82192ad8dc7b816",
+    "text": "Ada connects a returned observation to a decision by checking who is waiting, which prerequisites hold and what that caller may do next."
+  },
+  "bind": {
+    "pin": "luther:48ff5406bdd9045a92fd@43a566cf4e7fbacf3d6e12464036fa9dd5498f16380b4b1d1c57842bdbc31226",
+    "text": "The same failed check may let an editor correct a value while a read-only reviewer can only report it."
+  },
+  "governer": {
+    "pin": "luther:e9447c69a2e2b8e9e6d9@2a28084d8ae2f4275c0c53fcc1b5b1ebd8f07094a26a8d98a4e802dd16aed73b",
+    "text": "A recommendation to edit a file still has to reach a caller authorized to change that file."
+  },
+  "ada-rescue": {
+    "pin": "luther:06fc9aa9e9bbd88eedbd@9d965946d13fcaf7e2a9ac8171f3703d867a205964e975d756ab18f9d285c708",
+    "text": "For a single broken save operation, the useful next move may be to send its failure record back to the worker responsible for persistence."
+  },
+  "polaris": {
+    "pin": "luther:7e2bb2e70d75cefa054d@2a29dab23b56bf87a7798007a7cf3483847a2ad31553b66f4d252a7a2c39bffa",
+    "text": "If a second worker takes over a repair, judge both attempts by the same behavior the user needs to recover."
+  },
+  "chiron": {
+    "pin": "luther:e4e0bf6842048d1395b4@8e891b88061cca3645e620fa23c49323dde4f4a59a7879b663f910ca20b74447",
+    "text": "A diagram can place Chiron around the participating modules to show which procedures belong to the same package."
+  },
+  "reaper": {
+    "pin": "luther:96377ac7afcfc2ee69a9@9926f3af069ae4eea648a4070e77257f1913127ae6c3466d17bb425d32f3bf9a",
+    "text": "When following an older Reaper reference into the Patron rail, look to Ariadne for the fault trace."
+  },
+  "inquisitor": {
+    "pin": "luther:13d8e4c33f7d64d4bbb2@40d9382b4c7d0599731b4b92014218db08f3e31c983464ccefdb1b1957b945a1",
+    "text": "If the input already contains the wrong total, an investigation can set aside the theory that display formatting alone caused the error."
+  },
+  "thoth": {
+    "pin": "luther:c001ea0040d1d0c53d54@7e4af252084a33488a2a742fc699d6c841f95da4cbc500900fda22d4acb04f6a",
+    "text": "A test for Thoth would compile a rule and then recover its meaning from the compiled form to see which distinctions survived."
+  },
+  "umbrallax": {
+    "pin": "luther:0f2b1eab333df40b92fd@a27ed8aaafcdfa4740cc723499fc3c80eb041fafa792831c03122438bea9bd8c",
+    "text": "Use the earlier cases to predict which effect will disappear in a fresh case, then change the suspected condition and check the prediction."
+  },
+  "patron-rail": {
+    "pin": "luther:a47a0d42aea001714963@2f03b8051ba3423ea5d456ec5a0cc7056b4d0d6936ae0d149339c0c4dd7df94e",
+    "text": "If the next stage waits indefinitely, look for the requested return and then for the caller’s first use of it."
+  },
+  "decompose": {
+    "pin": "luther:f2825dadd1519695f579@7b97be0f60822eb7785496c29d31fc5005bf1e32735f62f15473cf2a3610aad0",
+    "text": "A save command and an open command can each work alone while the file written by one remains unreadable by the other."
+  },
+  "enumerate": {
+    "pin": "luther:a4d6d5d91764f0ebcd2a@0f3dec3f6b5dd2abc2935947896085aa3c5a4fbec767309526234c38daacfc01",
+    "text": "Include the case in which every test passes but the recipient receives the wrong result."
+  },
+  "boundary": {
+    "pin": "luther:190f0a85ab0f8d0f74bb@f978637e194d5467a79799a4f4a6772b3e7d1555ad10d7954ffde785a8d73888",
+    "text": "A reviewer may identify the line that needs correction while the right to alter it belongs to another worker."
   }
 }
