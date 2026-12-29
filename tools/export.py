@@ -26,9 +26,16 @@ def source(v):
     return title + (' · <code>'+esc(v['sha256'])+'</code>' if v.get('sha256') else '')
 def definition(r):
     t = r['topic']
+    extra = r.get('article','')
+    if t['id']=='parallax':
+        extra += '<p>Compare <a href="article-exo.html">Exoconvergence</a> to see how winning a hand can still leave value on the table.</p>'
+    if 'previous' in r:
+        prev=r['previous']
+        former=t['key']+'@'+prev['revision']
+        extra += f'<details id="{former}"><summary>Earlier wording · superseded</summary><p>{esc(prev["definition"])}</p><p>This earlier wording concerned causal attribution. The current definition concerns the two objectives.</p></details>'
     refs = ''.join('<li>'+source(v)+'</li>' for v in r['sources'].values())
     return f"""<section id="{pin(t)}"><h2 id="article-{t['id']}">{entry(t)}</h2>
-<p>{esc(t['definition'])}</p><p class="meta">{esc(t['status'])} · {link('master.html#'+pin(t),pin(t))}</p>
+<p>{esc(t['definition'])}</p>{extra}<p class="meta">{esc(t['status'])} · {link('master.html#'+pin(t),pin(t))}</p>
 <details><summary>Sources</summary><ul>{refs}</ul></details></section>"""
 groups = {}
 for t in topics.values():

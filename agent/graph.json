@@ -112,12 +112,13 @@
     "exo": {
       "id": "exo",
       "key": "luther:f9d1d84faa966c770f19",
-      "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "revision": "9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe",
       "title": "Exoconvergence",
       "section": "Principles",
-      "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings.",
+      "definition": "Exoconvergence is the divergence between attaining an imminent objective and advancing the overall objective it serves. Success at one horizon can coexist with a missed opportunity or a loss at the other.",
       "sources": [
-        "night"
+        "clarification",
+        "lovelace"
       ],
       "aliases": [],
       "status": "Doctrine"

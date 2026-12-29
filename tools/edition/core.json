@@ -15,7 +15,7 @@
     },
     "sources": {
       "family": {
-        "title": "RHA \u00b7 Jacquard\u2019s Loom v2 / foundational rule",
+        "title": "RHA · Jacquard’s Loom v2 / foundational rule",
         "url": null,
         "sha256": "7501e2fa845492d300fd93afd260b876602ed5301a8c1cdbd82a6d41f47027de"
       }
@@ -61,7 +61,7 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       }
@@ -85,12 +85,12 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
       "day": {
-        "title": "Patron Day Research \u00b7 proposed operations",
+        "title": "Patron Day Research · proposed operations",
         "url": null,
         "sha256": "12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495"
       }
@@ -114,7 +114,7 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
@@ -143,12 +143,12 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       }
@@ -171,7 +171,7 @@
     },
     "sources": {
       "portfolio": {
-        "title": "RHA Proposal Specifications / sections 3\u20136",
+        "title": "RHA Proposal Specifications / sections 3–6",
         "url": null,
         "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
       }
@@ -196,7 +196,7 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       }
@@ -207,24 +207,32 @@
     "topic": {
       "id": "exo",
       "key": "luther:f9d1d84faa966c770f19",
-      "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "revision": "9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe",
       "title": "Exoconvergence",
       "section": "Principles",
-      "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings.",
+      "definition": "Exoconvergence is the divergence between attaining an imminent objective and advancing the overall objective it serves. Success at one horizon can coexist with a missed opportunity or a loss at the other.",
       "sources": [
-        "night"
+        "clarification",
+        "lovelace"
       ],
       "aliases": [],
       "status": "Doctrine"
     },
     "sources": {
-      "night": {
-        "title": "Patron Night Research \u00b7 retained register",
-        "url": null,
-        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      "clarification": {
+        "title": "Author’s clarification of Exoconvergence and the poker example"
+      },
+      "lovelace": {
+        "title": "Ada Lovelace · Imminent and epochal advancement",
+        "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md#parallax"
       }
     },
-    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:f9d1d84faa966c770f19@9725b3667dbb41315a5fb8cbbfea07aae76bfee951a4a4e2c99acb41a53cd9fe",
+    "article": "<h3>Buying the pot</h3><p>A poker player holds the best possible hand on the river. There are 100 chips in the pot. A bet of 300 makes the opponent fold. The player wins the pot. But suppose the same opponent would have called a bet of 40. That bet would have won the same pot plus 40 more chips.</p><p>The player who buys the pot has answered “Did I win this hand?” The question “Did I get the most value from this hand?” remains open. The player’s own uncalled bet comes back. The cost in this example is the 40 chips the opponent would have contributed. With an uncertain response, compare the expected returns of the available bets using what was known at the time.</p>\n<h3>What Parallax measures</h3><p>Parallax keeps the two judgments separate. The imminent objective concerns the result of this move. The epochal objective concerns what the undertaking as a whole gains from it. Winning the hand can advance both while still falling short of the best available result.</p>\n<p>Consider a team repairing a billing system. Its immediate task is to make a failing test pass. Its overall objective is to charge customers correctly.</p>\n<table><thead><tr><th>Imminent</th><th>Epochal</th><th>What happened</th></tr></thead><tbody>\n<tr><td>Advance</td><td>Advance</td><td>The test passes and the customer receives the correct bill.</td></tr>\n<tr><td>Advance</td><td>No advance</td><td>The test passes against a replacement calculator. The installed system still uses the old one.</td></tr>\n<tr><td>No advance</td><td>Advance</td><td>The test still fails, but its trace identifies the stale calculator. The team now knows which connection to repair.</td></tr>\n<tr><td>No advance</td><td>No advance</td><td>The same test fails again without revealing anything new.</td></tr>\n</tbody></table><p>Ask what changed for the intended recipient and what a different move could have achieved. A green test alone answers neither question.</p>\n<p>See <a href=\"article-parallax.html\">Parallax</a>, <a href=\"article-ada.html\">Ada Lovelace</a> and the <a href=\"article-horizon.html\">convergence horizon</a>.</p>",
+    "previous": {
+      "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings."
+    }
   },
   {
     "topic": {
@@ -243,12 +251,12 @@
     },
     "sources": {
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       },
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       }
@@ -301,7 +309,7 @@
     },
     "sources": {
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
@@ -338,7 +346,7 @@
         "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
       },
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
@@ -434,17 +442,17 @@
     },
     "sources": {
       "daedalus": {
-        "title": "Daedalus \u00b7 local skill / Execute",
+        "title": "Daedalus · local skill / Execute",
         "url": null,
         "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
       },
       "doctrine": {
-        "title": "Daedalus \u00b7 local doctrine / recipient distinction",
+        "title": "Daedalus · local doctrine / recipient distinction",
         "url": null,
         "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
       },
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       }
@@ -466,7 +474,7 @@
         "lock"
       ],
       "aliases": [
-        "Hecate \u2191\u2193"
+        "Hecate ↑↓"
       ],
       "status": "Pinned procedure"
     },
@@ -482,7 +490,7 @@
         "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
       },
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       },
@@ -554,12 +562,12 @@
         "sha256": "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
       },
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       },
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       },
@@ -637,7 +645,7 @@
         "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
       },
       "night": {
-        "title": "Patron Night Research \u00b7 retained register",
+        "title": "Patron Night Research · retained register",
         "url": null,
         "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
       }
@@ -724,7 +732,7 @@
     },
     "sources": {
       "genesis": {
-        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "title": "Daedalus Genesis brainstorm · workshop and factory",
         "url": null,
         "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
       }
@@ -748,7 +756,7 @@
     },
     "sources": {
       "manual": {
-        "title": "Constellation user manual \u00b7 The Rails",
+        "title": "Constellation user manual · The Rails",
         "url": null,
         "sha256": "be9356608a2c178d5724c68d8a77a6068524e51813daf1920d897df62a7c919f"
       },
