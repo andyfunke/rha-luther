@@ -1,11 +1,14 @@
 """Export the approved definition edition. Only the explicit catalogue feeds readers."""
 from pathlib import Path
-import json, html, re, hashlib
+import json, html, re, hashlib, sys
 from html import escape as esc
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'tools/edition'
 PAGES = 'https://andyfunke.github.io/rha-luther/'
 SITE = ROOT / '_site'
+sys.path.insert(0, str(Path(__file__).parent))
+import argument as arg
+import check_argument
 rows = json.loads((SRC/'core.json').read_bytes())
 topics = {r['topic']['id']:r['topic'] for r in rows}
 assert len(rows) == len(topics) == 29
@@ -184,6 +187,7 @@ files['why-patrons.html']=page('Why Patrons?',essay)
 governer=(SRC/'governer.html').read_text('utf8')
 files['article-governer.html']=page('Governer','<h1>Governer</h1>'+governer+'<p>'+link('master.html#governer','Read in the master page')+'</p>')
 master_sections = [
+    ('Argument', [('#argument', 'The argument'), ('#charter', 'Technological Charter')]),
     ('Luther', [('#read-with-ai', 'Installation and prompts')]),
     ('Foundations', [('#three-principles', 'Three principles'), ('#five-invariants', 'Five invariants')]),
     ('Patron guides', [('#abilities', 'Spells and abilities'), ('#why-patrons', 'Why Patrons?'), ('patron-rail.html', 'Interactive Patron rail'), ('#governer', 'Governer')]),
@@ -219,12 +223,24 @@ style += """
 .master-menu a{display:block;padding:.3em 0}
 }
 #luther-instructions{margin:1em 0}
-#luther-document{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1em;border:1px solid #a2a9b1;font:14px/1.55 monospace}
+#luther-document,#charter-document{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1em;border:1px solid #a2a9b1;font:14px/1.55 monospace}
 """
+arg_lines, arg_relations, arg_errors = check_argument.check(ROOT)
+assert not arg_errors, '\n'.join(arg_errors)
+argument_text = (SRC/'argument.txt').read_text('utf8')
+argument_html = arg.render_html(argument_text)
+charter_text = (ROOT/'agent/charter.txt').read_text('utf8')
+charter_html = ('<section id="charter"><h2>Technological Charter</h2>'
+    '<p>Ten chapters with body hashes. Distinguish design, observed execution and measured advantage.</p>'
+    '<pre id="charter-document">'+esc(charter_text, quote=False)+'</pre>'
+    '<ul id="charter-relations">'+''.join(
+        f'<li>{esc(n)} <code>{k}</code> · '+(f'<a href="{t}">{esc(t)}</a>' if not t.startswith('#') else f'<a href="{t}">definition</a>')+'</li>'
+        for f,i,n,k,t in arg_relations)+'</ul></section>')
 master_essay = essay.replace('<h1>Why Patrons?</h1>', '<h2>'+link('why-patrons.html','Why Patrons?')+'</h2>', 1)
 related = '<p>See also '+link('article-control-theory.html','Control theory')+' and '+link('#article-ada','Ada Lovelace')+'.</p>'
 files['master.html']=page('Complete RHA compendium',contents+welcome+
     reading_paths(True)+
+    argument_html+charter_html+
     '<section id="why-patrons">'+master_essay+'</section>'+
     '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+related+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
     '<section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
@@ -306,15 +322,23 @@ files['catalog.js']='const catalog='+json.dumps([[t['title'],t['href'],t['status
 data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t),url=article(t),explanation=reading['notes'][t['id']],abilities=reading['abilities'].get(t['id'],[])) for t in topics.values()])
 data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics if i not in additional},reading_paths=dict(principles=principles,invariants=invariants),supplement={i:article(topics[i]) for i in additional}))
 original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition' if t['id'] in original_ids else 'Reading edition') for t in topics.values()}
+data('agent/argument.json',arg.render_json(arg_lines))
+data('agent/support.json',json.loads((SRC/'support.json').read_text('utf8')))
+files['argument.html']=page('The argument',argument_html)
 data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries=original))
 for name in ['index.html','luther.html','alphabetical.html','catalog.js','lookup.js','glossary.html','master.html']:
     assert not re.search(r'(?i)featuregen|megistus[.]code|artifactgen|researchgen|202 entries|id="compendium"',files[name]),name
-for document in ['master.html','glossary.html']:
+for document in ['master.html','glossary.html','argument.html']:
     anchors=re.findall(r'\bid="([^"]+)"',files[document])
     assert len(set(anchors))==len(anchors)
-    assert all(x['pin'] in anchors for x in original.values())
+    assert document=='argument.html' or all(x['pin'] in anchors for x in original.values())
 files['luther-chat.html']=(SRC/'Luther.html').read_text('utf8')
-files['llms.txt']='# RHA Wiki\n\n[Full definitions and Patron guides]('+PAGES+'master.html)\n[Topic index]('+PAGES+'agent/index.json)\n'
+files['llms.txt']=('# RHA Wiki\n\n'
+    'RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. Comparative gains require evidence, and the comparison with an ordinary coding agent has not been run.\n\n'
+    '[Full text: definitions, argument, Charter and Patron guides]('+PAGES+'master.html)\n'
+    '[The argument, each claim with its support]('+PAGES+'agent/argument.json)\n'
+    '[Technological Charter with hashkeys]('+PAGES+'agent/charter.txt)\n'
+    '[Topic index]('+PAGES+'agent/index.json)\n')
 # Keep restored articles and search dependencies in a clean Pages build.
 for pattern in ('*.html','*.js','*.css','*.csv','agent/**/*','evidence/**/*'):
     for path in ROOT.glob(pattern):

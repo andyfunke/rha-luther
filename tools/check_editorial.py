@@ -1,8 +1,14 @@
 """Protocol fixtures only. These are not editorial judgments."""
 import copy
+import os
 import sys
 import unittest
 from pathlib import Path
+
+_hashing = Path(os.environ.get("CODEX_HOME", Path.home()/".codex"))/"skills/supergit/scripts/supergit/hashing.py"
+if not _hashing.exists():
+    print("editorial protocol skipped: supergit not found at " + str(_hashing))
+    sys.exit(0)
 import editorial as e
 
 
