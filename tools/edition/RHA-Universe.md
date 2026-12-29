@@ -191,7 +191,7 @@ These terms connect the study to adjacent investigations. Presence here carries 
 
 ### What exactly healed?
 
-The [earlier recovery survey](https://andyfunke.github.io/rha-luther/master.html#article-automated-recovery) supplies a useful historical test. State what was restored before comparing systems.
+The [earlier recovery survey](https://andyfunke.github.io/rha-wiki/master.html#article-automated-recovery) supplies a useful historical test. State what was restored before comparing systems.
 
 | Property restored | Earlier approach | Experiment that separates the claims |
 |---|---|---|
@@ -293,14 +293,14 @@ The [earlier compendium][master] supplies the Charter, operational vocabulary, j
 [parking]: https://github.com/andyfunke/constellation/blob/790dfba4fca39c3a4ecb91bb31d622e11b679fd7/tests/rows/parking.md
 [recovery]: https://github.com/andyfunke/constellation/blob/790dfba4fca39c3a4ecb91bb31d622e11b679fd7/recovery/README.md
 [records]: https://github.com/andyfunke/constellation/blob/790dfba4fca39c3a4ecb91bb31d622e11b679fd7/recovery/evidence.json
-[master]: https://andyfunke.github.io/rha-luther/master.html#contents
-[charter]: https://andyfunke.github.io/rha-luther/master.html#article-rha-techno-charter
-[five]: https://andyfunke.github.io/rha-luther/master.html#article-principles
-[transfers]: https://andyfunke.github.io/rha-luther/master.html#article-transfer-register
-[control]: https://andyfunke.github.io/rha-luther/master.html#article-control-theory
-[gates]: https://andyfunke.github.io/rha-luther/master.html#article-gates
-[duplex]: https://andyfunke.github.io/rha-luther/master.html#rail-duplex
-[decoder]: https://andyfunke.github.io/rha-luther/master.html#article-decoder
-[paired]: https://andyfunke.github.io/rha-luther/master.html#article-paired
-[assay]: https://andyfunke.github.io/rha-luther/master.html#article-assay
+[master]: https://andyfunke.github.io/rha-wiki/master.html#contents
+[charter]: https://andyfunke.github.io/rha-wiki/master.html#article-rha-techno-charter
+[five]: https://andyfunke.github.io/rha-wiki/master.html#article-principles
+[transfers]: https://andyfunke.github.io/rha-wiki/master.html#article-transfer-register
+[control]: https://andyfunke.github.io/rha-wiki/master.html#article-control-theory
+[gates]: https://andyfunke.github.io/rha-wiki/master.html#article-gates
+[duplex]: https://andyfunke.github.io/rha-wiki/master.html#rail-duplex
+[decoder]: https://andyfunke.github.io/rha-wiki/master.html#article-decoder
+[paired]: https://andyfunke.github.io/rha-wiki/master.html#article-paired
+[assay]: https://andyfunke.github.io/rha-wiki/master.html#article-assay
 [qualification]: https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/regeneration.json

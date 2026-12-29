@@ -4,7 +4,7 @@ import json, html, re, hashlib, sys
 from html import escape as esc
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'tools/edition'
-PAGES = 'https://andyfunke.github.io/rha-luther/'
+PAGES = 'https://andyfunke.github.io/rha-wiki/'
 SITE = ROOT / '_site'
 sys.path.insert(0, str(Path(__file__).parent))
 import argument as arg

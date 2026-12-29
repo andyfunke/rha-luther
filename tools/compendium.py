@@ -6,7 +6,7 @@ from wiki import ROOT, page
 from mudlark import module
 from citations import cite
 
-PAGES='https://andyfunke.github.io/rha-luther/'
+PAGES='https://andyfunke.github.io/rha-wiki/'
 origins={'pages':PAGES,'cloud':'https://rha.software/','static':'https://rha-luther.staticdomains.app/'}
 
 def wrap(name,source):
