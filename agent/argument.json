@@ -1,0 +1,927 @@
+{
+  "schema": "rha/argument/1",
+  "lines": [
+    {
+      "name": "many-acts",
+      "kind": "given",
+      "proposition": "Building software takes many acts of reasoning that depend on one another.",
+      "from_": [],
+      "used_by": [
+        "capability"
+      ],
+      "open": false
+    },
+    {
+      "name": "parts-not-whole",
+      "kind": "given",
+      "proposition": "An intelligence that can perform every act can still fail to organize the whole.",
+      "from_": [],
+      "used_by": [
+        "capability"
+      ],
+      "open": false
+    },
+    {
+      "name": "writable",
+      "kind": "given",
+      "proposition": "Some acts of reasoning have a structure that can be written down as a procedure.",
+      "from_": [],
+      "used_by": [
+        "assignable",
+        "organize-outside"
+      ],
+      "open": false
+    },
+    {
+      "name": "organizing-writable",
+      "kind": "given",
+      "proposition": "Much of organizing work is reasoning of that writable kind: listing, ordering, remembering, joining, returning.",
+      "from_": [],
+      "used_by": [
+        "organize-outside"
+      ],
+      "open": false
+    },
+    {
+      "name": "assignable",
+      "kind": "so",
+      "proposition": "A written procedure can be handed to any intelligence able to perform it.",
+      "from_": [
+        "writable"
+      ],
+      "used_by": [
+        "patron-not-model"
+      ],
+      "open": false
+    },
+    {
+      "name": "externalization",
+      "kind": "test",
+      "proposition": "Much of the organizing can be carried by the system and taken off the model.",
+      "from_": [],
+      "used_by": [
+        "organize-outside"
+      ],
+      "open": true
+    },
+    {
+      "name": "organize-outside",
+      "kind": "so?",
+      "proposition": "Much of the organizing can be carried by the system and taken off the model.",
+      "from_": [
+        "writable",
+        "organizing-writable",
+        "externalization"
+      ],
+      "used_by": [
+        "capability"
+      ],
+      "open": true
+    },
+    {
+      "name": "capability",
+      "kind": "so?",
+      "proposition": "A system that carries the organizing can let a model finish work it would fail to finish alone.",
+      "from_": [
+        "many-acts",
+        "parts-not-whole",
+        "organize-outside"
+      ],
+      "used_by": [
+        "product"
+      ],
+      "open": true
+    },
+    {
+      "name": "amplification",
+      "kind": "test",
+      "proposition": "The same model, given the same request and the same allowance, finishes more accepted work with RHA than without it.",
+      "from_": [],
+      "used_by": [
+        "product"
+      ],
+      "open": true
+    },
+    {
+      "name": "convergence",
+      "kind": "def",
+      "proposition": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
+      "from_": [],
+      "used_by": [
+        "done-is-not-done",
+        "green-can-be-wrong",
+        "coherent-not-converged"
+      ],
+      "open": false
+    },
+    {
+      "name": "rha-aim",
+      "kind": "def",
+      "proposition": "RHA is a family of procedures whose aim is convergence.",
+      "from_": [],
+      "used_by": [
+        "separate-check",
+        "spec-is-inside",
+        "return-to-cause"
+      ],
+      "open": false
+    },
+    {
+      "name": "claim-not-effect",
+      "kind": "given",
+      "proposition": "A producer saying \"done\" is not an observation of the recipient.",
+      "from_": [],
+      "used_by": [
+        "done-is-not-done"
+      ],
+      "open": false
+    },
+    {
+      "name": "done-is-not-done",
+      "kind": "so",
+      "proposition": "A producer's claim of completion cannot establish convergence.",
+      "from_": [
+        "convergence",
+        "claim-not-effect"
+      ],
+      "used_by": [
+        "separate-check"
+      ],
+      "open": false
+    },
+    {
+      "name": "separate-check",
+      "kind": "so",
+      "proposition": "RHA needs a check that is separate from the producer.",
+      "from_": [
+        "rha-aim",
+        "done-is-not-done"
+      ],
+      "used_by": [
+        "product"
+      ],
+      "open": false
+    },
+    {
+      "name": "test-reads-spec",
+      "kind": "given",
+      "proposition": "A test examines the interpretation it was written from.",
+      "from_": [],
+      "used_by": [
+        "green-can-be-wrong"
+      ],
+      "open": false
+    },
+    {
+      "name": "error-travels",
+      "kind": "given",
+      "proposition": "A wrong interpretation in a specification passes into the tests and code made from it.",
+      "from_": [],
+      "used_by": [
+        "green-can-be-wrong"
+      ],
+      "open": false
+    },
+    {
+      "name": "green-can-be-wrong",
+      "kind": "so",
+      "proposition": "Every test can pass while the product fails the person who asked for it.",
+      "from_": [
+        "test-reads-spec",
+        "error-travels",
+        "convergence"
+      ],
+      "used_by": [
+        "spec-is-inside"
+      ],
+      "open": false
+    },
+    {
+      "name": "spec-is-inside",
+      "kind": "so",
+      "proposition": "Making the specification is part of the reliability work, because a mistake there passes every later check.",
+      "from_": [
+        "rha-aim",
+        "green-can-be-wrong"
+      ],
+      "used_by": [
+        "product"
+      ],
+      "open": false
+    },
+    {
+      "name": "cause-is-upstream",
+      "kind": "given",
+      "proposition": "The place where a fault appears can differ from the place where it began.",
+      "from_": [],
+      "used_by": [
+        "return-to-cause"
+      ],
+      "open": false
+    },
+    {
+      "name": "return-to-cause",
+      "kind": "so",
+      "proposition": "A repair goes back to the earliest supported cause, because repairing the symptom leaves the cause producing faults.",
+      "from_": [
+        "cause-is-upstream",
+        "rha-aim"
+      ],
+      "used_by": [],
+      "open": false
+    },
+    {
+      "name": "superlativity",
+      "kind": "def",
+      "proposition": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
+      "from_": [],
+      "used_by": [
+        "superlative-not-coherent"
+      ],
+      "open": false
+    },
+    {
+      "name": "coherence",
+      "kind": "def",
+      "proposition": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
+      "from_": [],
+      "used_by": [
+        "superlative-not-coherent",
+        "coherent-not-converged"
+      ],
+      "open": false
+    },
+    {
+      "name": "local-breaks-far",
+      "kind": "given",
+      "proposition": "A move that is best by itself can break an obligation somewhere else.",
+      "from_": [],
+      "used_by": [
+        "superlative-not-coherent"
+      ],
+      "open": false
+    },
+    {
+      "name": "superlative-not-coherent",
+      "kind": "so",
+      "proposition": "A set of superlative moves can still make an incoherent system.",
+      "from_": [
+        "superlativity",
+        "coherence",
+        "local-breaks-far"
+      ],
+      "used_by": [
+        "three-checks"
+      ],
+      "open": false
+    },
+    {
+      "name": "possible-not-delivered",
+      "kind": "given",
+      "proposition": "Parts that can hold together may not yet have reached anyone.",
+      "from_": [],
+      "used_by": [
+        "coherent-not-converged"
+      ],
+      "open": false
+    },
+    {
+      "name": "coherent-not-converged",
+      "kind": "so",
+      "proposition": "A coherent system can still be unconverged.",
+      "from_": [
+        "coherence",
+        "possible-not-delivered",
+        "convergence"
+      ],
+      "used_by": [
+        "three-checks"
+      ],
+      "open": false
+    },
+    {
+      "name": "three-checks",
+      "kind": "so",
+      "proposition": "Superlativity, coherence and convergence each need their own check.",
+      "from_": [
+        "superlative-not-coherent",
+        "coherent-not-converged"
+      ],
+      "used_by": [],
+      "open": false
+    },
+    {
+      "name": "imminent",
+      "kind": "def",
+      "proposition": "The imminent objective is the job directly in front of the worker.",
+      "from_": [],
+      "used_by": [
+        "two-questions"
+      ],
+      "open": false
+    },
+    {
+      "name": "epochal",
+      "kind": "def",
+      "proposition": "The epochal objective is the larger effect that the job serves.",
+      "from_": [],
+      "used_by": [
+        "two-questions"
+      ],
+      "open": false
+    },
+    {
+      "name": "win-small-lose-big",
+      "kind": "given",
+      "proposition": "A job can succeed at its own objective and leave the larger one no closer.",
+      "from_": [],
+      "used_by": [
+        "two-questions"
+      ],
+      "open": false
+    },
+    {
+      "name": "exoconvergence",
+      "kind": "def",
+      "proposition": "Exoconvergence is the gap between attaining the imminent objective and advancing the epochal one.",
+      "from_": [],
+      "used_by": [
+        "two-questions"
+      ],
+      "open": false
+    },
+    {
+      "name": "two-questions",
+      "kind": "so",
+      "proposition": "Every returned job needs two answers: did it do its own job, and did it move the whole forward?",
+      "from_": [
+        "imminent",
+        "epochal",
+        "win-small-lose-big",
+        "exoconvergence"
+      ],
+      "used_by": [
+        "quiet-in-flow"
+      ],
+      "open": false
+    },
+    {
+      "name": "good-good",
+      "kind": "given",
+      "proposition": "Good questions produce good answers.",
+      "from_": [],
+      "used_by": [
+        "leave-by-question"
+      ],
+      "open": false
+    },
+    {
+      "name": "bad-bad",
+      "kind": "given",
+      "proposition": "Bad questions produce bad answers.",
+      "from_": [],
+      "used_by": [
+        "trough-feeds-itself"
+      ],
+      "open": false
+    },
+    {
+      "name": "bad-asks-bad",
+      "kind": "given",
+      "proposition": "Bad answers become the next bad questions.",
+      "from_": [],
+      "used_by": [
+        "trough-feeds-itself"
+      ],
+      "open": false
+    },
+    {
+      "name": "flow",
+      "kind": "def",
+      "proposition": "Flow is work in which both answers are yes.",
+      "from_": [],
+      "used_by": [
+        "quiet-in-flow"
+      ],
+      "open": false
+    },
+    {
+      "name": "trough",
+      "kind": "def",
+      "proposition": "A trough is work in which bad answers and bad questions keep producing each other.",
+      "from_": [],
+      "used_by": [
+        "trough-feeds-itself"
+      ],
+      "open": false
+    },
+    {
+      "name": "trough-feeds-itself",
+      "kind": "so",
+      "proposition": "A trough continues until something outside the loop changes the question.",
+      "from_": [
+        "trough",
+        "bad-bad",
+        "bad-asks-bad"
+      ],
+      "used_by": [
+        "retry-needs-change",
+        "leave-by-question"
+      ],
+      "open": false
+    },
+    {
+      "name": "retry-needs-change",
+      "kind": "so",
+      "proposition": "Repeating a failed attempt with nothing changed keeps the trough going.",
+      "from_": [
+        "trough-feeds-itself"
+      ],
+      "used_by": [],
+      "open": false
+    },
+    {
+      "name": "leave-by-question",
+      "kind": "so",
+      "proposition": "The way out of a trough is a better question.",
+      "from_": [
+        "good-good",
+        "trough-feeds-itself"
+      ],
+      "used_by": [
+        "quiet-in-flow"
+      ],
+      "open": false
+    },
+    {
+      "name": "lovelace",
+      "kind": "def",
+      "proposition": "Lovelace chooses the next move from the two answers.",
+      "from_": [],
+      "used_by": [
+        "quiet-in-flow"
+      ],
+      "open": false
+    },
+    {
+      "name": "quiet-in-flow",
+      "kind": "so",
+      "proposition": "Lovelace stays quiet in flow and speaks in a trough.",
+      "from_": [
+        "lovelace",
+        "two-questions",
+        "flow",
+        "leave-by-question"
+      ],
+      "used_by": [],
+      "open": false
+    },
+    {
+      "name": "patron",
+      "kind": "def",
+      "proposition": "A Patron is a named procedure with a role, an input, permitted actions and a return.",
+      "from_": [],
+      "used_by": [
+        "patron-not-model",
+        "handoff-carries-worth",
+        "why-names"
+      ],
+      "open": false
+    },
+    {
+      "name": "patron-not-model",
+      "kind": "so",
+      "proposition": "A Patron stays the same Patron when a different intelligence performs it.",
+      "from_": [
+        "patron",
+        "assignable"
+      ],
+      "used_by": [
+        "swap"
+      ],
+      "open": false
+    },
+    {
+      "name": "use-makes-worth",
+      "kind": "given",
+      "proposition": "An output has worth when its recipient can do something it could not do before.",
+      "from_": [],
+      "used_by": [
+        "handoff-carries-worth"
+      ],
+      "open": false
+    },
+    {
+      "name": "transfers-contribute",
+      "kind": "test",
+      "proposition": "The returns and hand-offs between Patrons contribute capability beyond the same procedures run without them.",
+      "from_": [],
+      "used_by": [
+        "handoff-carries-worth"
+      ],
+      "open": true
+    },
+    {
+      "name": "handoff-carries-worth",
+      "kind": "so?",
+      "proposition": "Part of a Patron's worth is in the hand-off to the next Patron.",
+      "from_": [
+        "patron",
+        "use-makes-worth",
+        "transfers-contribute"
+      ],
+      "used_by": [
+        "composition"
+      ],
+      "open": true
+    },
+    {
+      "name": "return-knows-more",
+      "kind": "given",
+      "proposition": "A return can carry information the sender did not have when it handed the work over.",
+      "from_": [],
+      "used_by": [
+        "composition"
+      ],
+      "open": false
+    },
+    {
+      "name": "composition",
+      "kind": "so?",
+      "proposition": "Patrons that hand work forward and back can reach a result that none of them held at the start.",
+      "from_": [
+        "handoff-carries-worth",
+        "return-knows-more"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "name-compresses",
+      "kind": "test",
+      "proposition": "A familiar name recalls a role to a language model in fewer words than a description of the role.",
+      "from_": [],
+      "used_by": [
+        "why-names"
+      ],
+      "open": true
+    },
+    {
+      "name": "why-names",
+      "kind": "so?",
+      "proposition": "Naming procedures after known figures makes long work cheaper to steer.",
+      "from_": [
+        "patron",
+        "name-compresses"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "work-differs",
+      "kind": "given",
+      "proposition": "The jobs inside one project differ in difficulty.",
+      "from_": [],
+      "used_by": [
+        "overspend"
+      ],
+      "open": false
+    },
+    {
+      "name": "cheap-can-suffice",
+      "kind": "test",
+      "proposition": "A small model is good enough for many of those jobs once the organizing is done for it.",
+      "from_": [],
+      "used_by": [
+        "overspend",
+        "local"
+      ],
+      "open": true
+    },
+    {
+      "name": "overspend",
+      "kind": "so?",
+      "proposition": "Sending every job to the most expensive model overspends.",
+      "from_": [
+        "work-differs",
+        "cheap-can-suffice"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "failure-costs",
+      "kind": "given",
+      "proposition": "Work that is rejected still costs money and time.",
+      "from_": [],
+      "used_by": [
+        "unit"
+      ],
+      "open": false
+    },
+    {
+      "name": "unit",
+      "kind": "so",
+      "proposition": "The honest price is the total cost of a piece of accepted work, rejected attempts included.",
+      "from_": [
+        "failure-costs"
+      ],
+      "used_by": [
+        "defeat"
+      ],
+      "open": false
+    },
+    {
+      "name": "swap",
+      "kind": "so",
+      "proposition": "Models can be exchanged under RHA wherever the replacement proves adequate.",
+      "from_": [
+        "patron-not-model"
+      ],
+      "used_by": [
+        "local",
+        "rides-the-wave"
+      ],
+      "open": false
+    },
+    {
+      "name": "local",
+      "kind": "so?",
+      "proposition": "A project can run on a model on its owner's own machine wherever that model proves adequate.",
+      "from_": [
+        "cheap-can-suffice",
+        "swap"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "still-needed",
+      "kind": "test",
+      "proposition": "A stronger model still gains from having its work organized, remembered and checked.",
+      "from_": [],
+      "used_by": [
+        "rides-the-wave"
+      ],
+      "open": true
+    },
+    {
+      "name": "provider-portability",
+      "kind": "test",
+      "proposition": "The same written procedures keep their value across models, providers and generations.",
+      "from_": [],
+      "used_by": [
+        "rides-the-wave"
+      ],
+      "open": true
+    },
+    {
+      "name": "rides-the-wave",
+      "kind": "so?",
+      "proposition": "Better models raise what RHA can deliver.",
+      "from_": [
+        "swap",
+        "still-needed",
+        "provider-portability"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "trust-first",
+      "kind": "given",
+      "proposition": "A stranger will not run a program they do not yet trust.",
+      "from_": [],
+      "used_by": [
+        "no-download"
+      ],
+      "open": false
+    },
+    {
+      "name": "download-runs",
+      "kind": "given",
+      "proposition": "A download asks the stranger to run a program before inspecting it.",
+      "from_": [],
+      "used_by": [
+        "no-download"
+      ],
+      "open": false
+    },
+    {
+      "name": "no-download",
+      "kind": "so",
+      "proposition": "A download cannot be a stranger's first step.",
+      "from_": [
+        "trust-first",
+        "download-runs"
+      ],
+      "used_by": [
+        "link-first"
+      ],
+      "open": false
+    },
+    {
+      "name": "own-ai-trusted",
+      "kind": "test",
+      "proposition": "People trust the AI they already use to read something for them.",
+      "from_": [],
+      "used_by": [
+        "link-first"
+      ],
+      "open": true
+    },
+    {
+      "name": "ai-reads-source",
+      "kind": "given",
+      "proposition": "That AI can read public source code and explain it without installing it.",
+      "from_": [],
+      "used_by": [
+        "link-first"
+      ],
+      "open": false
+    },
+    {
+      "name": "link-first",
+      "kind": "so?",
+      "proposition": "Giving a stranger's own AI a link lets the stranger inspect RHA before running anything.",
+      "from_": [
+        "no-download",
+        "own-ai-trusted",
+        "ai-reads-source"
+      ],
+      "used_by": [
+        "ai-is-first-customer",
+        "product"
+      ],
+      "open": true
+    },
+    {
+      "name": "ai-is-first-customer",
+      "kind": "so?",
+      "proposition": "The first reader of RHA is an AI, and the human hears what that AI concludes.",
+      "from_": [
+        "link-first"
+      ],
+      "used_by": [
+        "write-the-premises"
+      ],
+      "open": true
+    },
+    {
+      "name": "page-is-all-it-knows",
+      "kind": "given",
+      "proposition": "An AI reading a page for the first time has only what the page says.",
+      "from_": [],
+      "used_by": [
+        "write-the-premises"
+      ],
+      "open": false
+    },
+    {
+      "name": "write-the-premises",
+      "kind": "so?",
+      "proposition": "Every claim RHA publishes has to carry its own premises.",
+      "from_": [
+        "ai-is-first-customer",
+        "page-is-all-it-knows"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "reading-not-proof",
+      "kind": "given",
+      "proposition": "Reading how a system works does not show that it works better.",
+      "from_": [],
+      "used_by": [
+        "comparison-needed"
+      ],
+      "open": false
+    },
+    {
+      "name": "comparison-needed",
+      "kind": "so",
+      "proposition": "Explaining RHA cannot show that it works better; that claim waits on a side-by-side result.",
+      "from_": [
+        "reading-not-proof"
+      ],
+      "used_by": [
+        "defeat"
+      ],
+      "open": false
+    },
+    {
+      "name": "spec-development",
+      "kind": "test",
+      "proposition": "The system helps a model develop a satisfactory specification from an incomplete request.",
+      "from_": [],
+      "used_by": [
+        "product"
+      ],
+      "open": true
+    },
+    {
+      "name": "reliability-gain",
+      "kind": "test",
+      "proposition": "The system raises the match between accepted specifications, built software and what recipients actually get.",
+      "from_": [],
+      "used_by": [
+        "product"
+      ],
+      "open": true
+    },
+    {
+      "name": "product",
+      "kind": "so?",
+      "proposition": "RHA lets the AI a person already uses finish larger software work and shows the person evidence that it is finished.",
+      "from_": [
+        "capability",
+        "amplification",
+        "separate-check",
+        "spec-is-inside",
+        "link-first",
+        "spec-development",
+        "reliability-gain"
+      ],
+      "used_by": [],
+      "open": true
+    },
+    {
+      "name": "defeat",
+      "kind": "so",
+      "proposition": "The product claim fails if the same model without RHA delivers equal accepted work at equal or lower total cost.",
+      "from_": [
+        "unit",
+        "comparison-needed"
+      ],
+      "used_by": [],
+      "open": false
+    },
+    {
+      "name": "terms-lean",
+      "kind": "given",
+      "proposition": "A definition that uses another term depends on that term.",
+      "from_": [],
+      "used_by": [
+        "surprise-cut"
+      ],
+      "open": false
+    },
+    {
+      "name": "hidden-lean",
+      "kind": "given",
+      "proposition": "A dependency that is not written down cannot be seen by the person cutting.",
+      "from_": [],
+      "used_by": [
+        "surprise-cut"
+      ],
+      "open": false
+    },
+    {
+      "name": "surprise-cut",
+      "kind": "so",
+      "proposition": "Cutting a line does unseen damage when the lines that depend on it do not say so.",
+      "from_": [
+        "terms-lean",
+        "hidden-lean"
+      ],
+      "used_by": [
+        "name-the-support"
+      ],
+      "open": false
+    },
+    {
+      "name": "name-the-support",
+      "kind": "so",
+      "proposition": "Every conclusion names the lines it stands on.",
+      "from_": [
+        "surprise-cut"
+      ],
+      "used_by": [
+        "keep-rule"
+      ],
+      "open": false
+    },
+    {
+      "name": "noise",
+      "kind": "def",
+      "proposition": "Noise is a line that supports no conclusion and is not a conclusion.",
+      "from_": [],
+      "used_by": [
+        "keep-rule"
+      ],
+      "open": false
+    },
+    {
+      "name": "keep-rule",
+      "kind": "so",
+      "proposition": "A line stays when it is a conclusion or when a conclusion names it.",
+      "from_": [
+        "noise",
+        "name-the-support"
+      ],
+      "used_by": [],
+      "open": false
+    }
+  ]
+}

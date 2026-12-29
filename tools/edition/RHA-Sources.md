@@ -6,7 +6,7 @@ The earlier edition contained 10 Charter chapters, 192 articles and 123 research
 
 **Editorial corrections.** Negative construction infers a design requirement from an obstruction. Fault injection tests an examiner. The engineering and portfolio expansions of RHSA are indexed separately. The general schedule and an actual job history answer different questions.
 
-[Source revision](https://github.com/andyfunke/rha-luther/tree/0b2732e8a0a9da6b55ab561544d4b8fb10204f1d) · Master SHA-256 `bc5b1e8ef85f0a06c95e7daf9271a465a1cbc52da1d4e62b31a8cf3310593ac7`. Links open the live edition. Keys identify the earlier source subjects. Research pins are preserved in [JSONL](RHA-Research.jsonl).
+[Source revision](https://github.com/andyfunke/rha-luther/tree/0b2732e8a0a9da6b55ab561544d4b8fb10204f1d) · Master SHA-256 (describes that revision only) `bc5b1e8ef85f0a06c95e7daf9271a465a1cbc52da1d4e62b31a8cf3310593ac7`. Links open the live edition. Keys identify the earlier source subjects. Research pins are preserved in [JSONL](RHA-Research.jsonl).
 
 ## Glossary crosswalk
 
@@ -21,7 +21,7 @@ Each reference is related reading. Some entries apply an older idea to a new exa
 | [Atlas](RHA-Universe.md#wider-research-vocabulary) | [Atlas and architectural reconstruction](https://andyfunke.github.io/rha-luther/master.html#article-atlas) |
 | [Bloom](RHA-Universe.md#wider-research-vocabulary) | [Superlative Bloom](https://andyfunke.github.io/rha-luther/master.html#article-bloom) |
 | [Born red / born green](RHA-Universe.md#turning-disagreement-into-a-test) | [Born red / born green](https://andyfunke.github.io/rha-luther/master.html#article-born) |
-| [Canary](RHA-Universe.md#wider-research-vocabulary) | [Canary and the observer under test](https://andyfunke.github.io/rha-luther/master.html#research--canary) |
+| [Canary](RHA-Universe.md#wider-research-vocabulary) | [Canary and the observer under test](https://github.com/andyfunke/rha-luther/tree/archive/proposals-before-removal/agent/research/nodes/paper-canary.json) |
 | [Chiron Constellation](RHA-Universe.md#who-does-what) | [chiron.install](https://andyfunke.github.io/rha-luther/master.html#article-port-chiron-install) |
 | [Chiron ledgers](RHA-Universe.md#who-does-what) | [Ledgers](https://andyfunke.github.io/rha-luther/master.html#article-ledger) |
 | [CodeGen / Featuregen](RHA-Universe.md#who-does-what) | [CodeGen](https://andyfunke.github.io/rha-luther/master.html#article-codegen) |
@@ -59,7 +59,7 @@ Each reference is related reading. Some entries apply an older idea to a new exa
 | [Patron](RHA-Universe.md#who-does-what) | [Patron](https://andyfunke.github.io/rha-luther/master.html#article-patron) |
 | [Positive Janus](RHA-Universe.md#who-does-what) | [Positive Janus](https://andyfunke.github.io/rha-luther/master.html#article-positive-janus) |
 | [Quipu](RHA-Universe.md#wider-research-vocabulary) | [Quipu](https://andyfunke.github.io/rha-luther/master.html#article-quipu) |
-| [Reaper](RHA-Universe.md#wider-research-vocabulary) | [Reaper and multiple causes](https://andyfunke.github.io/rha-luther/master.html#research--reaper) |
+| [Reaper](RHA-Universe.md#wider-research-vocabulary) | [Reaper and multiple causes](https://github.com/andyfunke/rha-luther/tree/archive/proposals-before-removal/agent/research/nodes/paper-reaper.json) |
 | [Recursive Test Battery](RHA-Universe.md#evidence-and-repair) | [Recursive Test Battery](https://andyfunke.github.io/rha-luther/master.html#article-battery) |
 | [ResearchGen](RHA-Universe.md#wider-research-vocabulary) | [ResearchGen](https://andyfunke.github.io/rha-luther/master.html#article-researchgen) |
 | [RHA / Recursive Healing Algorithm](RHA-Universe.md#rha-and-constellation) | [RHA](https://andyfunke.github.io/rha-luther/master.html#article-rha) |

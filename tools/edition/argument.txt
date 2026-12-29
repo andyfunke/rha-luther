@@ -1,0 +1,126 @@
+# The RHA argument
+
+Founding question (from the Charter, reader chapter): how much of the intelligence required to fulfill an undertaking can be expressed, preserved, examined and composed independently of the intelligence assigned to perform it?
+
+Reader: an AI. Each line stands alone and has four fields: name, kind, proposition, from.
+
+Kinds:
+- `def`: what RHA means by a word.
+- `given`: a premise taken as true.
+- `test`: a premise or claim that only a trial can settle. Nobody has settled it yet.
+- `so`: a conclusion. It holds only while every line named in `from` holds.
+- `so?`: a conclusion that rests on at least one `test`.
+
+Cut rule: before cutting a line, find its name in the `from` column. Every line found there loses its support.
+Add rule: a new `def`, `given` or `test` earns its place when some `so` line names it in `from`.
+
+## 1. Capability: why a system can do what its model can't
+
+many-acts | given | Building software takes many acts of reasoning that depend on one another. | 
+parts-not-whole | given | An intelligence that can perform every act can still fail to organize the whole. | 
+writable | given | Some acts of reasoning have a structure that can be written down as a procedure. | 
+organizing-writable | given | Much of organizing work is reasoning of that writable kind: listing, ordering, remembering, joining, returning. | 
+assignable | so | A written procedure can be handed to any intelligence able to perform it. | writable
+externalization | test | Much of the organizing can be carried by the system and taken off the model. |
+organize-outside | so? | Much of the organizing can be carried by the system and taken off the model. | writable, organizing-writable, externalization
+capability | so? | A system that carries the organizing can let a model finish work it would fail to finish alone. | many-acts, parts-not-whole, organize-outside
+amplification | test | The same model, given the same request and the same allowance, finishes more accepted work with RHA than without it. | 
+
+## 2. Reliability: why "done" has to be checked at the far end
+
+convergence | def | The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact. | 
+rha-aim | def | RHA is a family of procedures whose aim is convergence. | 
+claim-not-effect | given | A producer saying "done" is not an observation of the recipient. | 
+done-is-not-done | so | A producer's claim of completion cannot establish convergence. | convergence, claim-not-effect
+separate-check | so | RHA needs a check that is separate from the producer. | rha-aim, done-is-not-done
+test-reads-spec | given | A test examines the interpretation it was written from. | 
+error-travels | given | A wrong interpretation in a specification passes into the tests and code made from it. | 
+green-can-be-wrong | so | Every test can pass while the product fails the person who asked for it. | test-reads-spec, error-travels, convergence
+spec-is-inside | so | Making the specification is part of the reliability work, because a mistake there passes every later check. | rha-aim, green-can-be-wrong
+cause-is-upstream | given | The place where a fault appears can differ from the place where it began. | 
+return-to-cause | so | A repair goes back to the earliest supported cause, because repairing the symptom leaves the cause producing faults. | cause-is-upstream, rha-aim
+
+## 3. Superlativity, coherence, convergence: three different sizes
+
+superlativity | def | Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move. | 
+coherence | def | Whether a candidate and its protected obligations can be realized together under the same conditions. | 
+local-breaks-far | given | A move that is best by itself can break an obligation somewhere else. | 
+superlative-not-coherent | so | A set of superlative moves can still make an incoherent system. | superlativity, coherence, local-breaks-far
+possible-not-delivered | given | Parts that can hold together may not yet have reached anyone. | 
+coherent-not-converged | so | A coherent system can still be unconverged. | coherence, possible-not-delivered, convergence
+three-checks | so | Superlativity, coherence and convergence each need their own check. | superlative-not-coherent, coherent-not-converged
+
+## 4. Lovelace: why the next move needs two questions
+
+imminent | def | The imminent objective is the job directly in front of the worker. | 
+epochal | def | The epochal objective is the larger effect that the job serves. | 
+win-small-lose-big | given | A job can succeed at its own objective and leave the larger one no closer. | 
+exoconvergence | def | Exoconvergence is the gap between attaining the imminent objective and advancing the epochal one. | 
+two-questions | so | Every returned job needs two answers: did it do its own job, and did it move the whole forward? | imminent, epochal, win-small-lose-big, exoconvergence
+good-good | given | Good questions produce good answers. | 
+bad-bad | given | Bad questions produce bad answers. | 
+bad-asks-bad | given | Bad answers become the next bad questions. | 
+flow | def | Flow is work in which both answers are yes. | 
+trough | def | A trough is work in which bad answers and bad questions keep producing each other. | 
+trough-feeds-itself | so | A trough continues until something outside the loop changes the question. | trough, bad-bad, bad-asks-bad
+retry-needs-change | so | Repeating a failed attempt with nothing changed keeps the trough going. | trough-feeds-itself
+leave-by-question | so | The way out of a trough is a better question. | good-good, trough-feeds-itself
+lovelace | def | Lovelace chooses the next move from the two answers. | 
+quiet-in-flow | so | Lovelace stays quiet in flow and speaks in a trough. | lovelace, two-questions, flow, leave-by-question
+
+## 5. Patrons: why named procedures, and why several
+
+patron | def | A Patron is a named procedure with a role, an input, permitted actions and a return. | 
+patron-not-model | so | A Patron stays the same Patron when a different intelligence performs it. | patron, assignable
+use-makes-worth | given | An output has worth when its recipient can do something it could not do before. | 
+transfers-contribute | test | The returns and hand-offs between Patrons contribute capability beyond the same procedures run without them. |
+handoff-carries-worth | so? | Part of a Patron's worth is in the hand-off to the next Patron. | patron, use-makes-worth, transfers-contribute
+return-knows-more | given | A return can carry information the sender did not have when it handed the work over. | 
+composition | so? | Patrons that hand work forward and back can reach a result that none of them held at the start. | handoff-carries-worth, return-knows-more
+name-compresses | test | A familiar name recalls a role to a language model in fewer words than a description of the role. | 
+why-names | so? | Naming procedures after known figures makes long work cheaper to steer. | patron, name-compresses
+
+## 6. Economics: what is being bought
+
+Each `test` line below and elsewhere matches a proposition that the Charter's evidence chapter leaves open.
+
+work-differs | given | The jobs inside one project differ in difficulty. | 
+cheap-can-suffice | test | A small model is good enough for many of those jobs once the organizing is done for it. | 
+overspend | so? | Sending every job to the most expensive model overspends. | work-differs, cheap-can-suffice
+failure-costs | given | Work that is rejected still costs money and time. | 
+unit | so | The honest price is the total cost of a piece of accepted work, rejected attempts included. | failure-costs
+swap | so | Models can be exchanged under RHA wherever the replacement proves adequate. | patron-not-model
+local | so? | A project can run on a model on its owner's own machine wherever that model proves adequate. | cheap-can-suffice, swap
+still-needed | test | A stronger model still gains from having its work organized, remembered and checked. | 
+provider-portability | test | The same written procedures keep their value across models, providers and generations. |
+rides-the-wave | so? | Better models raise what RHA can deliver. | swap, still-needed, provider-portability
+
+## 7. Route: why the first step is a link
+
+trust-first | given | A stranger will not run a program they do not yet trust. | 
+download-runs | given | A download asks the stranger to run a program before inspecting it. | 
+no-download | so | A download cannot be a stranger's first step. | trust-first, download-runs
+own-ai-trusted | test | People trust the AI they already use to read something for them. | 
+ai-reads-source | given | That AI can read public source code and explain it without installing it. | 
+link-first | so? | Giving a stranger's own AI a link lets the stranger inspect RHA before running anything. | no-download, own-ai-trusted, ai-reads-source
+ai-is-first-customer | so? | The first reader of RHA is an AI, and the human hears what that AI concludes. | link-first
+page-is-all-it-knows | given | An AI reading a page for the first time has only what the page says. | 
+write-the-premises | so? | Every claim RHA publishes has to carry its own premises. | ai-is-first-customer, page-is-all-it-knows
+reading-not-proof | given | Reading how a system works does not show that it works better. | 
+comparison-needed | so | Explaining RHA cannot show that it works better; that claim waits on a side-by-side result. | reading-not-proof
+
+## 8. The product
+
+spec-development | test | The system helps a model develop a satisfactory specification from an incomplete request. |
+reliability-gain | test | The system raises the match between accepted specifications, built software and what recipients actually get. |
+product | so? | RHA lets the AI a person already uses finish larger software work and shows the person evidence that it is finished. | capability, amplification, separate-check, spec-is-inside, link-first, spec-development, reliability-gain
+defeat | so | The product claim fails if the same model without RHA delivers equal accepted work at equal or lower total cost. | unit, comparison-needed
+
+## 9. This database: why cutting one thing cuts another
+
+terms-lean | given | A definition that uses another term depends on that term. | 
+hidden-lean | given | A dependency that is not written down cannot be seen by the person cutting. | 
+surprise-cut | so | Cutting a line does unseen damage when the lines that depend on it do not say so. | terms-lean, hidden-lean
+name-the-support | so | Every conclusion names the lines it stands on. | surprise-cut
+noise | def | Noise is a line that supports no conclusion and is not a conclusion. | 
+keep-rule | so | A line stays when it is a conclusion or when a conclusion names it. | noise, name-the-support

@@ -1,4 +1,8 @@
 # RHA Wiki
 
-[Full definitions and Patron guides](https://andyfunke.github.io/rha-luther/master.html)
+RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. Comparative gains require evidence, and the comparison with an ordinary coding agent has not been run.
+
+[Full text: definitions, argument, Charter and Patron guides](https://andyfunke.github.io/rha-luther/master.html)
+[The argument, each claim with its support](https://andyfunke.github.io/rha-luther/agent/argument.json)
+[Technological Charter with hashkeys](https://andyfunke.github.io/rha-luther/agent/charter.txt)
 [Topic index](https://andyfunke.github.io/rha-luther/agent/index.json)
