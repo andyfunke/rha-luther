@@ -7,17 +7,20 @@ def rail_chapter(source):
     rail=json.loads(source.split('const rail=',1)[1].splitlines()[0])
     items,stages=rail['items'],rail['stages']
     assert sorted(i for stage in stages for i in stage['ids']) == list(range(len(items)))
+    positions = rail['positions']
+    assert {p['address'] for p in positions if not p['passed']} == {addr for item in items for addr in item['addresses']}
+    assert all(0 <= j < len(items) and guard for item in items for j, guard in item['links'])
+    assert all(edge['guard'] in rail['guards'] for edge in rail['edges'])
     parts=['<section id="patron-rail"><h3>Where the Patrons fire</h3>',
-           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation 003278b, code-first procedure.</p>',
+           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation aba076f, code-first procedure.</p>',
            '<p>Each feature has an independent suite. ROOT checks the complete product. Ada governs continuation throughout. The interactive Example view follows a two-feature commission.</p>']
     for stage in stages:
         parts.append('<h4>'+html.escape(stage['name'])+'</h4>')
         for i in stage['ids']:
             a={k:html.escape(v) for k,v in items[i].items() if isinstance(v,str)}
-            lane=a['lane']+' · ' if a['lane'] else ''
-            parts.append(f'<p><b>{lane}{a["actor"]} · {a["title"]}</b> · <code>{a["op"]}</code><br>'
-                         f'{a["from"]} → {a["input"]} → {a["step"]} → {a["output"]} → {a["to"]}<br>'
-                         f'<code>{a["rule"]}</code><br>{a["fail"]}</p>')
+            parts.append(f'<p><b>{a["actor"]} · {a["title"]}</b> · <code>{a["op"]}</code><br>'
+                         f'{a["from"]} → {a["input"]}<br>{a["step"]}<br>'
+                         f'{a["output"]} → {a["to"]}</p>')
     return ''.join(parts)+'</section>'
 
 ROOT = Path(__file__).resolve().parents[1]
