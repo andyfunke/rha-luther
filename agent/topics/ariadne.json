@@ -1,55 +1,17 @@
 {
   "topic": {
     "id": "ariadne",
+    "key": "luther:c6fde3950f4b7c0af212",
+    "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
     "title": "Ariadne",
     "section": "Patrons",
-    "status": "Pinned procedure",
     "definition": "Read-only fault auditor. Ariadne identifies the first supported divergence and the epoch that owns it from witnesses for one run, revision and attempt.",
-    "procedure": "Consult at a supported diagnostic boundary such as a surviving offender, stalled run or edited gate. An ordinary red can enter the healing workers directly. Return a localized ruling or the missing witness. A different worker repairs.",
-    "example": "A correct local calculation reaches the wrong handler. Trace the input at the crossing before assigning the arithmetic owner.",
     "sources": [
       "ariadne",
       "lock"
     ],
-    "related": [
-      "trace",
-      "healing",
-      "rollback",
-      "recovery-continuation",
-      "port-ariadne-audit"
-    ],
-    "referenced_by": [
-      "boundary",
-      "patron",
-      "trace",
-      "healing",
-      "flash",
-      "use-fix",
-      "recovery-continuation",
-      "port-ariadne-audit"
-    ],
-    "rails": [
-      "repair"
-    ],
-    "operations": [
-      "trace"
-    ],
-    "module": {
-      "id": "ariadne",
-      "repo": "andyfunke/ariadne",
-      "commit": "33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0",
-      "entry": "references/patrons/ariadne/PROCEDURE.md"
-    },
-    "key": "luther:c6fde3950f4b7c0af212",
     "aliases": [],
-    "relations": {
-      "trace": "performs",
-      "healing": "see also",
-      "rollback": "see also",
-      "recovery-continuation": "related subject",
-      "port-ariadne-audit": "assigned operation"
-    },
-    "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
+    "status": "Pinned procedure"
   },
   "sources": {
     "ariadne": {
@@ -63,11 +25,5 @@
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },
-  "links": {
-    "trace": "trace.json",
-    "healing": "healing.json",
-    "rollback": "rollback.json",
-    "recovery-continuation": "recovery-continuation.json",
-    "port-ariadne-audit": "port-ariadne-audit.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
 }

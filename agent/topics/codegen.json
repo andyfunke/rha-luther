@@ -1,54 +1,18 @@
 {
   "topic": {
     "id": "codegen",
+    "key": "luther:6c6fa535489567d0f069",
+    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
     "title": "CodeGen",
     "section": "Generation and recovery",
-    "status": "Pinned procedure",
     "definition": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
-    "procedure": "The Python emitter consumes declared operations, ports and allowed bindings. A unique fitted answer can be written. Several rivals return choose. A valid later pick can select a survivor. Check files, hashes and any open positions before crediting delivery.",
-    "example": "The published Sheets module checks integer type and range, then returns -(-pages // 2). The generator can write this expression from the row. Guessing the tariff is outside that operation.",
     "sources": [
       "code",
       "engine",
       "lock"
     ],
-    "related": [
-      "fit",
-      "mechanical-composition",
-      "open",
-      "join",
-      "delivery",
-      "rha-techno-example"
-    ],
-    "referenced_by": [
-      "megistus",
-      "mechanicalgen",
-      "fit",
-      "rail",
-      "row",
-      "rha-techno-example"
-    ],
-    "rails": [
-      "mechanical",
-      "duplex"
-    ],
-    "module": {
-      "id": "codegen",
-      "repo": "andyfunke/codegen",
-      "commit": "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
-      "entry": "references/patrons/codegen/README.md"
-    },
-    "key": "luther:6c6fa535489567d0f069",
     "aliases": [],
-    "relations": {
-      "fit": "see also",
-      "mechanical-composition": "see also",
-      "open": "see also",
-      "join": "see also",
-      "delivery": "see also",
-      "rha-techno-example": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice."
-    },
-    "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+    "status": "Pinned procedure"
   },
   "sources": {
     "code": {
@@ -67,12 +31,5 @@
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },
-  "links": {
-    "fit": "fit.json",
-    "mechanical-composition": "mechanical-composition.json",
-    "open": "open.json",
-    "join": "join.json",
-    "delivery": "delivery.json",
-    "rha-techno-example": "rha-techno-example.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
 }

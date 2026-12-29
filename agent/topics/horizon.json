@@ -1,40 +1,17 @@
 {
   "topic": {
     "id": "horizon",
+    "key": "luther:ad0d7f7e0b1ae70a7ee4",
+    "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
     "title": "Convergence horizon",
     "section": "Principles",
-    "status": "Doctrine",
     "definition": "A defined intermediate attainment used to decide what can happen next. It has a recipient and a deciding observation of its own.",
-    "procedure": "Work backward from the eventual effect to the nearest condition that would let the responsible recipient advance. Then establish that condition forward in the real system.",
-    "example": "Before billing can charge sheets, it must receive a sheet count. Computing that count elsewhere does not establish this handoff.",
     "sources": [
       "night",
       "genesis"
     ],
-    "related": [
-      "regress",
-      "ada",
-      "parallax",
-      "rha-techno-continuation"
-    ],
-    "referenced_by": [
-      "workshop",
-      "convergence",
-      "interpolate",
-      "regress",
-      "use-stage",
-      "rha-techno-continuation"
-    ],
-    "rails": [],
-    "key": "luther:ad0d7f7e0b1ae70a7ee4",
     "aliases": [],
-    "relations": {
-      "regress": "see also",
-      "ada": "see also",
-      "parallax": "see also",
-      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
-    },
-    "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
+    "status": "Doctrine"
   },
   "sources": {
     "night": {
@@ -48,10 +25,5 @@
       "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
     }
   },
-  "links": {
-    "regress": "regress.json",
-    "ada": "ada.json",
-    "parallax": "parallax.json",
-    "rha-techno-continuation": "rha-techno-continuation.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
 }

@@ -1,73 +1,20 @@
 {
   "topic": {
     "id": "ada",
+    "key": "luther:1be906cf2063de603952",
+    "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
     "title": "Ada Lovelace",
     "section": "Patrons",
-    "status": "Pinned procedure",
     "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
-    "procedure": "Bind the occurrence and its endpoints, order prerequisites, select an eligible action and define what each return would permit. Revoke stale credit when a premise changes.",
-    "example": "A worker is active and still owns the assignment. Prepare the dependent work without assigning the same write to a second worker.",
     "sources": [
       "ada",
       "night",
       "lock"
     ],
-    "related": [
-      "interpolate",
-      "parallax",
-      "obviate",
-      "continuation",
-      "artifactgen",
-      "recovery-continuation",
-      "port-ada-checkpoint",
-      "rha-techno-continuation"
-    ],
-    "referenced_by": [
-      "horizon",
-      "patron",
-      "interpolate",
-      "parallax",
-      "obviate",
-      "continuation",
-      "insertion",
-      "use-stage",
-      "artifactgen",
-      "recovery-continuation",
-      "port-ada-checkpoint",
-      "rha-techno-continuation"
-    ],
-    "rails": [
-      "directional"
-    ],
-    "operations": [
-      "interpolate",
-      "parallax",
-      "obviate"
-    ],
-    "sections": {
-      "Application in Luther": "Two three-section arrangements cover the same six exchanges. A reader who knows the sender can begin with the sender index. A reader comparing two Patrons can begin with their bilateral exchanges. Both arrangements can refer to the same canonical records."
-    },
-    "module": {
-      "id": "lovelace",
-      "repo": "andyfunke/lovelace",
-      "commit": "d4969169c5fc6113706b7add98289396d0b42083",
-      "entry": "references/patrons/lovelace/PROCEDURE.md"
-    },
-    "key": "luther:1be906cf2063de603952",
     "aliases": [
       "Lovelace"
     ],
-    "relations": {
-      "interpolate": "performs",
-      "parallax": "performs",
-      "obviate": "performs",
-      "continuation": "see also",
-      "artifactgen": "related subject",
-      "recovery-continuation": "related subject",
-      "port-ada-checkpoint": "assigned operation",
-      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
-    },
-    "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
+    "status": "Pinned procedure"
   },
   "sources": {
     "ada": {
@@ -86,14 +33,6 @@
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },
-  "links": {
-    "interpolate": "interpolate.json",
-    "parallax": "parallax.json",
-    "obviate": "obviate.json",
-    "continuation": "continuation.json",
-    "artifactgen": "artifactgen.json",
-    "recovery-continuation": "recovery-continuation.json",
-    "port-ada-checkpoint": "port-ada-checkpoint.json",
-    "rha-techno-continuation": "rha-techno-continuation.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+  "glossary_name": "Ada Lovelace (Ada)"
 }

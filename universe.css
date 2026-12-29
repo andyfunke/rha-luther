@@ -66,3 +66,9 @@ footer.site{margin-top:40px;border-top:1px solid #a2a9b1;padding-top:12px}footer
 .copy>header nav a{display:inline-block;margin:3px 14px 3px 0}
 .copy section:target{border-left:3px solid #36c;padding-left:12px}
 .copy>section>div:first-child{font-size:14px}
+
+.meta,details li,code{overflow-wrap:anywhere}.meta,details{font-size:14px;color:#54595d}
+.copy .entire{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;padding:9px 0;border-bottom:1px solid #c8ccd1}
+.entire strong{font:24px Georgia,serif}.entire span{font:14px Arial;color:#54595d}
+.copy blockquote{margin:1em 0;border-left:3px solid #a2a9b1;padding:.4em 1em}
+.copy .toc{columns:2 220px}.toc li{break-inside:avoid}section{scroll-margin-top:20px}

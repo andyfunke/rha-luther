@@ -1,44 +1,18 @@
 {
   "topic": {
     "id": "parallax",
+    "key": "luther:ebf8ac1a259240f28bf2",
+    "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
     "title": "Parallax",
     "section": "Patron operations",
-    "status": "Pinned procedure",
     "definition": "Compares advancement across observation points. In TestGen it also checks correspondence between retained sentences and admitted tests.",
-    "procedure": "Compare the same obligation before and after a crossing. Identify the first point where progress disappears. Preserve distinct occurrence IDs even when two labels look identical.",
-    "example": "A generated file is corrected but the packaged application still reads the old file. Local advance and recipient advance disagree.",
     "sources": [
       "ada",
       "schedule",
       "night"
     ],
-    "related": [
-      "ada",
-      "born",
-      "receipt",
-      "rha-techno-continuation"
-    ],
-    "referenced_by": [
-      "horizon",
-      "ada",
-      "born",
-      "testgen",
-      "receipt",
-      "rha-techno-continuation"
-    ],
-    "rails": [
-      "tests"
-    ],
-    "patron": "ada",
-    "key": "luther:ebf8ac1a259240f28bf2",
     "aliases": [],
-    "relations": {
-      "ada": "performed by",
-      "born": "see also",
-      "receipt": "see also",
-      "rha-techno-continuation": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision."
-    },
-    "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+    "status": "Pinned procedure"
   },
   "sources": {
     "ada": {
@@ -57,10 +31,5 @@
       "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
     }
   },
-  "links": {
-    "ada": "ada.json",
-    "born": "born.json",
-    "receipt": "receipt.json",
-    "rha-techno-continuation": "rha-techno-continuation.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
 }

@@ -1,49 +1,18 @@
 {
   "topic": {
     "id": "legis",
+    "key": "luther:f0221973ca2b738b358f",
+    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
     "title": "Legis",
     "section": "Generation and recovery",
-    "status": "Pinned procedure",
     "definition": "Compiles the authorized work population into ordered instructions, dependencies, gates and conditional returns. It does not itself supply a host for every instruction.",
-    "procedure": "Bind source occurrences and revision. Compare cards and crossings to the source. Issue work only where the required bindings exist. A changed population or healing path can require compilation again.",
-    "example": "An executable epoch table can produce a schedule. A legacy table with the heading ID can remain invisible to the mechanical reader even when a different parser recognizes it.",
     "sources": [
       "legis",
       "schedule",
       "lock"
     ],
-    "related": [
-      "rail",
-      "horus",
-      "intake",
-      "epoch",
-      "order-conflict"
-    ],
-    "referenced_by": [
-      "constellation",
-      "rail",
-      "intake",
-      "order-conflict"
-    ],
-    "rails": [
-      "operator"
-    ],
-    "module": {
-      "id": "legis",
-      "repo": "andyfunke/Legis",
-      "commit": "521293b8323907ac6a57470984561ccf6411cf9c",
-      "entry": "references/patrons/legis/PROCEDURE.md"
-    },
-    "key": "luther:f0221973ca2b738b358f",
     "aliases": [],
-    "relations": {
-      "rail": "see also",
-      "horus": "see also",
-      "intake": "see also",
-      "epoch": "see also",
-      "order-conflict": "related subject"
-    },
-    "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+    "status": "Pinned procedure"
   },
   "sources": {
     "legis": {
@@ -62,11 +31,5 @@
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },
-  "links": {
-    "rail": "rail.json",
-    "horus": "horus.json",
-    "intake": "intake.json",
-    "epoch": "epoch.json",
-    "order-conflict": "order-conflict.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
 }

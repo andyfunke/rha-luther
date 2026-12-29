@@ -1,37 +1,129 @@
-"""Produce a static copy of Luther, resolving the Pages permalinks locally."""
+"""Export the approved definition edition. Only the explicit catalogue feeds readers."""
 from pathlib import Path
-import re
+import json, html, re
+from html import escape as esc
+def rail_chapter(source):
+    # Keep the non-script reader in the same occurrence order as the inspector.
+    rail=json.loads(source.split('const rail=',1)[1].splitlines()[0])
+    items,stages=rail['items'],rail['stages']
+    assert sorted(i for stage in stages for i in stage['ids']) == list(range(len(items)))
+    parts=['<section id="patron-rail"><h3>Where the Patrons fire</h3>',
+           '<p><a href="patron-rail.html">Open the interactive rail</a> · Constellation 003278b, code-first procedure.</p>',
+           '<p>Each feature has an independent suite. ROOT checks the complete product. Ada governs continuation throughout. The interactive Example view follows a two-feature commission.</p>']
+    for stage in stages:
+        parts.append('<h4>'+html.escape(stage['name'])+'</h4>')
+        for i in stage['ids']:
+            a={k:html.escape(v) for k,v in items[i].items() if isinstance(v,str)}
+            lane=a['lane']+' · ' if a['lane'] else ''
+            parts.append(f'<p><b>{lane}{a["actor"]} · {a["title"]}</b> · <code>{a["op"]}</code><br>'
+                         f'{a["from"]} → {a["input"]} → {a["step"]} → {a["output"]} → {a["to"]}<br>'
+                         f'<code>{a["rule"]}</code><br>{a["fail"]}</p>')
+    return ''.join(parts)+'</section>'
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / "_site"
-sources = [ROOT / "luther.html", ROOT / "luther-llms.txt"]
-for folder in ("articles", "guides", "reference", "reading-sequences", "assets", "agent", "evidence"):
-    sources.extend(p for p in (ROOT / folder).rglob("*") if p.is_file())
-seen = set()
-for source in sources:
-    content = source.read_bytes()
-    route = {"luther.html": Path("index.html"), "luther-llms.txt": Path("llms.txt")}.get(source.name, source.relative_to(ROOT))
-    if route.parts[0] in {"articles", "guides", "reference", "reading-sequences", "assets"}:
-        front = re.match(rb"---\r?\npermalink: /([A-Za-z0-9._-]+)\r?\nlayout: null\r?\n---\r?\n", content)
-        if not front or front[1].decode() != source.name:
-            raise ValueError(f"Check permalink in {source}")
-        route = Path(source.name)
-        content = content[front.end():]
-    if route in seen:
-        raise ValueError(f"Duplicate route {route}")
-    seen.add(route)
-    target = DEST / route
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_bytes(content)
-for route in seen:
-    if route.suffix in {".json", ".txt", ".html", ".js"} and re.search(
-        rb"rhapaper:|agent/research[./]|research/nodes/|researchPapers|123 proposed papers", (DEST / route).read_bytes()
-    ):
-        raise ValueError(f"Retired research collection in {route}")
-print(f"Exported {len(seen)} files to {DEST}")
-
-from master import build
-
-edition = build(DEST, seen)
-from compendium import render
-render(DEST, seen, edition.decode("utf8"))
+SRC = ROOT / 'tools/edition'
+PAGES = 'https://andyfunke.github.io/rha-luther/'
+SITE = ROOT / '_site'
+rows = json.loads((SRC/'core.json').read_bytes())
+topics = {r['topic']['id']:r['topic'] for r in rows}
+assert len(rows) == len(topics) == 29
+def pin(t):
+    return t['key']+'@'+t['revision']
+assert len({pin(t) for t in topics.values()}) == len(rows)
+files = {}
+def data(name, obj):
+    files[name] = json.dumps(obj, ensure_ascii=False, indent=2)+'\n'
+def link(url, title):
+    return f'<a href="{esc(url)}">{esc(title)}</a>'
+def article(t):
+    return 'article-'+t['id']+'.html'
+def entry(t):
+    return link(article(t),t['title'])
+def source(v):
+    title = link(v['url'],v['title']) if v.get('url') else esc(v['title'])
+    return title + (' · <code>'+esc(v['sha256'])+'</code>' if v.get('sha256') else '')
+def definition(r):
+    t = r['topic']
+    refs = ''.join('<li>'+source(v)+'</li>' for v in r['sources'].values())
+    return f"""<section id="{pin(t)}"><h2 id="article-{t['id']}">{entry(t)}</h2>
+<p>{esc(t['definition'])}</p><p class="meta">{esc(t['status'])} · {link('master.html#'+pin(t),pin(t))}</p>
+<details><summary>Sources</summary><ul>{refs}</ul></details></section>"""
+groups = {}
+for t in topics.values():
+    group = {'Research register':'Representation','RHA family':'RHA family'}.get(t['section'], t['section'])
+    groups.setdefault(group,[]).append(t)
+menu = ''.join(link('index.html#section-'+str(i),g) for i,g in enumerate(groups,1))
+nav = '<a href="index.html">Main page</a><a href="glossary.html">Glossary</a><a href="master.html">Full text</a><a href="sources.html">Sources</a>'
+def page(title, body, script=True):
+    js = '<script defer src="lookup.js"></script>' if script else ''
+    search = '<form id="lookup" role="search" action="glossary.html"><input name="q" type="search" aria-label="Search definitions" placeholder="Search the RHA wiki" autocomplete="off" id="keyword"><button>Search</button><div id="matches" aria-live="polite"></div></form>' if script else ''
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} · RHA Wiki</title>
+<link rel="stylesheet" href="universe.css">{js}<link rel="alternate" type="application/json" href="agent/index.json"></head>
+<body id="start"><a href="#main" class="skip">Skip to article</a>
+<header class="mast"><div class="bar"><a class="brand" href="index.html">RHA <b>Wiki</b></a><div class="searchbar">{search}<a href="master.html">Full text for bots</a></div><nav class="mobile">{nav}</nav></div></header>
+<div class="layout"><aside><h2>Navigation</h2>{nav}<h2>Contents</h2>{menu}<h2>Patrons</h2><a href="why-patrons.html">Why Patrons?</a><a href="patron-rail.html">Where the Patrons fire</a><h2>Tools</h2><a href="luther-chat.html">Luther</a><a href="https://github.com/andyfunke/constellation">Constellation</a><a href="agent/index.json">Machine-readable index</a></aside>
+<main id="main"><div class="copy">{body}</div><footer class="site">{nav}<a href="#start">Back to top</a></footer></main></div></body></html>
+"""
+files['universe.css']=(SRC/'site.css').read_text('utf8')+"""
+.meta,details li,code{overflow-wrap:anywhere}.meta,details{font-size:14px;color:#54595d}
+.copy .entire{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;padding:9px 0;border-bottom:1px solid #c8ccd1}
+.entire strong{font:24px Georgia,serif}.entire span{font:14px Arial;color:#54595d}
+.copy blockquote{margin:1em 0;border-left:3px solid #a2a9b1;padding:.4em 1em}
+.copy .toc{columns:2 220px}.toc li{break-inside:avoid}section{scroll-margin-top:20px}
+"""
+files['lookup.js']='const subjects='+json.dumps(list(topics.values()),ensure_ascii=False)+""";
+const q=document.querySelector('#keyword'),out=document.querySelector('#matches')
+function update(){
+ const term=q.value.toLowerCase().trim()
+ out.replaceChildren()
+ if(!term)return
+ const hits=subjects.filter(t=>[t.title,t.id,...t.aliases,t.definition].some(v=>v.toLowerCase().includes(term)))
+ hits.sort((a,b)=>Number(b.title.toLowerCase().startsWith(term))-Number(a.title.toLowerCase().startsWith(term)))
+ for(const t of hits){const a=document.createElement('a');a.href='article-'+t.id+'.html';a.textContent=t.title;out.append(a)}
+ if(!hits.length)out.textContent='No matching definition'
+}
+q.addEventListener('input',update)
+q.form.onsubmit=e=>{e.preventDefault();update();if(out.firstElementChild)location.href=out.firstElementChild.href}
+document.addEventListener('click',e=>{if(!q.form.contains(e.target))out.replaceChildren()})
+q.onkeydown=e=>{if(e.key==='Escape')out.replaceChildren()}
+const copy=document.querySelector('#copy')
+if(copy)copy.onclick=async()=>{const el=document.querySelector('#prompt');try{await navigator.clipboard.writeText(el.textContent);copy.textContent='Copied'}catch{window.getSelection().selectAllChildren(el);copy.textContent='Selected for copying'}}
+"""
+home="""<a class="entire" href="master.html"><strong>Entire wiki · One page</strong><span>Full text with hashkeys for citation</span></a>
+<a class="entire" href="why-patrons.html"><strong>Why Patrons?</strong><span>Chiron names the constellation. Each Patron names an operation.</span></a>
+<a class="entire" href="patron-rail.html"><strong>Where the Patrons fire</strong><span>Interactive rail · Select a Patron to inspect its inputs, operation and outputs.</span></a>
+<h1>Use Luther with your own AI</h1>
+<p>Luther explains RHA through a problem you care about. <a href="luther-chat.html">Review the instructions</a> or <a download="Luther.md" href="luther-chat.txt">download Luther.md</a> and attach it to a conversation.</p>
+<blockquote id="prompt">Use Luther for this conversation. Read """+PAGES+"""master.html and help me apply RHA to my project. Ask what I’m trying to accomplish, then explain which operations would help and how I could tell whether they worked.</blockquote>
+<button id="copy">Copy prompt</button> · <a href="https://github.com/andyfunke/luther-skill">Luther skill</a>
+<h2 id="wiki-contents">Contents</h2>"""
+for i,(name,group) in enumerate(groups.items(),1):
+    home+=f'<section id="section-{i}"><h3>{esc(name)}</h3><ul class="toc">'+''.join('<li>'+entry(t)+'</li>' for t in group)+'</ul></section>'
+files['index.html']=page('RHA compendium',home)
+files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
+essay=(SRC/'why-patrons.html').read_text('utf8')
+files['why-patrons.html']=page('Why Patrons?',essay)
+files['master.html']=page('Complete RHA compendium','<h1>Recursive Healing Algorithm</h1><p>29 definitions with their original source pins · <a href="#why-patrons">Why Patrons?</a> · <a href="#patron-rail">Where the Patrons fire</a></p>'+''.join(map(definition,rows))+'<section id="why-patrons">'+essay+'</section>'+rail_chapter(files['patron-rail.html'])+'<p id="end-of-wiki">End of the compendium</p>',False)
+files['glossary.html']=files['alphabetical.html']=page('Glossary','<h1>Glossary</h1>'+''.join(definition(r) for r in sorted(rows,key=lambda r:r['topic']['title'].casefold())))
+files['sources.html']=page('Sources','<h1>Sources</h1><p><a href="evidence/jacquard/JQ-01-plan.csv">Jacquard plan CSV</a> · <a href="master-hashkeys.json">Definition pins</a></p>'+''.join('<h2>'+entry(r['topic'])+'</h2><ul>'+''.join('<li>'+source(x)+'</li>' for x in r['sources'].values())+'</ul>' for r in rows))
+for r in rows:
+    t=r['topic']
+    files[article(t)]=page(t['title'],definition(r).replace('<h2 ','<h1 ').replace('</h2>','</h1>')+'<p>'+link('glossary.html','All definitions')+'</p>')
+    data('agent/topics/'+t['id']+'.json',r)
+data('agent/index.json',dict(schema='luther/definitions/1',entry='graph.json',topics={i:'topics/'+i+'.json' for i in topics}))
+data('agent/graph.json',dict(topics=topics))
+data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['definition'],pin=pin(t)) for t in topics.values()])
+data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition') for t in topics.values()}))
+files['luther-chat.html']=(SRC/'Luther.html').read_text('utf8')
+files['luther-chat.txt']=(SRC/'Luther.md').read_text('utf8')
+files['llms.txt']='# RHA Wiki\n\n[Full definitions and Patron guides]('+PAGES+'master.html)\n[Topic index]('+PAGES+'agent/index.json)\n'
+for name,s in files.items():
+    for d in [ROOT,SITE]:
+        path=d/name
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_bytes(s.encode())
+csv=Path('evidence/jacquard/JQ-01-plan.csv')
+(SITE/csv).parent.mkdir(parents=True,exist_ok=True)
+(SITE/csv).write_bytes((ROOT/csv).read_bytes())
+print('Exported',len(files),'files plus Jacquard CSV')

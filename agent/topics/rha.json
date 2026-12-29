@@ -1,52 +1,16 @@
 {
   "topic": {
     "id": "rha",
+    "key": "luther:39602d818b9949c2d05a",
+    "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
     "title": "RHA",
     "section": "RHA family",
-    "status": "Doctrine",
     "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
-    "procedure": "Preserve what has been verified, identify the earliest consequential discrepancy, change its cause, then check the affected result again. Stop with an explicit gap when no supported move remains.",
-    "example": "An AI can produce a plausible program and a plausible account of why it works. Neither demonstrates what the customer receives.",
     "sources": [
       "family"
     ],
-    "related": [
-      "principles",
-      "constellation",
-      "rhsa",
-      "rra",
-      "cra",
-      "healing",
-      "root-promise",
-      "source-rule",
-      "rha-techno-charter",
-      "rha-techno-reader"
-    ],
-    "referenced_by": [
-      "rra",
-      "rhsa",
-      "root-promise",
-      "rha-techno-charter",
-      "rha-techno-reader"
-    ],
-    "rails": [
-      "family"
-    ],
-    "key": "luther:39602d818b9949c2d05a",
     "aliases": [],
-    "relations": {
-      "principles": "see also",
-      "constellation": "see also",
-      "rhsa": "see also",
-      "rra": "see also",
-      "cra": "see also",
-      "healing": "see also",
-      "root-promise": "defines scope of",
-      "source-rule": "scope of evidence",
-      "rha-techno-charter": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
-      "rha-techno-reader": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA."
-    },
-    "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
+    "status": "Doctrine"
   },
   "sources": {
     "family": {
@@ -55,16 +19,5 @@
       "sha256": "7501e2fa845492d300fd93afd260b876602ed5301a8c1cdbd82a6d41f47027de"
     }
   },
-  "links": {
-    "principles": "principles.json",
-    "constellation": "constellation.json",
-    "rhsa": "rhsa.json",
-    "rra": "rra.json",
-    "cra": "cra.json",
-    "healing": "healing.json",
-    "root-promise": "root-promise.json",
-    "source-rule": "source-rule.json",
-    "rha-techno-charter": "rha-techno-charter.json",
-    "rha-techno-reader": "rha-techno-reader.json"
-  }
+  "url": "https://andyfunke.github.io/rha-luther/master.html#luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
 }

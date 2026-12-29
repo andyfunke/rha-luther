@@ -1,371 +1,176 @@
 [
   {
-    "name": "RHA",
-    "definition": "Recursive Healing Algorithm. A family of procedures that independently check results and return unmet obligations for correction.",
     "topic": "rha",
-    "line": 5
+    "term": "RHA",
+    "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
+    "pin": "luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
   },
   {
-    "name": "RRA",
-    "definition": "Recursive Research Algorithm. A research procedure that turns unresolved findings into further questions and checks the resulting evidence.",
-    "topic": "rra",
-    "line": 6
-  },
-  {
-    "name": "RHSA",
-    "definition": "Recursive Healing Source Algorithm. Applies RHA to finding sources, checking evidence and resolving discrepancies.",
-    "topic": "rhsa",
-    "line": 7
-  },
-  {
-    "name": "Constellation",
-    "definition": "The RHA software construction package. A host agent uses its Patrons to specify, build, test and deliver software.",
     "topic": "constellation",
-    "line": 8
+    "term": "Constellation",
+    "definition": "The RHA package a compatible agent loads to coordinate software construction. A Patron packages a sequence of actions a user might otherwise prompt one at a time.",
+    "pin": "luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
   },
   {
-    "name": "Superlativity",
-    "definition": "Directional correctness of a reasonable candidate relative to the current position.",
     "topic": "superlativity",
-    "line": 12
+    "term": "Superlativity",
+    "definition": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
+    "pin": "luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
   },
   {
-    "name": "Coherence",
-    "definition": "Determination of whether a candidate and all protected obligations can hold together.",
     "topic": "coherence",
-    "line": 13
+    "term": "Coherence",
+    "definition": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
+    "pin": "luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
   },
   {
-    "name": "Convergence",
-    "definition": "Verification that the required effect reached the intended recipient under the agreed conditions.",
     "topic": "convergence",
-    "line": 14
+    "term": "Convergence",
+    "definition": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
+    "pin": "luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
   },
   {
-    "name": "Triple Hecate (Hecate)",
-    "definition": "Decomposes a subject, enumerates consequential possibilities and reduces them according to necessity and sufficiency.",
-    "topic": "hecate",
-    "line": 20
-  },
-  {
-    "name": "Trismegistus (Megistus)",
-    "definition": "Translates a promise into executable duties and checks whether the resulting evidence establishes the original promise.",
-    "topic": "megistus",
-    "line": 21
-  },
-  {
-    "name": "Jacquard",
-    "definition": "Organizes requirements into executable rows, dependencies and acceptance criteria.",
-    "topic": "jacquard",
-    "line": 22
-  },
-  {
-    "name": "Ada Lovelace (Ada)",
-    "definition": "Binds evidence to the current job, orders dependencies and selects the next permitted operation.",
-    "topic": "ada",
-    "line": 26
-  },
-  {
-    "name": "Horus",
-    "definition": "Supervises execution, coordinates workers, records handoffs and controls delivery.",
-    "topic": "horus",
-    "line": 27
-  },
-  {
-    "name": "Janus",
-    "definition": "Constructs and compares alternative states to isolate consequential differences or produce counterexamples.",
-    "topic": "janus",
-    "line": 31
-  },
-  {
-    "name": "Ariadne",
-    "definition": "Traces a failure through recorded evidence to identify the responsible operation and repair owner.",
-    "topic": "ariadne",
-    "line": 32
-  },
-  {
-    "name": "Daedalus",
-    "definition": "Works backward from an obstructed outcome to construct a missing contract, observation or capability.",
-    "topic": "daedalus",
-    "line": 33
-  },
-  {
-    "name": "Patron",
-    "definition": "A named procedure that combines operations a user would otherwise prompt an AI assistant to perform individually.",
-    "topic": "patron",
-    "line": 39
-  },
-  {
-    "name": "Workshop",
-    "definition": "Development mode in which the user and agent explore alternatives and settle requirements.",
-    "topic": "workshop",
-    "line": 40
-  },
-  {
-    "name": "One-shot factory",
-    "definition": "Development mode in which a single commission initiates construction and verification against an approved specification.",
-    "topic": "factory",
-    "line": 41
-  },
-  {
-    "name": "Rail",
-    "definition": "An ordered set of operations connected by explicit inputs, outputs and acceptance conditions.",
-    "topic": "rail",
-    "line": 45
-  },
-  {
-    "name": "SpecGen",
-    "definition": "Converts an intention into executable Jacquard rows, exposing decisions that remain unsettled.",
-    "topic": "specgen",
-    "line": 46
-  },
-  {
-    "name": "TestGen",
-    "definition": "Converts approved obligations into executable checks for individual features and their composition.",
-    "topic": "testgen",
-    "line": 47
-  },
-  {
-    "name": "CodeGen",
-    "definition": "Generates implementation code from approved requirements for verification against the frozen tests.",
-    "topic": "codegen",
-    "line": 48
-  },
-  {
-    "name": "Obligation",
-    "definition": "An identifiable requirement whose fulfillment can be checked.",
-    "topic": "obligation",
-    "line": 54
-  },
-  {
-    "name": "Jacquard row",
-    "definition": "A numbered specification entry linking an obligation to an operation, its conditions and observable examples.",
-    "topic": "row",
-    "line": 55
-  },
-  {
-    "name": "Contract",
-    "definition": "An agreement defining what a producer supplies, what a recipient requires and which conditions must be preserved.",
-    "topic": "contract",
-    "line": 56
-  },
-  {
-    "name": "Join",
-    "definition": "The connection through which one operation supplies another.",
-    "topic": "join",
-    "line": 57
-  },
-  {
-    "name": "Recipient",
-    "definition": "The component, system or person that must receive or use a result.",
-    "topic": "recipient-entity",
-    "line": 58
-  },
-  {
-    "name": "ROOT",
-    "definition": "The assembled application considered as a single subject of verification.",
-    "topic": "root",
-    "line": 62
-  },
-  {
-    "name": "Epoch",
-    "definition": "A unit of work that can be executed, checked and repaired separately.",
-    "topic": "epoch",
-    "line": 63
-  },
-  {
-    "name": "Convergence horizon",
-    "definition": "An intermediate state whose attainment makes the next required operation possible.",
     "topic": "horizon",
-    "line": 64
+    "term": "Convergence horizon",
+    "definition": "A defined intermediate attainment used to decide what can happen next. It has a recipient and a deciding observation of its own.",
+    "pin": "luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
   },
   {
-    "name": "Receipt",
-    "definition": "A record of a particular handoff or operation, including its identity and reported outcome.",
-    "topic": "receipt",
-    "line": 65
+    "topic": "recursion",
+    "term": "Recursion",
+    "definition": "Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.",
+    "pin": "luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
   },
   {
-    "name": "Recipient effect",
-    "definition": "The observable change produced when the intended recipient uses a result.",
-    "topic": "recipient",
-    "line": 66
+    "topic": "harmonic",
+    "term": "Harmonic",
+    "definition": "A consequential property that persists across arrangements, including rejected worlds, and contributes to attainment. Earlier name: Superlative Echoance.",
+    "pin": "luther:97e51d9adf02cb994839@de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc"
   },
   {
-    "name": "Enumeration",
-    "definition": "Identification of the cases, alternatives or obligations relevant to a subject.",
-    "topic": "enumerate",
-    "line": 70
+    "topic": "exo",
+    "term": "Exoconvergence",
+    "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings.",
+    "pin": "luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
   },
   {
-    "name": "Reduction",
-    "definition": "Elimination of candidates that fail the applicable criteria or contribute no necessary distinction.",
-    "topic": "reduction",
-    "line": 71
+    "topic": "quipu",
+    "term": "Quipu",
+    "definition": "A way to address the same object from several relationships. Identity stays stable while a reference locates a particular revision or syntax position.",
+    "pin": "luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
   },
   {
-    "name": "Lowering",
-    "definition": "Translation of a higher-level requirement into concrete executable duties.",
-    "topic": "lower",
-    "line": 72
+    "topic": "jacquard",
+    "term": "Jacquard",
+    "definition": "Keeper of the authorized pattern. Each independently repairable duty remains traceable to what the owner asked for and to what the recipient must distinguish.",
+    "pin": "luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
   },
   {
-    "name": "Mechanical composition",
-    "definition": "Construction from settled rules and existing relationships through deterministic transformations.",
-    "topic": "mechanical-composition",
-    "line": 73
+    "topic": "patron",
+    "term": "Patron",
+    "definition": "An agent alias for a compound procedure. The name carries an operating role, an input, permitted actions and a return to another role.",
+    "pin": "luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
   },
   {
-    "name": "Negative construction",
-    "definition": "Derivation of an architectural change from evidence that the current arrangement cannot fulfill an obligation.",
-    "topic": "negative",
-    "line": 74
+    "topic": "ada",
+    "term": "Ada Lovelace",
+    "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
+    "pin": "luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0"
   },
   {
-    "name": "Counterexample",
-    "definition": "A case that satisfies the stated premises while violating the claimed conclusion.",
-    "topic": "counterexample",
-    "line": 75
-  },
-  {
-    "name": "Self-healing",
-    "definition": "A bounded cycle of fault diagnosis, targeted correction and requalification against preserved obligations.",
-    "topic": "healing",
-    "line": 76
-  },
-  {
-    "name": "Rollback",
-    "definition": "Restoration of the prior state after a proposed change fails qualification.",
-    "topic": "rollback",
-    "line": 77
-  },
-  {
-    "name": "Legis",
-    "definition": "The compiler and instruction set that determine execution order, dependencies and permitted transitions.",
-    "topic": "legis",
-    "line": 81
-  },
-  {
-    "name": "Supergit",
-    "definition": "The identity and revision system linking artifacts, operations and evidence.",
-    "topic": "supergit",
-    "line": 82
-  },
-  {
-    "name": "Archimedes",
-    "definition": "The component that inventories test obligations and their corresponding observations.",
     "topic": "archimedes",
-    "line": 83
+    "term": "Archimedes",
+    "definition": "Archimedes examines whether available observations distinguish required outcomes. His finite procedures can expose indistinguishable cases, identify sufficient representatives and select a smallest collection covering declared obligations.",
+    "pin": "luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b"
   },
   {
-    "name": "Parallax",
-    "definition": "A comparison of the required and retained obligations that exposes omissions or mismatches before acceptance.",
+    "topic": "ariadne",
+    "term": "Ariadne",
+    "definition": "Read-only fault auditor. Ariadne identifies the first supported divergence and the epoch that owns it from witnesses for one run, revision and attempt.",
+    "pin": "luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
+  },
+  {
+    "topic": "daedalus",
+    "term": "Daedalus",
+    "definition": "Generates an architectural alteration when a recipient cannot attain a required effect with its available information, authority or capability. The standalone battery exercises a finite part of this procedure.",
+    "pin": "luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+  },
+  {
+    "topic": "hecate",
+    "term": "Triple Hecate",
+    "definition": "Hecate determines which constituents and relationships matter for one subject. Expansion asks what is missing. Reduction asks what can be removed under a preservation contract.",
+    "pin": "luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2"
+  },
+  {
+    "topic": "horus",
+    "term": "Horus",
+    "definition": "Supervisor of the commissioned run. Horus controls the work queue, dispatches ready operations, receives returns, joins branches and governs release.",
+    "pin": "luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861"
+  },
+  {
+    "topic": "janus",
+    "term": "Janus",
+    "definition": "Compares materially different worlds under controlled shared assumptions. A world is a set of conditions with consequences for the decision.",
+    "pin": "luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
+  },
+  {
+    "topic": "megistus",
+    "term": "Trismegistus",
+    "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
+    "pin": "luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d"
+  },
+  {
     "topic": "parallax",
-    "line": 84
+    "term": "Parallax",
+    "definition": "Compares advancement across observation points. In TestGen it also checks correspondence between retained sentences and admitted tests.",
+    "pin": "luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
   },
   {
-    "name": "Frozen tests",
-    "definition": "Checks held unchanged during implementation and repair to preserve the acceptance standard.",
-    "topic": "frozen",
-    "line": 88
+    "topic": "supergit",
+    "term": "Supergit",
+    "definition": "Tracks logical identities, concrete revisions and correspondence between the objects and evidence in a job.",
+    "pin": "luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
   },
   {
-    "name": "Corruption",
-    "definition": "A deliberate or accidental change that violates a protected obligation.",
-    "topic": "corruption",
-    "line": 89
+    "topic": "legis",
+    "term": "Legis",
+    "definition": "Compiles the authorized work population into ordered instructions, dependencies, gates and conditional returns. It does not itself supply a host for every instruction.",
+    "pin": "luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
   },
   {
-    "name": "Lawful variation",
-    "definition": "A change that preserves the required behavior and should remain acceptable.",
-    "topic": "lawful-variation",
-    "line": 90
+    "topic": "workshop",
+    "term": "Workshop",
+    "definition": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
+    "pin": "luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
   },
   {
-    "name": "Recursive Test Battery",
-    "definition": "A suite that subjects software, its checks and their supporting evidence to controlled variations and faults.",
-    "topic": "battery",
-    "line": 91
+    "topic": "specgen",
+    "term": "SpecGen",
+    "definition": "Turn a request into executable Jacquard rows. Surface an ambiguity wherever different reasonable interpretations lead to different recipient effects.",
+    "pin": "luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
   },
   {
-    "name": "Telemetry",
-    "definition": "Recorded measurements of execution, including duration, token usage, operation counts, targets and outcomes.",
-    "topic": "telemetry",
-    "line": 92
+    "topic": "testgen",
+    "term": "TestGen",
+    "definition": "Translate obligations into observations that can reject consequentially wrong results. The actor procedure and the deterministic engine have distinct execution records.",
+    "pin": "luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
   },
   {
-    "name": "The RHA Technological Charter",
-    "definition": "RHA externalizes engineering reasoning into procedures that can exchange and examine each other’s work. The same decomposition can help a small model undertake more complex work and expose where an implementation diverges from the commission. Comparative gains require evidence.",
-    "topic": "rha-techno-charter",
-    "line": 1
+    "topic": "codegen",
+    "term": "CodeGen",
+    "definition": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
+    "pin": "luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
   },
   {
-    "name": "The Externalization of Engineering Intelligence",
-    "definition": "Separate inference from the work of selecting, preserving and checking each assignment.",
-    "topic": "rha-techno-capability",
-    "line": 1
+    "topic": "mechanicalgen",
+    "term": "MechanicalGen",
+    "definition": "MechanicalGen is the family of procedures that can write the determined parts directly and return the remaining decisions explicitly.",
+    "pin": "luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
   },
   {
-    "name": "The Engineering of Specifications",
-    "definition": "Workshop develops the specification itself. An unresolved choice returns to the authority that owns it.",
-    "topic": "rha-techno-workshop",
-    "line": 1
-  },
-  {
-    "name": "The Composition of Patron Intelligence",
-    "definition": "A Patron exchange is defined by what the recipient can do with the result. Each direction has a separate duty.",
-    "topic": "rha-techno-exchange",
-    "line": 1
-  },
-  {
-    "name": "The Architecture of Continuation",
-    "definition": "Lovelace selects the next attainable effect and routes discrepancies back to the responsible decision.",
-    "topic": "rha-techno-continuation",
-    "line": 1
-  },
-  {
-    "name": "Congruency, Fidelity and Reliability",
-    "definition": "Downstream artifacts can agree and still inherit the same upstream mistake. Trace the promise through to its recipient.",
-    "topic": "rha-techno-fidelity",
-    "line": 1
-  },
-  {
-    "name": "The Complete Engineering Undertaking",
-    "definition": "Follow a duplex print job from an ambiguous tariff through a billing rule to the amount on the invoice.",
-    "topic": "rha-techno-example",
-    "line": 1
-  },
-  {
-    "name": "The Competitive and Economic Proposition",
-    "definition": "Compare total expenditure per accepted undertaking across local, remote and mixed intelligence.",
-    "topic": "rha-techno-competition",
-    "line": 1
-  },
-  {
-    "name": "The Demonstration of Technological Advantage",
-    "definition": "Test the contribution of directed exchanges by removing selected transfers under comparable conditions.",
-    "topic": "rha-techno-evidence",
-    "line": 1
-  },
-  {
-    "name": "Instructions for Interpreting the RHA Portfolio",
-    "definition": "Identify the subject, authority, operation, recipient and evidence before drawing conclusions about RHA.",
-    "topic": "rha-techno-reader",
-    "line": 1
-  },
-  {
-    "name": "Governor",
-    "definition": "A governor uses observations of a running system to regulate what the system does next. In Constellation, Ada Lovelace governs which continuation may proceed for a particular caller.",
-    "topic": "governor"
-  },
-  {
-    "name": "Control theory",
-    "definition": "Control theory studies how a system behaves when a controller chooses actions from observations to meet an objective under disturbances and uncertainty.",
-    "topic": "control-theory"
-  },
-  {
-    "name": "Automated recovery and self-healing",
-    "definition": "Automated recovery uses a detected condition to restore a specified property. That property might be a correct value, a legitimate state, an available service or a repaired program.",
-    "topic": "automated-recovery"
+    "topic": "healing",
+    "term": "Self-healing",
+    "definition": "A bounded cycle that preserves the original standard while correcting a supported discrepancy and checking the affected result again.",
+    "pin": "luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
   }
 ]

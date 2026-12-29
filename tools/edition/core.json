@@ -1,0 +1,893 @@
+[
+  {
+    "topic": {
+      "id": "rha",
+      "key": "luther:39602d818b9949c2d05a",
+      "revision": "81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8",
+      "title": "RHA",
+      "section": "RHA family",
+      "definition": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
+      "sources": [
+        "family"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "family": {
+        "title": "RHA \u00b7 Jacquard\u2019s Loom v2 / foundational rule",
+        "url": null,
+        "sha256": "7501e2fa845492d300fd93afd260b876602ed5301a8c1cdbd82a6d41f47027de"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:39602d818b9949c2d05a@81c08b88f94d1a2c80ba2e8e39736cf463873c711166bd7b2943ef0505f569a8"
+  },
+  {
+    "topic": {
+      "id": "constellation",
+      "key": "luther:1fc2aa73c7b4514379a6",
+      "revision": "611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585",
+      "title": "Constellation",
+      "section": "RHA family",
+      "definition": "The RHA package a compatible agent loads to coordinate software construction. A Patron packages a sequence of actions a user might otherwise prompt one at a time.",
+      "sources": [
+        "wrapper"
+      ],
+      "aliases": [],
+      "status": "Released package"
+    },
+    "sources": {
+      "wrapper": {
+        "title": "constellation / skills/chiron-constellation/SKILL.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+        "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:1fc2aa73c7b4514379a6@611404d7bd980956a52bdf212e97f9f920edcbbc9df930272c22c0b0bd315585"
+  },
+  {
+    "topic": {
+      "id": "superlativity",
+      "key": "luther:7eb24222e520bd7a8e01",
+      "revision": "fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d",
+      "title": "Superlativity",
+      "section": "Principles",
+      "definition": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
+      "sources": [
+        "night"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:7eb24222e520bd7a8e01@fa91f53c10f3b00ca38b61038a69464550d02e7af808a44847c3fd33f3605f9d"
+  },
+  {
+    "topic": {
+      "id": "coherence",
+      "key": "luther:ce7418581d14ba2f9fdf",
+      "revision": "372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343",
+      "title": "Coherence",
+      "section": "Principles",
+      "definition": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
+      "sources": [
+        "night",
+        "day"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "day": {
+        "title": "Patron Day Research \u00b7 proposed operations",
+        "url": null,
+        "sha256": "12cba233e43d55a6540f13f305a5e1c5072fa8b5031050f8a8cee66ae1cc9495"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ce7418581d14ba2f9fdf@372ca6cecafaaa92f9f2f6333c454a0b4b1ce50d5eef8b29949706c509ca0343"
+  },
+  {
+    "topic": {
+      "id": "convergence",
+      "key": "luther:ed2b1ed459b9a72b13c1",
+      "revision": "323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978",
+      "title": "Convergence",
+      "section": "Principles",
+      "definition": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
+      "sources": [
+        "night",
+        "rubric"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "rubric": {
+        "title": "jacquard / skills/jacquard/SKILL.md",
+        "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+        "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ed2b1ed459b9a72b13c1@323c1c0ca75bc55a6a502d81590449aba30b9cd094cdc9e0b265dbaa138d9978"
+  },
+  {
+    "topic": {
+      "id": "horizon",
+      "key": "luther:ad0d7f7e0b1ae70a7ee4",
+      "revision": "29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77",
+      "title": "Convergence horizon",
+      "section": "Principles",
+      "definition": "A defined intermediate attainment used to decide what can happen next. It has a recipient and a deciding observation of its own.",
+      "sources": [
+        "night",
+        "genesis"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ad0d7f7e0b1ae70a7ee4@29c5770b31c16b8ecd66b6028916c5a13e0e347cbb5017019ad1ff7567203f77"
+  },
+  {
+    "topic": {
+      "id": "recursion",
+      "key": "luther:7bb3daffbece6faf7bbb",
+      "revision": "5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29",
+      "title": "Recursion",
+      "section": "Principles",
+      "definition": "Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.",
+      "sources": [
+        "portfolio"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "portfolio": {
+        "title": "RHA Proposal Specifications / sections 3\u20136",
+        "url": null,
+        "sha256": "78821877dc56f3025ce6d78c62bca125e6752a790575662b1a47bc63d81b3e73"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:7bb3daffbece6faf7bbb@5c05f8ae2bd887b526582c617bbc92e328cc8da8f6061004368c534e37cb6f29"
+  },
+  {
+    "topic": {
+      "id": "harmonic",
+      "key": "luther:97e51d9adf02cb994839",
+      "revision": "de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc",
+      "title": "Harmonic",
+      "section": "Principles",
+      "definition": "A consequential property that persists across arrangements, including rejected worlds, and contributes to attainment. Earlier name: Superlative Echoance.",
+      "sources": [
+        "night"
+      ],
+      "aliases": [
+        "Superlative Echoance"
+      ],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:97e51d9adf02cb994839@de7fd870f092922b69865d2dd931e11ec612edd6f207801405d6f8f170a857fc"
+  },
+  {
+    "topic": {
+      "id": "exo",
+      "key": "luther:f9d1d84faa966c770f19",
+      "revision": "e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383",
+      "title": "Exoconvergence",
+      "section": "Principles",
+      "definition": "An independently originating attainment fulfills an obligation. Fulfillment and causal credit require separate findings.",
+      "sources": [
+        "night"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:f9d1d84faa966c770f19@e93e4345782728b006dfbd789f759b1ee4103fec38892a94cb073faaf5076383"
+  },
+  {
+    "topic": {
+      "id": "quipu",
+      "key": "luther:3ddec6bc86af3507d3ca",
+      "revision": "7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220",
+      "title": "Quipu",
+      "section": "Research register",
+      "definition": "A way to address the same object from several relationships. Identity stays stable while a reference locates a particular revision or syntax position.",
+      "sources": [
+        "genesis",
+        "night"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      },
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:3ddec6bc86af3507d3ca@7c6e60095dfa44a69f9ea4d3af1b334ed381f2aa9613adb9fcf3103e33b06220"
+  },
+  {
+    "topic": {
+      "id": "jacquard",
+      "key": "luther:cd87aa4b2bb6f5565583",
+      "revision": "be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d",
+      "title": "Jacquard",
+      "section": "Patrons",
+      "definition": "Keeper of the authorized pattern. Each independently repairable duty remains traceable to what the owner asked for and to what the recipient must distinguish.",
+      "sources": [
+        "rubric",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "rubric": {
+        "title": "jacquard / skills/jacquard/SKILL.md",
+        "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+        "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:cd87aa4b2bb6f5565583@be8dd9e78337c50bd516268d057023349f99d040ff75cff14b274160da07854d"
+  },
+  {
+    "topic": {
+      "id": "patron",
+      "key": "luther:bdd389af190c012e9492",
+      "revision": "e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476",
+      "title": "Patron",
+      "section": "Patrons",
+      "definition": "An agent alias for a compound procedure. The name carries an operating role, an input, permitted actions and a return to another role.",
+      "sources": [
+        "night",
+        "wrapper"
+      ],
+      "aliases": [],
+      "status": "Doctrine"
+    },
+    "sources": {
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "wrapper": {
+        "title": "constellation / skills/chiron-constellation/SKILL.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
+        "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:bdd389af190c012e9492@e3393abcc80ea4428c22764cfcfa0af8c9d936a9a03426b562f52dd586c10476"
+  },
+  {
+    "topic": {
+      "id": "ada",
+      "key": "luther:1be906cf2063de603952",
+      "revision": "3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+      "title": "Ada Lovelace",
+      "section": "Patrons",
+      "definition": "Ada selects a continuation for an exact caller using the current state, authority, dependencies and remaining allowance.",
+      "sources": [
+        "ada",
+        "night",
+        "lock"
+      ],
+      "aliases": [
+        "Lovelace"
+      ],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "ada": {
+        "title": "lovelace / skills/lovelace/SKILL.md",
+        "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md",
+        "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
+      },
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:1be906cf2063de603952@3fbfc9bfc51135e029813a55cf2f870f9977e32e53552718f5099c20284187f0",
+    "glossary_name": "Ada Lovelace (Ada)"
+  },
+  {
+    "topic": {
+      "id": "archimedes",
+      "key": "luther:96319f355f8fa0166438",
+      "revision": "d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b",
+      "title": "Archimedes",
+      "section": "Patrons",
+      "definition": "Archimedes examines whether available observations distinguish required outcomes. His finite procedures can expose indistinguishable cases, identify sufficient representatives and select a smallest collection covering declared obligations.",
+      "sources": [
+        "arch",
+        "demonstration",
+        "fit",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "arch": {
+        "title": "archimedes / README.md",
+        "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
+        "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
+      },
+      "fit": {
+        "title": "archimedes / archimedes.py",
+        "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/archimedes.py",
+        "sha256": "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:96319f355f8fa0166438@d154e0513980581d32a6b3cc240363b46d7f1f59664ca57528e8eee41d9d6d7b"
+  },
+  {
+    "topic": {
+      "id": "ariadne",
+      "key": "luther:c6fde3950f4b7c0af212",
+      "revision": "b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8",
+      "title": "Ariadne",
+      "section": "Patrons",
+      "definition": "Read-only fault auditor. Ariadne identifies the first supported divergence and the epoch that owns it from witnesses for one run, revision and attempt.",
+      "sources": [
+        "ariadne",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "ariadne": {
+        "title": "ariadne / skills/ariadne/SKILL.md",
+        "url": "https://github.com/andyfunke/ariadne/blob/33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0/skills/ariadne/SKILL.md",
+        "sha256": "37c517d250137d476eea8498b84b6f7f2067e84fd220c507b409b022e8f0bc05"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:c6fde3950f4b7c0af212@b1f03b458a7e4d601f951458ccdee02ea91f7daae7ef75a6e52e0424eb58bca8"
+  },
+  {
+    "topic": {
+      "id": "daedalus",
+      "key": "luther:c057cb781df32d151b51",
+      "revision": "18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3",
+      "title": "Daedalus",
+      "section": "Patrons",
+      "definition": "Generates an architectural alteration when a recipient cannot attain a required effect with its available information, authority or capability. The standalone battery exercises a finite part of this procedure.",
+      "sources": [
+        "daedalus",
+        "doctrine",
+        "genesis"
+      ],
+      "aliases": [],
+      "status": "Design procedure"
+    },
+    "sources": {
+      "daedalus": {
+        "title": "Daedalus \u00b7 local skill / Execute",
+        "url": null,
+        "sha256": "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+      },
+      "doctrine": {
+        "title": "Daedalus \u00b7 local doctrine / recipient distinction",
+        "url": null,
+        "sha256": "f57b8dbc023e36eda241a5f81db71763e1a664a9c6656be2fb27830c61fb3437"
+      },
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:c057cb781df32d151b51@18cce6e5b31df198deac31d72a37ee43b258c796e6e0acefdc5b933b4cc609f3"
+  },
+  {
+    "topic": {
+      "id": "hecate",
+      "key": "luther:737829f35054a6255a99",
+      "revision": "ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+      "title": "Triple Hecate",
+      "section": "Patrons",
+      "definition": "Hecate determines which constituents and relationships matter for one subject. Expansion asks what is missing. Reduction asks what can be removed under a preservation contract.",
+      "sources": [
+        "hecate",
+        "schedule",
+        "genesis",
+        "lock"
+      ],
+      "aliases": [
+        "Hecate \u2191\u2193"
+      ],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "hecate": {
+        "title": "triple-hecate / skills/triple-hecate/SKILL.md",
+        "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
+        "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
+      },
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:737829f35054a6255a99@ae515498567f2185cacbd645cdee80c2807ca19d511e681cd48e3fd4c54449a2",
+    "glossary_name": "Triple Hecate (Hecate)"
+  },
+  {
+    "topic": {
+      "id": "horus",
+      "key": "luther:cdeb7680cd849490e225",
+      "revision": "34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861",
+      "title": "Horus",
+      "section": "Patrons",
+      "definition": "Supervisor of the commissioned run. Horus controls the work queue, dispatches ready operations, receives returns, joins branches and governs release.",
+      "sources": [
+        "horus",
+        "schedule",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "horus": {
+        "title": "horus / skills/horus/SKILL.md",
+        "url": "https://github.com/andyfunke/horus/blob/80813ea3f6705197e3c248b7c2582172a204e83d/skills/horus/SKILL.md",
+        "sha256": "f72b2aeb94a747a28c490adf1b210bf721c302a5d401a5bc93650e8eb17741fa"
+      },
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:cdeb7680cd849490e225@34e732f92a0ecf0bd52a1b1ffaae8d1b645344524861573fa64b04d0287e6861"
+  },
+  {
+    "topic": {
+      "id": "janus",
+      "key": "luther:8d5f0291cf8976c025b6",
+      "revision": "f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17",
+      "title": "Janus",
+      "section": "Patrons",
+      "definition": "Compares materially different worlds under controlled shared assumptions. A world is a set of conditions with consequences for the decision.",
+      "sources": [
+        "janus",
+        "night",
+        "genesis",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "janus": {
+        "title": "janus / skills/janus/SKILL.md",
+        "url": "https://github.com/andyfunke/janus/blob/fc68899c7bec3ebd21ea911a0a5c3ba883100f94/skills/janus/SKILL.md",
+        "sha256": "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
+      },
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      },
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:8d5f0291cf8976c025b6@f2f2bcfec1966b0d1d6d7884dbb1d93ebe541f7ba88f26d301a5c30198453c17"
+  },
+  {
+    "topic": {
+      "id": "megistus",
+      "key": "luther:15b9d4cd024a3aa6df1f",
+      "revision": "4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+      "title": "Trismegistus",
+      "section": "Patrons",
+      "definition": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
+      "sources": [
+        "megistus",
+        "schedule",
+        "lock"
+      ],
+      "aliases": [
+        "Megistus"
+      ],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "megistus": {
+        "title": "trismegistus / skills/trismegistus/SKILL.md",
+        "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
+        "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
+      },
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:15b9d4cd024a3aa6df1f@4eb18fe22e636b1ac9afbb85e9ba339132f792f7d43cd1edf32ac22750f55d9d",
+    "glossary_name": "Trismegistus (Megistus)"
+  },
+  {
+    "topic": {
+      "id": "parallax",
+      "key": "luther:ebf8ac1a259240f28bf2",
+      "revision": "bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53",
+      "title": "Parallax",
+      "section": "Patron operations",
+      "definition": "Compares advancement across observation points. In TestGen it also checks correspondence between retained sentences and admitted tests.",
+      "sources": [
+        "ada",
+        "schedule",
+        "night"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "ada": {
+        "title": "lovelace / skills/lovelace/SKILL.md",
+        "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md",
+        "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
+      },
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "night": {
+        "title": "Patron Night Research \u00b7 retained register",
+        "url": null,
+        "sha256": "e0d256ca470dc46439263f758817630d2220bd980a439156220f5c539f953598"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ebf8ac1a259240f28bf2@bb11ae4530d09b10d9d4a8f5c3638b33bb7a3b5a314e91906ad7a5a9bfc4dc53"
+  },
+  {
+    "topic": {
+      "id": "supergit",
+      "key": "luther:e9f163bbdcd152c986a1",
+      "revision": "6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1",
+      "title": "Supergit",
+      "section": "Contracts and evidence",
+      "definition": "Tracks logical identities, concrete revisions and correspondence between the objects and evidence in a job.",
+      "sources": [
+        "supergit",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "supergit": {
+        "title": "supergit / skills/supergit/SKILL.md",
+        "url": "https://github.com/andyfunke/supergit/blob/fe0e965351efcf8777651894783e77f3f55f4c85/skills/supergit/SKILL.md",
+        "sha256": "c223bd3afc5d020289c970274848f08c3c11f9595eec74fc2d270378fd248875"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:e9f163bbdcd152c986a1@6750eb06463397dc202e551a75ed8b498d0c4b942432d7833423001b85030cd1"
+  },
+  {
+    "topic": {
+      "id": "legis",
+      "key": "luther:f0221973ca2b738b358f",
+      "revision": "c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f",
+      "title": "Legis",
+      "section": "Generation and recovery",
+      "definition": "Compiles the authorized work population into ordered instructions, dependencies, gates and conditional returns. It does not itself supply a host for every instruction.",
+      "sources": [
+        "legis",
+        "schedule",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "legis": {
+        "title": "legis / skills/legis/SKILL.md",
+        "url": "https://github.com/andyfunke/Legis/blob/521293b8323907ac6a57470984561ccf6411cf9c/skills/legis/SKILL.md",
+        "sha256": "cb4b892339723bed16caab4adac4009117e8d3b2ec00710afad2b97b5d48d31d"
+      },
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:f0221973ca2b738b358f@c87454cff156fa1bd7dc51a1748f80a9f934c3b84c6314ab9d7ed5d2c9218c9f"
+  },
+  {
+    "topic": {
+      "id": "workshop",
+      "key": "luther:e81bbae572e7c2d27964",
+      "revision": "c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3",
+      "title": "Workshop",
+      "section": "RHA family",
+      "definition": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
+      "sources": [
+        "genesis"
+      ],
+      "aliases": [],
+      "status": "Operating mode"
+    },
+    "sources": {
+      "genesis": {
+        "title": "Daedalus Genesis brainstorm \u00b7 workshop and factory",
+        "url": null,
+        "sha256": "d6915eff3e6fad11626cbd473f97a5280648ff7d7996c6aa36fe4f7d2e4d3e13"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:e81bbae572e7c2d27964@c8a3dbea44346bc9ed94080852abba9f63c2d7303882663702cdd164e20425b3"
+  },
+  {
+    "topic": {
+      "id": "specgen",
+      "key": "luther:2d91dd0f918ec60da595",
+      "revision": "c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f",
+      "title": "SpecGen",
+      "section": "Generation and recovery",
+      "definition": "Turn a request into executable Jacquard rows. Surface an ambiguity wherever different reasonable interpretations lead to different recipient effects.",
+      "sources": [
+        "manual",
+        "rubric"
+      ],
+      "aliases": [],
+      "status": "Operating mode"
+    },
+    "sources": {
+      "manual": {
+        "title": "Constellation user manual \u00b7 The Rails",
+        "url": null,
+        "sha256": "be9356608a2c178d5724c68d8a77a6068524e51813daf1920d897df62a7c919f"
+      },
+      "rubric": {
+        "title": "jacquard / skills/jacquard/SKILL.md",
+        "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
+        "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:2d91dd0f918ec60da595@c5cb812ab163097d95d24aca0d9ca483a3c7b9875eb023fb8263338a3ac67d1f"
+  },
+  {
+    "topic": {
+      "id": "testgen",
+      "key": "luther:d03445d67efa4d7da7d6",
+      "revision": "affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e",
+      "title": "TestGen",
+      "section": "Generation and recovery",
+      "definition": "Translate obligations into observations that can reject consequentially wrong results. The actor procedure and the deterministic engine have distinct execution records.",
+      "sources": [
+        "schedule",
+        "tests",
+        "test",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:d03445d67efa4d7da7d6@affb2c72463ace5b1c384acc94853eb7a466fcf91209b6a5d63e8d142378f08e"
+  },
+  {
+    "topic": {
+      "id": "codegen",
+      "key": "luther:6c6fa535489567d0f069",
+      "revision": "a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7",
+      "title": "CodeGen",
+      "section": "Generation and recovery",
+      "definition": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
+      "sources": [
+        "code",
+        "engine",
+        "lock"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "code": {
+        "title": "codegen / README.md",
+        "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
+        "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+      },
+      "engine": {
+        "title": "codegen / engine.py",
+        "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+        "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+      },
+      "lock": {
+        "title": "Constellation / constellation-lock.json",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
+        "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:6c6fa535489567d0f069@a6e93077a94692361bf187f9935fb34b49ada7fd86a8dabf614f9d80815edcc7"
+  },
+  {
+    "topic": {
+      "id": "mechanicalgen",
+      "key": "luther:85bce5ae1266cb7f6bc0",
+      "revision": "d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d",
+      "title": "MechanicalGen",
+      "section": "Generation and recovery",
+      "definition": "MechanicalGen is the family of procedures that can write the determined parts directly and return the remaining decisions explicitly.",
+      "sources": [
+        "engine",
+        "arch",
+        "code"
+      ],
+      "aliases": [],
+      "status": "Working synthesis"
+    },
+    "sources": {
+      "engine": {
+        "title": "codegen / engine.py",
+        "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
+        "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+      },
+      "arch": {
+        "title": "archimedes / README.md",
+        "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
+        "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
+      },
+      "code": {
+        "title": "codegen / README.md",
+        "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
+        "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:85bce5ae1266cb7f6bc0@d6e41d281ffad8098d6bd225aca3a98fe1b8096b7a6b01d5f3b3d3acb457f86d"
+  },
+  {
+    "topic": {
+      "id": "healing",
+      "key": "luther:ca046d285597fa83fbb6",
+      "revision": "7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d",
+      "title": "Self-healing",
+      "section": "Generation and recovery",
+      "definition": "A bounded cycle that preserves the original standard while correcting a supported discrepancy and checking the affected result again.",
+      "sources": [
+        "schedule",
+        "recovery"
+      ],
+      "aliases": [],
+      "status": "Pinned procedure"
+    },
+    "sources": {
+      "schedule": {
+        "title": "constellation / skills/horus/references/legis.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
+        "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+      },
+      "recovery": {
+        "title": "constellation / recovery/README.md",
+        "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
+        "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
+      }
+    },
+    "url": "https://andyfunke.github.io/rha-luther/master.html#luther:ca046d285597fa83fbb6@7205819feb874f0d1187c339720f84c88ebe829a6892ad5e528dcce9610bb40d"
+  }
+]
