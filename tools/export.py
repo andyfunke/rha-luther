@@ -111,7 +111,8 @@ for t in topics.values():
     groups.setdefault(group,[]).append(t)
 menu = ''.join(link('definitions.html#section-'+str(i),g) for i,g in enumerate(groups,1))
 nav = '<a href="index.html">Main page</a><a href="glossary.html">Glossary</a><a href="master.html">Full text</a><a href="sources.html">Sources</a>'
-def page(title, body, script=True):
+sidebar = f'<h2>Contents</h2>{menu}<h2>Patrons</h2><a href="why-patrons.html">Why Patrons?</a><a href="patron-rail.html">Where the Patrons fire</a><h2>Tools</h2><a href="luther-chat.html">Luther</a><a href="https://github.com/andyfunke/constellation">Constellation</a><a href="agent/index.json">Machine-readable index</a>'
+def page(title, body, script=True, section_nav=''):
     js = '<script defer src="lookup.js?v=reading1"></script>' if script else ''
     search = '<form id="lookup" role="search" action="glossary.html"><input name="q" type="search" aria-label="Search definitions" placeholder="Search the RHA wiki" autocomplete="off" id="keyword"><button>Search</button><div id="matches" aria-live="polite"></div></form>' if script else ''
     return f"""<!doctype html>
@@ -119,7 +120,7 @@ def page(title, body, script=True):
 <link rel="stylesheet" href="universe.css">{js}<link rel="alternate" type="application/json" href="agent/index.json"></head>
 <body id="start"><a href="#main" class="skip">Skip to article</a>
 <header class="mast"><div class="bar"><a class="brand" href="index.html">RHA <b>Wiki</b></a><div class="searchbar">{search}<a href="master.html">Full text for bots</a></div><nav class="mobile">{nav}</nav></div></header>
-<div class="layout"><aside><h2>Navigation</h2>{nav}<h2>Contents</h2>{menu}<h2>Patrons</h2><a href="why-patrons.html">Why Patrons?</a><a href="patron-rail.html">Where the Patrons fire</a><h2>Tools</h2><a href="luther-chat.html">Luther</a><a href="https://github.com/andyfunke/constellation">Constellation</a><a href="agent/index.json">Machine-readable index</a></aside>
+<div class="layout"><aside><h2>Navigation</h2>{nav}{section_nav or sidebar}</aside>
 <main id="main"><div class="copy">{body}</div><footer class="site">{nav}<a href="#start">Back to top</a></footer></main></div></body></html>
 """
 files['universe.css']=(SRC/'site.css').read_text('utf8')+"""
@@ -159,8 +160,6 @@ for i,(name,group) in enumerate(groups.items(),1):
     home+=f'<section id="section-{i}"><h3>{esc(name)}</h3><ul class="toc">'+''.join('<li>'+entry(t)+'</li>' for t in group)+'</ul></section>'
 
 files['index.html']=(SRC/'front.html').read_text('utf8')
-def article_list(keys):
-    return ' · '.join(link('article-'+key+'.html',companion[key][0]) for key in keys)
 def chapters(keys):
     return ''.join(f'<section id="guide-{key}"><h2>{link("article-"+key+".html",companion[key][0])}</h2>{companion[key][1]}</section>' for key in keys)
 def reading_paths(master):
@@ -184,12 +183,17 @@ essay=(SRC/'why-patrons.html').read_text('utf8')
 files['why-patrons.html']=page('Why Patrons?',essay)
 governer=(SRC/'governer.html').read_text('utf8')
 files['article-governer.html']=page('Governer','<h1>Governer</h1>'+governer+'<p>'+link('master.html#governer','Read in the master page')+'</p>')
-contents = ('<h1>Recursive Healing Algorithm</h1><p>41 definitions · 29 original entries, 3 further invariants and 9 new terms</p>'
-            '<ul><li><a href="#three-principles">Three principles</a> · <a href="#five-invariants">Five invariants</a> · <a href="#abilities">Patron spells and abilities</a></li>'
-            '<li><a href="#why-patrons">Why Patrons?</a> · <a href="why-patrons.html">Standalone article</a></li>'
-            '<li><a href="#governer">Governer</a> · <a href="article-control-theory.html">Control theory</a> · <a href="#article-ada">Ada Lovelace</a></li>'
-            '<li><a href="#tools">Tools</a> · '+article_list(tools)+'</li>'
-            '<li><a href="patron-rail.html">Interactive Patron rail</a></li></ul>')
+master_sections = [
+    ('Luther', [('#read-with-ai', 'Installation and prompts')]),
+    ('Foundations', [('#three-principles', 'Three principles'), ('#five-invariants', 'Five invariants')]),
+    ('Patron guides', [('#abilities', 'Spells and abilities'), ('#why-patrons', 'Why Patrons?'), ('patron-rail.html', 'Interactive Patron rail'), ('#governer', 'Governer')]),
+    ('Tools', [('#article-constellation', 'Constellation')]+[('#guide-'+k, companion[k][0]) for k in tools]),
+    ('Reference', [('#definitions', 'Definitions')]),
+]
+section_nav = ''.join('<h2>'+esc(name)+'</h2>'+''.join(link(url,label) for url,label in items)
+                      for name,items in master_sections)
+contents = ('<h1>Recursive Healing Algorithm</h1>'
+            '<details class="master-menu"><summary>On this page</summary>'+section_nav+'</details>')
 # Reuse the published homepage's instructions, copy controls and fallback.
 front = files['index.html']
 start = front.index('<section id="read-with-ai"')
@@ -208,16 +212,24 @@ welcome = welcome.replace('<details open id="independent-review">', instructions
 style = (SRC/'welcome.css').read_text('utf8').strip()
 assert style in front
 style += """
+.master-menu{display:none}
+@media screen and (max-width:700px){
+.master-menu{display:block;margin:1em 0}
+.master-menu summary{cursor:pointer}
+.master-menu a{display:block;padding:.3em 0}
+}
 #luther-instructions{margin:1em 0}
 #luther-document{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1em;border:1px solid #a2a9b1;font:14px/1.55 monospace}
 """
-contents = contents.replace('<ul>', '<ul><li><a href="#read-with-ai">Use Luther with your own AI · Prompts and installation</a></li>', 1)
-contents = contents.replace('<li><a href="patron-rail.html">', '<li><a href="#article-constellation">Constellation · '+revision[:7]+'</a> · <a href="patron-rail.html">')
+master_essay = essay.replace('<h1>Why Patrons?</h1>', '<h2>'+link('why-patrons.html','Why Patrons?')+'</h2>', 1)
+related = '<p>See also '+link('article-control-theory.html','Control theory')+' and '+link('#article-ada','Ada Lovelace')+'.</p>'
 files['master.html']=page('Complete RHA compendium',contents+welcome+
     reading_paths(True)+
-    '<section id="why-patrons">'+essay+'</section><section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
-    '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
-    '<h2>Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',False)
+    '<section id="why-patrons">'+master_essay+'</section>'+
+    '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+related+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
+    '<section id="tools"><h2>Tools</h2>'+chapters(tools)+'</section>'+
+    '<h2 id="definitions">Definitions</h2>'+''.join(map(definition,rows))+'<p id="end-of-wiki">End of the compendium</p>',
+    False, section_nav+'<a href="agent/index.json">Machine-readable index</a><h2>Contents</h2>'+menu)
 files['master.html'] = files['master.html'].replace('</head>', '<style>'+style+'</style></head>', 1)
 for target in re.findall(r'data-copy="([^"]+)"', welcome):
     assert files['master.html'].count(f'id="{target}"') == 1, target
