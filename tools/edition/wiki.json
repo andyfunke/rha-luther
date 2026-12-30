@@ -1,0 +1,163 @@
+{
+ "groups": [
+  {
+   "title": "Start here",
+   "blurb": "The flagship terms. Read these first.",
+   "ids": [
+    "five-invariants",
+    "decompose",
+    "enumerate",
+    "recursion",
+    "boundary",
+    "convergence",
+    "flow-trough",
+    "three-flow-states",
+    "superlativity",
+    "coherence",
+    "lovelace",
+    "ariadne"
+   ]
+  },
+  {
+   "title": "Patrons and instruments",
+   "blurb": "Each Patron names an operation. The page for each explains why that name invokes it.",
+   "ids": [
+    "hecate",
+    "megistus",
+    "janus",
+    "archimedes",
+    "daedalus",
+    "horus",
+    "jacquard",
+    "legis",
+    "parallax",
+    "supergit",
+    "chiron",
+    "patron",
+    "why-patrons"
+   ]
+  },
+  {
+   "title": "Lovelace and control",
+   "blurb": "How the next move is chosen, and how the loop closes.",
+   "ids": [
+    "governer",
+    "control-theory",
+    "interpolate",
+    "horizon",
+    "exo",
+    "harmonic",
+    "continuation",
+    "regress",
+    "obviate",
+    "quipu"
+   ]
+  },
+  {
+   "title": "Enumerate, reduce and lower",
+   "blurb": "What Hecate and Megistus do to a promise.",
+   "ids": [
+    "expansion",
+    "reduction",
+    "admission",
+    "lower",
+    "upward",
+    "born"
+   ]
+  },
+  {
+   "title": "Evidence and verification",
+   "blurb": "How a claim is shown to hold, or to fail.",
+   "ids": [
+    "gates",
+    "counterexample",
+    "evidence",
+    "controls",
+    "tombstone",
+    "negative-janus",
+    "positive-janus",
+    "collision",
+    "discriminate"
+   ]
+  },
+  {
+   "title": "Contracts and records",
+   "blurb": "What is promised, to whom, and how it is recorded.",
+   "ids": [
+    "contract",
+    "obligation",
+    "receipt",
+    "handshake-receipt",
+    "epoch",
+    "ledger",
+    "root",
+    "join",
+    "hashkey"
+   ]
+  },
+  {
+   "title": "Building and healing",
+   "blurb": "The generation steps, the loops and the wrappers around them.",
+   "ids": [
+    "specgen",
+    "testgen",
+    "codegen",
+    "mechanicalgen",
+    "healing",
+    "workshop",
+    "oneshot",
+    "washing-machine-cycle",
+    "rollback",
+    "rail",
+    "wrappers",
+    "constellation",
+    "rha"
+   ]
+  },
+  {
+   "title": "Method vocabulary",
+   "blurb": "Terms the method uses about itself.",
+   "ids": [
+    "informance",
+    "demerit",
+    "false-flag",
+    "corruptibility"
+   ]
+  }
+ ],
+ "items": {
+  "five-invariants": {
+   "title": "Five invariants",
+   "href": "article-principles.html",
+   "from": "principles"
+  },
+  "flow-trough": {
+   "title": "Flow and Trough",
+   "href": "article-flow-and-trough.html",
+   "text": "The two states Lovelace tells apart. Flow is a dependent using an advance with both horizons advancing again. A trough is repeated nonadvance under equivalent conditions while another eligible move remains untried. Missing observations establish neither."
+  },
+  "three-flow-states": {
+   "title": "Three Flow States",
+   "href": "article-three-flow-states.html",
+   "text": "Superlativity, Coherence and Convergence: a proposition in flow, a system in flow and the whole undertaking arriving. Convergence is also the fifth invariant. As an invariant it is the checking operation. As a flow state it is the condition the check looks for."
+  },
+  "lovelace": {
+   "title": "Ada Lovelace the Patron",
+   "href": "article-ada-lovelace.html",
+   "text": "The Patron who selects the next move from the current state, caller and evidence. A governor and supervisor in the control-theory sense, quiet in flow and speaking in a trough, judging against three horizons, with the third held by Parallax."
+  },
+  "ariadne": {
+   "text": "Traces a failure back to the first point where the record shows the run left what was intended, then finds the failure’s siblings: the claims that stand on the same fault and the neighboring parts it could have broken. Read-only. Rules from witnesses."
+  },
+  "governer": {
+   "title": "Governer",
+   "href": "article-governer.html",
+   "text": "The shared implementation that binds the decision about what may happen next to a caller, revision and set of available actions. A rule settles it where it can. Lovelace judges where it is open."
+  },
+  "why-patrons": {
+   "title": "Why Patrons?",
+   "href": "why-patrons.html",
+   "text": "Why each Patron has a proper name, and what each name says about its operation."
+  }
+ }
+}

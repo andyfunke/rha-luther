@@ -16,7 +16,7 @@ def module():
  assert len(rows)==491 and len(steps)==65
  head='<p class="meta">'+a('mudlark.html','Mudlark trial')+' · '+a('mudlark-atlas.html','Atlas receipts')+' · '+a('mudlark-workshop.html','Workshop receipts')+' · '+a('mudlark-genesis.html','Genesis receipts')+' · '+a('mudlark-atlas.csv','Atlas CSV')+'</p>'
  text=f"""<h1>Mudlark</h1>
-<p><b>Mudlark</b> is a supervised software construction trial recorded on 28 December 2026 with <a href="https://github.com/andyfunke/constellation/tree/790dfba4fca39c3a4ecb91bb31d622e11b679fd7">Constellation 790dfba</a>. A fresh builder developed an offline planting scheduler for a tidal marsh cooperative. A second agent played the owner, answered policy questions, authorized construction and requested a resumption after interruption.</p>
+<p><b>Mudlark</b> is a supervised software construction trial recorded on 28 December 2026 with Constellation 790dfba. A fresh builder developed an offline planting scheduler for a tidal marsh cooperative. A second agent played the owner, answered policy questions, authorized construction and requested a resumption after interruption.</p>
 <p>The first candidate passed 19 checks and all six recorded judgments. An independent examiner then submitted a valid order the program refused. The record lets a reader locate the gap between approval of a test result and correctness of a product.</p>
 <h2>Trial records</h2>
 <ul><li><a href="mudlark-atlas.html">Atlas receipts document</a> · 65 primary steps and 491 exchanges, with an <a href="mudlark-atlas.csv">independent CSV download</a>.</li>

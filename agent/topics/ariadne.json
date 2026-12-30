@@ -16,12 +16,10 @@
   "sources": {
     "ariadne": {
       "title": "ariadne / skills/ariadne/SKILL.md",
-      "url": "https://github.com/andyfunke/ariadne/blob/33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0/skills/ariadne/SKILL.md",
       "sha256": "37c517d250137d476eea8498b84b6f7f2067e84fd220c507b409b022e8f0bc05"
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

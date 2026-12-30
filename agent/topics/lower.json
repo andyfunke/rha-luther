@@ -39,12 +39,10 @@
   "sources": {
     "megistus": {
       "title": "trismegistus / skills/trismegistus/SKILL.md",
-      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
       "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
     },
     "schedule": {
       "title": "constellation / skills/horus/references/legis.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     }
   },

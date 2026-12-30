@@ -42,12 +42,10 @@
   "sources": {
     "rubric": {
       "title": "jacquard / skills/jacquard/SKILL.md",
-      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
       "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
     },
     "engine": {
       "title": "codegen / engine.py",
-      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
       "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
     }
   },

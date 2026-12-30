@@ -79,7 +79,6 @@
   "sources": {
     "ada": {
       "title": "lovelace / skills/lovelace/SKILL.md",
-      "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md",
       "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
     },
     "night": {
@@ -89,7 +88,6 @@
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

@@ -38,12 +38,10 @@
   "sources": {
     "schematic-Records": {
       "title": "Constellation / records.md",
-      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/doctrine/records.md",
       "sha256": "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b"
     },
     "schematic-Bindings": {
       "title": "Constellation / pantheon-rail.json",
-      "url": "https://github.com/andyfunke/constellation/blob/6efa27e5a6124819ed0d3c6e9ceff86c9f05fbdd/skills/chiron-constellation/references/pantheon-rail.json",
       "sha256": "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
     }
   },

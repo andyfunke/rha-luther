@@ -52,12 +52,10 @@
   "sources": {
     "rubric": {
       "title": "jacquard / skills/jacquard/SKILL.md",
-      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
       "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
     },
     "schedule": {
       "title": "constellation / skills/horus/references/legis.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     }
   },

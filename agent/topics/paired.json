@@ -35,12 +35,10 @@
   "sources": {
     "replay": {
       "title": "recursive-test-battery / evidence/worlds.json",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/worlds.json",
       "sha256": "1bacb3d8d83ebffa4fcc7a5b1d95f668b809ae44eec228c931f92b5e8ef748e3"
     },
     "battery": {
       "title": "recursive-test-battery / README.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/README.md",
       "sha256": "8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a"
     }
   },

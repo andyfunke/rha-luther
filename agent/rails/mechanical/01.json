@@ -66,17 +66,14 @@
   "sources": {
     "engine": {
       "title": "codegen / engine.py",
-      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
       "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
     },
     "arch": {
       "title": "archimedes / README.md",
-      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
       "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
     },
     "code": {
       "title": "codegen / README.md",
-      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
       "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
     }
   },

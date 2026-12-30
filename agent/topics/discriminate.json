@@ -42,17 +42,14 @@
   "sources": {
     "hecate": {
       "title": "triple-hecate / skills/triple-hecate/SKILL.md",
-      "url": "https://github.com/andyfunke/triple-hecate/blob/0857ec73b20a43ad9787dc6544cf699b3d752605/skills/triple-hecate/SKILL.md",
       "sha256": "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
     },
     "megistus": {
       "title": "trismegistus / skills/trismegistus/SKILL.md",
-      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
       "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
     },
     "arch": {
       "title": "archimedes / README.md",
-      "url": "https://github.com/andyfunke/archimedes/blob/678a90a7b8774a9c56cc4d1f026b7c4f69f78919/README.md",
       "sha256": "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
     }
   },

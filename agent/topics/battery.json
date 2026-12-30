@@ -39,12 +39,10 @@
   "sources": {
     "battery": {
       "title": "recursive-test-battery / README.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/README.md",
       "sha256": "8cec204e73baf614e9e15c18d343e93ef495938b13f74b041e11f137bc13a51a"
     },
     "campaign": {
       "title": "recursive-test-battery / CAMPAIGN.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/CAMPAIGN.md",
       "sha256": "9758a502d2b9e00b834a3944bac70e4fdc1da793aa63512a61395bb5accb68f4"
     }
   },

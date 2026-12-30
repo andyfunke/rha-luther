@@ -8,6 +8,8 @@ PAGES = 'https://andyfunke.github.io/rha-wiki/'
 SITE = ROOT / '_site'
 sys.path.insert(0, str(Path(__file__).parent))
 import argument as arg
+import wikidocs
+import os
 import check_argument
 rows = json.loads((SRC/'core.json').read_bytes())
 topics = {r['topic']['id']:r['topic'] for r in rows}
@@ -58,14 +60,11 @@ for _id,_name in {'ada':'Lovelace','megistus':'Megistus'}.items():
     _t['title']=_name
 
 revision = '2da866eb1b0df76ece071674b0a73a9321d89b6f'
-package = 'https://github.com/andyfunke/constellation/tree/'+revision
-source_root = package.replace('/tree/', '/blob/')+'/'
-refs = source_root+'skills/chiron-constellation/references/'
 edition = f"""<div class="constellation-release">
-<p><strong>Published edition · <a href="{package}">{revision[:7]}</a></strong> · <a href="patron-rail.html">Explore the Patron rail</a></p>
-<p><a href="{refs}workshop.md">Workshop</a> starts with Daedalus asking whether the requested result is already attainable. Janus challenges alternatives, Hecate identifies missing cases and Megistus turns retained requirements into rules and examples. Janus checks the final draft against feature and ROOT coverage. The owner decides whether to proceed.</p>
-<p>For a new local Python application, <a href="{source_root}recovery/Genesis.md">Genesis</a> takes the approval, the exact draft’s SHA-256 and feature cards that cover every approved rule. It prepares the Legis plan and binds Horus to supervise construction, examination, recovery and delivery. Other runtimes need a compatible <a href="{refs}host-binding.md">host binding</a>.</p>
-<p><a href="{refs}workshop.md#optional-transport">Luna</a> can supply a fresh read-only turn for each Workshop request. <a href="{refs}lightboard.md">Lightboard</a> can record activity in a separate journal. Both are optional.</p>
+<p><strong>Published edition · {revision[:7]}</strong> · <a href="patron-rail.html">Explore the Patron rail</a></p>
+<p>Workshop starts with Daedalus asking whether the requested result is already attainable. Janus challenges alternatives, Hecate identifies missing cases and Megistus turns retained requirements into rules and examples. Janus checks the final draft against feature and ROOT coverage. The owner decides whether to proceed.</p>
+<p>For a new local Python application, Genesis takes the approval, the exact draft’s SHA-256 and feature cards that cover every approved rule. It prepares the Legis plan and binds Horus to supervise construction, examination, recovery and delivery. Other runtimes need a compatible host binding.</p>
+<p>Luna can supply a fresh read-only turn for each Workshop request. Lightboard can record activity in a separate journal. Both are optional.</p>
 </div>"""
 def data(name, obj):
     files[name] = json.dumps(obj, ensure_ascii=False, indent=2)+'\n'
@@ -77,6 +76,25 @@ def article(t):
     return 'article-'+t['id']+'.html'
 def entry(t):
     return link(article(t),t['title'])
+wk = wikidocs.Wiki(SRC)
+def _lookup(i):
+    if i in topics:
+        t = topics[i]
+        return t['title'], t['definition'], article(t)
+    f = ROOT/'agent/topics'/(i+'.json')
+    if not f.exists():
+        return None
+    t = json.loads(f.read_bytes())['topic']
+    return t['title'], t['definition'], 'article-'+i+'.html'
+_generated = {'article-flow-and-trough.html', 'article-three-flow-states.html', 'article-ada-lovelace.html'}
+def _exists(href):
+    name = href.split('#')[0]
+    return name in _generated or (ROOT/name).exists() or name in ('glossary.html',)
+wiki_groups = wk.resolve(_lookup, _exists)
+if os.environ.get('MINT_WIKI_KEYS'):
+    wk.keys = wikidocs.mint(Path(os.environ['SUPERGIT_HASHING']), wk.blocks(wiki_groups))
+    (SRC/'wiki-keys.json').write_text(json.dumps(wk.keys, indent=1, ensure_ascii=False)+'\n', 'utf8')
+wk.check_keys(wiki_groups)
 def source(v):
     title = link(v['url'],v['title']) if v.get('url') else esc(v['title'])
     return title + (' · <code>'+esc(v['sha256'])+'</code>' if v.get('sha256') else '')
@@ -88,9 +106,7 @@ def ability_list(key):
     info+='<dl>'+''.join('<dt><strong>'+esc(title)+'</strong></dt><dd>'+esc(body)+'</dd>' for title,body in pairs)+'</dl>'
     if key in reading['modules']:
         module=reading['modules'][key]
-        info+='<p class="meta">'+link(reading['references'][module],module+' · registered source')+'</p>'
-    if key=='megistus':
-        info+='<p class="meta">'+link(reading['calibrate'],'Standalone calibration instructions')+'</p>'
+        info+='<p class="meta">'+esc(module)+' · registered module</p>'
     return info
 
 def definition(r):
@@ -103,6 +119,11 @@ def definition(r):
         extra+='<p>'+link('master.html#abilities','Explore the Patron reference')+'</p>'
     if t['id']=='constellation':
         extra += edition
+    extra += wk.name_note(key)
+    if key=='ariadne':
+        extra += wk.ariadne_extra()
+    if key=='ada':
+        extra += '<p><a href="article-ada-lovelace.html">Ada Lovelace the Patron</a> gives the full account: governor and supervisor, the three horizons, and why she is quiet in flow.</p>'
     if t['id']=='ada':
         extra += '<p><a href="article-governer.html">Governer</a> binds Ada’s choice to the current caller and permitted actions. See <a href="article-control-theory.html">Control theory</a> for how the returned evidence affects the next decision.</p>'
     if t['id']=='parallax':
@@ -187,6 +208,8 @@ files['definitions.html']=page('RHA definitions',home.replace('<h2 id="wiki-cont
 files['article-principles.html']=page('Five invariants','<h1>Five invariants</h1>'+reading_paths(False)+
     ''.join('<h3>'+entry(topics[k])+'</h3><p>'+esc(topics[k]['definition'])+'</p>'+examples[k] for k in invariants if k!='convergence'))
 
+for _n,_t in (('flow-and-trough','Flow and Trough'),('three-flow-states','Three Flow States'),('ada-lovelace','Ada Lovelace the Patron')):
+    files['article-'+_n+'.html']=page(_t,wk.article_page(_n,_t))
 files['patron-rail.html']=(SRC/'patron-rail.html').read_text('utf8')
 assert f"const rev='{revision}'" in files['patron-rail.html']
 essay=(SRC/'why-patrons.html').read_text('utf8')
@@ -196,6 +219,7 @@ files['article-governer.html']=page('Governer','<h1>Governer</h1>'+governer+'<p>
 master_sections = [
     ('Argument', [('#argument', 'The argument'), ('#charter', 'Technological Charter')]),
     ('Luther', [('#read-with-ai', 'Installation and prompts')]),
+    ('Index', [('#wiki-index', 'Glossary index'), ('#article-ada-lovelace', 'Ada Lovelace the Patron'), ('#article-flow-and-trough', 'Flow and Trough'), ('#article-three-flow-states', 'Three Flow States')]),
     ('Foundations', [('#three-principles', 'Three principles'), ('#five-invariants', 'Five invariants')]),
     ('Patron guides', [('#abilities', 'Spells and abilities'), ('#why-patrons', 'Why Patrons?'), ('patron-rail.html', 'Interactive Patron rail'), ('#governer', 'Governer')]),
     ('Tools', [('#article-constellation', 'Constellation')]+[('#guide-'+k, companion[k][0]) for k in tools]),
@@ -246,7 +270,7 @@ charter_html = ('<section id="charter"><h2>Technological Charter</h2>'
 master_essay = essay.replace('<h1>Why Patrons?</h1>', '<h2>'+link('why-patrons.html','Why Patrons?')+'</h2>', 1)
 related = '<p>See also '+link('article-control-theory.html','Control theory')+' and '+link('#article-ada','Ada Lovelace')+'.</p>'
 files['master.html']=page('Complete RHA compendium',contents+welcome+
-    reading_paths(True)+
+    reading_paths(True)+wk.master_index_html(wiki_groups)+wk.master_docs_html()+
     argument_html+charter_html+
     '<section id="why-patrons">'+master_essay+'</section>'+
     '<section id="governer"><h2><a href="article-governer.html">Governer</a></h2>'+related+governer.replace('<h2>','<h3>').replace('</h2>','</h3>')+'</section>'+
@@ -266,7 +290,7 @@ for r in rows:
     if t['id'] in original_ids:
         data('agent/topics/'+t['id']+'.json',next(x for x in stored_rows if x['topic']['id']==t['id']))
 data('agent/topics/constellation.json',dict(next(r for r in rows if r['topic']['id']=='constellation'),
-     published_edition=dict(revision=revision, package=package, rail='patron-rail.html', body=edition)))
+     published_edition=dict(revision=revision, rail='patron-rail.html', body=edition)))
 for key,(title,body) in companion.items():
     name='article-'+key+'.html'
     back=link('master.html#guide-'+key,'Read in the master page')
@@ -299,6 +323,15 @@ for t in topics.values():
         names+=['Patron roles','Patron spells and abilities']
     add_term(t['title'],t['definition'],article(t),'Definition',list(dict.fromkeys(t['aliases']+extra+names)))
 add_term('Why Patrons?', 'How the defining act of a Patron explains a procedure.', 'why-patrons.html','Guide')
+_seen = {t['title'].casefold() for t in terms} | {a.casefold() for t in terms for a in t['aliases']}
+_extra_alias = {'lovelace': ['Ada Lovelace','governor node','regulator node','supervisor'], 'flow-trough': ['Flow','Trough','Flow vs Trough'],
+                'three-flow-states': ['Superlativity Coherence Convergence','flow states'], 'five-invariants': ['invariants','Triple Hecate invariants']}
+for _g in wiki_groups:
+    for _it in _g['items']:
+        if _it['title'].casefold() in _seen or _it['href'].startswith('glossary.html#'):
+            continue
+        add_term(_it['title'], _it['text'], _it['href'], 'Index', _extra_alias.get(_it['id'], []))
+        _seen.add(_it['title'].casefold())
 assert len({t['title'].casefold() for t in terms})==len(terms)
 def ordered(seq):
     return sorted(seq,key=lambda x:x['title'].casefold())
@@ -316,7 +349,7 @@ for i,(g,links) in enumerate(home_groups.items(),1):
 # Retain incoming fragment links from the earlier navigation.
 old_ids=['section-'+str(list(home_groups).index('Tools')+1)]+['section-'+str(i) for i in range(len(home_groups)+1,18)]
 jump=' · '.join(link('#'+('tools' if g=='Tools' else 'section-'+str(i)),g) for i,g in enumerate(home_groups,1))
-files['index.html']=front.replace('<!-- subject navigation -->',sidenav).replace('<!-- subject list -->',
+files['index.html']=front.replace('<!-- wiki index -->',wk.home_html(wiki_groups)).replace('<!-- subject navigation -->',sidenav).replace('<!-- subject list -->',
     ''.join(f'<span id="{i}"></span>' for i in old_ids)+'<p>'+jump+'</p>'+sections)
 files['luther.html']=(SRC/'legacy-front.html').read_text('utf8').replace('<!-- subject list -->',sections)
 legacy=(ROOT/'app.js').read_text('utf8').split("if(get('omit'))")[0]
@@ -330,6 +363,7 @@ data('agent/glossary.json',[dict(topic=t['id'],term=t['title'],definition=t['def
 data('agent/index.json',dict(companions={'governer':'topics/governer.json'},schema='luther/definitions/1',entry='graph.json',glossary='glossary.json',topics={i:'topics/'+i+'.json' for i in topics if i not in additional},reading_paths=dict(principles=principles,invariants=invariants),supplement={i:article(topics[i]) for i in additional}))
 original={t['key']:dict(pin=pin(t),revision=t['revision'],source=article(t),basis='Original definition' if t['id'] in original_ids else 'Reading edition') for t in topics.values()}
 data('agent/argument.json',arg.render_json(arg_lines))
+data('agent/wiki.json',wk.agent_json(wiki_groups))
 data('agent/support.json',json.loads((SRC/'support.json').read_text('utf8')))
 files['argument.html']=page('The argument',argument_html)
 data('master-hashkeys.json',dict(document='master.html',count=len(rows),entries=original))
@@ -345,6 +379,7 @@ files['llms.txt']=('# RHA Wiki\n\n'
     '[Full text: definitions, argument, Charter and Patron guides]('+PAGES+'master.html)\n'
     '[The argument, each claim with its support]('+PAGES+'agent/argument.json)\n'
     '[Technological Charter with hashkeys]('+PAGES+'agent/charter.txt)\n'
+    '[Glossary index with hashkeys]('+PAGES+'agent/wiki.json)\n'
     '[Topic index]('+PAGES+'agent/index.json)\n')
 # Keep restored articles and search dependencies in a clean Pages build.
 for pattern in ('*.html','*.js','*.css','*.csv','agent/**/*','evidence/**/*'):

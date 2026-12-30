@@ -17,6 +17,7 @@ jobs:
       - run: python3 -B -m unittest discover -s tools -p 'test_argument.py'
       - run: python3 -B tools/export.py
       - run: python3 -B tools/check_links.py
+      - run: python3 -B tools/check_wiki.py
       - run: python3 -B tools/check_editorial.py
       - if: github.event_name == 'pull_request'
         run: git diff --exit-code -- master.html
