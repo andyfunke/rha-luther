@@ -85,12 +85,10 @@
   "sources": {
     "routing-data": {
       "title": "Constellation / pantheon-rail.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/pantheon-rail.json",
       "sha256": "19b1fc5d162d63bf740389782d602082f465871c5a95edce4d32de7c7b850c24"
     },
     "routing": {
       "title": "Constellation / rail-execution.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/rail-execution.md",
       "sha256": "7b843bcea312f4ee098ae745cf865e961928956ff1bf911cdab33dedd1311a57"
     }
   },

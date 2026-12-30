@@ -35,12 +35,10 @@
   "sources": {
     "wrapper": {
       "title": "constellation / skills/chiron-constellation/SKILL.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
       "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
     },
     "legis": {
       "title": "legis / skills/legis/SKILL.md",
-      "url": "https://github.com/andyfunke/Legis/blob/521293b8323907ac6a57470984561ccf6411cf9c/skills/legis/SKILL.md",
       "sha256": "cb4b892339723bed16caab4adac4009117e8d3b2ec00710afad2b97b5d48d31d"
     }
   },

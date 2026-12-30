@@ -63,12 +63,10 @@
   "sources": {
     "schedule": {
       "title": "constellation / skills/horus/references/legis.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     },
     "recovery": {
       "title": "constellation / recovery/README.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
       "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
     }
   },

@@ -57,7 +57,6 @@
     },
     "legis-feedback": {
       "title": "Horus dispatch contract",
-      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     }
   },

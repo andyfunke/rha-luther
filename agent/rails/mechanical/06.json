@@ -60,17 +60,14 @@
   "sources": {
     "code": {
       "title": "codegen / README.md",
-      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/README.md",
       "sha256": "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
     },
     "engine": {
       "title": "codegen / engine.py",
-      "url": "https://github.com/andyfunke/codegen/blob/0781f54c02a9a1fa36d65cc1327aea4e6db229a5/engine.py",
       "sha256": "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

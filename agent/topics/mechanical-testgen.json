@@ -32,12 +32,10 @@
   "sources": {
     "tests": {
       "title": "testgen / README.md",
-      "url": "https://github.com/andyfunke/testgen/blob/4fc3dd4974e0292bd7d015bd44fdc545569ab418/README.md",
       "sha256": "d38bcc99e44e90c63d70f309a427cba37e804c5f19e8cd14b9b11b7ba049cbdc"
     },
     "test": {
       "title": "recursive-test-battery / qualify.py",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/qualify.py",
       "sha256": "01e4fc2394b32f711283104368982bb0df216b0fe3ae293759b7cc95280aa2a6"
     }
   },

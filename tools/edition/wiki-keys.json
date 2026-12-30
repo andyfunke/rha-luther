@@ -1,0 +1,467 @@
+{
+ "doc-ada-lovelace": {
+  "key": "luther:0162085e35423113409a",
+  "revision": "f1d4b0cd0a676df6805298d493e85da5a221e86fd96950080ca4970b87c4cf3b",
+  "bytes": 8323
+ },
+ "doc-ariadne": {
+  "key": "luther:97c49dc85f9281c82d6d",
+  "revision": "935c483370658aa9b7ac8e7fa8a06518dfc0b5779f71f0d648e1025670a5af21",
+  "bytes": 2549
+ },
+ "doc-flow-and-trough": {
+  "key": "luther:218be5e751427a2c6673",
+  "revision": "a9e4edb8823dbb586d6d8411f25e21d7330a7c16f81052aef54841b15fa8aed7",
+  "bytes": 2591
+ },
+ "doc-three-flow-states": {
+  "key": "luther:41521ee4f06881fde117",
+  "revision": "5d6d11b5bc70545560e0f129c166ec6158ba5457d55576fee94ed445dae3ad80",
+  "bytes": 2765
+ },
+ "item-admission": {
+  "key": "luther:669ca565fa61dac5053e",
+  "revision": "fa0aa50235d6593315701d0b6d3bf5183003635e56a30151a97c69be2d028894",
+  "bytes": 164
+ },
+ "item-archimedes": {
+  "key": "luther:441c126db294fcddfee5",
+  "revision": "8ea5b0c1915522b6abfe8ae1f21f1ca7a39d46a0e833aaf069a8255591d20db7",
+  "bytes": 275
+ },
+ "item-ariadne": {
+  "key": "luther:1435d1ff132f78a63d75",
+  "revision": "9b7a3fb0da08cd70f2469f3cec7923f36254892c5b2a1839e644ce265204a1b1",
+  "bytes": 283
+ },
+ "item-born": {
+  "key": "luther:3f90b442e145c186609d",
+  "revision": "40d1f5712ee6ab353d392c3d7491c93dd8564bd92b07f559567432fee08ad559",
+  "bytes": 188
+ },
+ "item-boundary": {
+  "key": "luther:9c97a1aa4b532ba045da",
+  "revision": "6539c26f157e11b0118e702a7994741539609c91307671aff740f86acdabcfa8",
+  "bytes": 120
+ },
+ "item-chiron": {
+  "key": "luther:e9e4b64c5f37afa980c5",
+  "revision": "ef0309d5157dae3e4b2e1f253d8ccf948683dd35f457f35316b7ce41fa7b4836",
+  "bytes": 123
+ },
+ "item-codegen": {
+  "key": "luther:0f5834c259cb13dae94d",
+  "revision": "7a7374456966f4e9441d3275653e36f41e3b7ffbdb0ee3f77180773178ee0939",
+  "bytes": 172
+ },
+ "item-coherence": {
+  "key": "luther:85d276804c5207b43a0f",
+  "revision": "31c481a4cf69275bcdc0f9a6e2575ff5cbcd340f0d4bb6544bfdd1aa198a16ca",
+  "bytes": 135
+ },
+ "item-collision": {
+  "key": "luther:61b3756bddac0988ad61",
+  "revision": "b8bd06ff250f43c4ab2ee2f77674889f5bca0330f351985f7165264a9cbd35e9",
+  "bytes": 131
+ },
+ "item-constellation": {
+  "key": "luther:4a0ad6ee1b716663aaa2",
+  "revision": "a29f9d8d1e8a28744cafe9dce5381070f0feb5b40e941a3c9833107a67930f35",
+  "bytes": 204
+ },
+ "item-continuation": {
+  "key": "luther:cece05374079a7349572",
+  "revision": "4ea719f6ea0ceb794444328c405d0cb8778d5f3a660e068aab50af1eadcb9578",
+  "bytes": 161
+ },
+ "item-contract": {
+  "key": "luther:5aa12fb5b23e6f99a641",
+  "revision": "61a16ec30b7552e8b2c2015ade524d16ed98e5f64db6ed1b893764f192a00575",
+  "bytes": 155
+ },
+ "item-control-theory": {
+  "key": "luther:7f0b1317991728b7e323",
+  "revision": "2ae256beb9e3401f7d34888a7bae8fc36a1085f259ee42d9ce28c353b40b6ea8",
+  "bytes": 196
+ },
+ "item-controls": {
+  "key": "luther:2e1e78c43d0f85bf231c",
+  "revision": "7b50ffb67f6de47178bb5ebb29c831442aea0c0f8b3ed9e623d117a5de839fdb",
+  "bytes": 232
+ },
+ "item-convergence": {
+  "key": "luther:32f7e40fc4a2ba25f8fd",
+  "revision": "336dc979feac503ec644cf4ae91fda4fa4de3f60978b54ad0ab553c94cf0d448",
+  "bytes": 182
+ },
+ "item-corruptibility": {
+  "key": "luther:395d7d76aaab262dc0d8",
+  "revision": "35b4e1e50a26e4e6b65c279d59b3307af18ec499602d0208ad93c435a44af306",
+  "bytes": 191
+ },
+ "item-counterexample": {
+  "key": "luther:f6dd0829b3a494fa4547",
+  "revision": "6c6005b78423b5ca49f2cad11b0390ac6086356722301ff644abe8486c05f69e",
+  "bytes": 112
+ },
+ "item-daedalus": {
+  "key": "luther:36a597a5000665a838bc",
+  "revision": "8694772a8cba9411b74dd02cedc407c763aa5ace3c24a43d4efc8b5074f5801f",
+  "bytes": 241
+ },
+ "item-decompose": {
+  "key": "luther:ed48a852a1f251cd67bc",
+  "revision": "87077382b2c8983209c2a810c8bcf92c83e46abed723510840675e08d4ef961c",
+  "bytes": 143
+ },
+ "item-demerit": {
+  "key": "luther:a0437d3d5c09eec2d66d",
+  "revision": "bb2f0c5eb42e2c0d3e1e4cdea9587ef68c7187806de58f00330ddc49ea948ea2",
+  "bytes": 135
+ },
+ "item-discriminate": {
+  "key": "luther:57b1bcc42f2d90e2ef87",
+  "revision": "810172526e13582be3658e4b0eff79ec551107ec25f03588ba08f2bd4f2a8ef3",
+  "bytes": 141
+ },
+ "item-enumerate": {
+  "key": "luther:c58dda22c146c9ba924b",
+  "revision": "2b99a5bc4fb3428fad918898efd00731c51cabd77e3e05de56b5ab82bc23f9a9",
+  "bytes": 182
+ },
+ "item-epoch": {
+  "key": "luther:3ed564e550eb8506473c",
+  "revision": "3a4c7b987ea1cdc71c5d2161b2f84901ff5da0cac2f73cbb22cd92f19d62a522",
+  "bytes": 144
+ },
+ "item-evidence": {
+  "key": "luther:4721fc80b58ee67e3b68",
+  "revision": "45efed0f8d6883f1ee3378f4bbd36959e95030b9fbc0f8c55fdede5beec787af",
+  "bytes": 184
+ },
+ "item-exo": {
+  "key": "luther:35af14bc295e1b1d7f8c",
+  "revision": "463770136c2b93766364623946722de79ad245e0bd6c890121c71f77dc4503b9",
+  "bytes": 237
+ },
+ "item-expansion": {
+  "key": "luther:9be439b1294335d46ea1",
+  "revision": "3d15642a1086d8c09c6454caf0dc68367cdca15fdf511b37448cdf1f7b40edef",
+  "bytes": 124
+ },
+ "item-false-flag": {
+  "key": "luther:c6ff983fc0f1215945b0",
+  "revision": "0950181da4e410541c78d1cdecb85f1624b204cdc6e31385b8e391d165d6687b",
+  "bytes": 140
+ },
+ "item-five-invariants": {
+  "key": "luther:d7499e58262164e801e0",
+  "revision": "4312d75ed4b48d1317ab5591eca6216569c5105fc253c71f85ab0e2a1f31218b",
+  "bytes": 160
+ },
+ "item-flow-trough": {
+  "key": "luther:61efc3ce53cce344ea84",
+  "revision": "42644b92c6f62c9c158d274829c100104f35bb1dffff32f284186ef400ac523c",
+  "bytes": 300
+ },
+ "item-gates": {
+  "key": "luther:d8d3491cbf5ccfac6489",
+  "revision": "ca2dd334366cff4abf7662ddf1bd54bae19716587f07edbea203a44c4a3cadbe",
+  "bytes": 196
+ },
+ "item-governer": {
+  "key": "luther:1f0235dd4488d9362d71",
+  "revision": "76ab4a7eca9a6867a86348fe4bc8965a10e489bdddbb5eccbae4aa30e7ab07c5",
+  "bytes": 226
+ },
+ "item-handshake-receipt": {
+  "key": "luther:9c007a4a8e615cde309d",
+  "revision": "7f9924586cc717f6cadccec4769cb33af9fdb5c05350a5d08bfcd6203868c39c",
+  "bytes": 157
+ },
+ "item-harmonic": {
+  "key": "luther:aa16bbac909516dc7c18",
+  "revision": "ff2c736da5796271fc9f795fc460ce9f6d0fcf154dabdeedee4fa032fb443a39",
+  "bytes": 185
+ },
+ "item-hashkey": {
+  "key": "luther:59e0485858fb1359f252",
+  "revision": "1fa9123d3494a61951a7cdafaf6413fce3abc0ef87eec75c484914271adb535c",
+  "bytes": 154
+ },
+ "item-healing": {
+  "key": "luther:ac249917f3de030cb0b9",
+  "revision": "da4ab7239fc7d2e5dbfe05060419614880a7b772fcd513215b2d9c613cd1fbc9",
+  "bytes": 168
+ },
+ "item-hecate": {
+  "key": "luther:2da686eef9e0d6a30f0d",
+  "revision": "582972fed36c39970d6c60ddc0f352cdaf1802b0e3ad6002ee248c3e3880c1d2",
+  "bytes": 211
+ },
+ "item-horizon": {
+  "key": "luther:292564e81d7137cdea7d",
+  "revision": "a3630f64dbc19cc936648110087452bd5e8ac9e38b466fd7340acfedb98f71dd",
+  "bytes": 170
+ },
+ "item-horus": {
+  "key": "luther:b40f8c38e39b35d340f4",
+  "revision": "1e1102a5330550f76eb89ae6ffa97a2c0299dff4e97a38b1ee05c15c3a1a136a",
+  "bytes": 175
+ },
+ "item-informance": {
+  "key": "luther:c415b68c6632055bfa51",
+  "revision": "7aade141c1e11de4321f6d896beb9fa2cd87d518b1d9391defdb9b22ab233081",
+  "bytes": 145
+ },
+ "item-interpolate": {
+  "key": "luther:dd4c425188b606f6b29e",
+  "revision": "127fb895572d4ecbd4ceb48bf0cdb7720bfe267f7cb140b9e8a8672009b349c8",
+  "bytes": 186
+ },
+ "item-jacquard": {
+  "key": "luther:a81839b44c2e2b735c2d",
+  "revision": "347e8e9f2de3ec939ebf057afb345607ffbf5cbbb07515a9253f9bda6acdaef9",
+  "bytes": 190
+ },
+ "item-janus": {
+  "key": "luther:e0973f662c92e82eb8c4",
+  "revision": "064f0130cc98483682dae376d0c1f325c172cc00abdfdd970c73e35487a41601",
+  "bytes": 166
+ },
+ "item-join": {
+  "key": "luther:56d49511ef227a0e5bf5",
+  "revision": "5ea90e61057a54799b7fb27521ac09e110f407a1b22821fd1462b6c837764691",
+  "bytes": 157
+ },
+ "item-ledger": {
+  "key": "luther:779847e8169af7229452",
+  "revision": "823d94e453e0a3ef091c873ae99b77dd16f9ea48105ca937ad633dac26e59b49",
+  "bytes": 156
+ },
+ "item-legis": {
+  "key": "luther:93ca0d2ec6fae8ba8aa5",
+  "revision": "55d0f8338eb32b9c02217eda415a1098849c1b735d4073b65b8e0281b0be05a0",
+  "bytes": 193
+ },
+ "item-lovelace": {
+  "key": "luther:c37b598fc2bbc084a166",
+  "revision": "00c3856b8ac87000740c476435ba3e2ad94e44aea56c9f3c53c20b53742b2cb0",
+  "bytes": 292
+ },
+ "item-lower": {
+  "key": "luther:33e0ca5d703e1e8337ed",
+  "revision": "22d6f6852afafc8673288055b4e5e0b57424b15c201a3cb8cc6c9885cca0bba9",
+  "bytes": 154
+ },
+ "item-mechanicalgen": {
+  "key": "luther:8033d81c047c53203565",
+  "revision": "db5b45064501d6605f3b7d4a57736bbc2ae3ba85010992963643a0e890ece38f",
+  "bytes": 175
+ },
+ "item-megistus": {
+  "key": "luther:41d265834caf3b6b6cdd",
+  "revision": "0bf8bff1a4658d481181d5cb14cb010b71a8c0c174c96c923598ecc24a7e030b",
+  "bytes": 180
+ },
+ "item-negative-janus": {
+  "key": "luther:599c4cb39b5e49bf13dc",
+  "revision": "4bf4e3644f0545221a26ea49a4363e28bfc421a1cb5c73053c7beb1dd838819c",
+  "bytes": 147
+ },
+ "item-obligation": {
+  "key": "luther:b125c59afd0282595ac0",
+  "revision": "956b2a8000d3f30638d5cd3979e37026b9b2c89ae6fa1f66e725e684b439b3c5",
+  "bytes": 158
+ },
+ "item-obviate": {
+  "key": "luther:4b1f7522cc3d0fdd8755",
+  "revision": "406932dcd465c4404b4a60213c032ade39f4d3695b1ac3700f40e17e7a202326",
+  "bytes": 124
+ },
+ "item-oneshot": {
+  "key": "luther:5372bf57b395dc508b87",
+  "revision": "0d73ae90bcadf314c7e75ef2307f873b832be7773f51d2170b9fa67a426cadbd",
+  "bytes": 141
+ },
+ "item-parallax": {
+  "key": "luther:e9e8bdc27b2522d99653",
+  "revision": "59b6e7f20a6e24345c919b939efdc581828c0270b2e1a774f7d4970f6b7db585",
+  "bytes": 167
+ },
+ "item-patron": {
+  "key": "luther:caa53e24a0306682a87e",
+  "revision": "2176467448a80e4d94bbe645fb2e7a372e901dad01bca4d36dfa78333083082d",
+  "bytes": 162
+ },
+ "item-positive-janus": {
+  "key": "luther:9f57f351e292633a61e4",
+  "revision": "82dbf5613d3da2ddee07a7b4565d5ff776b06307c9bf0ab037a41a91f206f834",
+  "bytes": 138
+ },
+ "item-quipu": {
+  "key": "luther:569a2665028274255855",
+  "revision": "832ffdd015ba4b2ff9572d14b80c5b798a3f7cf892f02a27f4ee14f264e67137",
+  "bytes": 176
+ },
+ "item-rail": {
+  "key": "luther:dd1f9b2520c8384c480e",
+  "revision": "97b018a802365e8bc31f5d05a33eb3a7f456b5e58878386fac48c83dc49abd01",
+  "bytes": 133
+ },
+ "item-receipt": {
+  "key": "luther:551e03edbdc4fa6671cb",
+  "revision": "eaf9427bc8c8e8ec08fec510cc90d507f36092f8be67934391b3bcf9f5268f35",
+  "bytes": 198
+ },
+ "item-recursion": {
+  "key": "luther:9cc907e779b757a9b2ae",
+  "revision": "9e099ac4733314eedab91b35730c7fed35cabe6b4db748fb59554d7bf9a7800f",
+  "bytes": 152
+ },
+ "item-reduction": {
+  "key": "luther:699f0749959a144e4d5a",
+  "revision": "9aaadbbe1b13eab296d0b3b76a2da0609e629457e6502867292e4fd5fdb7a283",
+  "bytes": 204
+ },
+ "item-regress": {
+  "key": "luther:12fd893cf6d5fb1f65f6",
+  "revision": "b9ad754db1b6cd55234f243211cb129be319c15fe6c6fb5a645e1dbd94500431",
+  "bytes": 139
+ },
+ "item-rha": {
+  "key": "luther:4cd345c1015481a4f562",
+  "revision": "68b112e29129cb60d8b1cb4cfdb7aa9fc2209d7969b80eef0c3407586cb43262",
+  "bytes": 214
+ },
+ "item-rollback": {
+  "key": "luther:217f6f28511275528e6c",
+  "revision": "f650770b152d061cbd16d65d7607fff05d0fc5dd43f2c3f17dc0949e15b393a9",
+  "bytes": 110
+ },
+ "item-root": {
+  "key": "luther:fe9ff3cc2fbe0131eed6",
+  "revision": "83e9a25a2db6ce79e4667ec0cdf8270adca047a0aa931b56606d95b83f4d304a",
+  "bytes": 140
+ },
+ "item-specgen": {
+  "key": "luther:9aed6e9b39856ba062fe",
+  "revision": "2417bfcaf7661a741f09d73b47c4194477840d967defb49256bd186529651247",
+  "bytes": 179
+ },
+ "item-supergit": {
+  "key": "luther:f37856a88d2218f42292",
+  "revision": "0620b3b70782d69088cae0f63f26489dd111a9f963f5cfc34fe5068e8c1eb6e3",
+  "bytes": 139
+ },
+ "item-superlativity": {
+  "key": "luther:3f0db05163702683bcfe",
+  "revision": "a88cc82ae74e73c77f1fe75cff5be93eb6395f4779f9d76bc5198eaa817ae117",
+  "bytes": 187
+ },
+ "item-testgen": {
+  "key": "luther:ee2b0ed6fd17fbba366f",
+  "revision": "6eda13fcd94795e053101e17373516d49749aed9cc43f87c0310589776335e29",
+  "bytes": 198
+ },
+ "item-three-flow-states": {
+  "key": "luther:a8cfd84a2141f571ad84",
+  "revision": "bc8b5bf9318daced23a544110b1c95f5fbe48071ef88d11ccd04589b202b6a2b",
+  "bytes": 311
+ },
+ "item-tombstone": {
+  "key": "luther:6d218e57432362441067",
+  "revision": "33f86506a9ac0ae6bb593704b3ae091152a8db293f3598e7569ad321158634bc",
+  "bytes": 139
+ },
+ "item-upward": {
+  "key": "luther:c768ad3b47eceb6aff96",
+  "revision": "6051e930d4031ff51ffbe26ba867b93c54b49676a9f8d2a5a9b8e7c49611c1c2",
+  "bytes": 174
+ },
+ "item-washing-machine-cycle": {
+  "key": "luther:8bfc5a14d95e73b58d3d",
+  "revision": "c6fbcad895900c89629fd970418b36832e7db1b381bfbbe819f45f7ef883f405",
+  "bytes": 199
+ },
+ "item-why-patrons": {
+  "key": "luther:c5322b3ea410e67cc592",
+  "revision": "5725dad11eec04626a8ff63c09175f5238eab49256efe46ff122e5b1b8245aca",
+  "bytes": 110
+ },
+ "item-workshop": {
+  "key": "luther:77ba2d2295187013721d",
+  "revision": "0bd0fe5734c952a6de12c704444fe744b5e51de3fec64ae403485c817f1301a2",
+  "bytes": 153
+ },
+ "item-wrappers": {
+  "key": "luther:cee7d8e54eb11534b29a",
+  "revision": "847c23f156743c6e25c9e93df88ac824b5e2be15b4243112e12db6ad6a62f0c4",
+  "bytes": 165
+ },
+ "name-ada": {
+  "key": "luther:ba896d3198e614de343c",
+  "revision": "ae71f15c14b9d8b344ce9edc0e9cdad875cc5b74725d2ca007cdcc152b511f1f",
+  "bytes": 453
+ },
+ "name-archimedes": {
+  "key": "luther:e5c87829d6be427d7d06",
+  "revision": "6a3df3d44322c504bd0ece99a59ba34be7bc2d11743c5166f723720e35bd7644",
+  "bytes": 469
+ },
+ "name-ariadne": {
+  "key": "luther:276d23c5e141ee487f3a",
+  "revision": "a49b6df4c1b59bb594b7f38be414f3a1cfff5bd4f0db01e5e07a6290c39a0797",
+  "bytes": 463
+ },
+ "name-chiron": {
+  "key": "luther:88aa3151141cf5f5fe12",
+  "revision": "190bc7d3672c395863a159e19ab68a7876ad0b075e01ce1bdc284c7ee62d551c",
+  "bytes": 362
+ },
+ "name-daedalus": {
+  "key": "luther:4949f7d0a6ac663be372",
+  "revision": "71988eedebe3d2036bbc2fa520f1ee81ea7b341cede9c52414fec493530c8019",
+  "bytes": 461
+ },
+ "name-hecate": {
+  "key": "luther:d39ac5dd8b9c997c037c",
+  "revision": "11b4d45502f49b3536e768f9fe27935600ab41f598447a0faf3dfe50f64a7a10",
+  "bytes": 648
+ },
+ "name-horus": {
+  "key": "luther:61bb0393140786840fb9",
+  "revision": "4eedd347bc8a258ac89bb8acf42b338dd787995af66d83302e8be4a6c0dda583",
+  "bytes": 384
+ },
+ "name-jacquard": {
+  "key": "luther:834caee6b1efeda6f4ab",
+  "revision": "7dfeea7f06fcdbefd83f6c3a355fb5bce81f6699664a09d150052ea26a233579",
+  "bytes": 452
+ },
+ "name-janus": {
+  "key": "luther:ed5018fb5ddec014557d",
+  "revision": "97b67193082d96056991ad977270e6784541f6027260df317e473c7843e29961",
+  "bytes": 471
+ },
+ "name-legis": {
+  "key": "luther:2507ba4445417cf0b557",
+  "revision": "52bae18047b0afed2a0787dbb873daaf3173da6d4d4eb09083c0819be42e18ab",
+  "bytes": 340
+ },
+ "name-megistus": {
+  "key": "luther:0469059a53af09e7e3ab",
+  "revision": "a9daa2e39256e4686ccb7bf316b4dc127f2466983b2908e20168ddfbb8929b6d",
+  "bytes": 702
+ },
+ "name-parallax": {
+  "key": "luther:6345cb244f07f9057cf7",
+  "revision": "eec6bfc6b2ad0f537f043213a303bb76bcd63af664a5ba157c45e4153b2702e9",
+  "bytes": 364
+ },
+ "name-supergit": {
+  "key": "luther:ec4669e6b0b737ceeb99",
+  "revision": "ca6b2dc052ad7398cd02686619feb9be98a8fed021a9aa7b4f401ce1c08f527e",
+  "bytes": 328
+ }
+}

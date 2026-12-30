@@ -42,12 +42,10 @@
   "sources": {
     "megistus": {
       "title": "trismegistus / skills/trismegistus/SKILL.md",
-      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
       "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
     },
     "recovery": {
       "title": "constellation / recovery/README.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
       "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
     }
   },

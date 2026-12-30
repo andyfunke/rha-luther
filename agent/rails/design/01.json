@@ -42,12 +42,10 @@
   "sources": {
     "negative": {
       "title": "recursive-test-battery / negative.py",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/negative.py",
       "sha256": "d9e7238380920673080939f59f9ad75d040f43b8ce0e0e9c82ce0e811ee81c9f"
     },
     "pairs": {
       "title": "recursive-test-battery / distinctions.json",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/distinctions.json",
       "sha256": "8e6735d20cdd5c05438d634342f69902cf8c30b1e04952c91652729fed8958d7"
     }
   },

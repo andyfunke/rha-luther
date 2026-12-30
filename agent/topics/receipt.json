@@ -54,12 +54,10 @@
   "sources": {
     "schedule": {
       "title": "constellation / skills/horus/references/legis.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     },
     "ledger": {
       "title": "chiron-ledgers / utilities/chiron-ledgers/SKILL.md",
-      "url": "https://github.com/andyfunke/horus/blob/46957049853a02d2de0da3470586bb647037a079/utilities/chiron-ledgers/SKILL.md",
       "sha256": "db0bdcd77087588a235caf4df4c8a6d6107eb8d38e6592db1c96362ec7843802"
     }
   },

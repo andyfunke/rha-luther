@@ -36,12 +36,10 @@
   "sources": {
     "ledger": {
       "title": "chiron-ledgers / utilities/chiron-ledgers/SKILL.md",
-      "url": "https://github.com/andyfunke/horus/blob/46957049853a02d2de0da3470586bb647037a079/utilities/chiron-ledgers/SKILL.md",
       "sha256": "db0bdcd77087588a235caf4df4c8a6d6107eb8d38e6592db1c96362ec7843802"
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

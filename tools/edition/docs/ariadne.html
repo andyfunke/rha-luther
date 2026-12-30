@@ -1,0 +1,16 @@
+<h3>What she does</h3>
+<p>Ariadne audits a stopped run. She starts from a failure, follows the record back through each handoff to the first place the traversal left what was intended, and then finds that failure's siblings: every other claim that stands on the same fault, and every neighboring part that a change at that point could have broken.</p>
+<p>She is read-only. She rules from witnesses and repairs nothing. What a worker says about its own work is a report. What the receiving side actually holds is the fact. A field with no witness is marked open, and missing evidence is never rounded to a pass or a fail.</p>
+<h3>One ruling, five fields</h3>
+<dl>
+<dt>State</dt><dd>Who holds the work now: running, deadlocked, dropped, timed out without reconciliation, or silently complete.</dd>
+<dt>First divergence</dt><dd>The earliest event, in causal order, where what happened left what was intended, set beside at least one control from the same run that came through intact. Later errors that follow from it never replace it.</dd>
+<dt>Canary status</dt><dd>Whether the check that failed can be believed at all: valid green, valid red, non-discriminating, stale, blocked or missing.</dd>
+<dt>Class</dt><dd>One primary fault class: spec hole, regression, never built, evidence defect or substrate drift. She names the closest class she rejected.</dd>
+<dt>Approval point</dt><dd>Which revision, gate and grant let the fault in, plus the claims that now stand on it and must be reopened.</dd>
+</dl>
+<h3>The siblings</h3>
+<p>The first divergence is the root. Its siblings are everything that shares that root: the dependent claims to reopen, the collateral regressions found by following dependency links even where a part's own hash did not change, and the earlier results that looked fine only because they were read from a stale copy. She returns these with the ruling so that the owner repairs the cause once and not each symptom in turn.</p>
+<h3>Where she sits</h3>
+<p>Her ruling crosses to Horus only when six judgments hold in both directions: necessity, sufficiency, discrimination, composition, reconstruction and closure. She sends evidence to the owner of the affected epoch. Compare <a href="article-ada.html">Lovelace</a>, who speaks in a trough at a decision point; Ariadne is called after a stall, a red that healing could not clear, or a voided or edited gate.</p>
+<p class="meta">Status: description of the published Ariadne operation. How well her first-divergence rulings match a human auditor's has not been measured here.</p>

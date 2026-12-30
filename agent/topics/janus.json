@@ -18,7 +18,6 @@
   "sources": {
     "janus": {
       "title": "janus / skills/janus/SKILL.md",
-      "url": "https://github.com/andyfunke/janus/blob/fc68899c7bec3ebd21ea911a0a5c3ba883100f94/skills/janus/SKILL.md",
       "sha256": "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
     },
     "night": {
@@ -33,7 +32,6 @@
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

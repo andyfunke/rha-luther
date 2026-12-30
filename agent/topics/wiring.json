@@ -39,12 +39,10 @@
   "sources": {
     "duplex": {
       "title": "recursive-test-battery / specs/cascade01-duplex.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/specs/cascade01-duplex.md",
       "sha256": "1e553f8742660e4fff9789b59e52583293b3e0909328da2c7e8b355f29f4b803"
     },
     "replay": {
       "title": "recursive-test-battery / evidence/worlds.json",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/worlds.json",
       "sha256": "1bacb3d8d83ebffa4fcc7a5b1d95f668b809ae44eec228c931f92b5e8ef748e3"
     }
   },

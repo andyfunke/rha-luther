@@ -34,12 +34,10 @@
   "sources": {
     "audit": {
       "title": "recursive-test-battery / HORUS.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/HORUS.md",
       "sha256": "fe047e6ab9cb8eab692bfbfc3b638d4ec41c468a202673d070bd7e7f69c5e3af"
     },
     "archive": {
       "title": "recursive-test-battery / evidence/archive-counts.json",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/archive-counts.json",
       "sha256": "4a67cd3dc8d6ff4cd76aeb85fe05f660079c8ccdf479db4cd11b9940d54aac2d"
     }
   },

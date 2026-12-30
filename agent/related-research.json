@@ -121,17 +121,14 @@
     },
     "host-checkpoint": {
       "title": "Horus host, review decisions",
-      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/scripts/legis_host.py#L1659-L1681",
       "sha256": "3dce2d052552b69921d9f9cdbd6f12ed84da5bd63ee0dabdf6bf1e36d8f788b1"
     },
     "legis-feedback": {
       "title": "Horus dispatch contract",
-      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/horus/references/legis.md",
       "sha256": "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
     },
     "workshop-feedback": {
       "title": "Workshop repeated-comparison check",
-      "url": "https://github.com/andyfunke/constellation/blob/abb56b693d3ba3b5860c1f7f7250dbff70311bfe/skills/chiron-constellation/scripts/workshop_ada.py#L9-L17",
       "sha256": "eddd93c0435c751f74d9ab77b42dff1a08d1e24e9e9f436469132cfc9c7a8c8d"
     },
     "hamming1950": {
