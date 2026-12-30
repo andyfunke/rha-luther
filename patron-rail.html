@@ -98,8 +98,8 @@ function highlight(i,k=-1){
  items.flatMap((a,j)=>a.links.filter(([t])=>(sel.value?hits(j):stage(j)!==stage(t)&&(k>=0?k===stage(j):['review','epochs','observe','qualify','collect','flash','root'].includes(a.key)&&t===a.links[0][0]))).map(([t])=>curve(j,t,1))).join('')
 }
 const rev='2da866eb1b0df76ece071674b0a73a9321d89b6f'
-const releaseRoot='https://github.com/andyfunke/constellation/blob/'+rev+'/'
-const repo='https://github.com/andyfunke/constellation/blob/'+rev+'/skills/'
+const releaseRoot=''+rev+'/'
+const repo=''+rev+'/skills/'
 const ref=repo+'chiron-constellation/references/'
 function show(label,html){
  q('#heading').textContent=label;panel.innerHTML=html;q('#back').disabled=!stack.length

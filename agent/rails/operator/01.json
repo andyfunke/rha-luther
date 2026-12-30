@@ -53,17 +53,14 @@
   "sources": {
     "wrapper": {
       "title": "constellation / skills/chiron-constellation/SKILL.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/SKILL.md",
       "sha256": "6d802ec4075b81f9b6a8403173a482e59faf33cdc704da77c8c892a97a646637"
     },
     "host": {
       "title": "Constellation / host-binding.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/host-binding.md",
       "sha256": "65150539d53a35ab21b9da454d2df9a0075804c360ce805f930b4367604051df"
     },
     "narrator": {
       "title": "constellation / skills/chiron-constellation/references/narrator.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/narrator.md",
       "sha256": "9157a54554070a33e8efb487bad19453827d3152270fa4f1ac9d11d0187bffb2"
     }
   },

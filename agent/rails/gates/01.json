@@ -61,12 +61,10 @@
   "sources": {
     "rubric": {
       "title": "jacquard / skills/jacquard/SKILL.md",
-      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
       "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

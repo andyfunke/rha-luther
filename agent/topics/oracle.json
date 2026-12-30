@@ -38,12 +38,10 @@
   "sources": {
     "oracle": {
       "title": "oraclecompiler / README.md",
-      "url": "https://github.com/andyfunke/oracle-compiler/blob/3052c17a93e015ebda8159e620239a1fdfa383f6/README.md",
       "sha256": "48e744acf87e93e9cc528dd9ffa7e0dcc6ea1ecc33dc55231e3fa3096481f96a"
     },
     "lock": {
       "title": "Constellation / constellation-lock.json",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/skills/chiron-constellation/references/constellation-lock.json",
       "sha256": "a496a51dad4817da042074d7dcb5de3e13bf13527ebd45afdf031e3513167d43"
     }
   },

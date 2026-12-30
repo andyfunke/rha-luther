@@ -5,4 +5,5 @@ RHA externalizes engineering reasoning into procedures that can exchange and exa
 [Full text: definitions, argument, Charter and Patron guides](https://andyfunke.github.io/rha-wiki/master.html)
 [The argument, each claim with its support](https://andyfunke.github.io/rha-wiki/agent/argument.json)
 [Technological Charter with hashkeys](https://andyfunke.github.io/rha-wiki/agent/charter.txt)
+[Glossary index with hashkeys](https://andyfunke.github.io/rha-wiki/agent/wiki.json)
 [Topic index](https://andyfunke.github.io/rha-wiki/agent/index.json)

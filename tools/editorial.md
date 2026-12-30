@@ -6,7 +6,7 @@ Run from a clean Luther checkout after `python -B tools/export.py`.
     python -B tools/check_editorial.py /path/to/janus/core.py
 
 The runner expects the Codex skills in CODEX_HOME/skills (default ~/.codex/skills)
-and the [Janus reference](https://github.com/andyfunke/janus/blob/bfa81085d629be4b2a07f2fa4f06e42e2de3cef2/janus/core.py).
+and the Janus reference.
 It checks the reference digest before loading. The browser build never reads
 the private directory. Keep it outside all public checkouts.
 

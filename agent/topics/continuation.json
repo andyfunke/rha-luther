@@ -45,12 +45,10 @@
   "sources": {
     "ada": {
       "title": "lovelace / skills/lovelace/SKILL.md",
-      "url": "https://github.com/andyfunke/lovelace/blob/d4969169c5fc6113706b7add98289396d0b42083/skills/lovelace/SKILL.md",
       "sha256": "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
     },
     "horus": {
       "title": "horus / skills/horus/SKILL.md",
-      "url": "https://github.com/andyfunke/horus/blob/80813ea3f6705197e3c248b7c2582172a204e83d/skills/horus/SKILL.md",
       "sha256": "f72b2aeb94a747a28c490adf1b210bf721c302a5d401a5bc93650e8eb17741fa"
     }
   },

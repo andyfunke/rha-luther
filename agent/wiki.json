@@ -1,0 +1,726 @@
+{
+  "schema": "luther/wiki-index/1",
+  "description": "Glossary index. Each block has a Supergit key and the sha256 of the exact bytes it covers.",
+  "groups": [
+    {
+      "title": "Start here",
+      "items": [
+        {
+          "id": "five-invariants",
+          "term": "Five invariants",
+          "text": "Decomposition, enumeration, recursion, demarcation and convergence describe the method applied to one evolving subject.",
+          "url": "article-principles.html",
+          "key": "luther:d7499e58262164e801e0",
+          "revision": "4312d75ed4b48d1317ab5591eca6216569c5105fc253c71f85ab0e2a1f31218b"
+        },
+        {
+          "id": "decompose",
+          "term": "Decomposition",
+          "text": "Separate a compound promise into individually addressable obligations while retaining their joint effect.",
+          "url": "article-decompose.html",
+          "key": "luther:ed48a852a1f251cd67bc",
+          "revision": "87077382b2c8983209c2a810c8bcf92c83e46abed723510840675e08d4ef961c"
+        },
+        {
+          "id": "enumerate",
+          "term": "Enumeration",
+          "text": "Hecate makes consequential cases explicit within the authorized slice. The output is an addressable population that another procedure can consume.",
+          "url": "article-enumerate.html",
+          "key": "luther:c58dda22c146c9ba924b",
+          "revision": "2b99a5bc4fb3428fad918898efd00731c51cabd77e3e05de56b5ab82bc23f9a9"
+        },
+        {
+          "id": "recursion",
+          "term": "Recursion",
+          "text": "Apply the same method to an unresolved constituent or relation and return the result to the caller that depends on it.",
+          "url": "article-recursion.html",
+          "key": "luther:9cc907e779b757a9b2ae",
+          "revision": "9e099ac4733314eedab91b35730c7fed35cabe6b4db748fb59554d7bf9a7800f"
+        },
+        {
+          "id": "boundary",
+          "term": "Demarcation",
+          "text": "Identify where a responsibility, authority, input or writable region begins and ends.",
+          "url": "article-boundary.html",
+          "key": "luther:9c97a1aa4b532ba045da",
+          "revision": "6539c26f157e11b0118e702a7994741539609c91307671aff740f86acdabcfa8"
+        },
+        {
+          "id": "convergence",
+          "term": "Convergence",
+          "text": "The intended recipient experiences the required effect for this occurrence, under the approved conditions and with protected obligations intact.",
+          "url": "article-convergence.html",
+          "key": "luther:32f7e40fc4a2ba25f8fd",
+          "revision": "336dc979feac503ec644cf4ae91fda4fa4de3f60978b54ad0ab553c94cf0d448"
+        },
+        {
+          "id": "flow-trough",
+          "term": "Flow and Trough",
+          "text": "The two states Lovelace tells apart. Flow is a dependent using an advance with both horizons advancing again. A trough is repeated nonadvance under equivalent conditions while another eligible move remains untried. Missing observations establish neither.",
+          "url": "article-flow-and-trough.html",
+          "key": "luther:61efc3ce53cce344ea84",
+          "revision": "42644b92c6f62c9c158d274829c100104f35bb1dffff32f284186ef400ac523c"
+        },
+        {
+          "id": "three-flow-states",
+          "term": "Three Flow States",
+          "text": "Superlativity, Coherence and Convergence: a proposition in flow, a system in flow and the whole undertaking arriving. Convergence is also the fifth invariant. As an invariant it is the checking operation. As a flow state it is the condition the check looks for.",
+          "url": "article-three-flow-states.html",
+          "key": "luther:a8cfd84a2141f571ad84",
+          "revision": "bc8b5bf9318daced23a544110b1c95f5fbe48071ef88d11ccd04589b202b6a2b"
+        },
+        {
+          "id": "superlativity",
+          "term": "Superlativity",
+          "text": "Directional correctness of a reasonable candidate relative to the current position. Name the dimension of improvement before evaluating the move.",
+          "url": "article-superlativity.html",
+          "key": "luther:3f0db05163702683bcfe",
+          "revision": "a88cc82ae74e73c77f1fe75cff5be93eb6395f4779f9d76bc5198eaa817ae117"
+        },
+        {
+          "id": "coherence",
+          "term": "Coherence",
+          "text": "Whether a candidate and its protected obligations can be realized together under the same conditions.",
+          "url": "article-coherence.html",
+          "key": "luther:85d276804c5207b43a0f",
+          "revision": "31c481a4cf69275bcdc0f9a6e2575ff5cbcd340f0d4bb6544bfdd1aa198a16ca"
+        },
+        {
+          "id": "lovelace",
+          "term": "Ada Lovelace the Patron",
+          "text": "The Patron who selects the next move from the current state, caller and evidence. A governor and supervisor in the control-theory sense, quiet in flow and speaking in a trough, judging against three horizons, with the third held by Parallax.",
+          "url": "article-ada-lovelace.html",
+          "key": "luther:c37b598fc2bbc084a166",
+          "revision": "00c3856b8ac87000740c476435ba3e2ad94e44aea56c9f3c53c20b53742b2cb0"
+        },
+        {
+          "id": "ariadne",
+          "term": "Ariadne",
+          "text": "Traces a failure back to the first point where the record shows the run left what was intended, then finds the failure’s siblings: the claims that stand on the same fault and the neighboring parts it could have broken. Read-only. Rules from witnesses.",
+          "url": "article-ariadne.html",
+          "key": "luther:1435d1ff132f78a63d75",
+          "revision": "9b7a3fb0da08cd70f2469f3cec7923f36254892c5b2a1839e644ce265204a1b1"
+        }
+      ]
+    },
+    {
+      "title": "Patrons and instruments",
+      "items": [
+        {
+          "id": "hecate",
+          "term": "Triple Hecate",
+          "text": "Hecate determines which constituents and relationships matter for one subject. Expansion asks what is missing. Reduction asks what can be removed under a preservation contract.",
+          "url": "article-hecate.html",
+          "key": "luther:2da686eef9e0d6a30f0d",
+          "revision": "582972fed36c39970d6c60ddc0f352cdaf1802b0e3ad6002ee248c3e3880c1d2"
+        },
+        {
+          "id": "megistus",
+          "term": "Megistus",
+          "text": "Megistus relates an authorized promise to executable duties in both directions. The return must explain what was achieved at the requested endpoint.",
+          "url": "article-megistus.html",
+          "key": "luther:41d265834caf3b6b6cdd",
+          "revision": "0bf8bff1a4658d481181d5cb14cb010b71a8c0c174c96c923598ecc24a7e030b"
+        },
+        {
+          "id": "janus",
+          "term": "Janus",
+          "text": "Compares materially different worlds under controlled shared assumptions. A world is a set of conditions with consequences for the decision.",
+          "url": "article-janus.html",
+          "key": "luther:e0973f662c92e82eb8c4",
+          "revision": "064f0130cc98483682dae376d0c1f325c172cc00abdfdd970c73e35487a41601"
+        },
+        {
+          "id": "archimedes",
+          "term": "Archimedes",
+          "text": "Archimedes examines whether available observations distinguish required outcomes. His finite procedures can expose indistinguishable cases, identify sufficient representatives and select a smallest collection covering declared obligations.",
+          "url": "article-archimedes.html",
+          "key": "luther:441c126db294fcddfee5",
+          "revision": "8ea5b0c1915522b6abfe8ae1f21f1ca7a39d46a0e833aaf069a8255591d20db7"
+        },
+        {
+          "id": "daedalus",
+          "term": "Daedalus",
+          "text": "Generates an architectural alteration when a recipient cannot attain a required effect with its available information, authority or capability. The standalone battery exercises a finite part of this procedure.",
+          "url": "article-daedalus.html",
+          "key": "luther:36a597a5000665a838bc",
+          "revision": "8694772a8cba9411b74dd02cedc407c763aa5ace3c24a43d4efc8b5074f5801f"
+        },
+        {
+          "id": "horus",
+          "term": "Horus",
+          "text": "Supervisor of the commissioned run. Horus controls the work queue, dispatches ready operations, receives returns, joins branches and governs release.",
+          "url": "article-horus.html",
+          "key": "luther:b40f8c38e39b35d340f4",
+          "revision": "1e1102a5330550f76eb89ae6ffa97a2c0299dff4e97a38b1ee05c15c3a1a136a"
+        },
+        {
+          "id": "jacquard",
+          "term": "Jacquard",
+          "text": "Keeper of the authorized pattern. Each independently repairable duty remains traceable to what the owner asked for and to what the recipient must distinguish.",
+          "url": "article-jacquard.html",
+          "key": "luther:a81839b44c2e2b735c2d",
+          "revision": "347e8e9f2de3ec939ebf057afb345607ffbf5cbbb07515a9253f9bda6acdaef9"
+        },
+        {
+          "id": "legis",
+          "term": "Legis",
+          "text": "Compiles the authorized work population into ordered instructions, dependencies, gates and conditional returns. It does not itself supply a host for every instruction.",
+          "url": "article-legis.html",
+          "key": "luther:93ca0d2ec6fae8ba8aa5",
+          "revision": "55d0f8338eb32b9c02217eda415a1098849c1b735d4073b65b8e0281b0be05a0"
+        },
+        {
+          "id": "parallax",
+          "term": "Parallax",
+          "text": "Compares advancement across observation points. In TestGen it also checks correspondence between retained sentences and admitted tests.",
+          "url": "article-parallax.html",
+          "key": "luther:e9e8bdc27b2522d99653",
+          "revision": "59b6e7f20a6e24345c919b939efdc581828c0270b2e1a774f7d4970f6b7db585"
+        },
+        {
+          "id": "supergit",
+          "term": "Supergit",
+          "text": "Tracks logical identities, concrete revisions and correspondence between the objects and evidence in a job.",
+          "url": "article-supergit.html",
+          "key": "luther:f37856a88d2218f42292",
+          "revision": "0620b3b70782d69088cae0f63f26489dd111a9f963f5cfc34fe5068e8c1eb6e3"
+        },
+        {
+          "id": "chiron",
+          "term": "Chiron",
+          "text": "Chiron names the wrapper that brings Constellation’s registered procedures together.",
+          "url": "glossary.html#article-chiron",
+          "key": "luther:e9e4b64c5f37afa980c5",
+          "revision": "ef0309d5157dae3e4b2e1f253d8ccf948683dd35f457f35316b7ce41fa7b4836"
+        },
+        {
+          "id": "patron",
+          "term": "Patron",
+          "text": "An agent alias for a compound procedure. The name carries an operating role, an input, permitted actions and a return to another role.",
+          "url": "article-patron.html",
+          "key": "luther:caa53e24a0306682a87e",
+          "revision": "2176467448a80e4d94bbe645fb2e7a372e901dad01bca4d36dfa78333083082d"
+        },
+        {
+          "id": "why-patrons",
+          "term": "Why Patrons?",
+          "text": "Why each Patron has a proper name, and what each name says about its operation.",
+          "url": "why-patrons.html",
+          "key": "luther:c5322b3ea410e67cc592",
+          "revision": "5725dad11eec04626a8ff63c09175f5238eab49256efe46ff122e5b1b8245aca"
+        }
+      ]
+    },
+    {
+      "title": "Lovelace and control",
+      "items": [
+        {
+          "id": "governer",
+          "term": "Governer",
+          "text": "The shared implementation that binds the decision about what may happen next to a caller, revision and set of available actions. A rule settles it where it can. Lovelace judges where it is open.",
+          "url": "article-governer.html",
+          "key": "luther:1f0235dd4488d9362d71",
+          "revision": "76ab4a7eca9a6867a86348fe4bc8965a10e489bdddbb5eccbae4aa30e7ab07c5"
+        },
+        {
+          "id": "control-theory",
+          "term": "Control theory",
+          "text": "Control theory studies how a system behaves when a controller chooses actions from observations to meet an objective under disturbances and uncertainty.",
+          "url": "article-control-theory.html",
+          "key": "luther:7f0b1317991728b7e323",
+          "revision": "2ae256beb9e3401f7d34888a7bae8fc36a1085f259ee42d9ce28c353b40b6ea8"
+        },
+        {
+          "id": "interpolate",
+          "term": "Interpolate",
+          "text": "Ada’s governing action for moving from established evidence toward the next attainable effect. Bind, Order and Select are its constituent actions.",
+          "url": "article-interpolate.html",
+          "key": "luther:dd4c425188b606f6b29e",
+          "revision": "127fb895572d4ecbd4ceb48bf0cdb7720bfe267f7cb140b9e8a8672009b349c8"
+        },
+        {
+          "id": "horizon",
+          "term": "Convergence horizon",
+          "text": "A defined intermediate attainment used to decide what can happen next. It has a recipient and a deciding observation of its own.",
+          "url": "article-horizon.html",
+          "key": "luther:292564e81d7137cdea7d",
+          "revision": "a3630f64dbc19cc936648110087452bd5e8ac9e38b466fd7340acfedb98f71dd"
+        },
+        {
+          "id": "exo",
+          "term": "Exoconvergence",
+          "text": "Exoconvergence is the divergence between attaining an imminent objective and advancing the overall objective it serves. Success at one horizon can coexist with a missed opportunity or a loss at the other.",
+          "url": "article-exo.html",
+          "key": "luther:35af14bc295e1b1d7f8c",
+          "revision": "463770136c2b93766364623946722de79ad245e0bd6c890121c71f77dc4503b9"
+        },
+        {
+          "id": "harmonic",
+          "term": "Harmonic",
+          "text": "A consequential property that persists across arrangements, including rejected worlds, and contributes to attainment. Earlier name: Superlative Echoance.",
+          "url": "article-harmonic.html",
+          "key": "luther:aa16bbac909516dc7c18",
+          "revision": "ff2c736da5796271fc9f795fc460ce9f6d0fcf154dabdeedee4fa032fb443a39"
+        },
+        {
+          "id": "continuation",
+          "term": "Continuation",
+          "text": "The permitted next move for a particular caller, with a decision for each expected return and a trigger for reevaluation.",
+          "url": "article-continuation.html",
+          "key": "luther:cece05374079a7349572",
+          "revision": "4ea719f6ea0ceb794444328c405d0cb8778d5f3a660e068aab50af1eadcb9578"
+        },
+        {
+          "id": "regress",
+          "term": "Regress",
+          "text": "Work backward one attainment. Identify what would have to become available for the next recipient to advance.",
+          "url": "article-regress.html",
+          "key": "luther:12fd893cf6d5fb1f65f6",
+          "revision": "b9ad754db1b6cd55234f243211cb129be319c15fe6c6fb5a645e1dbd94500431"
+        },
+        {
+          "id": "obviate",
+          "term": "Obviate",
+          "text": "Proposed use of negative construction by Ada to eliminate an unnecessary computational demand.",
+          "url": "article-obviate.html",
+          "key": "luther:4b1f7522cc3d0fdd8755",
+          "revision": "406932dcd465c4404b4a60213c032ade39f4d3695b1ac3700f40e17e7a202326"
+        },
+        {
+          "id": "quipu",
+          "term": "Quipu",
+          "text": "A way to address the same object from several relationships. Identity stays stable while a reference locates a particular revision or syntax position.",
+          "url": "article-quipu.html",
+          "key": "luther:569a2665028274255855",
+          "revision": "832ffdd015ba4b2ff9572d14b80c5b798a3f7cf892f02a27f4ee14f264e67137"
+        }
+      ]
+    },
+    {
+      "title": "Enumerate, reduce and lower",
+      "items": [
+        {
+          "id": "expansion",
+          "term": "Expansion",
+          "text": "Expose additional obligations, alternatives and conditions needed for sufficient coverage.",
+          "url": "article-expansion.html",
+          "key": "luther:9be439b1294335d46ea1",
+          "revision": "3d15642a1086d8c09c6454caf0dc68367cdca15fdf511b37448cdf1f7b40edef"
+        },
+        {
+          "id": "reduction",
+          "term": "Determination through reduction",
+          "text": "Negative construction applied to an existing population. Remove candidates that cannot preserve the required effect under the authorized comparison.",
+          "url": "article-reduction.html",
+          "key": "luther:699f0749959a144e4d5a",
+          "revision": "9aaadbbe1b13eab296d0b3b76a2da0609e629457e6502867292e4fd5fdb7a283"
+        },
+        {
+          "id": "admission",
+          "term": "Tier 3 admission",
+          "text": "Hecate’s decision about whether a proposed change is sufficiently supported and whether meaningful work remains in scope.",
+          "url": "article-admission.html",
+          "key": "luther:669ca565fa61dac5053e",
+          "revision": "fa0aa50235d6593315701d0b6d3bf5183003635e56a30151a97c69be2d028894"
+        },
+        {
+          "id": "lower",
+          "term": "Lowering",
+          "text": "Translate a high-level obligation into specific duties, executable checks or code while retaining the relation to its parent.",
+          "url": "article-lower.html",
+          "key": "luther:33e0ca5d703e1e8337ed",
+          "revision": "22d6f6852afafc8673288055b4e5e0b57424b15c201a3cb8cc6c9885cca0bba9"
+        },
+        {
+          "id": "upward",
+          "term": "Upward examination",
+          "text": "Challenge the parent promise from the actual behavior of its constituents and return a discrepancy to the appropriate lower operation.",
+          "url": "article-upward.html",
+          "key": "luther:c768ad3b47eceb6aff96",
+          "revision": "6051e930d4031ff51ffbe26ba867b93c54b49676a9f8d2a5a9b8e7c49611c1c2"
+        },
+        {
+          "id": "born",
+          "term": "Born red / born green",
+          "text": "Horus applies a coarse pre-build screen to proposed test text. A useful test should be expected to fail when the required implementation is absent.",
+          "url": "article-born.html",
+          "key": "luther:3f90b442e145c186609d",
+          "revision": "40d1f5712ee6ab353d392c3d7491c93dd8564bd92b07f559567432fee08ad559"
+        }
+      ]
+    },
+    {
+      "title": "Evidence and verification",
+      "items": [
+        {
+          "id": "gates",
+          "term": "Six judgments",
+          "text": "Six separate decisions about one bounded claim. All applicable judgments need current support. A judge records the result and leaves changes to the repair worker.",
+          "url": "article-gates.html",
+          "key": "luther:d8d3491cbf5ccfac6489",
+          "revision": "ca2dd334366cff4abf7662ddf1bd54bae19716587f07edbea203a44c4a3cadbe"
+        },
+        {
+          "id": "counterexample",
+          "term": "Counterexample",
+          "text": "A permissible case where the premises hold but the conclusion fails.",
+          "url": "article-counterexample.html",
+          "key": "luther:f6dd0829b3a494fa4547",
+          "revision": "6c6005b78423b5ca49f2cad11b0390ac6086356722301ff644abe8486c05f69e"
+        },
+        {
+          "id": "evidence",
+          "term": "Witness",
+          "text": "An observable fact that can settle a specific obligation under stated conditions. Keep the observer independent of the implementation claim under review.",
+          "url": "article-evidence.html",
+          "key": "luther:4721fc80b58ee67e3b68",
+          "revision": "45efed0f8d6883f1ee3378f4bbd36959e95030b9fbc0f8c55fdede5beec787af"
+        },
+        {
+          "id": "controls",
+          "term": "Positive, adverse and invariant twins",
+          "text": "A positive input establishes the intended behavior. An adverse twin changes something consequential. An invariant twin changes something that should preserve the decision.",
+          "url": "article-controls.html",
+          "key": "luther:2e1e78c43d0f85bf231c",
+          "revision": "7b50ffb67f6de47178bb5ebb29c831442aea0c0f8b3ed9e623d117a5de839fdb"
+        },
+        {
+          "id": "tombstone",
+          "term": "Tombstone",
+          "text": "A retained record of an obligation or failure that must remain visible across repair and requalification.",
+          "url": "article-tombstone.html",
+          "key": "luther:6d218e57432362441067",
+          "revision": "33f86506a9ac0ae6bb593704b3ae091152a8db293f3598e7569ad321158634bc"
+        },
+        {
+          "id": "negative-janus",
+          "term": "Negative Janus",
+          "text": "Seek a permissible counterexample that preserves the claim’s premises while defeating its conclusion.",
+          "url": "article-negative-janus.html",
+          "key": "luther:599c4cb39b5e49bf13dc",
+          "revision": "4bf4e3644f0545221a26ea49a4363e28bfc421a1cb5c73053c7beb1dd838819c"
+        },
+        {
+          "id": "positive-janus",
+          "term": "Positive Janus",
+          "text": "Generate reasonable alternatives with genuinely different consequences for a pending decision.",
+          "url": "article-positive-janus.html",
+          "key": "luther:9f57f351e292633a61e4",
+          "revision": "82dbf5613d3da2ddee07a7b4565d5ff776b06307c9bf0ab037a41a91f206f834"
+        },
+        {
+          "id": "collision",
+          "term": "Collision",
+          "text": "In adjudication, a collision occurs when comparable readings of the same claim conflict.",
+          "url": "glossary.html#article-collision",
+          "key": "luther:61b3756bddac0988ad61",
+          "revision": "b8bd06ff250f43c4ab2ee2f77674889f5bca0330f351985f7165264a9cbd35e9"
+        },
+        {
+          "id": "discriminate",
+          "term": "G3 · Discrimination",
+          "text": "Can the observer distinguish a consequential wrong result while accepting a lawful variation?",
+          "url": "article-discriminate.html",
+          "key": "luther:57b1bcc42f2d90e2ef87",
+          "revision": "810172526e13582be3658e4b0eff79ec551107ec25f03588ba08f2bd4f2a8ef3"
+        }
+      ]
+    },
+    {
+      "title": "Contracts and records",
+      "items": [
+        {
+          "id": "contract",
+          "term": "Contract",
+          "text": "The agreement governing what a producer supplies, what a recipient requires and which conditions must survive the crossing.",
+          "url": "article-contract.html",
+          "key": "luther:5aa12fb5b23e6f99a641",
+          "revision": "61a16ec30b7552e8b2c2015ade524d16ed98e5f64db6ed1b893764f192a00575"
+        },
+        {
+          "id": "obligation",
+          "term": "Obligation",
+          "text": "An identifiable duty whose satisfaction can be examined at a particular occurrence. One sentence can carry several duties.",
+          "url": "article-obligation.html",
+          "key": "luther:b125c59afd0282595ac0",
+          "revision": "956b2a8000d3f30638d5cd3979e37026b9b2c89ae6fa1f66e725e684b439b3c5"
+        },
+        {
+          "id": "receipt",
+          "term": "Receipt",
+          "text": "A record of a particular operation or exchange. It can identify who acted, what was used, the revision, time, result and return without proving every downstream effect.",
+          "url": "article-receipt.html",
+          "key": "luther:551e03edbdc4fa6671cb",
+          "revision": "eaf9427bc8c8e8ec08fec510cc90d507f36092f8be67934391b3bcf9f5268f35"
+        },
+        {
+          "id": "handshake-receipt",
+          "term": "Handshake Receipt",
+          "text": "A record of a particular exchange between a caller and a recipient at an input or output boundary.",
+          "url": "glossary.html#article-handshake-receipt",
+          "key": "luther:9c007a4a8e615cde309d",
+          "revision": "7f9924586cc717f6cadccec4769cb33af9fdb5c05350a5d08bfcd6203868c39c"
+        },
+        {
+          "id": "epoch",
+          "term": "Epoch",
+          "text": "A separately addressable unit of work with prerequisites, an owner, outputs and checks that permit independent repair.",
+          "url": "article-epoch.html",
+          "key": "luther:3ed564e550eb8506473c",
+          "revision": "3a4c7b987ea1cdc71c5d2161b2f84901ff5da0cac2f73cbb22cd92f19d62a522"
+        },
+        {
+          "id": "ledger",
+          "term": "Ledgers",
+          "text": "Records of events, work and the observations made about that work. The pinned module retains the technical name chiron-ledgers.",
+          "url": "article-ledger.html",
+          "key": "luther:779847e8169af7229452",
+          "revision": "823d94e453e0a3ef091c873ae99b77dd16f9ea48105ca937ad633dac26e59b49"
+        },
+        {
+          "id": "root",
+          "term": "ROOT",
+          "text": "The assembled application considered under the full parent obligation, including all required conversions and joins.",
+          "url": "article-root.html",
+          "key": "luther:fe9ff3cc2fbe0131eed6",
+          "revision": "83e9a25a2db6ce79e4667ec0cdf8270adca047a0aa931b56606d95b83f4d304a"
+        },
+        {
+          "id": "join",
+          "term": "Join",
+          "text": "The place where independently produced results must work together. A join can be wrong while every individual constituent is correct.",
+          "url": "article-join.html",
+          "key": "luther:56d49511ef227a0e5bf5",
+          "revision": "5ea90e61057a54799b7fb27521ac09e110f407a1b22821fd1462b6c837764691"
+        },
+        {
+          "id": "hashkey",
+          "term": "Hashkey",
+          "text": "A lookup key that lets a reader return to an identified unit of work and follow its relationships through a change.",
+          "url": "glossary.html#article-hashkey",
+          "key": "luther:59e0485858fb1359f252",
+          "revision": "1fa9123d3494a61951a7cdafaf6413fce3abc0ef87eec75c484914271adb535c"
+        }
+      ]
+    },
+    {
+      "title": "Building and healing",
+      "items": [
+        {
+          "id": "specgen",
+          "term": "SpecGen",
+          "text": "Turn a request into executable Jacquard rows. Surface an ambiguity wherever different reasonable interpretations lead to different recipient effects.",
+          "url": "article-specgen.html",
+          "key": "luther:9aed6e9b39856ba062fe",
+          "revision": "2417bfcaf7661a741f09d73b47c4194477840d967defb49256bd186529651247"
+        },
+        {
+          "id": "testgen",
+          "term": "TestGen",
+          "text": "Translate obligations into observations that can reject consequentially wrong results. The actor procedure and the deterministic engine have distinct execution records.",
+          "url": "article-testgen.html",
+          "key": "luther:ee2b0ed6fd17fbba366f",
+          "revision": "6eda13fcd94795e053101e17373516d49749aed9cc43f87c0310589776335e29"
+        },
+        {
+          "id": "codegen",
+          "term": "CodeGen",
+          "text": "Emit software from approved rows in a supported target language. Only unresolved positions should require further selection or implementation.",
+          "url": "article-codegen.html",
+          "key": "luther:0f5834c259cb13dae94d",
+          "revision": "7a7374456966f4e9441d3275653e36f41e3b7ffbdb0ee3f77180773178ee0939"
+        },
+        {
+          "id": "mechanicalgen",
+          "term": "MechanicalGen",
+          "text": "MechanicalGen is the family of procedures that can write the determined parts directly and return the remaining decisions explicitly.",
+          "url": "article-mechanicalgen.html",
+          "key": "luther:8033d81c047c53203565",
+          "revision": "db5b45064501d6605f3b7d4a57736bbc2ae3ba85010992963643a0e890ece38f"
+        },
+        {
+          "id": "healing",
+          "term": "Self-healing",
+          "text": "A bounded cycle that preserves the original standard while correcting a supported discrepancy and checking the affected result again.",
+          "url": "article-healing.html",
+          "key": "luther:ac249917f3de030cb0b9",
+          "revision": "da4ab7239fc7d2e5dbfe05060419614880a7b772fcd513215b2d9c613cd1fbc9"
+        },
+        {
+          "id": "workshop",
+          "term": "Workshop",
+          "text": "Development with unsettled decisions. A human or a model can propose a candidate before the entire architecture is known.",
+          "url": "article-workshop.html",
+          "key": "luther:77ba2d2295187013721d",
+          "revision": "0bd0fe5734c952a6de12c704444fe744b5e51de3fec64ae403485c817f1301a2"
+        },
+        {
+          "id": "oneshot",
+          "term": "OneShot",
+          "text": "In OneShot mode, the rail takes a premise through specification generation, construction and delivery.",
+          "url": "glossary.html#article-oneshot",
+          "key": "luther:5372bf57b395dc508b87",
+          "revision": "0d73ae90bcadf314c7e75ef2307f873b832be7773f51d2170b9fa67a426cadbd"
+        },
+        {
+          "id": "washing-machine-cycle",
+          "term": "Washing machine cycle",
+          "text": "A repair loop in which each run stops at a symptom, prompting a local fix and another run while the undertaking stalls or regresses.",
+          "url": "glossary.html#article-washing-machine-cycle",
+          "key": "luther:8bfc5a14d95e73b58d3d",
+          "revision": "c6fbcad895900c89629fd970418b36832e7db1b381bfbbe819f45f7ef883f405"
+        },
+        {
+          "id": "rollback",
+          "term": "Rollback",
+          "text": "Restore the prior state when a proposed change breaches a protected condition.",
+          "url": "article-rollback.html",
+          "key": "luther:217f6f28511275528e6c",
+          "revision": "f650770b152d061cbd16d65d7607fff05d0fc5dd43f2c3f17dc0949e15b393a9"
+        },
+        {
+          "id": "rail",
+          "term": "Rail",
+          "text": "An ordered sequence of operations connected by explicit inputs, returns and decisions about what can proceed.",
+          "url": "article-rail.html",
+          "key": "luther:dd1f9b2520c8384c480e",
+          "revision": "97b018a802365e8bc31f5d05a33eb3a7f456b5e58878386fac48c83dc49abd01"
+        },
+        {
+          "id": "wrappers",
+          "term": "Wrappers",
+          "text": "Interfaces that connect a caller to an underlying system by supplying the controls, files or execution environment it needs.",
+          "url": "glossary.html#article-wrappers",
+          "key": "luther:cee7d8e54eb11534b29a",
+          "revision": "847c23f156743c6e25c9e93df88ac824b5e2be15b4243112e12db6ad6a62f0c4"
+        },
+        {
+          "id": "constellation",
+          "term": "Constellation",
+          "text": "The RHA package a compatible agent loads to coordinate software construction. A Patron packages a sequence of actions a user might otherwise prompt one at a time.",
+          "url": "article-constellation.html",
+          "key": "luther:4a0ad6ee1b716663aaa2",
+          "revision": "a29f9d8d1e8a28744cafe9dce5381070f0feb5b40e941a3c9833107a67930f35"
+        },
+        {
+          "id": "rha",
+          "term": "RHA",
+          "text": "Recursive Healing Algorithm is a family of reliability procedures. A producer proposes work. A separate check decides which obligations the work fulfills and what has to return for correction.",
+          "url": "article-rha.html",
+          "key": "luther:4cd345c1015481a4f562",
+          "revision": "68b112e29129cb60d8b1cb4cfdb7aa9fc2209d7969b80eef0c3407586cb43262"
+        }
+      ]
+    },
+    {
+      "title": "Method vocabulary",
+      "items": [
+        {
+          "id": "informance",
+          "term": "Informance",
+          "text": "The evidence, context or prior judgments supplied to an intelligence to shape a particular decision.",
+          "url": "glossary.html#article-informance",
+          "key": "luther:c415b68c6632055bfa51",
+          "revision": "7aade141c1e11de4321f6d896beb9fa2cd87d518b1d9391defdb9b22ab233081"
+        },
+        {
+          "id": "demerit",
+          "term": "Demerit",
+          "text": "A judgment of the direction or degree of a candidate’s error that helps identify a correction.",
+          "url": "glossary.html#article-demerit",
+          "key": "luther:a0437d3d5c09eec2d66d",
+          "revision": "bb2f0c5eb42e2c0d3e1e4cdea9587ef68c7187806de58f00330ddc49ea948ea2"
+        },
+        {
+          "id": "false-flag",
+          "term": "False Flag",
+          "text": "A Negative Janus probe for mistaken credit. Preserve apparent success while removing its supposed cause.",
+          "url": "article-false-flag.html",
+          "key": "luther:c6ff983fc0f1215945b0",
+          "revision": "0950181da4e410541c78d1cdecb85f1624b204cdc6e31385b8e391d165d6687b"
+        },
+        {
+          "id": "corruptibility",
+          "term": "Corruptibility",
+          "text": "Susceptibility of a consequential distinction to loss during a particular transformation. Its standing as a fourth cardinal operation is unsettled.",
+          "url": "article-corruptibility.html",
+          "key": "luther:395d7d76aaab262dc0d8",
+          "revision": "35b4e1e50a26e4e6b65c279d59b3307af18ec499602d0208ad93c435a44af306"
+        }
+      ]
+    }
+  ],
+  "articles": {
+    "flow-and-trough": {
+      "key": "luther:218be5e751427a2c6673",
+      "revision": "a9e4edb8823dbb586d6d8411f25e21d7330a7c16f81052aef54841b15fa8aed7"
+    },
+    "three-flow-states": {
+      "key": "luther:41521ee4f06881fde117",
+      "revision": "5d6d11b5bc70545560e0f129c166ec6158ba5457d55576fee94ed445dae3ad80"
+    },
+    "ada-lovelace": {
+      "key": "luther:0162085e35423113409a",
+      "revision": "f1d4b0cd0a676df6805298d493e85da5a221e86fd96950080ca4970b87c4cf3b"
+    },
+    "ariadne": {
+      "key": "luther:97c49dc85f9281c82d6d",
+      "revision": "935c483370658aa9b7ac8e7fa8a06518dfc0b5779f71f0d648e1025670a5af21"
+    }
+  },
+  "patron_names": {
+    "hecate": {
+      "key": "luther:d39ac5dd8b9c997c037c",
+      "revision": "11b4d45502f49b3536e768f9fe27935600ab41f598447a0faf3dfe50f64a7a10"
+    },
+    "megistus": {
+      "key": "luther:0469059a53af09e7e3ab",
+      "revision": "a9daa2e39256e4686ccb7bf316b4dc127f2466983b2908e20168ddfbb8929b6d"
+    },
+    "janus": {
+      "key": "luther:ed5018fb5ddec014557d",
+      "revision": "97b67193082d96056991ad977270e6784541f6027260df317e473c7843e29961"
+    },
+    "archimedes": {
+      "key": "luther:e5c87829d6be427d7d06",
+      "revision": "6a3df3d44322c504bd0ece99a59ba34be7bc2d11743c5166f723720e35bd7644"
+    },
+    "daedalus": {
+      "key": "luther:4949f7d0a6ac663be372",
+      "revision": "71988eedebe3d2036bbc2fa520f1ee81ea7b341cede9c52414fec493530c8019"
+    },
+    "ariadne": {
+      "key": "luther:276d23c5e141ee487f3a",
+      "revision": "a49b6df4c1b59bb594b7f38be414f3a1cfff5bd4f0db01e5e07a6290c39a0797"
+    },
+    "jacquard": {
+      "key": "luther:834caee6b1efeda6f4ab",
+      "revision": "7dfeea7f06fcdbefd83f6c3a355fb5bce81f6699664a09d150052ea26a233579"
+    },
+    "ada": {
+      "key": "luther:ba896d3198e614de343c",
+      "revision": "ae71f15c14b9d8b344ce9edc0e9cdad875cc5b74725d2ca007cdcc152b511f1f"
+    },
+    "horus": {
+      "key": "luther:61bb0393140786840fb9",
+      "revision": "4eedd347bc8a258ac89bb8acf42b338dd787995af66d83302e8be4a6c0dda583"
+    },
+    "legis": {
+      "key": "luther:2507ba4445417cf0b557",
+      "revision": "52bae18047b0afed2a0787dbb873daaf3173da6d4d4eb09083c0819be42e18ab"
+    },
+    "chiron": {
+      "key": "luther:88aa3151141cf5f5fe12",
+      "revision": "190bc7d3672c395863a159e19ab68a7876ad0b075e01ce1bdc284c7ee62d551c"
+    },
+    "parallax": {
+      "key": "luther:6345cb244f07f9057cf7",
+      "revision": "eec6bfc6b2ad0f537f043213a303bb76bcd63af664a5ba157c45e4153b2702e9"
+    },
+    "supergit": {
+      "key": "luther:ec4669e6b0b737ceeb99",
+      "revision": "ca6b2dc052ad7398cd02686619feb9be98a8fed021a9aa7b4f401ce1c08f527e"
+    }
+  }
+}

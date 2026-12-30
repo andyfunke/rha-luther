@@ -49,12 +49,10 @@
   "sources": {
     "rubric": {
       "title": "jacquard / skills/jacquard/SKILL.md",
-      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
       "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
     },
     "duplex": {
       "title": "recursive-test-battery / specs/cascade01-duplex.md",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/specs/cascade01-duplex.md",
       "sha256": "1e553f8742660e4fff9789b59e52583293b3e0909328da2c7e8b355f29f4b803"
     }
   },

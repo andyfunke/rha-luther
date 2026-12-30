@@ -25,7 +25,7 @@
   ],
   "via": [
     "Via Harness",
-    "<p>Via is a desktop chat application for Windows and Mac. A project groups instructions, files and conversations. The user can choose a hosted provider or a local model server and attach text, images or PDFs.</p><p>To compare two runs, give each conversation the same project files and question. Via reports time to first token, generation speed and token counts. Check the returned work separately to determine whether it fulfilled the request.</p><p><a href=\"https://github.com/andyfunke/via-harness/tree/main/chat\">Via desktop guide</a> · <a href=\"https://github.com/andyfunke/via-harness\">Via Harness repository</a></p>"
+    "<p>Via is a desktop chat application for Windows and Mac. A project groups instructions, files and conversations. The user can choose a hosted provider or a local model server and attach text, images or PDFs.</p><p>To compare two runs, give each conversation the same project files and question. Via reports time to first token, generation speed and token counts. Check the returned work separately to determine whether it fulfilled the request.</p><p>Via desktop guide · <a href=\"https://github.com/andyfunke/via-harness\">Via Harness repository</a></p>"
   ],
   "atlas-visualizer": [
     "Atlas Visualizer",

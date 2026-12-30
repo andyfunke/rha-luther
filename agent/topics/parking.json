@@ -38,12 +38,10 @@
   "sources": {
     "recovery": {
       "title": "constellation / recovery/README.md",
-      "url": "https://github.com/andyfunke/constellation/blob/067a809e9c0c0f7eceb391f26cf2ffb3ccec5912/recovery/README.md",
       "sha256": "82522508c0ad6f110ad48638e12a8f71952bd8e23ad3272fa854990ea4f8a9dd"
     },
     "parking": {
       "title": "recursive-test-battery / evidence/parking.json",
-      "url": "https://github.com/andyfunke/recursive-test-battery/blob/6f0c65bed6aa5f5a958358c0aec21f3ff9f9fa59/evidence/parking.json",
       "sha256": "041199284fab4dd8068b3cb442e3e050d698f0ea3c357f19d2c625a39dfeedf2"
     }
   },

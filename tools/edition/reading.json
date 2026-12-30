@@ -456,22 +456,22 @@
     "healing": "oraclecompiler"
   },
   "references": {
-    "chiron-ledgers": "https://github.com/andyfunke/horus/tree/46957049853a02d2de0da3470586bb647037a079",
-    "horus": "https://github.com/andyfunke/horus/tree/80813ea3f6705197e3c248b7c2582172a204e83d",
-    "jacquard": "https://github.com/andyfunke/jacquard/tree/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed",
-    "janus": "https://github.com/andyfunke/janus/tree/5f4f0ba0a008d8f113f38ae7d66c4ad3b77ff3b1",
-    "lovelace": "https://github.com/andyfunke/lovelace/tree/d4969169c5fc6113706b7add98289396d0b42083",
-    "supergit": "https://github.com/andyfunke/supergit/tree/fe0e965351efcf8777651894783e77f3f55f4c85",
-    "triple-hecate": "https://github.com/andyfunke/triple-hecate/tree/e4b0f8324d500c771400379dad6e273ff06974c6",
-    "trismegistus": "https://github.com/andyfunke/trismegistus/tree/1edc943df33cb28ff9147183e79ea727198ddf48",
-    "legis": "https://github.com/andyfunke/Legis/tree/521293b8323907ac6a57470984561ccf6411cf9c",
-    "ariadne": "https://github.com/andyfunke/ariadne/tree/33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0",
-    "archimedes": "https://github.com/andyfunke/archimedes/tree/678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
-    "testgen": "https://github.com/andyfunke/testgen/tree/4fc3dd4974e0292bd7d015bd44fdc545569ab418",
-    "codegen": "https://github.com/andyfunke/codegen/tree/0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
-    "oraclecompiler": "https://github.com/andyfunke/oracle-compiler/tree/3052c17a93e015ebda8159e620239a1fdfa383f6",
-    "daedalus": "https://github.com/andyfunke/daedalus/tree/d0b58a2d147845c3d8c58bbcdb6da13e773423c9",
-    "specgen": "https://github.com/andyfunke/specgen/tree/ac1d54a3cd55062caf2b9639bdddb9c19d540a27"
+    "chiron-ledgers": "",
+    "horus": "",
+    "jacquard": "",
+    "janus": "",
+    "lovelace": "",
+    "supergit": "",
+    "triple-hecate": "",
+    "trismegistus": "",
+    "legis": "",
+    "ariadne": "",
+    "archimedes": "",
+    "testgen": "",
+    "codegen": "",
+    "oraclecompiler": "",
+    "daedalus": "",
+    "specgen": ""
   },
-  "calibrate": "https://github.com/andyfunke/trismegistus/blob/5d6696409c3e6c9725dc4444979ad9da62865b7c/skills/trismegistus/SKILL.md#L10"
+  "calibrate": ""
 }

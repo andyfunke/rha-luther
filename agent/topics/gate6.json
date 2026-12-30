@@ -38,12 +38,10 @@
   "sources": {
     "megistus": {
       "title": "trismegistus / skills/trismegistus/SKILL.md",
-      "url": "https://github.com/andyfunke/trismegistus/blob/1edc943df33cb28ff9147183e79ea727198ddf48/skills/trismegistus/SKILL.md",
       "sha256": "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
     },
     "rubric": {
       "title": "jacquard / skills/jacquard/SKILL.md",
-      "url": "https://github.com/andyfunke/jacquard/blob/5fa4a938a9fd20f8580a6caa0361e348ca6b8fed/skills/jacquard/SKILL.md",
       "sha256": "3ec40a6eda252beed9461a3ae04ac444e75d704cf412da83d56fc9bbc17a8ef8"
     }
   },
